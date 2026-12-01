@@ -1,0 +1,23 @@
+{
+  "files": [
+    {
+      "path": "reference/gripper_support/客服操作说明_DM夹爪反向.md",
+      "source": "/home/user/Downloads/DM夹爪反向设置_1.1.7.96_客服交付(1)/客服操作说明_DM夹爪反向.md",
+      "size": 3660,
+      "sha256": "efedabf60254e4fb973bd5f5dffd7ac5ad42f3e606f3c33c2e12d961a8ce41fa"
+    },
+    {
+      "path": "reference/gripper_support/dm_gripper_reverse.py",
+      "source": "/home/user/Downloads/DM夹爪反向设置_1.1.7.96_客服交付(1)/dm_gripper_reverse.py",
+      "size": 8495,
+      "sha256": "f3334a02bee596cae2bd3ee6ed40c0ba4a727ffc1af277676d2dc801bc38841a"
+    },
+    {
+      "path": "reference/gripper_support/SHA256SUMS_support",
+      "source": "/home/user/Downloads/DM夹爪反向设置_1.1.7.96_客服交付(1)/SHA256SUMS_support",
+      "size": 299,
+      "sha256": "1998fff1c6069e547e5a48777aba669313856d4f3ec55f0a4fef99111f7e1b26"
+    }
+  ],
+  "scope": "Official support delivery reference; not installed or executed"
+}

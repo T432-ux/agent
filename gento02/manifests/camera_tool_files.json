@@ -1,0 +1,239 @@
+{
+  "host": "ms-thor",
+  "architecture": "aarch64",
+  "captured_at_utc": "2026-11-12T03:25:48.834900+00:00",
+  "release_path": "/opt/kernelmind/apex/releases/1.1.7.4",
+  "files": [
+    {
+      "path": "reference/robot_install/apex_can_bridge/share/apex_can_bridge/README.md",
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_can_bridge/README.md",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/share/apex_can_bridge/README.md",
+      "size": 14680,
+      "sha256": "1fa6b1e2783094cce3a50b5887ac8384253dbe287703952ec203e372c6aa9bbb"
+    },
+    {
+      "path": "reference/robot_install/apex_can_bridge/share/apex_can_bridge/config/can_bridge.yaml",
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_can_bridge/config/can_bridge.yaml",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/share/apex_can_bridge/config/can_bridge.yaml",
+      "size": 842,
+      "sha256": "f15ca6b28dbcd69a80a4b7637d1822ef271666e0bd339e82fef03120d1a214b3"
+    },
+    {
+      "path": "reference/robot_install/apex_can_bridge/share/apex_can_bridge/launch/can_bridge.launch.py",
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_can_bridge/launch/can_bridge.launch.py",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/share/apex_can_bridge/launch/can_bridge.launch.py",
+      "size": 602,
+      "sha256": "6103a1dad9c38a71de8d405f35f7855443afd719bb1ea37359e65b54bfda4877"
+    },
+    {
+      "path": "reference/robot_install/apex_can_bridge/share/apex_can_bridge/package.xml",
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_can_bridge/package.xml",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/share/apex_can_bridge/package.xml",
+      "size": 598,
+      "sha256": "ed4c3d296e1a2530f342ef98ede38f530fc2d5e010897e476cd152d490f19761"
+    },
+    {
+      "path": "reference/robot_install/apex_tool/share/apex_tool/README.md",
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_tool/README.md",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/share/apex_tool/README.md",
+      "size": 4355,
+      "sha256": "31c4a486c5ddae17ad57782a2db481966d2560191f790803c3d6bec01bdefdb9"
+    },
+    {
+      "path": "reference/robot_install/apex_tool/share/apex_tool/launch/tool_dm.launch.py",
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_tool/launch/tool_dm.launch.py",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/share/apex_tool/launch/tool_dm.launch.py",
+      "size": 849,
+      "sha256": "31305a93ea21550d7d287f59254e0279160da45930327bb2ce91715850c41152"
+    },
+    {
+      "path": "reference/robot_install/apex_tool/share/apex_tool/package.xml",
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_tool/package.xml",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/share/apex_tool/package.xml",
+      "size": 1213,
+      "sha256": "51f616215fdade2fcd4bae375821ac3f3ee0bad08a7f6f1c3338d282aa505898"
+    },
+    {
+      "path": "reference/robot_install/can_msgs/share/can_msgs/msg/Frame.idl",
+      "source": "/opt/kernelmind/apex_tool/install/share/can_msgs/msg/Frame.idl",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/share/can_msgs/msg/Frame.idl",
+      "size": 454,
+      "sha256": "2183177ab2c5cc6104dd6baf58ce4594e38a22692442da06109ace44349b6194"
+    },
+    {
+      "path": "reference/robot_install/can_msgs/share/can_msgs/msg/Frame.msg",
+      "source": "/opt/kernelmind/apex_tool/install/share/can_msgs/msg/Frame.msg",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/share/can_msgs/msg/Frame.msg",
+      "size": 100,
+      "sha256": "c8c31a36aa0bb9250d16fd0fde040eec902fdbe1baf24f5e8012554cee36a835"
+    },
+    {
+      "path": "reference/robot_install/can_msgs/share/can_msgs/package.xml",
+      "source": "/opt/kernelmind/apex_tool/install/share/can_msgs/package.xml",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/share/can_msgs/package.xml",
+      "size": 1090,
+      "sha256": "ae3ef2f05ae4554db15a5ca11187a305bf03f5271d9cfb9916bf0cbbe4257f48"
+    },
+    {
+      "path": "reference/robot_install/dm_gripper_py/include/dm_gripper_py/command_mapping.hpp",
+      "source": "/opt/kernelmind/apex_tool/install/include/dm_gripper_py/command_mapping.hpp",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/include/dm_gripper_py/command_mapping.hpp",
+      "size": 503,
+      "sha256": "b0e96fede1e0600069b918fd3fb03e3aec044d5c7a8dd6214a31d3c8471578b4"
+    },
+    {
+      "path": "reference/robot_install/dm_gripper_py/include/dm_gripper_py/dm_driver.h",
+      "source": "/opt/kernelmind/apex_tool/install/include/dm_gripper_py/dm_driver.h",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/include/dm_gripper_py/dm_driver.h",
+      "size": 1381,
+      "sha256": "c1696b90470744bcbc0ee1d5983675662142ad17c9f05a1d767f5321ae97138b"
+    },
+    {
+      "path": "reference/robot_install/dm_gripper_py/share/dm_gripper_py/launch/dm_gripper.launch.py",
+      "source": "/opt/kernelmind/apex_tool/install/share/dm_gripper_py/launch/dm_gripper.launch.py",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/share/dm_gripper_py/launch/dm_gripper.launch.py",
+      "size": 1073,
+      "sha256": "1a00698c8f966bb586c3f795c9af6f093fb1662caecb7db1265a896c2d8381a8"
+    },
+    {
+      "path": "reference/robot_install/dm_gripper_py/share/dm_gripper_py/package.xml",
+      "source": "/opt/kernelmind/apex_tool/install/share/dm_gripper_py/package.xml",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/share/dm_gripper_py/package.xml",
+      "size": 534,
+      "sha256": "85797257e8f72f4aaddc869cc72a00fc9c2acd9688b683be3703a3be641ea79f"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/s56.yaml",
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/s56.yaml",
+      "resolved_source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/s56.yaml",
+      "size": 617,
+      "sha256": "d5cc887ac2e5ab70f662adddcce8875c306ff113418c5f9e5e4c5dbb88d8896d"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/sh5.yaml",
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/sh5.yaml",
+      "resolved_source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/sh5.yaml",
+      "size": 753,
+      "sha256": "736b14441f5e0097841762d2637223acf4d32881c7ee71f11b348e183739aba6"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/quad_quickview.yaml",
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/quad_quickview.yaml",
+      "resolved_source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/quad_quickview.yaml",
+      "size": 2934,
+      "sha256": "82d05b50a69e9e7022ea0c2b4303867b0fce4638f3c4c66c9bfa0e62283e2f17"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/rgbd_cameras.yaml",
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/rgbd_cameras.yaml",
+      "resolved_source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/rgbd_cameras.yaml",
+      "size": 811,
+      "sha256": "b09606a9b877698b4addac00c36e3843ef56ad2026520ac22fd61e31de481829"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/docs/API.md",
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/docs/API.md",
+      "resolved_source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/docs/API.md",
+      "size": 6397,
+      "sha256": "f34c9b1a02707d2b94d84ffefbb95e03180a1771cecf315f6ca2110e786a7d51"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/docs/CAMERA_CONFIG_DECOUPLING_20261031.md",
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/docs/CAMERA_CONFIG_DECOUPLING_20261031.md",
+      "resolved_source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/docs/CAMERA_CONFIG_DECOUPLING_20261031.md",
+      "size": 10689,
+      "sha256": "ed40d3cdd0d6bf0e0af2c9c4eb76ee9e51f9f298e4def23816ca26bcdf60355e"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/docs/CAMERA_CORE_HANDOFF_20261102.md",
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/docs/CAMERA_CORE_HANDOFF_20261102.md",
+      "resolved_source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/docs/CAMERA_CORE_HANDOFF_20261102.md",
+      "size": 19751,
+      "sha256": "91e47ab857e3bcaf22e47f55b4e5e5daa389df31b2a43267c85ddab5eaa05d79"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/docs/thor_rgbd_stable_devices.md",
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/docs/thor_rgbd_stable_devices.md",
+      "resolved_source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/docs/thor_rgbd_stable_devices.md",
+      "size": 7757,
+      "sha256": "8ce2f4f317edede1549a6c6a15303901de20d63f1e932c91f52a1fc2a976ea61"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/launch/quad_csi_quickview.launch.py",
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/launch/quad_csi_quickview.launch.py",
+      "resolved_source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/launch/quad_csi_quickview.launch.py",
+      "size": 58275,
+      "sha256": "824adf988ecea2994b959069833d444bf29fb8c4c36cf69ea26b5016e46eaef8"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/launch/rgbd_cameras.launch.py",
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/launch/rgbd_cameras.launch.py",
+      "resolved_source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/launch/rgbd_cameras.launch.py",
+      "size": 7574,
+      "sha256": "ebfd34ca4df212b1bd23a5e41199313c84209a1e0b40199bee2fd0fb491e54f7"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/package.xml",
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/package.xml",
+      "resolved_source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/package.xml",
+      "size": 1238,
+      "sha256": "27f331678070c2f95e858bb12b13d50bf9392dec13c3947a6b32a8c8489602ca"
+    },
+    {
+      "path": "reference/robot_runtime/camera/application-manifest.json",
+      "source": "/opt/kernelmind/apex_camera/application-manifest.json",
+      "resolved_source": "/opt/kernelmind/apex_camera/application-manifest.json",
+      "size": 466,
+      "sha256": "3194f31bad4ae776973114732223f95abefa787d834047a376a5ccb154e698a3"
+    },
+    {
+      "path": "reference/robot_runtime/camera/rosbag2-backport.json",
+      "source": "/opt/kernelmind/apex_camera/rosbag2-backport.json",
+      "resolved_source": "/opt/kernelmind/apex_camera/rosbag2-backport.json",
+      "size": 371,
+      "sha256": "7df0c44ee484c2e39d36c2191613c1da0e147e2c9e1206d99a622f44dd4d78dd"
+    },
+    {
+      "path": "reference/robot_runtime/release-manifest.json",
+      "source": "/opt/kernelmind/apex/current/release-manifest.json",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/release-manifest.json",
+      "size": 795,
+      "sha256": "0dbb98d21fe4336cee4ef561fad0b51483ea0130f6c7bc5e2398bbf5b0d41687"
+    },
+    {
+      "path": "reference/robot_runtime/tool/COMMON_RUNTIME.md",
+      "source": "/opt/kernelmind/apex_tool/COMMON_RUNTIME.md",
+      "resolved_source": "/opt/kernelmind/apex_tool/COMMON_RUNTIME.md",
+      "size": 7152,
+      "sha256": "6dfc58c423c0ec45e088496f98e2134a9ed6fa32cf160c37f008e928c2735843"
+    },
+    {
+      "path": "reference/robot_runtime/tool/TOOL_CAPABILITIES_NAMESPACE.md",
+      "source": "/opt/kernelmind/apex_tool/TOOL_CAPABILITIES_NAMESPACE.md",
+      "resolved_source": "/opt/kernelmind/apex_tool/TOOL_CAPABILITIES_NAMESPACE.md",
+      "size": 7192,
+      "sha256": "463d26aa0650d5f552870871b63a2c493f944df1ca2df42b5cb60ceb6242769a"
+    },
+    {
+      "path": "reference/robot_runtime/tool/TOOL_CONFIG_DECOUPLING.md",
+      "source": "/opt/kernelmind/apex_tool/TOOL_CONFIG_DECOUPLING.md",
+      "resolved_source": "/opt/kernelmind/apex_tool/TOOL_CONFIG_DECOUPLING.md",
+      "size": 8280,
+      "sha256": "6edb99992a42d900de851964b67e2aa9192f3c001f561e1bd60a63a37a41fd0a"
+    },
+    {
+      "path": "reference/robot_runtime/tool/bin/dm_motor_test",
+      "source": "/opt/kernelmind/apex_tool/install/lib/dm_gripper_py/dm_motor_test",
+      "resolved_source": "/opt/kernelmind/apex_tool/install/lib/dm_gripper_py/dm_motor_test",
+      "size": 831120,
+      "sha256": "d8fdde2a0f273a5ad2ca63a90e396ea6df426590da941d1f3f54249c2d0bab79"
+    },
+    {
+      "path": "reference/robot_runtime/tool/tool-manifest.json",
+      "source": "/opt/kernelmind/apex_tool/tool-manifest.json",
+      "resolved_source": "/opt/kernelmind/apex_tool/tool-manifest.json",
+      "size": 742,
+      "sha256": "973bf3a4b20f0febca6bb9f628e5a507cfb4b979fb58640ff8b4e65fe0856e1c"
+    }
+  ]
+}

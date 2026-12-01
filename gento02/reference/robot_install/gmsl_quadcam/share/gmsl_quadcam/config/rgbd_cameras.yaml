@@ -1,0 +1,32 @@
+# Auxiliary RGB-D devices.  This file is consumed by rgbd_cameras.launch.py
+# and is intentionally kept separate from the fixed four-camera GMSL config.
+rgbd_cameras:
+  d435:
+    enabled: true
+    # Fill this in when more than one RealSense device is connected.
+    serial_no: ""
+    camera_namespace: "camera"
+    camera_name: "d435"
+    base_frame_id: "d435_link"
+    color:
+      enabled: true
+      width: 1280
+      height: 720
+      fps: 30
+      format: "RGB8"
+    depth:
+      enabled: true
+      width: 848
+      height: 480
+      fps: 30
+      format: "Z16"
+    enable_sync: true
+    enable_infra: false
+    enable_infra1: false
+    enable_infra2: false
+    enable_gyro: false
+    enable_accel: false
+    enable_motion: false
+    align_depth_to_color: false
+    publish_tf: true
+    pointcloud: false

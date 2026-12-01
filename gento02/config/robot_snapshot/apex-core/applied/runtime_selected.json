@@ -1,0 +1,20 @@
+{
+  "source": "/home/user/.tj_config/apex-core/generated/current/runtime.env",
+  "resolved_source": "/home/user/.tj_config/apex-core/generated/revisions/000007/runtime.env",
+  "sha256": "5200c365b19fc9f0a0937668550653e2bbdf28d421c252a3f063aad60e6f78a2",
+  "selected_values": {
+    "APEX_CONFIG_SCHEMA_VERSION": "3",
+    "APEX_CONFIG_REVISION": "7",
+    "APEX_ROBOT_PLATFORM": "gento",
+    "APEX_COMPUTE_PLATFORM": "thor",
+    "APEX_ROBOT_MODEL": "Gento_luna_v3_680",
+    "APEX_TELEOP_MODE": "controller",
+    "APEX_ROS_NAMESPACE": "tj",
+    "ROS_DOMAIN_ID": "24",
+    "ROS_LOCALHOST_ONLY": "0",
+    "APEX_DDS": "cyclone",
+    "APEX_CYCLONEDDS_INTERFACE": "mgbe0_0",
+    "APEX_STAND_SHOULDER_WIDTH_M": "0.401",
+    "APEX_STAND_HEIGHT_M": "1.121"
+  }
+}

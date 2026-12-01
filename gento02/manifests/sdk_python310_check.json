@@ -1,0 +1,11 @@
+{
+  "checked_at_utc": "2026-11-12T03:29:38.136918+00:00",
+  "python_executable": "/home/lzf/workspace/.venv/bin/python",
+  "python": "3.10.22",
+  "wrapper_loaded": true,
+  "sdk_version_hex": "00040701",
+  "connected": false,
+  "link_called": false,
+  "motion_commands_sent": 0,
+  "wrapper_sha256": "ab487714384589a13ed5bff9c5281091d186d9d7cfc0dd9978540c9929513dbf"
+}

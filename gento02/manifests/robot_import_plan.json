@@ -1,0 +1,153 @@
+{
+  "manifest_name": "robot_files.json",
+  "selections": [
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/package.xml",
+      "destination": "assets/marvin_description/package.xml"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/urdf/Gento_Luna_v3_680",
+      "destination": "assets/marvin_description/urdf/Gento_Luna_v3_680"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680",
+      "destination": "assets/marvin_description/meshes/Gento_Luna_v3_680"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/mjcf/Gento_Luna_v3_680",
+      "destination": "assets/marvin_description/mjcf/Gento_Luna_v3_680"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/launch/description_only_GentoLunaV3_680.launch.py",
+      "destination": "assets/marvin_description/launch/description_only_GentoLunaV3_680.launch.py"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/launch/displayGentoLunaV3_680.launch.py",
+      "destination": "assets/marvin_description/launch/displayGentoLunaV3_680.launch.py"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_ros_control/share/marvin_ros_control/package.xml",
+      "destination": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/package.xml"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_ros_control/share/marvin_ros_control/config/robot_param_luna_v3_680.yaml",
+      "destination": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/config/robot_param_luna_v3_680.yaml"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_ros_control/share/marvin_ros_control/config/marvin_robot.srdf",
+      "destination": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/config/marvin_robot.srdf"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_ros_control/share/marvin_ros_control/launch/bringup_control_gento_luna_v3_680.launch.py",
+      "destination": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/launch/bringup_control_gento_luna_v3_680.launch.py"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_teleop/share/marvin_teleop/package.xml",
+      "destination": "reference/robot_install/marvin_teleop/share/marvin_teleop/package.xml"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_teleop/share/marvin_teleop/config/luna_v3_680",
+      "destination": "reference/robot_install/marvin_teleop/share/marvin_teleop/config/luna_v3_680"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_teleop/share/marvin_teleop/launch/teleop_luna_v3_680.launch.py",
+      "destination": "reference/robot_install/marvin_teleop/share/marvin_teleop/launch/teleop_luna_v3_680.launch.py"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_qp_controller/share/marvin_qp_controller/package.xml",
+      "destination": "reference/robot_install/marvin_qp_controller/share/marvin_qp_controller/package.xml"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680",
+      "destination": "reference/robot_install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/package.xml",
+      "destination": "reference/robot_install/marvin_msgs/share/marvin_msgs/package.xml"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg",
+      "destination": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv",
+      "destination": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/package.xml",
+      "destination": "reference/robot_install/apex_backend/share/apex_backend/package.xml"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs",
+      "destination": "reference/robot_install/apex_backend/share/apex_backend/docs"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/config/cyclonedds.xml",
+      "destination": "reference/robot_install/apex_backend/share/apex_backend/config/cyclonedds.xml"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/launch/robot_service.launch.py",
+      "destination": "reference/robot_install/apex_backend/share/apex_backend/launch/robot_service.launch.py"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docker/compose.gento.humble.yaml",
+      "destination": "reference/robot_install/apex_backend/share/apex_backend/docker/compose.gento.humble.yaml"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend",
+      "destination": "reference/robot_install/apex_backend/python/apex_backend"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/sdk",
+      "destination": "reference/robot_runtime/sdk"
+    },
+    {
+      "source": "/home/user/.tj_config/apex-core/config.yaml",
+      "destination": "config/robot_snapshot/apex-core/config.yaml"
+    },
+    {
+      "source": "/home/user/.tj_config/apex-core/state.json",
+      "destination": "config/robot_snapshot/apex-core/state.json"
+    },
+    {
+      "source": "/home/user/.tj_config/apex-tool/config.yaml",
+      "destination": "config/robot_snapshot/apex-tool/config.yaml"
+    },
+    {
+      "source": "/home/user/.tj_config/apex-tool/state.json",
+      "destination": "config/robot_snapshot/apex-tool/state.json"
+    },
+    {
+      "source": "/home/user/.tj_config/apex-core/generated/current/robot_control.yaml",
+      "destination": "config/robot_snapshot/apex-core/applied/robot_control.yaml"
+    },
+    {
+      "source": "/home/user/.tj_config/apex-core/generated/current/qp_controller.yaml",
+      "destination": "config/robot_snapshot/apex-core/applied/qp_controller.yaml"
+    },
+    {
+      "source": "/home/user/.tj_config/apex-core/generated/current/qp_ik_tasks.yaml",
+      "destination": "config/robot_snapshot/apex-core/applied/qp_ik_tasks.yaml"
+    },
+    {
+      "source": "/home/user/.tj_config/apex-core/generated/current/teleop.yaml",
+      "destination": "config/robot_snapshot/apex-core/applied/teleop.yaml"
+    },
+    {
+      "source": "/home/user/.tj_config/apex-core/generated/current/recording_playback.yaml",
+      "destination": "config/robot_snapshot/apex-core/applied/recording_playback.yaml"
+    },
+    {
+      "source": "/home/user/.tj_config/apex-tool/generated/current/dm_gripper.yaml",
+      "destination": "config/robot_snapshot/apex-tool/applied/dm_gripper.yaml"
+    },
+    {
+      "source": "/opt/kernelmind/apex/camera/n1100/camera-manifest-n1100.json",
+      "destination": "reference/robot_runtime/camera/camera-manifest-n1100.json"
+    },
+    {
+      "source": "/opt/kernelmind/apex/camera/n1100/README",
+      "destination": "reference/robot_runtime/camera/README"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "manifest_name": "camera_tool_files.json",
+  "selections": [
+    {
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/package.xml",
+      "destination": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/package.xml"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/quad_quickview.yaml",
+      "destination": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/quad_quickview.yaml"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/rgbd_cameras.yaml",
+      "destination": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/rgbd_cameras.yaml"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/s56.yaml",
+      "destination": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/s56.yaml"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/sh5.yaml",
+      "destination": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/sh5.yaml"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/launch/quad_csi_quickview.launch.py",
+      "destination": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/launch/quad_csi_quickview.launch.py"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/launch/rgbd_cameras.launch.py",
+      "destination": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/launch/rgbd_cameras.launch.py"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/docs/API.md",
+      "destination": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/docs/API.md"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/docs/thor_rgbd_stable_devices.md",
+      "destination": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/docs/thor_rgbd_stable_devices.md"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/docs/CAMERA_CORE_HANDOFF_20261102.md",
+      "destination": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/docs/CAMERA_CORE_HANDOFF_20261102.md"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/docs/CAMERA_CONFIG_DECOUPLING_20261031.md",
+      "destination": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/docs/CAMERA_CONFIG_DECOUPLING_20261031.md"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/application-manifest.json",
+      "destination": "reference/robot_runtime/camera/application-manifest.json"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/rosbag2-backport.json",
+      "destination": "reference/robot_runtime/camera/rosbag2-backport.json"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/tool-manifest.json",
+      "destination": "reference/robot_runtime/tool/tool-manifest.json"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/TOOL_CONFIG_DECOUPLING.md",
+      "destination": "reference/robot_runtime/tool/TOOL_CONFIG_DECOUPLING.md"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/TOOL_CAPABILITIES_NAMESPACE.md",
+      "destination": "reference/robot_runtime/tool/TOOL_CAPABILITIES_NAMESPACE.md"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/COMMON_RUNTIME.md",
+      "destination": "reference/robot_runtime/tool/COMMON_RUNTIME.md"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/share/dm_gripper_py/package.xml",
+      "destination": "reference/robot_install/dm_gripper_py/share/dm_gripper_py/package.xml"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/share/dm_gripper_py/launch/dm_gripper.launch.py",
+      "destination": "reference/robot_install/dm_gripper_py/share/dm_gripper_py/launch/dm_gripper.launch.py"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_tool/package.xml",
+      "destination": "reference/robot_install/apex_tool/share/apex_tool/package.xml"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_tool/README.md",
+      "destination": "reference/robot_install/apex_tool/share/apex_tool/README.md"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_tool/launch/tool_dm.launch.py",
+      "destination": "reference/robot_install/apex_tool/share/apex_tool/launch/tool_dm.launch.py"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_can_bridge/package.xml",
+      "destination": "reference/robot_install/apex_can_bridge/share/apex_can_bridge/package.xml"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_can_bridge/README.md",
+      "destination": "reference/robot_install/apex_can_bridge/share/apex_can_bridge/README.md"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_can_bridge/config/can_bridge.yaml",
+      "destination": "reference/robot_install/apex_can_bridge/share/apex_can_bridge/config/can_bridge.yaml"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/share/apex_can_bridge/launch/can_bridge.launch.py",
+      "destination": "reference/robot_install/apex_can_bridge/share/apex_can_bridge/launch/can_bridge.launch.py"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/share/can_msgs/package.xml",
+      "destination": "reference/robot_install/can_msgs/share/can_msgs/package.xml"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/share/can_msgs/msg",
+      "destination": "reference/robot_install/can_msgs/share/can_msgs/msg"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/include/dm_gripper_py",
+      "destination": "reference/robot_install/dm_gripper_py/include/dm_gripper_py"
+    },
+    {
+      "source": "/opt/kernelmind/apex_tool/install/lib/dm_gripper_py/dm_motor_test",
+      "destination": "reference/robot_runtime/tool/bin/dm_motor_test"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/release-manifest.json",
+      "destination": "reference/robot_runtime/release-manifest.json"
+    }
+  ]
+}

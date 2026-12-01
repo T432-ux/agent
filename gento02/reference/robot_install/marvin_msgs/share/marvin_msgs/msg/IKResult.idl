@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from marvin_msgs/msg/IKResult.msg
+// generated code does not contain a copyright notice
+
+#include "sensor_msgs/msg/JointState.idl"
+#include "std_msgs/msg/Header.idl"
+
+module marvin_msgs {
+  module msg {
+    typedef boolean boolean__11[11];
+    struct IKResult {
+      std_msgs::msg::Header header;
+
+      boolean__11 available;
+
+      sensor_msgs::msg::JointState joint_state;
+    };
+  };
+};

@@ -1,0 +1,10 @@
+name: camera
+enabled: true
+display_name: Camera
+description: GMSL quad camera and WebRTC stream.
+execution:
+  type: systemd
+  unit: apex-camera.service
+health:
+  type: command
+  command: /opt/kernelmind/apex_camera/bin/camera-host-health

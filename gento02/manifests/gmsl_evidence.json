@@ -1,0 +1,189 @@
+{
+  "created_at_utc": "2026-11-12T05:53:06.779516+00:00",
+  "source_host": "user@10.252.54.98",
+  "scope": "device EEPROM plus offline fixed-calibration image validation",
+  "official_format_commit": "81dc1d6284a26f85fdda3a6664b02bfb296ed6ed",
+  "native_vendor_parser_executed": false,
+  "motion_commands_sent": 0,
+  "camera_configuration_changes": 0,
+  "argus_capture_sessions_created": 0,
+  "source_methods": {
+    "raw.json": "v4l2-ctl --get-ctrl=eeprom_data, two identical reads per device; sysfs device-tree identity",
+    "calibration.json": "public official sgMIX offsets, little-endian numeric data, per-block CRC32",
+    "argus_devices.json": "NVIDIA installed Argus API getCameraDevices/getSensorPlacement; EEPROM extension unavailable",
+    "image_report": "recorded H264 packet offsets mapped to source timestamps; fixed factory calibration checked without fitting",
+    "robot_state_and_tf.json": "ROS subscriptions and robot status HTTP GET; no publishers or command services"
+  },
+  "files": [
+    {
+      "path": "config/calibration/gmsl_factory/argus_devices.json",
+      "size": 408,
+      "sha256": "65a5281a818a003ad5235a0f4677863bd92312671a0a7dab3b35422dd2a55a1b"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/calibration.json",
+      "size": 10382,
+      "sha256": "152df3939c564a5fad9011a1188f276c830e365c752f6a7961f30cd5d63dc70b"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/raw.json",
+      "size": 14528,
+      "sha256": "4d32e053c24625e4d913fc74d11260c36dc19dfcd47e56fe9a55e5abf673f760"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/video12.bin",
+      "size": 644,
+      "sha256": "f5b4f5ab58a8a09ef7270b9284440096c72bd1271e4897e45b823c3b10fca6e2"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/video13.bin",
+      "size": 644,
+      "sha256": "f5b4f5ab58a8a09ef7270b9284440096c72bd1271e4897e45b823c3b10fca6e2"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/video14.bin",
+      "size": 644,
+      "sha256": "413a96902efcdb8ae4186bfef6df36b25cfdadf4286a199e30d29385583c0cbc"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/video15.bin",
+      "size": 644,
+      "sha256": "bb86cc661eeeab359c04ed02be428335ef3b673b9afcfc3e111d28885b3fdde9"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/head_left.h264",
+      "size": 5992966,
+      "sha256": "b4a3792ae503bf5cef74c826c76d0c788776993dd6c45e9401ce0f4b92ca6486"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/head_left.jpg",
+      "size": 105365,
+      "sha256": "37e3873724cefcd9c266156f71c513e01b73eaf47bcb35dfae49cdf623f04c2c"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/head_left_decoder.log",
+      "size": 4988,
+      "sha256": "f78bd8b8b8a6170340e27783d75227af371125c0c5d6d256e3aa0a9b9de4a573"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/head_right.h264",
+      "size": 5958120,
+      "sha256": "632f9b81565bc8aa843d9f2e038cd86323abbac8f56ac743c0f5e5dfcf6bc3a2"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/head_right.jpg",
+      "size": 106263,
+      "sha256": "55fb8bfeee96c6f495354ebf4457b335345f98ac17648e4e9085c8860322dd1e"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/head_right_decoder.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/manifest.json",
+      "size": 128508,
+      "sha256": "449d11e763e190446dd541dae2661a645e80b1959e00f6082686989a7006d35f"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/reader_stderr.log",
+      "size": 298,
+      "sha256": "953bc56f3ff450d0aa3b14b8e337d5d08f8639dd1a6b40b40327289f32faff9e"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/wrist_left.h264",
+      "size": 5996754,
+      "sha256": "1dcf4153fe8c0d8b9304d89772c3b3f7719ca858ff2b4297507caf5d80355f5a"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/wrist_left.jpg",
+      "size": 76272,
+      "sha256": "42ef3f6afdc188e30eb363f78fedcf1bbfcf83e46496560306aaade9e0aae3bf"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/wrist_left_decoder.log",
+      "size": 4644,
+      "sha256": "fdaaeb050b423eb43f17602dcb7588dba279db702b1aa94013a58574a070693a"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/wrist_right.h264",
+      "size": 6035604,
+      "sha256": "81fb4f85ab2ab00478cf80563f6bb633bf42882ec2633a1f8c63b5e460d04fdc"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/wrist_right.jpg",
+      "size": 135236,
+      "sha256": "68e2c60db74ed1d62577a7b15ce5ea16665f97114f4a1b4f1f58714ba4b3f68f"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/wrist_right_decoder.log",
+      "size": 2064,
+      "sha256": "5e26946c7629db6f5623a21ede67d757e4672f5d364c5bb43f81877e87ff5889"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/four_views_undistorted.jpg",
+      "size": 222708,
+      "sha256": "c212af28606483904cc2b9d3eb88b3db7bf2dc7004b04fed77870400b02ad3e3"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/head_left_rectified.png",
+      "size": 683032,
+      "sha256": "05d4b3099f37b0224ed156d06a0c6f4fce12e20540abb0e6ab377502c8227ca0"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/head_left_source.png",
+      "size": 916391,
+      "sha256": "aaebc4badb8584980422f35cac01831ae65caedd9fd8315868347062d69d1ce6"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/head_left_undistorted.jpg",
+      "size": 164574,
+      "sha256": "072cd3c636cd41c35652f0243b7f517a71cd58ed0c5d7981e0ec7af44d27d69b"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/head_right_rectified.png",
+      "size": 690305,
+      "sha256": "ff7a9b64a463c3ef0573b221cf44a082e9843a92d6e88859c932c957b51a233f"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/head_right_source.png",
+      "size": 907783,
+      "sha256": "4e3d807fa34b13243ccedaccf47f4c22f5065a6b5e63114ad60a2ec11d338b03"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/head_right_undistorted.jpg",
+      "size": 164172,
+      "sha256": "07f576193c5631de9bf6ca74f8aab44dfcaa862f09f2325be46c3375fab4f708"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/report.json",
+      "size": 14180,
+      "sha256": "c28f0242cbb1e8dd9eb8a47e14d3bf024b3a292ebdfe42dc414838336fd69b4a"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/robot_state_and_tf.json",
+      "size": 22010,
+      "sha256": "8f8b213dd692d8db390700b64acc823958542d187ee62e5664e16ea012fe005c"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/stereo_rectified_preview.jpg",
+      "size": 378748,
+      "sha256": "35a66b4661f9d1c4977ef5c032b1f94a50c5ff8d7c36a4a2efd4e2f39ff170fa"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/wrist_left_undistorted.jpg",
+      "size": 142051,
+      "sha256": "b56dfe92774261f7536f0bc10dc3b4a768e7d4b1850fea7b6eaa5cb74c6cc874"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/wrist_right_undistorted.jpg",
+      "size": 193318,
+      "sha256": "ffd4baff7b060ae8ea938321a8bf1ae0920fdd0901bc838d229fec93b6458055"
+    },
+    {
+      "path": "config/calibration/index.json",
+      "size": 17911,
+      "sha256": "d7c41e63b553927c6d1d26a42760cf859cee1ff8e95eda53417d995edeee0756"
+    }
+  ]
+}

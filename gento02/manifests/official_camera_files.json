@@ -1,0 +1,79 @@
+{
+  "host": "ms-thor",
+  "architecture": "aarch64",
+  "captured_at_utc": "2026-11-12T03:42:24.448864+00:00",
+  "release_path": "/opt/kernelmind/apex/releases/1.1.7.4",
+  "files": [
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/shw5g.yaml",
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/shw5g.yaml",
+      "resolved_source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/shw5g.yaml",
+      "size": 633,
+      "sha256": "6f23ee08d483d21cda40186ab68128eb14dc1f251ce2fa965307d7fb9951c68f"
+    },
+    {
+      "path": "reference/robot_install/librealsense2/include/h/rs_context.h",
+      "source": "/opt/ros/jazzy/include/librealsense2/h/rs_context.h",
+      "resolved_source": "/opt/ros/jazzy/include/librealsense2/h/rs_context.h",
+      "size": 9604,
+      "sha256": "5c8f9f3f0b7d4e0d1b0aa7f7c2d8a5e49844e234e7074a1c1b078a599509431b"
+    },
+    {
+      "path": "reference/robot_install/librealsense2/include/h/rs_device.h",
+      "source": "/opt/ros/jazzy/include/librealsense2/h/rs_device.h",
+      "resolved_source": "/opt/ros/jazzy/include/librealsense2/h/rs_device.h",
+      "size": 41862,
+      "sha256": "94574aa47427fa3628f51825b538e00f854535e00e618a718ff5af17f94a5306"
+    },
+    {
+      "path": "reference/robot_install/librealsense2/include/h/rs_sensor.h",
+      "source": "/opt/ros/jazzy/include/librealsense2/h/rs_sensor.h",
+      "resolved_source": "/opt/ros/jazzy/include/librealsense2/h/rs_sensor.h",
+      "size": 38742,
+      "sha256": "191b32b7c44df09dc23d82327963f3329cb5303c12c68055261bbd8822cc029d"
+    },
+    {
+      "path": "reference/robot_install/librealsense2/include/h/rs_types.h",
+      "source": "/opt/ros/jazzy/include/librealsense2/h/rs_types.h",
+      "resolved_source": "/opt/ros/jazzy/include/librealsense2/h/rs_types.h",
+      "size": 18451,
+      "sha256": "bb9f0b1d8fa2cbb598687a080dba34d936e6f08866e1eebd513cf139fc043952"
+    },
+    {
+      "path": "reference/robot_runtime/camera/camera-select-executor",
+      "source": "/opt/kernelmind/apex_camera/bin/camera-select-executor",
+      "resolved_source": "/opt/kernelmind/apex_camera/bin/camera-select-executor",
+      "size": 2215,
+      "sha256": "3e0d4f9c7978b56e7c542c5dba3c6ade8f432329c0955d6585c962e139d4f256"
+    },
+    {
+      "path": "reference/robot_runtime/camera/camera.host.yaml",
+      "source": "/opt/kernelmind/apex_camera/config/camera.host.yaml",
+      "resolved_source": "/opt/kernelmind/apex_camera/config/camera.host.yaml",
+      "size": 238,
+      "sha256": "a20412629d48f7e751cdf11dfc925c477160d8b490155950a9c99fb4715bfd66"
+    },
+    {
+      "path": "reference/robot_runtime/camera/s56_shw5g_camera_run.sh",
+      "source": "/home/user/s56_shw5g_camera_run.sh",
+      "resolved_source": "/home/user/s56_shw5g_camera_run.sh",
+      "size": 2938,
+      "sha256": "25a5be3b71d96a27b8626ce3940a255c989b83b18b53308c306f106148fbecd1"
+    },
+    {
+      "path": "reference/robot_runtime/camera/selected_module.yaml",
+      "source": "/etc/apex/modules.d/camera.yaml",
+      "resolved_source": "/etc/apex/modules.d/camera.yaml",
+      "size": 277,
+      "sha256": "3723f9c64f8986f2fdbdf70a8dd04f5c809641354970e2be05b8760235e3db9b"
+    },
+    {
+      "source": "/home/user/.tj_config/apex-camera/generated/revisions/000004/params.yaml",
+      "resolved_source": "/home/user/.tj_config/apex-camera/generated/revisions/000004/params.yaml",
+      "sha256": "1b913b81622ebcc890b85ba30bf26d2f406e5c5cad6eff3aed07de2fc3731993",
+      "path": "config/robot_snapshot/apex-camera/applied/params.yaml",
+      "size": 3486,
+      "import_method": "sudo read through authenticated SSH terminal"
+    }
+  ]
+}

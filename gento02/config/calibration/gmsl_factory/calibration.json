@@ -1,0 +1,461 @@
+{
+  "decoded_at_utc": "2026-11-12T05:44:40.042893+00:00",
+  "source": "robot device EEPROM; official SENSING sgMIX public storage layout",
+  "official_commit": "81dc1d6284a26f85fdda3a6664b02bfb296ed6ed",
+  "layout_header": "sdk/sensing-sgMIX-2.0.0/include/SG_CameraTypes.h",
+  "native_vendor_parser_executed": false,
+  "modules": {
+    "I08291093": {
+      "serial": "I08291093",
+      "checksums": {
+        "image": {
+          "status": "passed",
+          "range": [
+            0,
+            28
+          ],
+          "crc_address": 28,
+          "stored": "7f10f7c9",
+          "computed": "7f10f7c9"
+        },
+        "lens": {
+          "status": "passed",
+          "range": [
+            32,
+            60
+          ],
+          "crc_address": 60,
+          "stored": "d0412d55",
+          "computed": "d0412d55"
+        },
+        "reprojection": {
+          "status": "passed",
+          "range": [
+            64,
+            92
+          ],
+          "crc_address": 92,
+          "stored": "de3cd6ed",
+          "computed": "de3cd6ed"
+        },
+        "left_intrinsics": {
+          "status": "passed",
+          "range": [
+            96,
+            284
+          ],
+          "crc_address": 284,
+          "stored": "8970a666",
+          "computed": "8970a666"
+        },
+        "right_intrinsics": {
+          "status": "passed",
+          "range": [
+            352,
+            535
+          ],
+          "crc_address": 535,
+          "stored": "ac575854",
+          "computed": "ac575854"
+        },
+        "stereo": {
+          "status": "passed",
+          "range": [
+            544,
+            640
+          ],
+          "crc_address": 640,
+          "stored": "0cd15242",
+          "computed": "0cd15242"
+        },
+        "serial": {
+          "status": "passed",
+          "range": [
+            288,
+            297
+          ],
+          "crc_address": 321,
+          "stored": "b252f313",
+          "computed": "b252f313"
+        }
+      },
+      "reprojection_error_px": 0.28110000491142273,
+      "left": {
+        "width": 2560,
+        "height": 1984,
+        "model_id": 2,
+        "distortion_model": "equidistant",
+        "fx": 973.7711678887,
+        "fy": 974.2170815078,
+        "cx": 1299.4656896636,
+        "cy": 976.4257493596,
+        "K": [
+          [
+            973.7711678887,
+            0,
+            1299.4656896636
+          ],
+          [
+            0,
+            974.2170815078,
+            976.4257493596
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "D": [
+          0.2312569468,
+          0.0072638635,
+          -0.1494944534,
+          0.056213691
+        ],
+        "coefficient_order": [
+          "k1",
+          "k2",
+          "k3",
+          "k4"
+        ],
+        "unit": "pixel",
+        "image_orientation": "native_sensor"
+      },
+      "right": {
+        "width": 2560,
+        "height": 1984,
+        "model_id": 2,
+        "distortion_model": "equidistant",
+        "fx": 975.658070058,
+        "fy": 975.4957215836,
+        "cx": 1282.2414870289,
+        "cy": 1001.1328380597,
+        "K": [
+          [
+            975.658070058,
+            0,
+            1282.2414870289
+          ],
+          [
+            0,
+            975.4957215836,
+            1001.1328380597
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "D": [
+          0.2344195182,
+          -0.0169660868,
+          -0.1023363175,
+          0.0337936654
+        ],
+        "coefficient_order": [
+          "k1",
+          "k2",
+          "k3",
+          "k4"
+        ],
+        "unit": "pixel",
+        "image_orientation": "native_sensor"
+      },
+      "stereo": {
+        "rotation_matrix_rows": [
+          [
+            0.9999783407,
+            -0.0027544154,
+            -0.0059775728
+          ],
+          [
+            0.0027250165,
+            0.99998418,
+            -0.0049207828
+          ],
+          [
+            0.0059910321,
+            0.0049043872,
+            0.9999700268
+          ]
+        ],
+        "translation_mm": [
+          -59.8771448074,
+          -0.0950081157,
+          -0.4560004736
+        ],
+        "translation_m": [
+          -0.0598771448074,
+          -9.50081157e-05,
+          -0.0004560004736
+        ],
+        "baseline_m": 0.059878956514457744,
+        "source_order": "official EEPROM row-major R/T; camera-slot direction checked separately",
+        "camera_to_robot_extrinsics": false
+      },
+      "camera_to_robot_extrinsics": null,
+      "eeprom_sha256": "f5b4f5ab58a8a09ef7270b9284440096c72bd1271e4897e45b823c3b10fca6e2",
+      "devices": [
+        "/dev/video12",
+        "/dev/video13"
+      ]
+    },
+    "H130M-I08205664": {
+      "serial": "H130M-I08205664",
+      "checksums": {
+        "image": {
+          "status": "passed",
+          "range": [
+            0,
+            28
+          ],
+          "crc_address": 28,
+          "stored": "7f10f7c9",
+          "computed": "7f10f7c9"
+        },
+        "lens": {
+          "status": "passed",
+          "range": [
+            32,
+            60
+          ],
+          "crc_address": 60,
+          "stored": "44e48437",
+          "computed": "44e48437"
+        },
+        "reprojection": {
+          "status": "passed",
+          "range": [
+            64,
+            92
+          ],
+          "crc_address": 92,
+          "stored": "ad812a7f",
+          "computed": "ad812a7f"
+        },
+        "left_intrinsics": {
+          "status": "passed",
+          "range": [
+            96,
+            284
+          ],
+          "crc_address": 284,
+          "stored": "146621d2",
+          "computed": "146621d2"
+        },
+        "right_intrinsics": {
+          "status": "absent",
+          "range": [
+            352,
+            535
+          ],
+          "crc_address": 535
+        },
+        "stereo": {
+          "status": "absent",
+          "range": [
+            544,
+            640
+          ],
+          "crc_address": 640
+        },
+        "serial": {
+          "status": "passed",
+          "range": [
+            288,
+            303
+          ],
+          "crc_address": 321,
+          "stored": "26c59df7",
+          "computed": "26c59df7"
+        }
+      },
+      "reprojection_error_px": 0.01360000018030405,
+      "left": {
+        "width": 2560,
+        "height": 1984,
+        "model_id": 1,
+        "distortion_model": "rational_polynomial",
+        "fx": 975.0181350359,
+        "fy": 975.2898769361,
+        "cx": 1250.8375601912,
+        "cy": 1015.6348942659,
+        "K": [
+          [
+            975.0181350359,
+            0,
+            1250.8375601912
+          ],
+          [
+            0,
+            975.2898769361,
+            1015.6348942659
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "D": [
+          0.6827224295,
+          0.3773973767,
+          0.0001393936,
+          -3.52672e-05,
+          0.0102552264,
+          0.7820896467,
+          0.5098325815,
+          0.0646473132
+        ],
+        "coefficient_order": [
+          "k1",
+          "k2",
+          "p1",
+          "p2",
+          "k3",
+          "k4",
+          "k5",
+          "k6"
+        ],
+        "unit": "pixel",
+        "image_orientation": "native_sensor"
+      },
+      "right": null,
+      "stereo": null,
+      "camera_to_robot_extrinsics": null,
+      "eeprom_sha256": "413a96902efcdb8ae4186bfef6df36b25cfdadf4286a199e30d29385583c0cbc",
+      "devices": [
+        "/dev/video14"
+      ]
+    },
+    "H130M-I08205515": {
+      "serial": "H130M-I08205515",
+      "checksums": {
+        "image": {
+          "status": "passed",
+          "range": [
+            0,
+            28
+          ],
+          "crc_address": 28,
+          "stored": "7f10f7c9",
+          "computed": "7f10f7c9"
+        },
+        "lens": {
+          "status": "passed",
+          "range": [
+            32,
+            60
+          ],
+          "crc_address": 60,
+          "stored": "44e48437",
+          "computed": "44e48437"
+        },
+        "reprojection": {
+          "status": "passed",
+          "range": [
+            64,
+            92
+          ],
+          "crc_address": 92,
+          "stored": "f85e48a8",
+          "computed": "f85e48a8"
+        },
+        "left_intrinsics": {
+          "status": "passed",
+          "range": [
+            96,
+            284
+          ],
+          "crc_address": 284,
+          "stored": "a06f944d",
+          "computed": "a06f944d"
+        },
+        "right_intrinsics": {
+          "status": "absent",
+          "range": [
+            352,
+            535
+          ],
+          "crc_address": 535
+        },
+        "stereo": {
+          "status": "absent",
+          "range": [
+            544,
+            640
+          ],
+          "crc_address": 640
+        },
+        "serial": {
+          "status": "passed",
+          "range": [
+            288,
+            303
+          ],
+          "crc_address": 321,
+          "stored": "1cc585ff",
+          "computed": "1cc585ff"
+        }
+      },
+      "reprojection_error_px": 0.012799999676644802,
+      "left": {
+        "width": 2560,
+        "height": 1984,
+        "model_id": 1,
+        "distortion_model": "rational_polynomial",
+        "fx": 974.4028031423,
+        "fy": 974.7402724331,
+        "cx": 1270.6467802876,
+        "cy": 991.0608688331,
+        "K": [
+          [
+            974.4028031423,
+            0,
+            1270.6467802876
+          ],
+          [
+            0,
+            974.7402724331,
+            991.0608688331
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "D": [
+          0.7156574209,
+          0.4650504573,
+          -0.0001535362,
+          0.0001928418,
+          0.0147494959,
+          0.8146617639,
+          0.5988255227,
+          0.0852764901
+        ],
+        "coefficient_order": [
+          "k1",
+          "k2",
+          "p1",
+          "p2",
+          "k3",
+          "k4",
+          "k5",
+          "k6"
+        ],
+        "unit": "pixel",
+        "image_orientation": "native_sensor"
+      },
+      "right": null,
+      "stereo": null,
+      "camera_to_robot_extrinsics": null,
+      "eeprom_sha256": "bb86cc661eeeab359c04ed02be428335ef3b673b9afcfc3e111d28885b3fdde9",
+      "devices": [
+        "/dev/video15"
+      ]
+    }
+  }
+}

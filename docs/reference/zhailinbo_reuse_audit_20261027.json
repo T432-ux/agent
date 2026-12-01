@@ -1,0 +1,324 @@
+{
+  "audit_date_local": "2026-10-27",
+  "timezone": "Asia/Shanghai",
+  "source_root": "/home/zhailinbo/ZJAY/RL/robot",
+  "workspace_root": "/home/lzf/workspace",
+  "method": "static file inspection, historical JSON report review, SHA-256 comparison; no source modules imported",
+  "robot_connections_created_by_this_audit": 0,
+  "robot_commands_sent_by_this_audit": 0,
+  "historical_tests_rerun": false,
+  "asset_comparisons": [
+    {
+      "file": "head_intrinsic.json",
+      "source_path": "/home/zhailinbo/ZJAY/RL/robot/real_robot_g1/utils/agibot/G1/head_intrinsic.json",
+      "local_path": "/home/lzf/workspace/assets/g1/head_intrinsic.json",
+      "source_sha256": "8aa7d25b61ab98a90fe0a57ecf684f74f7340e2f442ddff993ed5318f04f740b",
+      "local_sha256": "8aa7d25b61ab98a90fe0a57ecf684f74f7340e2f442ddff993ed5318f04f740b",
+      "identical": true
+    },
+    {
+      "file": "head_intrinsic_ours.json",
+      "source_path": "/home/zhailinbo/ZJAY/RL/robot/real_robot_g1/utils/agibot/G1/head_intrinsic_ours.json",
+      "local_path": "/home/lzf/workspace/assets/g1/head_intrinsic_ours.json",
+      "source_sha256": "b3b8fb6d34ee986428807a99c0baaf87de061525af197e7095295669e778ae06",
+      "local_sha256": "b3b8fb6d34ee986428807a99c0baaf87de061525af197e7095295669e778ae06",
+      "identical": true
+    },
+    {
+      "file": "head_extrinsic.json",
+      "source_path": "/home/zhailinbo/ZJAY/RL/robot/real_robot_g1/utils/agibot/G1/head_extrinsic.json",
+      "local_path": "/home/lzf/workspace/assets/g1/head_extrinsic.json",
+      "source_sha256": "8c3c14805a259e96aaa60887945daeb85223fe1575b04ccc69aa355595a3bfb6",
+      "local_sha256": "8c3c14805a259e96aaa60887945daeb85223fe1575b04ccc69aa355595a3bfb6",
+      "identical": true
+    },
+    {
+      "file": "head_extrinsic_ours.json",
+      "source_path": "/home/zhailinbo/ZJAY/RL/robot/real_robot_g1/utils/agibot/G1/head_extrinsic_ours.json",
+      "local_path": "/home/lzf/workspace/assets/g1/head_extrinsic_ours.json",
+      "source_sha256": "c95d48469054f2e5ebd262fc0ad18421edbf2cd5bdcfb55498d34ab61df5daf0",
+      "local_sha256": "c95d48469054f2e5ebd262fc0ad18421edbf2cd5bdcfb55498d34ab61df5daf0",
+      "identical": true
+    },
+    {
+      "file": "model.urdf",
+      "source_path": "/home/zhailinbo/ZJAY/RL/robot/real_robot_g1/utils/agibot/G1/model.urdf",
+      "local_path": "/home/lzf/workspace/assets/g1/model.urdf",
+      "source_sha256": "bcbe5d2f65e5be306ea1ce41ed4fc7cc77bb292376a54bdc8239f59eca76c529",
+      "local_sha256": "bcbe5d2f65e5be306ea1ce41ed4fc7cc77bb292376a54bdc8239f59eca76c529",
+      "identical": true
+    },
+    {
+      "file": "model.srdf",
+      "source_path": "/home/zhailinbo/ZJAY/RL/robot/real_robot_g1/utils/agibot/G1/model.srdf",
+      "local_path": "/home/lzf/workspace/assets/g1/model.srdf",
+      "source_sha256": "703950abc24e05ea374a15df75a2db5eb2028697c0154e338348c4b4dc58fcdf",
+      "local_sha256": "703950abc24e05ea374a15df75a2db5eb2028697c0154e338348c4b4dc58fcdf",
+      "identical": true
+    }
+  ],
+  "historically_validated_source_identity_checks": [
+    {
+      "file": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/pencil_case_feedback.py",
+      "recorded_sha256": "cd3f53b8048b164fad6ede6883f330d828e6ddc4ba1d28c63aa9692304acfa13",
+      "current_sha256": "cd3f53b8048b164fad6ede6883f330d828e6ddc4ba1d28c63aa9692304acfa13",
+      "matches": true
+    },
+    {
+      "file": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/pencil_case_dynamics.py",
+      "recorded_sha256": "948d3c6d890f45ce2d09f58649ba02d07965d721e838e4e977e28e80453a6ba0",
+      "current_sha256": "948d3c6d890f45ce2d09f58649ba02d07965d721e838e4e977e28e80453a6ba0",
+      "matches": true
+    },
+    {
+      "file": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/pencil_case_arm_stream.py",
+      "recorded_sha256": "6b054cb6c2f128bd88f06ee7ed5fdff825ee8f91bcec2c202d6dab75a58e713b",
+      "current_sha256": "6b054cb6c2f128bd88f06ee7ed5fdff825ee8f91bcec2c202d6dab75a58e713b",
+      "matches": true
+    },
+    {
+      "file": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/capture_head_rgbd.py",
+      "recorded_sha256": "ac8569c1e36a096c4a424d3b28edc915f0254a124f65e9171901d67e90532dc6",
+      "current_sha256": "ac8569c1e36a096c4a424d3b28edc915f0254a124f65e9171901d67e90532dc6",
+      "matches": true
+    },
+    {
+      "file": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/probe_arm_contact_feedback.py",
+      "recorded_sha256": "a41aebbf6bba64fbdf096617be28dcc4d9d7648dc2db341c847be6d8d7570a5b",
+      "current_sha256": "a41aebbf6bba64fbdf096617be28dcc4d9d7648dc2db341c847be6d8d7570a5b",
+      "matches": true
+    },
+    {
+      "file": "/home/zhailinbo/ZJAY/RL/robot/ag/read_gripper_state.py",
+      "recorded_sha256": "bd3cd8561f757c7c966f2910810f943eb219e995d485497221d54809a191ef52",
+      "current_sha256": "bd3cd8561f757c7c966f2910810f943eb219e995d485497221d54809a191ef52",
+      "matches": true
+    },
+    {
+      "file": "/home/zhailinbo/ZJAY/RL/robot/real_robot_g1/workspace/umi_fastsim_center_delta_20260717/tools/fastsim_center_tcp_delta.py",
+      "recorded_sha256": "bfe9a2082ebbf2fc08664a5ed05683f88198b3ae9101cac03dc502e308dd0afd",
+      "current_sha256": "bfe9a2082ebbf2fc08664a5ed05683f88198b3ae9101cac03dc502e308dd0afd",
+      "matches": true
+    },
+    {
+      "file": "/home/zhailinbo/ZJAY/RL/robot/real_robot_g1/workspace/umi_fastsim_center_delta_20260717/data/run_20260506_023442Z_first5_fixed_torso_center_tcp_delta/meta/info.json",
+      "recorded_sha256": "8935dcff9c3897cba927444681c4617e31d8996ed1c5db2111ca8b123280d8a1",
+      "current_sha256": "8935dcff9c3897cba927444681c4617e31d8996ed1c5db2111ca8b123280d8a1",
+      "matches": true
+    },
+    {
+      "file": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/audit_omnipicker_bridge.py",
+      "recorded_sha256": "8fd82359fc0a39d746f8af8bdc868d41fcb7880e50991ab0ee9f376b2efac6d1",
+      "current_sha256": "8fd82359fc0a39d746f8af8bdc868d41fcb7880e50991ab0ee9f376b2efac6d1",
+      "matches": true
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/runs/arm_stream_monitor_validation_20261010_01/result.json",
+      "sha256": "9462b26bdef59615983f849e3807c376d2ebb8a1eb1de1304a316d71daeceabf"
+    },
+    {
+      "path": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/runs/lower_bay_head_rgbd_20261008_01/report.json",
+      "sha256": "c2853a7dea6a1a90dca0bc0c0da2606591a319b217ec70a0773b69623c1d26c9"
+    },
+    {
+      "path": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/runs/pencil_case_contact_arms_20261015_02/summary.json",
+      "sha256": "13f6912159943c10cf7a8d71c5fb3d06a75c9c55a222ad327cba4275f74c7f97"
+    },
+    {
+      "path": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/runs/onsite_preflight_20260922_1726/tool_bridge_audit.json",
+      "sha256": "81c7e34c5eda6ee11de215aa623106c92cd88210f2350d99b1d3deee675ad2ef"
+    },
+    {
+      "path": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/runs/pencil_case_execute_20261012_02/result.json",
+      "sha256": "9492b5fe43adde5e3608a778f62eec3043ff0c540f796a609d863d458fe202f5"
+    },
+    {
+      "path": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/runs/rgbd_level_clearance_20260923/clearance.json",
+      "sha256": "46cd60c1dd8afeb188c5b85d97a49e9b50bc81b1c1a8f9142ab03fb16585b538"
+    },
+    {
+      "path": "/home/zhailinbo/ZJAY/RL/robot/agent_policy/runs/pencil_case_whole_reference_20261014_01/plan.json",
+      "sha256": "935b5ac35b94e2f82f03dab591f31048b58663dc34deeaed2a8d120f3965c6d0"
+    }
+  ],
+  "selected_historical_evidence": {
+    "rgbd": {
+      "duration_s": 8.0,
+      "counts": {
+        "color": 234,
+        "depth": 233
+      },
+      "same_sequence": true,
+      "source_delta_ms": 0.0,
+      "depth_scale_verified": false,
+      "spatial_registration_verified": false,
+      "robot_commands_sent": 0
+    },
+    "tcp_bridge": {
+      "derivation_is_not_independent_physical_validation": true,
+      "sides": {
+        "left": {
+          "frame_contract": {
+            "parent": "p3::arm_left_link7",
+            "child": "fastsim::gripper_l_center_link",
+            "matrix": [
+              [
+                -0.5010096537682495,
+                0.8654140620295392,
+                -0.006915784304870276,
+                -0.0024810248420292225
+              ],
+              [
+                -0.8652504434092607,
+                -0.5010509319013856,
+                -0.01701863157927295,
+                -0.004033954102726743
+              ],
+              [
+                -0.01819332325598705,
+                -0.0025426132788291533,
+                0.9998312548158403,
+                0.1463620502506766
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          "model_center_offset_norm_m": 0.14643864935033804,
+          "roundtrip_max_matrix_error": 3.3306690738754696e-16,
+          "installed_tool_calibration_verified": false,
+          "finger_contact_or_object_attachment_verified": false
+        },
+        "right": {
+          "frame_contract": {
+            "parent": "p3::arm_right_link7",
+            "child": "fastsim::gripper_r_center_link",
+            "matrix": [
+              [
+                0.5010097265345068,
+                0.8654140188003668,
+                0.0069159223258329905,
+                0.002481037126806987
+              ],
+              [
+                -0.8652503955371292,
+                0.5010510065655944,
+                -0.01701886724920012,
+                -0.004033974626748227
+              ],
+              [
+                -0.01819359614424837,
+                0.002542613498517865,
+                0.9998312498496618,
+                0.14636206526676898
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          "model_center_offset_norm_m": 0.14643866513208795,
+          "roundtrip_max_matrix_error": 4.440892098500626e-16,
+          "installed_tool_calibration_verified": false,
+          "finger_contact_or_object_attachment_verified": false
+        }
+      }
+    },
+    "arm_stream": {
+      "started_at": "2026-10-10T02:48:34.493625+00:00",
+      "ended_at": "2026-10-10T02:48:44.508660+00:00",
+      "mode": "subscription_only_unforced_snapshot_comparison",
+      "packet_count": 1940,
+      "read_count": 988,
+      "classifications": {
+        "matched": 962,
+        "position_timestamp_mismatch": 0,
+        "unknown_source_frame": 0,
+        "invalid_shape": 0,
+        "read_rejected": 26
+      },
+      "wbc_callback_count": 972,
+      "failure": null,
+      "motion_commands_sent": 0,
+      "valid_read_duration_ms": {
+        "max": 25.378683,
+        "p99": 0.5250222799999997,
+        "scope": "synchronized_read_and_probe_comparison_not_full_control_cycle"
+      }
+    },
+    "force_probe": {
+      "sample_seconds": 5.0,
+      "robot_commands_sent": 0,
+      "sides": {
+        "left": {
+          "sample_count": 939,
+          "finite_six_axis_samples": 939,
+          "all_zero_six_axis_samples": 0,
+          "nonfinite_force_samples": 0,
+          "maximum_callback_gap_ms": 22.944483,
+          "force_units_frame_bias_and_gravity_compensation_verified": false,
+          "contact_detection_threshold_verified": false,
+          "table_contact_detected": null
+        },
+        "right": {
+          "sample_count": 938,
+          "finite_six_axis_samples": 938,
+          "all_zero_six_axis_samples": 0,
+          "nonfinite_force_samples": 0,
+          "maximum_callback_gap_ms": 22.960717,
+          "force_units_frame_bias_and_gravity_compensation_verified": false,
+          "contact_detection_threshold_verified": false,
+          "table_contact_detected": null
+        }
+      }
+    },
+    "execution": {
+      "status": "halted",
+      "physical_task_complete": false,
+      "active_phase": "await_visual_review",
+      "error": "SafetyError: Arm source feedback stopped advancing for over 250 ms",
+      "stop_confirmed": true,
+      "segments_completed": 6,
+      "command_counts": {
+        "left_arm": 1030,
+        "left_gripper": 0,
+        "right_gripper": 0,
+        "head_waist": 0
+      }
+    },
+    "collision_screen": {
+      "sample_count": 5901,
+      "scene_height_measured": false,
+      "missing": [
+        "finite rack mesh and aperture",
+        "calibrated installed fingers and opening sweep",
+        "soft pouch and strap geometry",
+        "complete self collision beyond selected pair screen",
+        "continuous swept collision",
+        "current metric scene and fresh exposure-synchronized feedback"
+      ],
+      "full_collision_validation_passed": false,
+      "ready_to_execute": false
+    },
+    "whole_reference": {
+      "status": "nominal_reference_only_requires_current_scene_retargeting",
+      "hardware_execution_ready": false,
+      "sample_count": 24560,
+      "motion_duration_s_excluding_evidence_waits": 491.18,
+      "actual_grasp_or_place_verified": false
+    }
+  },
+  "scope_limitations": [
+    "agent_policy/rpent_g1 and agent_policy/rpent_g1_runs were inaccessible; no permissions changed",
+    "Existing source reports do not constitute independent physical recalibration by this audit"
+  ]
+}

@@ -1,0 +1,667 @@
+{
+  "schema_version": 2,
+  "captured_at_utc": "2026-11-12T05:44:40.048318+00:00",
+  "policy": "Use per-device S56/SHW5G EEPROM calibration. Apply verified topic-to-EEPROM eye mapping and stream scaling/flip. Robot extrinsics remain unset.",
+  "evidence": [
+    "observations/cameras_20261112/runtime.json",
+    "observations/cameras_20261112/manifest.json",
+    "config/robot_snapshot/apex-camera/applied/params.yaml",
+    "manifests/official_camera_files.json",
+    "config/calibration/gmsl_factory/raw.json",
+    "config/calibration/gmsl_factory/calibration.json",
+    "config/calibration/gmsl_factory/argus_devices.json",
+    "observations/gmsl_calibration_check_20261112/report.json",
+    "manifests/sensing_official_files.json"
+  ],
+  "views": {
+    "head_left": {
+      "topic": "/camera/left_eye/image_h264",
+      "frame_id": "csi_left_eye",
+      "source_uri": "csi://0",
+      "hardware_driver_model": "s56",
+      "configured_profile": "s56",
+      "matching_hardware_official_profile": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/s56.yaml",
+      "official_intrinsics": {
+        "width": 2560,
+        "height": 1984,
+        "model_id": 2,
+        "distortion_model": "equidistant",
+        "fx": 975.658070058,
+        "fy": 975.4957215836,
+        "cx": 1282.2414870289,
+        "cy": 1001.1328380597,
+        "K": [
+          [
+            975.658070058,
+            0,
+            1282.2414870289
+          ],
+          [
+            0,
+            975.4957215836,
+            1001.1328380597
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "D": [
+          0.2344195182,
+          -0.0169660868,
+          -0.1023363175,
+          0.0337936654
+        ],
+        "coefficient_order": [
+          "k1",
+          "k2",
+          "k3",
+          "k4"
+        ],
+        "unit": "pixel",
+        "image_orientation": "native_sensor"
+      },
+      "camera_to_robot_extrinsics": null,
+      "input_size": [
+        2560,
+        1984
+      ],
+      "h264_size": [
+        1280,
+        720
+      ],
+      "live_flip_method": 2,
+      "fps": 30,
+      "image_read_verified": true,
+      "calibrated_spatial_projection_ready": false,
+      "reason": "Device EEPROM CRC passes. Camera-to-robot mounting extrinsics are still unavailable.",
+      "device_serial": "I08291093",
+      "eeprom_eye": "right",
+      "selected_calibration_source": "config/calibration/gmsl_factory/calibration.json",
+      "scaled_K_before_flip": [
+        [
+          487.829035029,
+          0.0,
+          641.12074351445
+        ],
+        [
+          0.0,
+          354.01054412308065,
+          363.3143363926331
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pixel_processing": "Undo flip_method=2 on head images; use scaled native K/D; undistort; optionally restore display rotation",
+      "intrinsics_ready": true
+    },
+    "head_right": {
+      "topic": "/camera/right_eye/image_h264",
+      "frame_id": "csi_right_eye",
+      "source_uri": "csi://1",
+      "hardware_driver_model": "s56",
+      "configured_profile": "s56",
+      "matching_hardware_official_profile": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/s56.yaml",
+      "official_intrinsics": {
+        "width": 2560,
+        "height": 1984,
+        "model_id": 2,
+        "distortion_model": "equidistant",
+        "fx": 973.7711678887,
+        "fy": 974.2170815078,
+        "cx": 1299.4656896636,
+        "cy": 976.4257493596,
+        "K": [
+          [
+            973.7711678887,
+            0,
+            1299.4656896636
+          ],
+          [
+            0,
+            974.2170815078,
+            976.4257493596
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "D": [
+          0.2312569468,
+          0.0072638635,
+          -0.1494944534,
+          0.056213691
+        ],
+        "coefficient_order": [
+          "k1",
+          "k2",
+          "k3",
+          "k4"
+        ],
+        "unit": "pixel",
+        "image_orientation": "native_sensor"
+      },
+      "camera_to_robot_extrinsics": null,
+      "input_size": [
+        2560,
+        1984
+      ],
+      "h264_size": [
+        1280,
+        720
+      ],
+      "live_flip_method": 2,
+      "fps": 30,
+      "image_read_verified": true,
+      "calibrated_spatial_projection_ready": false,
+      "reason": "Device EEPROM CRC passes. Camera-to-robot mounting extrinsics are still unavailable.",
+      "device_serial": "I08291093",
+      "eeprom_eye": "left",
+      "selected_calibration_source": "config/calibration/gmsl_factory/calibration.json",
+      "scaled_K_before_flip": [
+        [
+          486.88558394435,
+          0.0,
+          649.7328448318
+        ],
+        [
+          0.0,
+          353.5465215149274,
+          354.34805420308066
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pixel_processing": "Undo flip_method=2 on head images; use scaled native K/D; undistort; optionally restore display rotation",
+      "intrinsics_ready": true
+    },
+    "wrist_left": {
+      "topic": "/camera/left_wrist/image_h264",
+      "frame_id": "csi_left_wrist",
+      "source_uri": "csi://2",
+      "hardware_driver_model": "shw5g",
+      "configured_profile": "sh5",
+      "matching_hardware_official_profile": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/shw5g.yaml",
+      "official_intrinsics": {
+        "width": 2560,
+        "height": 1984,
+        "model_id": 1,
+        "distortion_model": "rational_polynomial",
+        "fx": 975.0181350359,
+        "fy": 975.2898769361,
+        "cx": 1250.8375601912,
+        "cy": 1015.6348942659,
+        "K": [
+          [
+            975.0181350359,
+            0,
+            1250.8375601912
+          ],
+          [
+            0,
+            975.2898769361,
+            1015.6348942659
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "D": [
+          0.6827224295,
+          0.3773973767,
+          0.0001393936,
+          -3.52672e-05,
+          0.0102552264,
+          0.7820896467,
+          0.5098325815,
+          0.0646473132
+        ],
+        "coefficient_order": [
+          "k1",
+          "k2",
+          "p1",
+          "p2",
+          "k3",
+          "k4",
+          "k5",
+          "k6"
+        ],
+        "unit": "pixel",
+        "image_orientation": "native_sensor"
+      },
+      "camera_to_robot_extrinsics": null,
+      "input_size": [
+        2560,
+        1984
+      ],
+      "h264_size": [
+        1280,
+        720
+      ],
+      "live_flip_method": 0,
+      "fps": 30,
+      "image_read_verified": true,
+      "calibrated_spatial_projection_ready": false,
+      "reason": "Device EEPROM CRC passes. Camera-to-robot mounting extrinsics are still unavailable.",
+      "device_serial": "H130M-I08205664",
+      "eeprom_eye": "left",
+      "selected_calibration_source": "config/calibration/gmsl_factory/calibration.json",
+      "scaled_K_before_flip": [
+        [
+          487.50906751795,
+          0.0,
+          625.4187800956
+        ],
+        [
+          0.0,
+          353.9358424364879,
+          368.5771793706895
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pixel_processing": "Undo flip_method=2 on head images; use scaled native K/D; undistort; optionally restore display rotation",
+      "intrinsics_ready": true
+    },
+    "wrist_right": {
+      "topic": "/camera/right_wrist/image_h264",
+      "frame_id": "csi_right_wrist",
+      "source_uri": "csi://3",
+      "hardware_driver_model": "shw5g",
+      "configured_profile": "sh5",
+      "matching_hardware_official_profile": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/shw5g.yaml",
+      "official_intrinsics": {
+        "width": 2560,
+        "height": 1984,
+        "model_id": 1,
+        "distortion_model": "rational_polynomial",
+        "fx": 974.4028031423,
+        "fy": 974.7402724331,
+        "cx": 1270.6467802876,
+        "cy": 991.0608688331,
+        "K": [
+          [
+            974.4028031423,
+            0,
+            1270.6467802876
+          ],
+          [
+            0,
+            974.7402724331,
+            991.0608688331
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "D": [
+          0.7156574209,
+          0.4650504573,
+          -0.0001535362,
+          0.0001928418,
+          0.0147494959,
+          0.8146617639,
+          0.5988255227,
+          0.0852764901
+        ],
+        "coefficient_order": [
+          "k1",
+          "k2",
+          "p1",
+          "p2",
+          "k3",
+          "k4",
+          "k5",
+          "k6"
+        ],
+        "unit": "pixel",
+        "image_orientation": "native_sensor"
+      },
+      "camera_to_robot_extrinsics": null,
+      "input_size": [
+        2560,
+        1984
+      ],
+      "h264_size": [
+        1280,
+        720
+      ],
+      "live_flip_method": 0,
+      "fps": 30,
+      "image_read_verified": true,
+      "calibrated_spatial_projection_ready": false,
+      "reason": "Device EEPROM CRC passes. Camera-to-robot mounting extrinsics are still unavailable.",
+      "device_serial": "H130M-I08205515",
+      "eeprom_eye": "left",
+      "selected_calibration_source": "config/calibration/gmsl_factory/calibration.json",
+      "scaled_K_before_flip": [
+        [
+          487.20140157115,
+          0.0,
+          635.3233901438
+        ],
+        [
+          0.0,
+          353.73638918943146,
+          359.65918627007665
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pixel_processing": "Undo flip_method=2 on head images; use scaled native K/D; undistort; optionally restore display rotation",
+      "intrinsics_ready": true
+    }
+  },
+  "local_realsense_devices": [
+    {
+      "model": "RealSense D435",
+      "serial": "261922074849",
+      "usb_asic_serial": "343223024978",
+      "source": "config/calibration/realsense_factory.json",
+      "robot_mount": null,
+      "streaming_verified": false,
+      "camera_to_robot_extrinsics": null,
+      "depth_scale_m_per_unit": 0.0010000000474974513,
+      "example_supported_profiles": [
+        {
+          "stream": "Depth",
+          "stream_index": 0,
+          "format": "Z16",
+          "fps": 30,
+          "width": 848,
+          "height": 480,
+          "fx": 426.76824951171875,
+          "fy": 426.76824951171875,
+          "cx": 431.4017333984375,
+          "cy": 244.31753540039062,
+          "distortion_model": "Brown Conrady",
+          "distortion_model_id": 4,
+          "coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stream": "Color",
+          "stream_index": 0,
+          "format": "RGB8",
+          "fps": 30,
+          "width": 1280,
+          "height": 720,
+          "fx": 906.5599975585938,
+          "fy": 904.8739013671875,
+          "cx": 655.9961547851562,
+          "cy": 370.15032958984375,
+          "distortion_model": "Inverse Brown Conrady",
+          "distortion_model_id": 2,
+          "coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "depth_to_color": {
+        "from": "Depth:0",
+        "to": "Color:0",
+        "rotation_column_major": [
+          0.9999904036521912,
+          -0.0032905193511396646,
+          -0.0028994244057685137,
+          0.003304513869807124,
+          0.9999828338623047,
+          0.004835125524550676,
+          0.002883464563637972,
+          -0.004844659939408302,
+          0.999984085559845
+        ],
+        "rotation_matrix_rows": [
+          [
+            0.9999904036521912,
+            0.003304513869807124,
+            0.002883464563637972
+          ],
+          [
+            -0.0032905193511396646,
+            0.9999828338623047,
+            -0.004844659939408302
+          ],
+          [
+            -0.0028994244057685137,
+            0.004835125524550676,
+            0.999984085559845
+          ]
+        ],
+        "translation_m": [
+          0.015062659978866577,
+          -0.00010930544522125274,
+          4.013044235762209e-05
+        ]
+      }
+    },
+    {
+      "model": "RealSense D455",
+      "serial": "262622300609",
+      "usb_asic_serial": "261623062611",
+      "source": "config/calibration/realsense_factory.json",
+      "robot_mount": null,
+      "streaming_verified": false,
+      "camera_to_robot_extrinsics": null,
+      "depth_scale_m_per_unit": 0.0010000000474974513,
+      "example_supported_profiles": [
+        {
+          "stream": "Depth",
+          "stream_index": 0,
+          "format": "Z16",
+          "fps": 30,
+          "width": 848,
+          "height": 480,
+          "fx": 428.6763916015625,
+          "fy": 428.6763916015625,
+          "cx": 427.6879577636719,
+          "cy": 236.0799102783203,
+          "distortion_model": "Brown Conrady",
+          "distortion_model_id": 4,
+          "coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stream": "Color",
+          "stream_index": 0,
+          "format": "RGB8",
+          "fps": 30,
+          "width": 1280,
+          "height": 720,
+          "fx": 646.7587890625,
+          "fy": 646.106689453125,
+          "cx": 649.8197021484375,
+          "cy": 372.11846923828125,
+          "distortion_model": "Inverse Brown Conrady",
+          "distortion_model_id": 2,
+          "coefficients": [
+            -0.050253063440322876,
+            0.05762159451842308,
+            -0.0003692426544148475,
+            0.0008542948053218424,
+            -0.018353113904595375
+          ]
+        }
+      ],
+      "depth_to_color": {
+        "from": "Depth:0",
+        "to": "Color:0",
+        "rotation_column_major": [
+          0.999997079372406,
+          0.0023988033644855022,
+          0.00025329843629151583,
+          -0.002398540498688817,
+          0.9999966025352478,
+          -0.0010330949444323778,
+          -0.00025577578344382346,
+          0.0010324843460693955,
+          0.999999463558197
+        ],
+        "rotation_matrix_rows": [
+          [
+            0.999997079372406,
+            -0.002398540498688817,
+            -0.00025577578344382346
+          ],
+          [
+            0.0023988033644855022,
+            0.9999966025352478,
+            0.0010324843460693955
+          ],
+          [
+            0.00025329843629151583,
+            -0.0010330949444323778,
+            0.999999463558197
+          ]
+        ],
+        "translation_m": [
+          -0.05968402698636055,
+          -0.001500000013038516,
+          0.0008861317182891071
+        ]
+      }
+    }
+  ],
+  "legacy_sh5": {
+    "source": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/sh5.yaml",
+    "input_size": [
+      2560,
+      1984
+    ],
+    "fx": 974.7508164114,
+    "fy": 975.2351776072,
+    "cx": 1278.0756357403,
+    "cy": 995.0912971747,
+    "coefficients": {
+      "k1": 0.6933816749,
+      "k2": 0.3649263406,
+      "k3": 0.0098392884,
+      "k4": 0.7918527853,
+      "k5": 0.5006976367,
+      "k6": 0.0620797063,
+      "p1": -3.99129e-05,
+      "p2": -5.87533e-05
+    },
+    "automatically_selected": false,
+    "reason": "Installed wrist driver identifies SHW5G, whose own official profile disables calibration"
+  },
+  "model_nominal_frame": {
+    "source": "assets/marvin_description/urdf/Gento_Luna_v3_680/Gento_Luna_v3_680.urdf",
+    "parent": "Head_J2_Link",
+    "child": "eyes_link",
+    "xyz_m": [
+      0,
+      0,
+      0
+    ],
+    "rpy_rad": [
+      0,
+      0,
+      0
+    ],
+    "is_measured_optical_extrinsic": false
+  },
+  "missing": [
+    "Camera optical frame to robot link transforms",
+    "Confirmed RealSense physical mounting/slot mapping",
+    "Validated exposure synchronization and metric stereo depth accuracy"
+  ],
+  "stereo": {
+    "device_serial": "I08291093",
+    "source": "config/calibration/gmsl_factory/calibration.json",
+    "factory_baseline_m": 0.059878956514457744,
+    "head_left_eeprom_eye": "right",
+    "head_right_eeprom_eye": "left",
+    "topic_right_from_topic_left_native_optical": {
+      "rotation_matrix_rows": [
+        [
+          0.9999783407,
+          0.0027250165,
+          0.0059910321
+        ],
+        [
+          -0.0027544154,
+          0.99998418,
+          0.0049043872
+        ],
+        [
+          -0.0059775728,
+          -0.0049207828,
+          0.9999700268
+        ]
+      ],
+      "translation_m": [
+        0.05987883872251534,
+        -6.768351420800519e-05,
+        9.759929936263231e-05
+      ]
+    },
+    "mapping_evidence": "Fixed factory calibration tested against four eye/direction assignments; only right/left with inverse stored R/T passed",
+    "image_validation": "observations/gmsl_calibration_check_20261112/report.json",
+    "exposure_synchronization_verified": false,
+    "metric_depth_accuracy_verified": false
+  },
+  "argus_to_device_mapping": {
+    "source": "config/calibration/gmsl_factory/argus_devices.json",
+    "device_tree_source": "config/calibration/gmsl_factory/raw.json",
+    "mapping": {
+      "0": {
+        "device": "/dev/video12",
+        "i2c": "17-0020",
+        "module": "module00",
+        "placement": "centerleft"
+      },
+      "1": {
+        "device": "/dev/video13",
+        "i2c": "17-0030",
+        "module": "module01",
+        "placement": "bottomleft"
+      },
+      "2": {
+        "device": "/dev/video14",
+        "i2c": "17-0022",
+        "module": "module04",
+        "placement": "bottomright"
+      },
+      "3": {
+        "device": "/dev/video15",
+        "i2c": "17-0023",
+        "module": "module05",
+        "placement": "topright"
+      }
+    }
+  }
+}

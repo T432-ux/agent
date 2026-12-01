@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from marvin_msgs/msg/RobotFault.msg
+// generated code does not contain a copyright notice
+
+
+module marvin_msgs {
+  module msg {
+    struct RobotFault {
+      string component;
+
+      uint16 current_state;
+
+      uint16 commanded_state;
+
+      uint32 state_error_code;
+
+      sequence<uint32> servo_error_codes;
+
+      boolean has_fault;
+    };
+  };
+};

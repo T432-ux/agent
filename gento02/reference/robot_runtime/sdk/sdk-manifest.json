@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "version": "4.7.1",
+  "abi": "4.7",
+  "owner": "core",
+  "collision_models": "unverified_not_shipped",
+  "library": "lib/libGentoSDK.so",
+  "sha256": "3a60f8f80f69a9168817e5cba1dacd27d4437f973c2dceee0b875b1577aad256"
+}

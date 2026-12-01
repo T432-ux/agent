@@ -1,0 +1,23 @@
+/**/data_bag_recorder:
+  ros__parameters:
+    allowed_topics:
+    - /joint_states
+    - /info/gripper_feedback_L
+    - /info/gripper_feedback_R
+    - /info/eef_left
+    - /info/eef_right
+    - /info/go_home_status
+    - /control/joint_cmd_A
+    - /control/joint_cmd_B
+    - /control/ik_request
+    - /control/gripperValueL
+    - /control/gripperValueR
+    - /hand_left/joint_commands
+    - /hand_left/joint_states
+    - /hand_right/joint_commands
+    - /hand_right/joint_states
+    global_topics:
+    - /hand_left/joint_commands
+    - /hand_left/joint_states
+    - /hand_right/joint_commands
+    - /hand_right/joint_states

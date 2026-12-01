@@ -1,0 +1,20 @@
+{
+  "schema_version": 3,
+  "version": "1.1.7.4",
+  "runtime_role": "base",
+  "robot_platform": "gento",
+  "packages": ["apex_backend", "log_recorder_nodes_py", "marvin_description", "marvin_msgs", "marvin_qp_controller", "marvin_ros_control", "marvin_teleop", "node_manager", "recording_playback_nodes_py", "robot_setting", "vlahost", "gento_replay", "lingho_base_control", "move"],
+  "runtime_abi": "humble-r2",
+  "ros_distro": "humble",
+  "architecture": "arm64",
+  "compute_platform": "orin",
+  "supported_platforms": ["orin","thor"],
+  "python_version": "3.10",
+  "gento_sdk_built_with": "4.7.1",
+  "gento_sdk_minimum": "4.7.1",
+  "gento_sdk_owner": "core",
+  "gento_sdk_payload": "present",
+  "gento_sdk_abi": "4.7",
+  "gento_sdk_compatible": ">=4.7.0,<4.8.0",
+  "symlink_install": false
+}

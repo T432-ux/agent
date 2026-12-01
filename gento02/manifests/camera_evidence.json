@@ -1,0 +1,122 @@
+{
+  "created_at_utc": "2026-11-12T03:46:26.032235+00:00",
+  "source_host": "user@10.252.54.98",
+  "methods": {
+    "realsense_factory.json": "Official installed librealsense C API; script scripts/export_realsense_factory.py; DDS disabled",
+    "realsense_enumerate_devices.txt": "source /opt/ros/jazzy/setup.bash; /opt/ros/jazzy/bin/rs-enumerate-devices --no-eth -c",
+    "camera_streams": "scripts/capture_camera_readonly.py; subscribe existing four camera H264 topics",
+    "runtime.json": "rclpy list/get parameters; systemctl show; sysfs video and I2C names; /dev/v4l/by-id",
+    "vendor_archive_search.json": "tarfile.getmembers; inspect installed vendor driver archives without extraction",
+    "index.json": "Active per-device GMSL EEPROM calibration and topic mapping; RealSense profiles by serial"
+  },
+  "robot_configuration_changes": 0,
+  "motion_commands_sent": 0,
+  "files": [
+    {
+      "path": "config/calibration/index.json",
+      "size": 17911,
+      "sha256": "d7c41e63b553927c6d1d26a42760cf859cee1ff8e95eda53417d995edeee0756"
+    },
+    {
+      "path": "config/calibration/realsense_enumerate_devices.txt",
+      "size": 42916,
+      "sha256": "4ee677a30579aee80999e75687484f911fb3fcfe5975d6f1f3b33a38e06727ca"
+    },
+    {
+      "path": "config/calibration/realsense_factory.json",
+      "size": 390098,
+      "sha256": "2be7572166e3888a6605ba9bf27a79c7826638e0c93f4e52c8bae538ca8cac16"
+    },
+    {
+      "path": "observations/cameras_20261112/head_left.h264",
+      "size": 6008110,
+      "sha256": "3e4227104f8d6a6d0d0c30b9b5c2da71eecdd8bdf645d1de5e86d56350acb6d5"
+    },
+    {
+      "path": "observations/cameras_20261112/head_left.jpg",
+      "size": 99475,
+      "sha256": "7452c62b1d0b0fb3e66bb586bf0533e8f5cb8461e294d3056c1e8053ec9c379f"
+    },
+    {
+      "path": "observations/cameras_20261112/head_left_decoder.log",
+      "size": 1548,
+      "sha256": "02f7ed8c4e988213945e041acb4be47b16667021fcdd8294cf9ae6c2c324ebcb"
+    },
+    {
+      "path": "observations/cameras_20261112/head_right.h264",
+      "size": 6029978,
+      "sha256": "fbfac31a363615621c9f22ad96e44ad7b592e319bd55d802545c8b5d18b2a2e0"
+    },
+    {
+      "path": "observations/cameras_20261112/head_right.jpg",
+      "size": 98700,
+      "sha256": "39386a39905c86fd964230de367f3d26e9225cb9eb73892d16dc63511215f2ce"
+    },
+    {
+      "path": "observations/cameras_20261112/head_right_decoder.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "observations/cameras_20261112/manifest.json",
+      "size": 23992,
+      "sha256": "94283a392b3bd234654b961cffa85cfb85f51bfc553ea84f990632b5651cbeb6"
+    },
+    {
+      "path": "observations/cameras_20261112/preview.jpg",
+      "size": 98371,
+      "sha256": "211117875c5fd817944dbd2b127bd123ec42e37df4a8743a0d3b78db851aa729"
+    },
+    {
+      "path": "observations/cameras_20261112/reader_stderr.log",
+      "size": 298,
+      "sha256": "2e60fe37023d943fbd1766ecb9ceaca098914ff517e7051cad2842f9350da144"
+    },
+    {
+      "path": "observations/cameras_20261112/runtime.json",
+      "size": 14302,
+      "sha256": "1c11fbc8977941e6c82bc56bec0e75259e2aab0a5d2c9c8648955a05d5ac1658"
+    },
+    {
+      "path": "observations/cameras_20261112/runtime_reader_stderr.log",
+      "size": 298,
+      "sha256": "093a58b5b7d9082c338a23f2c62def5047ee7e5f2b06414661183c79fb54b423"
+    },
+    {
+      "path": "observations/cameras_20261112/vendor_archive_search.json",
+      "size": 2622,
+      "sha256": "79c3fa2515260fc9b83e3908655efb802e05e0c5391504f1baddbd6ae9274e56"
+    },
+    {
+      "path": "observations/cameras_20261112/wrist_left.h264",
+      "size": 6027712,
+      "sha256": "d0427eceebc240b88a11636b04d0cb0b07f86231decf8eddf5b4d3fca171d19d"
+    },
+    {
+      "path": "observations/cameras_20261112/wrist_left.jpg",
+      "size": 86144,
+      "sha256": "f9aeb2a06bc674a1d1ac2fe93bb54c6dcb049e8db26141164b7eaca6880cf410"
+    },
+    {
+      "path": "observations/cameras_20261112/wrist_left_decoder.log",
+      "size": 860,
+      "sha256": "d368918254216351773e3a50c64218a3b55dfc4c02a4dd0c26cdc815576966c8"
+    },
+    {
+      "path": "observations/cameras_20261112/wrist_right.h264",
+      "size": 6028518,
+      "sha256": "6d16134fc05c013ef5ca35878a8a3bcd295fc905351df99c6c17b2e8bba6ae1a"
+    },
+    {
+      "path": "observations/cameras_20261112/wrist_right.jpg",
+      "size": 139083,
+      "sha256": "15bc7e809411698258a7e2d421aeb469869e7a46813867d09531bc7d8c8b17b0"
+    },
+    {
+      "path": "observations/cameras_20261112/wrist_right_decoder.log",
+      "size": 1548,
+      "sha256": "23806e3583a86f512b5eef5b84ab9250b1db8bc17c93e1db0ca33b20f1d3b71e"
+    }
+  ],
+  "last_updated_at_utc": "2026-11-12T05:53:06.766264+00:00"
+}

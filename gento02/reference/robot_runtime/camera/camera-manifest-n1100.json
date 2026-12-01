@@ -1,0 +1,33 @@
+{
+  "schema_version": 3,
+  "version": "1.3.3",
+  "runtime_role": "camera",
+  "runtime_abi": "jazzy-thor-r1",
+  "ros_distro": "jazzy",
+  "architecture": "arm64",
+  "compute_platform": "thor",
+  "supported_platforms": [
+    "thor"
+  ],
+  "l4t_family": "38.4",
+  "cuda_major": 13,
+  "python_version": "3.12",
+  "gento_sdk_built_with": "4.7.1",
+  "gento_sdk_minimum": "4.7.1",
+  "gento_sdk_abi": "4.7",
+  "symlink_install": false,
+  "opencv_abi": "4.8",
+  "cuda_runtime_libraries": "host-packages",
+  "runtime_dependencies": [
+    "cuda-cudart-13-0",
+    "libnvjpeg-13-0",
+    "libnpp-13-0",
+    "libopencv"
+  ],
+  "camera_image": "teleoperation-apex-camera:1.0.0-thor-cuda13",
+  "gmsl_source_sha": "783bfb4111f747dc8aae8bb7b4003202dedb312e",
+  "marvin_msgs_pin_commit": "86d1ac04eeea60276e0fd98b011974ea0cbba0d5",
+  "marvin_msgs_pin_tree": "33acb1c6f3c121318536db97247d66985f998f4d",
+  "validation_only": false,
+  "validation_source_manifest_sha256": ""
+}

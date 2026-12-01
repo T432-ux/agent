@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Apex CycloneDDS 配置（APEX_DDS=cyclone 时经 CYCLONEDDS_URI 加载）。
+  安装到 /etc/apex/cyclonedds.xml；该文件由安装器管理，网卡通过
+  APEX_CYCLONEDDS_INTERFACE 配置，不应在 XML 中静态写死。
+  源自 marvin 开发机 ~/.cyclonedds/cyclonedds.xml 的调优结论。
+-->
+<CycloneDDS xmlns="https://cdds.io/config">
+  <Domain>
+    <General>
+      <!-- 65000B 分片：与 Livox 大包一致 -->
+      <FragmentSize>65000B</FragmentSize>
+      <MaxMessageSize>65000B</MaxMessageSize>
+      <Interfaces>
+        <!--
+          多网卡机器必须显式绑定承载 ROS 2 流量的接口。变量由
+          /etc/apex/apex.env 的 APEX_CYCLONEDDS_INTERFACE 提供；安装器
+          默认沿用 APEX_DNSMASQ_INTERFACE，也可单独覆盖。
+        -->
+        <NetworkInterface name="${APEX_CYCLONEDDS_INTERFACE}"/>
+      </Interfaces>
+      <AllowMulticast>spdp</AllowMulticast>
+    </General>
+    <Discovery>
+      <!--
+        同机多进程时 Cyclone 默认 MaxAutoParticipantIndex 仅 9，超过即报
+        "Failed to find a free participant index"。
+        参考：https://github.com/ros2/rmw_cyclonedds/issues/458
+      -->
+      <MaxAutoParticipantIndex>256</MaxAutoParticipantIndex>
+      <!-- 200ms 心跳实测对 SHM 卡顿无效；保留 1s 减少 liveliness 误判 -->
+      <LeaseDuration>1 s</LeaseDuration>
+    </Discovery>
+    <!--
+      iceoryx SHM 保持关闭：CycloneDDS 0.10.5 PSMX 有间歇性不交付 bug（2026-04 实测）。
+      开启前置条件：iox-roudi 守护进程需先于所有节点启动。
+    -->
+    <SharedMemory>
+      <Enable>false</Enable>
+    </SharedMemory>
+    <Tracing>
+      <Verbosity>warning</Verbosity>
+      <OutputFile>stderr</OutputFile>
+    </Tracing>
+  </Domain>
+</CycloneDDS>

@@ -1,0 +1,16 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from marvin_msgs/srv/MoveJ.srv
+// generated code does not contain a copyright notice
+
+
+module marvin_msgs {
+  module srv {
+    typedef double double__14[14];
+    struct MoveJ_Request {
+      double__14 joint_values;
+    };
+    struct MoveJ_Response {
+      boolean success;
+    };
+  };
+};

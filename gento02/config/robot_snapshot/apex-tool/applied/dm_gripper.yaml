@@ -1,0 +1,21 @@
+/**/dm_gripper_motor_node:
+  ros__parameters:
+    left_can_interface: vcan0
+    right_can_interface: vcan1
+    left_motor_id: 1
+    right_motor_id: 2
+    left_command_inverted: true
+    right_command_inverted: true
+    control_rate_hz: 1000.0
+    feedback_rate_hz: 200.0
+    rx_frames_per_cycle: 32
+    vel_cmd: 0.0
+    kp: 3.0
+    kd: 0.12
+    current_limit: 0.0
+    Motor1_min_pos: 0.0
+    Motor1_max_pos: 1.6
+    Motor2_min_pos: 0.0
+    Motor2_max_pos: 1.6
+    auto_calibrate: false
+    disable_on_shutdown: false

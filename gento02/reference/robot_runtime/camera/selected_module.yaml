@@ -1,0 +1,10 @@
+name: camera
+enabled: true
+display_name: Camera
+description: Camera-owned Docker executor with bounded host Argus preparation.
+execution:
+  type: systemd
+  unit: apex-camera-docker.service
+health:
+  type: command
+  command: /opt/kernelmind/apex_camera/bin/camera-docker-health

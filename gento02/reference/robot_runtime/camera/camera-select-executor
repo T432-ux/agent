@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""Select a stopped Camera executor only; never start/stop hardware here."""
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import yaml
+from importlib.machinery import SourceFileLoader
+from importlib.util import spec_from_loader, module_from_spec
+loader=SourceFileLoader('camera_prepare',str(Path(__file__).with_name('prepare_compose.py')))
+module=module_from_spec(spec_from_loader(loader.name,loader));loader.exec_module(module)
+if os.geteuid()!=0 or sys.argv[1:] not in (['host'],['docker']):
+    raise SystemExit('Usage: sudo camera-select-executor {host|docker}; both executors must already be stopped')
+module.assert_idle()
+state=subprocess.check_output(['systemctl','show','apex-camera-docker.service','-p','ActiveState','--value'],text=True).strip()
+if state not in ('inactive','failed'):
+    raise SystemExit('Camera Docker unit is not stopped: '+state)
+root=Path('/opt/kernelmind/apex_camera')
+if sys.argv[1]=='docker':
+    subprocess.run([str(root/'bin/prepare_compose.py')],check=True)
+source=root/('config/camera.host.yaml' if sys.argv[1]=='host' else 'config/camera.docker.yaml')
+destination=Path('/etc/apex/modules.d/camera.yaml')
+document=yaml.safe_load(destination.read_text())
+selected=yaml.safe_load(source.read_text())
+if not isinstance(document,dict) or document.get('name')!='camera':
+    raise SystemExit('Existing Camera manifest is invalid; preserved')
+document['execution']=selected['execution']
+if document.get('health') in (None, {'type':'command','command':'/opt/kernelmind/apex_camera/bin/camera-host-health'}, {'type':'command','command':'/opt/kernelmind/apex_camera/bin/camera-health'}, {'type':'command','command':'/opt/kernelmind/apex_camera/bin/camera-docker-health'}):
+    document['health']=selected['health']
+fd,temp=tempfile.mkstemp(dir=destination.parent,prefix='.camera-select-')
+try:
+    with os.fdopen(fd,'w') as f:yaml.safe_dump(document,f,sort_keys=False)
+    os.chmod(temp,0o644)
+    os.replace(temp,destination)
+finally:
+    if os.path.exists(temp):os.unlink(temp)
+print('Camera executor selected; no module was started. Refresh Backend discovery using the supported configuration flow if required.')

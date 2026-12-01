@@ -1,0 +1,22 @@
+apex_can_bridge_node:
+  ros__parameters:
+    # vcan interfaces are the default Apex end-effector bridge channels.
+    left.interface: vcan0
+    right.interface: vcan1
+
+    # classic supports 0..8 byte frames. fd also accepts only <=8 bytes in
+    # this package because the public API is can_msgs/msg/Frame.
+    left.mode: classic
+    right.mode: classic
+    left.frame_type: standard
+    right.frame_type: standard
+
+    # vcan has no physical bitrate. These values document the target bus and
+    # are used for validation/logging when a physical canX interface is used.
+    left.nominal_bitrate: 1000000
+    right.nominal_bitrate: 1000000
+    left.data_bitrate: 1000000
+    right.data_bitrate: 1000000
+
+    # Omit whitelist parameters to accept all valid frames. To restrict IDs,
+    # add integer arrays such as: left.tx_whitelist: [1, 2]

@@ -1,0 +1,20 @@
+kernelmind-apex-camera-n1100 1.3.3
+
+N1100 (Jetson AGX Thor) Camera delivery slice.
+
+Runtime: Ubuntu 24.04 (Noble) / ROS 2 Jazzy / L4T 38.4 / CUDA 13 / sm_110
+Image:   teleoperation-apex-camera:1.0.0-thor-cuda13
+
+Host requirements:
+  - Ubuntu 24.04 host with L4T 38.4 BSP and CUDA 13 driver userspace
+  - Signed NVIDIA Jetson r38.4 common APT repository enabled (normal BSP package source)
+  - APT resolves declared nvJPEG13, NPP13, CUDA13 and native OpenCV dependencies
+  - GMSL kernel modules loaded by the Host BSP (tianji_mod_up.sh):
+    sensing_shw5g, shw5g_max96712, gpio_trigger_framerate (+ d4xx chain when used)
+  - Host GMSL devices /dev/video0..3, /dev/media0, nvargus-daemon running
+
+This Deb does not install kernel modules or platform ROS userspace.
+Installation selects Docker without starting Camera. Docker Engine with Compose,
+NVIDIA Container Runtime and the matching Camera Runtime image are required to run.
+The Camera-owned Jazzy overlay also supports manual selection of the host executor.
+Select camera models and site wiring using the installation configuration flow.

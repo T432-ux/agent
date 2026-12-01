@@ -1,0 +1,23 @@
+camera_profile:
+  model: "s56"
+  input_width: 2560
+  input_height: 1984
+  # The mixed 3V S56/SHW5G overlay exposes both S56 eyes at 60 FPS.
+  h264_output_width: 1280
+  h264_output_height: 720
+  # The deployed trigger/capture cadence is 30 FPS, while Argus still uses
+  # sensor-mode=0 (the sensor's 60 FPS mode) underneath.
+  fps: 30
+  fit_mode: "stretch"
+  csi:
+    ae_antibanding: 0
+    wb_mode: 1
+    ae_lock: true
+    ae_lock_delay_s: 5.0
+    awb_lock: true
+    awb_lock_delay_s: 5.0
+  depth:
+    enabled: false
+  # Do not apply the legacy SH5 intrinsics to the S56 stereo pair.
+  calibration:
+    enabled: false

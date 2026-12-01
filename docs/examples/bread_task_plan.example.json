@@ -1,0 +1,37 @@
+{
+  "schema_version": "design-example-v1",
+  "status": "architecture_reference_not_executable",
+  "hardware_execution_ready": false,
+  "task": "bread_into_green_box",
+  "skill_id": "pick_and_place.left.v1",
+  "object_query": "桌面上的面包",
+  "target_query": "绿色盒子内部",
+  "allowed_parts": ["left_arm", "left_gripper"],
+  "geometry": {
+    "source": "current_calibrated_scene_and_local_grasp_planner",
+    "object_pose": null,
+    "pregrasp_pose": null,
+    "grasp_pose": null,
+    "preplace_pose": null,
+    "placement_pose": null,
+    "coordinate_frame": "base_link",
+    "length_unit": "meter"
+  },
+  "stages": [
+    {"id": "approach", "goal": "pregrasp_then_grasp_pose", "completion": "pose_reached_and_grasp_alignment_verified"},
+    {"id": "close_and_verify", "depends_on": "approach", "completion": "object_grasp_verified"},
+    {"id": "lift_and_transport", "depends_on": "close_and_verify", "goal": "preplace_pose", "completion": "preplace_reached_and_object_still_held"},
+    {"id": "place_and_release", "depends_on": "lift_and_transport", "goal": "placement_pose", "release_condition": "object_supported", "completion": "release_verified"},
+    {"id": "withdraw_and_verify", "depends_on": "place_and_release", "completion": "gripper_clear_and_object_stable_inside_target"}
+  ],
+  "normal_transitions": "local_feedback_driven_no_llm_round_trip",
+  "unexpected_condition": "suspend_dependent_actions_and_report_current_state",
+  "trajectory_generation": "local_ik_collision_planning_and_time_parameterization",
+  "missing_before_hardware_use": [
+    "hardware_skill_backend_and_physical_result_detectors",
+    "verified_camera_and_installed_tcp_geometry",
+    "current_object_and_container_localization",
+    "whole_arm_tool_and_object_path_validation"
+  ],
+  "robot_command_queue": []
+}

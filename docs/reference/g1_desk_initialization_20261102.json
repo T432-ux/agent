@@ -1,0 +1,137 @@
+{
+  "recorded_date": "2026-11-02",
+  "purpose": "User-selected initialization posture for subsequent desk subtasks",
+  "source_snapshot": "runs/g1_desk_marker_20261102_01/initialization.json",
+  "joint_unit": "radian",
+  "length_unit": "meter",
+  "positions": {
+    "idx21_arm_l_joint1": -1.9161320924758911,
+    "idx22_arm_l_joint2": 0.808685302734375,
+    "idx23_arm_l_joint3": 1.1163114309310913,
+    "idx24_arm_l_joint4": -0.7527406811714172,
+    "idx25_arm_l_joint5": 0.33134061098098755,
+    "idx26_arm_l_joint6": 1.5457558631896973,
+    "idx27_arm_l_joint7": -0.0924500972032547,
+    "idx61_arm_r_joint1": 1.6006361246109009,
+    "idx62_arm_r_joint2": -0.7437539100646973,
+    "idx63_arm_r_joint3": -0.36367544531822205,
+    "idx64_arm_r_joint4": 0.9999024271965027,
+    "idx65_arm_r_joint5": -0.7686201930046082,
+    "idx66_arm_r_joint6": -1.606255054473877,
+    "idx67_arm_r_joint7": 0.39449214935302734,
+    "idx11_head_joint1": 0.0,
+    "idx12_head_joint2": 0.4363349687166002,
+    "idx01_body_joint1": 0.27982940673828127,
+    "idx02_body_joint2": 0.5585052806804057
+  },
+  "grippers": {
+    "left": {
+      "position": 120.0,
+      "effort": 0.8235294117647058,
+      "enable": true,
+      "status": 0,
+      "current": 0.0,
+      "id": 0
+    },
+    "right": {
+      "position": 120.0,
+      "effort": 0.23529411764705882,
+      "enable": true,
+      "status": 0,
+      "current": 0.0,
+      "id": 0
+    }
+  },
+  "wrist_poses": {
+    "left": {
+      "side": "left",
+      "frame": "base_link",
+      "controlled_link": "arm_left_link7",
+      "base_from_link": [
+        [
+          -0.9963908037021149,
+          -0.00036306021109339115,
+          0.08488365263781067,
+          0.7198956040033654
+        ],
+        [
+          -0.08488355932086539,
+          -0.0002651746665483347,
+          -0.9963908425108178,
+          0.2534041031220222
+        ],
+        [
+          0.0003842588638971606,
+          -0.9999998989348347,
+          0.00023339975615806725,
+          0.8585026085295623
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_positions_rad": [
+        -1.9161320924758911,
+        0.808685302734375,
+        1.1163114309310913,
+        -0.7527406811714172,
+        0.33134061098098755,
+        1.5457558631896973,
+        -0.0924500972032547
+      ],
+      "length_unit": "meter",
+      "joint_unit": "radian",
+      "pose_kind": "URDF_link_pose",
+      "can_command": true
+    },
+    "right": {
+      "side": "right",
+      "frame": "base_link",
+      "controlled_link": "arm_right_link7",
+      "base_from_link": [
+        [
+          0.9848683699143996,
+          -0.0006479878900500502,
+          0.17330283913960684,
+          0.6805112578325108
+        ],
+        [
+          -0.17330245004278438,
+          0.0006153013223865259,
+          0.9848684593454352,
+          -0.29821135109955865
+        ],
+        [
+          -0.0007448163010440045,
+          -0.9999996007579091,
+          0.0004936929214414389,
+          0.8586375992073452
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_positions_rad": [
+        1.6006361246109009,
+        -0.7437539100646973,
+        -0.36367544531822205,
+        0.9999024271965027,
+        -0.7686201930046082,
+        -1.606255054473877,
+        0.39449214935302734
+      ],
+      "length_unit": "meter",
+      "joint_unit": "radian",
+      "pose_kind": "URDF_link_pose",
+      "can_command": true
+    }
+  },
+  "subtask_1_arm": "left",
+  "task_definition": "docs/G1_DESK_ORGANIZATION.md"
+}

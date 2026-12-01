@@ -1,0 +1,63 @@
+{
+  "checked_at_utc": "2026-11-12T10:48:21.043891+00:00",
+  "ok": true,
+  "scope": "local_files_and_sdk_loading_only",
+  "robot_connected": false,
+  "motion_commands_sent": 0,
+  "imported_files_checked": 261,
+  "sdk_files_checked": 359,
+  "sdk_archive_checksum_ok": true,
+  "native_sdk_version": "4.7.1",
+  "python": "3.12.3",
+  "architecture": "x86_64",
+  "urdf": {
+    "links": 52,
+    "joint_types": {
+      "fixed": 29,
+      "revolute": 22
+    },
+    "root_links": [
+      "base_link"
+    ],
+    "unique_mesh_references": 47
+  },
+  "mjcf": [
+    {
+      "file": "Gento_Luna_v3_680.xml",
+      "file_references": 47
+    },
+    {
+      "file": "Gento_Luna_v3_680_sim.xml",
+      "file_references": 47
+    },
+    {
+      "file": "scene_teleop_luna_v3_680.xml",
+      "file_references": 1
+    },
+    {
+      "file": "scene_teleop_luna_v3_680_sim.xml",
+      "file_references": 1
+    }
+  ],
+  "camera": {
+    "ok": true,
+    "evidence_files_checked": 21,
+    "realsense_devices": 2,
+    "profiles_compared_to_official_cli": 648,
+    "extrinsics_compared_to_official_cli": 32,
+    "decoded_camera_views": 4,
+    "errors": []
+  },
+  "gmsl": {
+    "ok": true,
+    "source_and_evidence_files_checked": 41,
+    "eeprom_reads": 4,
+    "physical_modules": 3,
+    "camera_intrinsics": 4,
+    "factory_stereo_baseline_m": 0.059878956514457744,
+    "stereo_source_skew_ms": 1.273975,
+    "stereo_epipolar_median_px": 1.0083445331865164,
+    "errors": []
+  },
+  "errors": []
+}

@@ -1,0 +1,207 @@
+# Gento Humble stack; teleop_manager_v2 has Linux comm teleop_manager_.
+# Teleop requires a device-bound signed license, shared with the Pro mount contract.
+name: apex
+
+x-apex-common: &apex-common
+  image: ${APEX_RUNTIME_IMAGE:?APEX_RUNTIME_IMAGE is required}
+  network_mode: host
+  ipc: host
+  init: true
+  read_only: true
+  user: "${APEX_RUN_UID:?APEX_RUN_UID is required}:${APEX_RUN_GID:?APEX_RUN_GID is required}"
+  env_file:
+    - ${APEX_SERVICE_ENV_FILE:?APEX_SERVICE_ENV_FILE is required}
+  environment:
+    HOME: /home/apex
+    ROS_DISTRO: humble
+    APEX_CONTAINER_ENV_LOADED: "1"
+  stop_signal: SIGINT
+  restart: "no"
+  tmpfs:
+    - /tmp:size=128m,mode=1777
+    - /home/apex/.ros:size=32m,uid=${APEX_RUN_UID},gid=${APEX_RUN_GID}
+  security_opt:
+    - no-new-privileges:true
+  cap_drop:
+    - ALL
+
+x-apex-sdk: &apex-sdk
+  type: bind
+  source: ${APEX_RELEASE_DIR}/sdk
+  target: /opt/kernelmind/apex/sdk
+  read_only: true
+  bind:
+    create_host_path: false
+
+x-apex-tool-context: &apex-tool-context
+  type: bind
+  source: ${APEX_RUN_HOME}/.tj_config
+  target: /run/apex-module-config
+  read_only: true
+  bind:
+    create_host_path: false
+
+x-apex-health: &apex-health
+  interval: 10s
+  start_interval: 1s
+  timeout: 15s
+  retries: 6
+  start_period: 15s
+
+services:
+  backend:
+    <<: *apex-common
+    container_name: ${APEX_CONTAINER_PREFIX:-apex}-backend
+    # systemd owns boot: Docker must wait for container-control READY.
+    restart: "no"
+    environment:
+      HOME: /home/apex
+      ROS_DISTRO: humble
+      APEX_CONTAINER_ENV_LOADED: "1"
+      APEX_SERVICE_NAME: backend
+      APEX_TOOL_RUNTIME_FILE: /run/apex-module-config/apex-tool/generated/current/runtime.env
+      APEX_HOST_CONTROL_SOCKET: /run/apex-host-control/backend.sock
+      APEX_PUBLIC_ROS_CONTEXT_FILE: /run/apex-public/module-runtime.env
+    volumes:
+      - type: bind
+        source: ${APEX_PUBLIC_CONTEXT_DIR:-/var/lib/apex/module-context}
+        target: /run/apex-public
+        read_only: false
+        bind:
+          create_host_path: false
+      - *apex-tool-context
+      - *apex-sdk
+      - ${APEX_RELEASE_DIR}/install:/opt/kernelmind/apex/install:ro
+      - ${APEX_RELEASE_DIR}/release-manifest.json:/opt/kernelmind/apex/release-manifest.json:ro
+      - /etc/apex:/etc/apex:ro
+      - ${APEX_CONFIG_DIR}:/config
+      - ${APEX_BAG_MOUNT_SOURCE}:${APEX_BAG_MOUNT_TARGET}:${APEX_BAG_MOUNT_MODE}
+      - /var/log/apex:/var/log/apex
+      - type: bind
+        source: /run/apex-host-control
+        target: /run/apex-host-control
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      <<: *apex-health
+      test: ["CMD", "python3", "-c", "import os,urllib.request; urllib.request.urlopen('http://127.0.0.1:'+os.environ.get('APEX_BACKEND_PORT','8080')+'/api/v1/system/health',timeout=12)"]
+    command: ["ros2", "run", "apex_backend", "backend"]
+
+  robot:
+    <<: *apex-common
+    container_name: ${APEX_CONTAINER_PREFIX:-apex}-robot
+    profiles: ["on-demand"]
+    stop_grace_period: 60s
+    volumes:
+      - *apex-sdk
+      - ${APEX_RELEASE_DIR}/install:/opt/kernelmind/apex/install:ro
+      - ${APEX_RELEASE_DIR}/release-manifest.json:/opt/kernelmind/apex/release-manifest.json:ro
+      - /etc/apex:/etc/apex:ro
+      - ${APEX_CONFIG_DIR}:/config:ro
+      - ${APEX_BAG_MOUNT_SOURCE}:${APEX_BAG_MOUNT_TARGET}:${APEX_BAG_MOUNT_MODE}
+      - /var/log/apex:/var/log/apex
+      - type: bind
+        source: ${APEX_ROS_LOG_HOST_DIR:?APEX_ROS_LOG_HOST_DIR is required}
+        target: /home/apex/.ros/log
+        read_only: false
+        bind:
+          create_host_path: false
+    environment:
+      HOME: /home/apex
+      ROS_DISTRO: humble
+      APEX_CONTAINER_ENV_LOADED: "1"
+      APEX_SERVICE_NAME: robot
+    healthcheck:
+      <<: *apex-health
+      test: ["CMD-SHELL", "kill -0 1"]
+    command: ["/bin/bash", "/opt/kernelmind/apex/install/apex_backend/share/apex_backend/scripts/apex-launch-robot.sh"]
+
+  teleop:
+    <<: *apex-common
+    container_name: ${APEX_CONTAINER_PREFIX:-apex}-teleop
+    profiles: ["on-demand"]
+    group_add:
+      - "${APEX_UID_LICENSE_GID:?APEX_UID_LICENSE_GID is required}"
+      - "${APEX_RECORDING_GID:?APEX_RECORDING_GID is required}"
+    volumes:
+      - *apex-tool-context
+      - *apex-sdk
+      - ${APEX_RELEASE_DIR}/install:/opt/kernelmind/apex/install:ro
+      - ${APEX_RELEASE_DIR}/release-manifest.json:/opt/kernelmind/apex/release-manifest.json:ro
+      - /etc/apex:/etc/apex:ro
+      - ${APEX_CONFIG_DIR}:/config:ro
+      - ${APEX_BAG_MOUNT_SOURCE}:${APEX_BAG_MOUNT_TARGET}:${APEX_BAG_MOUNT_MODE}
+      - /var/log/apex:/var/log/apex
+      - type: bind
+        source: /etc/myapp/uid/public.pem
+        target: /etc/myapp/uid/public.pem
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /etc/myapp/uid/license.uid
+        target: /etc/myapp/uid/license.uid
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /etc/myapp/uid/license.sig
+        target: /etc/myapp/uid/license.sig
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /sys/firmware/devicetree/base/serial-number
+        target: /etc/myapp/device.uid
+        read_only: true
+        bind:
+          create_host_path: false
+    environment:
+      HOME: /home/apex
+      ROS_DISTRO: humble
+      APEX_CONTAINER_ENV_LOADED: "1"
+      APEX_SERVICE_NAME: teleop
+      APEX_TOOL_RUNTIME_FILE: /run/apex-module-config/apex-tool/generated/current/runtime.env
+      MYAPP_DEVICE_UID_FILE: /etc/myapp/device.uid
+    healthcheck:
+      <<: *apex-health
+      test: ["CMD-SHELL", 'for comm in /proc/[0-9]*/comm; do read -r name < "$$comm" 2>/dev/null || continue; [ "$$name" = teleop_manager_ ] && exit 0; done; exit 1']
+    command:
+      - /bin/bash
+      - -lc
+      - ros2 run apex_backend teleop_guard && exec /bin/bash /opt/kernelmind/apex/install/apex_backend/share/apex_backend/scripts/apex-launch-teleop.sh
+
+  dnsmasq:
+    <<: *apex-common
+    stop_signal: SIGTERM
+    container_name: ${APEX_CONTAINER_PREFIX:-apex}-dnsmasq
+    profiles: ["on-demand"]
+    user: "0:0"
+    cap_drop: []
+    cap_add: ["NET_ADMIN", "NET_RAW"]
+    volumes:
+      - *apex-sdk
+      - ${APEX_RELEASE_DIR}/install:/opt/kernelmind/apex/install:ro
+      - ${APEX_RELEASE_DIR}/release-manifest.json:/opt/kernelmind/apex/release-manifest.json:ro
+      - /etc/apex:/etc/apex:ro
+      - ${APEX_CONFIG_DIR}:/config:ro
+      - /var/log/apex:/var/log/apex
+      - type: bind
+        source: /var/lib/apex/dnsmasq
+        target: /var/lib/misc
+        read_only: false
+        bind:
+          create_host_path: false
+    environment:
+      HOME: /home/apex
+      ROS_DISTRO: humble
+      APEX_CONTAINER_ENV_LOADED: "1"
+      APEX_SERVICE_NAME: dnsmasq
+    healthcheck:
+      <<: *apex-health
+      test: ["CMD-SHELL", "kill -0 1"]
+    command:
+      - /bin/bash
+      - -lc
+      - ip addr replace "${APEX_DNSMASQ_HOST_CIDR}" dev "${APEX_DNSMASQ_INTERFACE}" && ip link set "${APEX_DNSMASQ_INTERFACE}" up && exec dnsmasq --no-daemon --conf-file=/etc/apex/dnsmasq.conf

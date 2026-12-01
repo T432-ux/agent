@@ -1,0 +1,55 @@
+{
+  "manufacturer": "AGIBOT",
+  "model": "G1",
+  "robot_ip": "10.42.0.101",
+  "interface": "eno1",
+  "locator_ip": "10.42.0.202",
+  "discovery_uri": "http://10.42.0.101:2379",
+  "rosbridge_uri": "ws://10.42.0.101:9090",
+  "urdf": "assets/g1/model.urdf",
+  "srdf": "assets/g1/model.srdf",
+  "head_intrinsics_candidate": "assets/g1/head_intrinsic_ours.json",
+  "head_extrinsics_candidate": "assets/g1/head_extrinsic_ours.json",
+  "calibration_verified_for_current_hardware": false,
+  "tool_tcp_calibration_verified": false,
+  "robot_clock_sync_verified": false,
+  "camera_topics": {
+    "head": "/camera/head_color",
+    "hand_left": "/camera/hand_left_color",
+    "hand_right": "/camera/hand_right_color"
+  },
+  "rgbd_pairing": {
+    "hand_left": {
+      "width": 848,
+      "height": 480,
+      "max_source_gap_ns": 1000000,
+      "sensor_serial": "230322276320",
+      "publisher_sha256": "a720e1551e933ef442a76ad96e602d39367674ebd57021e2384d75f92c10401e",
+      "evidence": "/home/lzf/workspace/runs/g1_rgbd_geometry_20261105/publisher_contract.json",
+      "source_clock_unit": "ns"
+    },
+    "hand_right": {
+      "width": 848,
+      "height": 480,
+      "max_source_gap_ns": 1000000,
+      "sensor_serial": "427622272970",
+      "publisher_sha256": "a720e1551e933ef442a76ad96e602d39367674ebd57021e2384d75f92c10401e",
+      "evidence": "/home/lzf/workspace/runs/g1_rgbd_geometry_20261105/publisher_contract.json",
+      "source_clock_unit": "ns"
+    }
+  },
+  "rgbd_stream_geometry": {
+    "head": {
+      "profile": "/home/lzf/workspace/assets/g1/calibration_20261105_factory_reuse/head.json",
+      "sha256": "6cc746346b46d387e9e22582c68e5b777ff78223f07baa0da2c769a7c1efb629"
+    },
+    "hand_left": {
+      "profile": "/home/lzf/workspace/assets/g1/calibration_20261105_factory_reuse/hand_left.json",
+      "sha256": "84c380eb5d58f1cea12377d956d8adc394784dd6c151a02a816b9095e4f87cbe"
+    },
+    "hand_right": {
+      "profile": "/home/lzf/workspace/assets/g1/calibration_20261105_factory_reuse/hand_right.json",
+      "sha256": "c8c4d0fe264c665fb8671afa7e97fe81198505d697d1d19653990d7f33dfd522"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manifest_name": "official_camera_files.json",
+  "selections": [
+    {
+      "source": "/opt/kernelmind/apex_camera/install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/shw5g.yaml",
+      "destination": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/shw5g.yaml"
+    },
+    {
+      "source": "/etc/apex/modules.d/camera.yaml",
+      "destination": "reference/robot_runtime/camera/selected_module.yaml"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/config/camera.host.yaml",
+      "destination": "reference/robot_runtime/camera/camera.host.yaml"
+    },
+    {
+      "source": "/opt/kernelmind/apex_camera/bin/camera-select-executor",
+      "destination": "reference/robot_runtime/camera/camera-select-executor"
+    },
+    {
+      "source": "/home/user/s56_shw5g_camera_run.sh",
+      "destination": "reference/robot_runtime/camera/s56_shw5g_camera_run.sh"
+    },
+    {
+      "source": "/opt/ros/jazzy/include/librealsense2/h/rs_context.h",
+      "destination": "reference/robot_install/librealsense2/include/h/rs_context.h"
+    },
+    {
+      "source": "/opt/ros/jazzy/include/librealsense2/h/rs_types.h",
+      "destination": "reference/robot_install/librealsense2/include/h/rs_types.h"
+    },
+    {
+      "source": "/opt/ros/jazzy/include/librealsense2/h/rs_sensor.h",
+      "destination": "reference/robot_install/librealsense2/include/h/rs_sensor.h"
+    },
+    {
+      "source": "/opt/ros/jazzy/include/librealsense2/h/rs_device.h",
+      "destination": "reference/robot_install/librealsense2/include/h/rs_device.h"
+    }
+  ]
+}

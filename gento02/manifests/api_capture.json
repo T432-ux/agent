@@ -1,0 +1,41 @@
+{
+  "captured_at_utc": "2026-11-12T03:24:14.154979+00:00",
+  "requests": [
+    {
+      "path": "config/robot_snapshot/api/robot_status.json",
+      "url": "http://10.252.54.98:8080/api/v1/robot/status",
+      "method": "GET",
+      "ok": true
+    },
+    {
+      "path": "config/robot_snapshot/api/modules.json",
+      "url": "http://10.252.54.98:8080/api/v1/modules",
+      "method": "GET",
+      "ok": true
+    },
+    {
+      "path": "config/robot_snapshot/api/camera_config.json",
+      "url": "http://10.252.54.98:8080/api/v1/modules/camera/config",
+      "method": "GET",
+      "ok": true
+    },
+    {
+      "path": "config/robot_snapshot/api/camera_runtime.json",
+      "url": "http://10.252.54.98:8080/api/v1/modules/camera/config/runtime",
+      "method": "GET",
+      "ok": true
+    },
+    {
+      "path": "config/robot_snapshot/api/tool_runtime.json",
+      "url": "http://10.252.54.98:8080/api/v1/modules/tool/config/runtime",
+      "method": "GET",
+      "ok": true
+    },
+    {
+      "path": "config/robot_snapshot/api/openapi.json",
+      "url": "http://10.252.54.98:8080/openapi.json",
+      "method": "GET",
+      "ok": true
+    }
+  ]
+}

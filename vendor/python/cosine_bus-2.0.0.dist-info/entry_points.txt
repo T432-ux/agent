@@ -1,0 +1,3 @@
+[console_scripts]
+cosine_bus_demo = cosine_bus.demo.run:cli
+

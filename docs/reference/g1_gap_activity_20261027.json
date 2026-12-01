@@ -1,0 +1,148 @@
+{
+  "audit_date": "2026-10-27",
+  "source_session_filename": "rollout-2026-10-26T15-09-45-01a1770b-3323-7721-8099-8fc0ea553997.jsonl",
+  "window_start": "2026-10-26T15:35:48.128640+08:00",
+  "window_end": "2026-10-26T15:40:34.326228+08:00",
+  "gap_s": 286.197588,
+  "preparation_tool_invocation_count": 10,
+  "next_action_launch_count": 1,
+  "latest_turn_configuration_before_window": {
+    "recorded_at": "2026-10-26T15:25:34.175000+08:00",
+    "model": "gt-6-as-a",
+    "requested_effort": "xhigh",
+    "source_line": 186
+  },
+  "activities": [
+    {
+      "recorded_at": "2026-10-26T15:35:58.085000+08:00",
+      "outer_tool": "exec",
+      "nested_tool_names": [
+        "write_stdin"
+      ],
+      "activity": "获取上一执行进程的返回",
+      "phase": "preparation",
+      "source_line": 310,
+      "source_record_sha256": "947f8835055b0169160967962a450b3a6733605d7586d61066fec760044fb6a7"
+    },
+    {
+      "recorded_at": "2026-10-26T15:36:14.223000+08:00",
+      "outer_tool": "exec",
+      "nested_tool_names": [
+        "exec_command",
+        "exec_command"
+      ],
+      "activity": "启动两秒 RGB 采集并检查上一动作反馈",
+      "phase": "preparation",
+      "source_line": 314,
+      "source_record_sha256": "afeb0c271c4040661752bbb4ba5b607c38c376e9f6d668e39575b910b75b3643"
+    },
+    {
+      "recorded_at": "2026-10-26T15:36:30.366000+08:00",
+      "outer_tool": "exec",
+      "nested_tool_names": [
+        "write_stdin"
+      ],
+      "activity": "获取相机采集进程返回",
+      "phase": "preparation",
+      "source_line": 321,
+      "source_record_sha256": "f181e96b3e552b5870bb905c34e51388fe8643f18aa14627229aff45e91016e5"
+    },
+    {
+      "recorded_at": "2026-10-26T15:36:47.243000+08:00",
+      "outer_tool": "exec",
+      "nested_tool_names": [
+        "view_image",
+        "view_image",
+        "exec_command"
+      ],
+      "activity": "查看头部和左腕图像，并准备深度采集脚本",
+      "phase": "preparation",
+      "source_line": 325,
+      "source_record_sha256": "19911ee71365b6774e01f1ae5a817662842ec9d00799e07c5a64575da0c4050a"
+    },
+    {
+      "recorded_at": "2026-10-26T15:37:28.709000+08:00",
+      "outer_tool": "exec",
+      "nested_tool_names": [
+        "exec_command",
+        "exec_command"
+      ],
+      "activity": "启动深度采集与 FK/IK 候选计算",
+      "phase": "preparation",
+      "source_line": 330,
+      "source_record_sha256": "20039f7c96479a8f33165110ea43aec24ce3e151b84a9ca56a731c55b4031cfa"
+    },
+    {
+      "recorded_at": "2026-10-26T15:38:02.240000+08:00",
+      "outer_tool": "exec",
+      "nested_tool_names": [
+        "write_stdin",
+        "exec_command"
+      ],
+      "activity": "深度区域统计、可视化及候选计算",
+      "phase": "preparation",
+      "source_line": 335,
+      "source_record_sha256": "09dff37e111fbb427c40296cb9a2e518c300bbaa9ef516f96f2798f4f6f7a62b"
+    },
+    {
+      "recorded_at": "2026-10-26T15:38:34.579000+08:00",
+      "outer_tool": "exec",
+      "nested_tool_names": [
+        "write_stdin",
+        "view_image",
+        "exec_command"
+      ],
+      "activity": "获取计算结果、查看深度图及读取 URDF 碰撞形状",
+      "phase": "preparation",
+      "source_line": 340,
+      "source_record_sha256": "e62d0f29e38e30c572f25f6c035b4cf11dabb31c6955e80043ae0a4dbba77a04"
+    },
+    {
+      "recorded_at": "2026-10-26T15:39:16.156000+08:00",
+      "outer_tool": "exec",
+      "nested_tool_names": [
+        "apply_patch",
+        "exec_command"
+      ],
+      "activity": "修改 move_left.py 并新增 plan_move.py",
+      "phase": "preparation",
+      "source_line": 345,
+      "source_record_sha256": "8680c8bcdc7705c9c1aa53b8cbf2bc29ab737d6ff12b77f9d25853a088499c9c"
+    },
+    {
+      "recorded_at": "2026-10-26T15:39:46.007000+08:00",
+      "outer_tool": "exec",
+      "nested_tool_names": [
+        "exec_command"
+      ],
+      "activity": "生成转腕与侧移的候选轨迹",
+      "phase": "preparation",
+      "source_line": 351,
+      "source_record_sha256": "6d9e31aaace67ae8ee4e0b679dbbce16f838f320eb24077db240990b672a234a"
+    },
+    {
+      "recorded_at": "2026-10-26T15:40:11.038000+08:00",
+      "outer_tool": "exec",
+      "nested_tool_names": [
+        "exec_command"
+      ],
+      "activity": "修改目标侧移量与 IK 初值，重新生成候选轨迹",
+      "phase": "preparation",
+      "source_line": 356,
+      "source_record_sha256": "56e88c0e307af3e87672e00c874ebde36d755cd894882021134556a03ca0277f"
+    },
+    {
+      "recorded_at": "2026-10-26T15:40:34.045000+08:00",
+      "outer_tool": "exec",
+      "nested_tool_names": [
+        "exec_command"
+      ],
+      "activity": "启动下一段动作，随后进入执行器记录区间",
+      "phase": "next_action_launch",
+      "source_line": 363,
+      "source_record_sha256": "a4f21fb2145abb3309d5a4e10a650ef125818355a367694e3412215a6b23a60b"
+    }
+  ],
+  "scope": "Visible tool calls and turn-configuration metadata only. Does not attribute the remainder of the gap to inference or disclose private reasoning. Outer tools may launch background work; their return latency is not total compute latency.",
+  "robot_commands_sent_by_this_audit": 0
+}

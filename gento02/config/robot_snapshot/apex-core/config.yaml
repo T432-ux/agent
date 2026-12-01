@@ -1,0 +1,1383 @@
+schema_version: 3
+revision: 9
+deployment:
+  robot_platform: gento
+  compute_platform: thor
+  robot_model: Gento_luna_v3_680
+  teleop_mode: controller
+  ros:
+    namespace: tj
+    domain_id: 24
+    localhost_only: false
+    dds: cyclone
+    cyclonedds_interface: mgbe0_0
+  stand:
+    shoulder_width_m: 0.401
+    height_m: 1.121
+profiles:
+  pro:
+    m3s_615:
+      robot_control:
+        robot_ip: 6.6.7.190
+        impedance:
+          left:
+            k:
+            - 2.0
+            - 2.0
+            - 2.0
+            - 1.6
+            - 0.5
+            - 1.0
+            - 1.0
+            d:
+            - 0.6
+            - 0.6
+            - 0.6
+            - 0.4
+            - 0.2
+            - 0.2
+            - 0.2
+          right:
+            k:
+            - 2.0
+            - 2.0
+            - 2.0
+            - 1.6
+            - 0.5
+            - 1.0
+            - 1.0
+            d:
+            - 0.6
+            - 0.6
+            - 0.6
+            - 0.4
+            - 0.2
+            - 0.2
+            - 0.2
+        tool_parameters:
+          left:
+          - 0.6
+          - 0.0
+          - 0.0
+          - 50.0
+          - 0.004
+          - 0.0
+          - 0.0
+          - 0.004
+          - 0.0
+          - 0.03
+          right:
+          - 0.6
+          - 0.0
+          - 0.0
+          - 50.0
+          - 0.004
+          - 0.0
+          - 0.0
+          - 0.004
+          - 0.0
+          - 0.03
+      teleop:
+        use_incremental_control: true
+        arm_length_scale: 1.1
+        home_joints:
+        - 1.7
+        - -1.1
+        - -1.1
+        - -2.0
+        - -0.37
+        - 0.13
+        - 0.55
+        - -1.7
+        - -1.1
+        - 1.1
+        - -2.0
+        - 0.37
+        - 0.13
+        - -0.55
+        home_velocity_limits:
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        home_acceleration_limits:
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+      qp_control:
+        joint_damping_weights:
+          Joint1_L: 1.0
+          Joint2_L: 1.0
+          Joint3_L: 1.0
+          Joint4_L: 1.0
+          Joint5_L: 0.3
+          Joint6_L: 0.5
+          Joint7_L: 0.5
+          Joint1_R: 1.0
+          Joint2_R: 1.0
+          Joint3_R: 1.0
+          Joint4_R: 1.0
+          Joint5_R: 0.3
+          Joint6_R: 0.5
+          Joint7_R: 0.5
+        tasks:
+          left_hand:
+            position_cost: 20.0
+            orientation_cost: 3.0
+            lm_damping: 0.01
+          right_hand:
+            position_cost: 20.0
+            orientation_cost: 3.0
+            lm_damping: 0.01
+          left_elbow:
+            position_cost: 0.0
+            orientation_cost: 1.0
+            lm_damping: 0.01
+          right_elbow:
+            position_cost: 0.0
+            orientation_cost: 1.0
+            lm_damping: 0.01
+    m6s_696:
+      robot_control:
+        robot_ip: 6.6.7.190
+        impedance:
+          left:
+            k:
+            - 6.0
+            - 6.0
+            - 6.0
+            - 5.0
+            - 3.0
+            - 2.0
+            - 2.0
+            d:
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.2
+            - 0.2
+          right:
+            k:
+            - 6.0
+            - 6.0
+            - 6.0
+            - 5.0
+            - 3.0
+            - 2.0
+            - 2.0
+            d:
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.2
+            - 0.2
+        tool_parameters:
+          left:
+          - 0.6
+          - 0.0
+          - 0.0
+          - 50.0
+          - 0.004
+          - 0.0
+          - 0.0
+          - 0.004
+          - 0.0
+          - 0.03
+          right:
+          - 0.6
+          - 0.0
+          - 0.0
+          - 50.0
+          - 0.004
+          - 0.0
+          - 0.0
+          - 0.004
+          - 0.0
+          - 0.03
+      teleop:
+        use_incremental_control: true
+        arm_length_scale: 1.1
+        home_joints:
+        - 1.7
+        - -1.1
+        - -1.1
+        - -2.0
+        - -0.37
+        - 0.13
+        - 0.55
+        - -1.7
+        - -1.1
+        - 1.1
+        - -2.0
+        - 0.37
+        - 0.13
+        - -0.55
+        home_velocity_limits:
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        home_acceleration_limits:
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+      qp_control:
+        joint_damping_weights:
+          Joint1_L: 1.0
+          Joint2_L: 1.0
+          Joint3_L: 1.0
+          Joint4_L: 1.0
+          Joint5_L: 0.3
+          Joint6_L: 0.5
+          Joint7_L: 0.5
+          Joint1_R: 1.0
+          Joint2_R: 1.0
+          Joint3_R: 1.0
+          Joint4_R: 1.0
+          Joint5_R: 0.3
+          Joint6_R: 0.5
+          Joint7_R: 0.5
+        tasks:
+          left_hand:
+            position_cost: 20.0
+            orientation_cost: 3.0
+            lm_damping: 0.01
+          right_hand:
+            position_cost: 20.0
+            orientation_cost: 3.0
+            lm_damping: 0.01
+          left_elbow:
+            position_cost: 0.0
+            orientation_cost: 1.0
+            lm_damping: 0.01
+          right_elbow:
+            position_cost: 0.0
+            orientation_cost: 1.0
+            lm_damping: 0.01
+    m6s_809:
+      robot_control:
+        robot_ip: 6.6.7.190
+        impedance:
+          left:
+            k:
+            - 6.0
+            - 6.0
+            - 6.0
+            - 5.0
+            - 3.0
+            - 2.0
+            - 2.0
+            d:
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.2
+            - 0.2
+          right:
+            k:
+            - 6.0
+            - 6.0
+            - 6.0
+            - 5.0
+            - 3.0
+            - 2.0
+            - 2.0
+            d:
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.2
+            - 0.2
+        tool_parameters:
+          left:
+          - 0.6
+          - 0.0
+          - 0.0
+          - 50.0
+          - 0.004
+          - 0.0
+          - 0.0
+          - 0.004
+          - 0.0
+          - 0.03
+          right:
+          - 0.6
+          - 0.0
+          - 0.0
+          - 50.0
+          - 0.004
+          - 0.0
+          - 0.0
+          - 0.004
+          - 0.0
+          - 0.03
+      teleop:
+        use_incremental_control: true
+        arm_length_scale: 1.1
+        home_joints:
+        - 1.7
+        - -1.1
+        - -1.1
+        - -2.0
+        - -0.37
+        - 0.13
+        - 0.55
+        - -1.7
+        - -1.1
+        - 1.1
+        - -2.0
+        - 0.37
+        - 0.13
+        - -0.55
+        home_velocity_limits:
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        home_acceleration_limits:
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+      qp_control:
+        joint_damping_weights:
+          Joint1_L: 1.0
+          Joint2_L: 1.0
+          Joint3_L: 1.0
+          Joint4_L: 1.0
+          Joint5_L: 0.3
+          Joint6_L: 0.5
+          Joint7_L: 0.5
+          Joint1_R: 1.0
+          Joint2_R: 1.0
+          Joint3_R: 1.0
+          Joint4_R: 1.0
+          Joint5_R: 0.3
+          Joint6_R: 0.5
+          Joint7_R: 0.5
+        tasks:
+          left_hand:
+            position_cost: 20.0
+            orientation_cost: 3.0
+            lm_damping: 0.01
+          right_hand:
+            position_cost: 20.0
+            orientation_cost: 3.0
+            lm_damping: 0.01
+          left_elbow:
+            position_cost: 0.0
+            orientation_cost: 1.0
+            lm_damping: 0.01
+          right_elbow:
+            position_cost: 0.0
+            orientation_cost: 1.0
+            lm_damping: 0.01
+    m6s_lite_615:
+      robot_control:
+        robot_ip: 6.6.7.190
+        impedance:
+          left:
+            k:
+            - 6.0
+            - 6.0
+            - 6.0
+            - 5.0
+            - 3.0
+            - 2.0
+            - 2.0
+            d:
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.2
+            - 0.2
+          right:
+            k:
+            - 6.0
+            - 6.0
+            - 6.0
+            - 5.0
+            - 3.0
+            - 2.0
+            - 2.0
+            d:
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.2
+            - 0.2
+        tool_parameters:
+          left:
+          - 0.6
+          - 0.0
+          - 0.0
+          - 50.0
+          - 0.004
+          - 0.0
+          - 0.0
+          - 0.004
+          - 0.0
+          - 0.03
+          right:
+          - 0.6
+          - 0.0
+          - 0.0
+          - 50.0
+          - 0.004
+          - 0.0
+          - 0.0
+          - 0.004
+          - 0.0
+          - 0.03
+      teleop:
+        use_incremental_control: true
+        arm_length_scale: 1.1
+        home_joints:
+        - 1.7
+        - -1.1
+        - -1.1
+        - -2.0
+        - -0.37
+        - 0.13
+        - 0.55
+        - -1.7
+        - -1.1
+        - 1.1
+        - -2.0
+        - 0.37
+        - 0.13
+        - -0.55
+        home_velocity_limits:
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        home_acceleration_limits:
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+      qp_control:
+        joint_damping_weights:
+          Joint1_L: 1.0
+          Joint2_L: 1.0
+          Joint3_L: 1.0
+          Joint4_L: 1.0
+          Joint5_L: 0.3
+          Joint6_L: 0.5
+          Joint7_L: 0.5
+          Joint1_R: 1.0
+          Joint2_R: 1.0
+          Joint3_R: 1.0
+          Joint4_R: 1.0
+          Joint5_R: 0.3
+          Joint6_R: 0.5
+          Joint7_R: 0.5
+        tasks:
+          left_hand:
+            position_cost: 20.0
+            orientation_cost: 3.0
+            lm_damping: 0.01
+          right_hand:
+            position_cost: 20.0
+            orientation_cost: 3.0
+            lm_damping: 0.01
+          left_elbow:
+            position_cost: 0.0
+            orientation_cost: 1.0
+            lm_damping: 0.01
+          right_elbow:
+            position_cost: 0.0
+            orientation_cost: 1.0
+            lm_damping: 0.01
+    m6s_lite_680:
+      robot_control:
+        robot_ip: 6.6.7.190
+        impedance:
+          left:
+            k:
+            - 6.0
+            - 6.0
+            - 6.0
+            - 5.0
+            - 3.0
+            - 2.0
+            - 2.0
+            d:
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.2
+            - 0.2
+          right:
+            k:
+            - 6.0
+            - 6.0
+            - 6.0
+            - 5.0
+            - 3.0
+            - 2.0
+            - 2.0
+            d:
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.2
+            - 0.2
+        tool_parameters:
+          left:
+          - 0.6
+          - 0.0
+          - 0.0
+          - 50.0
+          - 0.004
+          - 0.0
+          - 0.0
+          - 0.004
+          - 0.0
+          - 0.03
+          right:
+          - 0.6
+          - 0.0
+          - 0.0
+          - 50.0
+          - 0.004
+          - 0.0
+          - 0.0
+          - 0.004
+          - 0.0
+          - 0.03
+      teleop:
+        use_incremental_control: true
+        arm_length_scale: 1.1
+        home_joints:
+        - 1.7
+        - -1.1
+        - -1.1
+        - -2.0
+        - -0.37
+        - 0.13
+        - 0.55
+        - -1.7
+        - -1.1
+        - 1.1
+        - -2.0
+        - 0.37
+        - 0.13
+        - -0.55
+        home_velocity_limits:
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        home_acceleration_limits:
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+      qp_control:
+        joint_damping_weights:
+          Joint1_L: 1.0
+          Joint2_L: 1.0
+          Joint3_L: 1.0
+          Joint4_L: 1.0
+          Joint5_L: 0.3
+          Joint6_L: 0.5
+          Joint7_L: 0.5
+          Joint1_R: 1.0
+          Joint2_R: 1.0
+          Joint3_R: 1.0
+          Joint4_R: 1.0
+          Joint5_R: 0.3
+          Joint6_R: 0.5
+          Joint7_R: 0.5
+        tasks:
+          left_hand:
+            position_cost: 20.0
+            orientation_cost: 3.0
+            lm_damping: 0.01
+          right_hand:
+            position_cost: 20.0
+            orientation_cost: 3.0
+            lm_damping: 0.01
+          left_elbow:
+            position_cost: 0.0
+            orientation_cost: 1.0
+            lm_damping: 0.01
+          right_elbow:
+            position_cost: 0.0
+            orientation_cost: 1.0
+            lm_damping: 0.01
+    m6s_lite_750:
+      robot_control:
+        robot_ip: 6.6.7.190
+        impedance:
+          left:
+            k:
+            - 6.0
+            - 6.0
+            - 6.0
+            - 5.0
+            - 3.0
+            - 2.0
+            - 2.0
+            d:
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.2
+            - 0.2
+          right:
+            k:
+            - 6.0
+            - 6.0
+            - 6.0
+            - 5.0
+            - 3.0
+            - 2.0
+            - 2.0
+            d:
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.5
+            - 0.2
+            - 0.2
+        tool_parameters:
+          left:
+          - 0.6
+          - 0.0
+          - 0.0
+          - 50.0
+          - 0.004
+          - 0.0
+          - 0.0
+          - 0.004
+          - 0.0
+          - 0.03
+          right:
+          - 0.6
+          - 0.0
+          - 0.0
+          - 50.0
+          - 0.004
+          - 0.0
+          - 0.0
+          - 0.004
+          - 0.0
+          - 0.03
+      teleop:
+        use_incremental_control: true
+        arm_length_scale: 1.1
+        home_joints:
+        - 1.7
+        - -1.1
+        - -1.1
+        - -2.0
+        - -0.37
+        - 0.13
+        - 0.55
+        - -1.7
+        - -1.1
+        - 1.1
+        - -2.0
+        - 0.37
+        - 0.13
+        - -0.55
+        home_velocity_limits:
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        home_acceleration_limits:
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+        - 0.5
+      qp_control:
+        joint_damping_weights:
+          Joint1_L: 1.0
+          Joint2_L: 1.0
+          Joint3_L: 1.0
+          Joint4_L: 1.0
+          Joint5_L: 0.3
+          Joint6_L: 0.5
+          Joint7_L: 0.5
+          Joint1_R: 1.0
+          Joint2_R: 1.0
+          Joint3_R: 1.0
+          Joint4_R: 1.0
+          Joint5_R: 0.3
+          Joint6_R: 0.5
+          Joint7_R: 0.5
+        tasks:
+          left_hand:
+            position_cost: 20.0
+            orientation_cost: 3.0
+            lm_damping: 0.01
+          right_hand:
+            position_cost: 20.0
+            orientation_cost: 3.0
+            lm_damping: 0.01
+          left_elbow:
+            position_cost: 0.0
+            orientation_cost: 1.0
+            lm_damping: 0.01
+          right_elbow:
+            position_cost: 0.0
+            orientation_cost: 1.0
+            lm_damping: 0.01
+  gento:
+    Gento_luna_v2:
+      robot_control:
+        robot_ip: 6.6.7.190
+        pd_cmd_cycle_time_ms: 2
+        publish_cmd_pos_debug: false
+        check_cmd_timestamp: true
+        impedance:
+          left:
+            k:
+            - 2.4
+            - 2.4
+            - 1.8
+            - 1.8
+            - 1.5
+            - 1.5
+            - 1.5
+            d:
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+          right:
+            k:
+            - 2.4
+            - 2.4
+            - 1.8
+            - 1.8
+            - 1.5
+            - 1.5
+            - 1.5
+            d:
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+          body:
+            k:
+            - 50.0
+            - 50.0
+            - 50.0
+            - 30.0
+            - 30.0
+            - 20.0
+            d:
+            - 5.0
+            - 5.0
+            - 5.0
+            - 5.0
+            - 5.0
+            - 5.0
+        tool_parameters:
+          left:
+          - 0.73403243
+          - 0.00948
+          - 0.43569
+          - 50.65469
+          - 0.00264171
+          - 4.5e-06
+          - 4.1e-07
+          - 0.00295455
+          - 1.032e-05
+          - 0.00068539
+          right:
+          - 0.73403243
+          - 0.00948
+          - 0.43569
+          - 50.65469
+          - 0.00264171
+          - 4.5e-06
+          - 4.1e-07
+          - 0.00295455
+          - 1.032e-05
+          - 0.00068539
+        speed_ratio: 100
+        accel_ratio: 100
+    Gento_luna_v3_615:
+      robot_control:
+        robot_ip: 6.6.7.190
+        pd_cmd_cycle_time_ms: 2
+        publish_cmd_pos_debug: false
+        check_cmd_timestamp: true
+        impedance:
+          left:
+            k:
+            - 2.4
+            - 2.4
+            - 1.8
+            - 1.8
+            - 1.5
+            - 1.5
+            - 1.5
+            d:
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+          right:
+            k:
+            - 2.4
+            - 2.4
+            - 1.8
+            - 1.8
+            - 1.5
+            - 1.5
+            - 1.5
+            d:
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+          body:
+            k:
+            - 50.0
+            - 50.0
+            - 50.0
+            - 30.0
+            - 30.0
+            - 20.0
+            d:
+            - 5.0
+            - 5.0
+            - 5.0
+            - 5.0
+            - 5.0
+            - 5.0
+        tool_parameters:
+          left:
+          - 0.73403243
+          - 0.00948
+          - 0.43569
+          - 50.65469
+          - 0.00264171
+          - 4.5e-06
+          - 4.1e-07
+          - 0.00295455
+          - 1.032e-05
+          - 0.00068539
+          right:
+          - 0.73403243
+          - 0.00948
+          - 0.43569
+          - 50.65469
+          - 0.00264171
+          - 4.5e-06
+          - 4.1e-07
+          - 0.00295455
+          - 1.032e-05
+          - 0.00068539
+        speed_ratio: 100
+        accel_ratio: 100
+    Gento_luna_v3_680:
+      robot_control:
+        robot_ip: 6.6.7.190
+        pd_cmd_cycle_time_ms: 2
+        publish_cmd_pos_debug: false
+        check_cmd_timestamp: true
+        impedance:
+          left:
+            k:
+            - 2.4
+            - 2.4
+            - 1.8
+            - 1.8
+            - 1.5
+            - 1.5
+            - 1.5
+            d:
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+          right:
+            k:
+            - 2.4
+            - 2.4
+            - 1.8
+            - 1.8
+            - 1.5
+            - 1.5
+            - 1.5
+            d:
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+          body:
+            k:
+            - 50.0
+            - 50.0
+            - 50.0
+            - 30.0
+            - 30.0
+            - 20.0
+            d:
+            - 5.0
+            - 5.0
+            - 5.0
+            - 5.0
+            - 5.0
+            - 5.0
+        tool_parameters:
+          left:
+          - 0.73403243
+          - 0.00948
+          - 0.43569
+          - 50.65469
+          - 0.00264171
+          - 4.5e-06
+          - 4.1e-07
+          - 0.00295455
+          - 1.032e-05
+          - 0.00068539
+          right:
+          - 0.73403243
+          - 0.00948
+          - 0.43569
+          - 50.65469
+          - 0.00264171
+          - 4.5e-06
+          - 4.1e-07
+          - 0.00295455
+          - 1.032e-05
+          - 0.00068539
+        speed_ratio: 100
+        accel_ratio: 100
+    Gento_luna_v3_750:
+      robot_control:
+        robot_ip: 6.6.7.190
+        pd_cmd_cycle_time_ms: 2
+        publish_cmd_pos_debug: false
+        check_cmd_timestamp: true
+        impedance:
+          left:
+            k:
+            - 2.4
+            - 2.4
+            - 1.8
+            - 1.8
+            - 1.5
+            - 1.5
+            - 1.5
+            d:
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+          right:
+            k:
+            - 2.4
+            - 2.4
+            - 1.8
+            - 1.8
+            - 1.5
+            - 1.5
+            - 1.5
+            d:
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+          body:
+            k:
+            - 50.0
+            - 50.0
+            - 50.0
+            - 30.0
+            - 30.0
+            - 20.0
+            d:
+            - 5.0
+            - 5.0
+            - 5.0
+            - 5.0
+            - 5.0
+            - 5.0
+        tool_parameters:
+          left:
+          - 0.73403243
+          - 0.00948
+          - 0.43569
+          - 50.65469
+          - 0.00264171
+          - 4.5e-06
+          - 4.1e-07
+          - 0.00295455
+          - 1.032e-05
+          - 0.00068539
+          right:
+          - 0.73403243
+          - 0.00948
+          - 0.43569
+          - 50.65469
+          - 0.00264171
+          - 4.5e-06
+          - 4.1e-07
+          - 0.00295455
+          - 1.032e-05
+          - 0.00068539
+        speed_ratio: 100
+        accel_ratio: 100
+    Gento_skye_v1:
+      robot_control:
+        robot_ip: 6.6.7.190
+        pd_cmd_cycle_time_ms: 2
+        publish_cmd_pos_debug: false
+        check_cmd_timestamp: true
+        impedance:
+          left:
+            k:
+            - 3.0
+            - 3.0
+            - 2.4
+            - 2.4
+            - 1.8
+            - 1.8
+            - 1.8
+            d:
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+          right:
+            k:
+            - 3.0
+            - 3.0
+            - 2.4
+            - 2.4
+            - 1.8
+            - 1.8
+            - 1.8
+            d:
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+          body:
+            k:
+            - 28.0
+            - 26.0
+            - 28.0
+            - 14.0
+            - 6.0
+            - 4.0
+            d:
+            - 5.5
+            - 3.7
+            - 2.0
+            - 2.2
+            - 2.0
+            - 0.6
+        tool_parameters:
+          left:
+          - 0.73403243
+          - 0.00948
+          - 0.43569
+          - 50.65469
+          - 0.00264171
+          - 4.5e-06
+          - 4.1e-07
+          - 0.00295455
+          - 1.032e-05
+          - 0.00068539
+          right:
+          - 0.73403243
+          - 0.00948
+          - 0.43569
+          - 50.65469
+          - 0.00264171
+          - 4.5e-06
+          - 4.1e-07
+          - 0.00295455
+          - 1.032e-05
+          - 0.00068539
+        speed_ratio: 100
+        accel_ratio: 100
+    Gento_skye_v2_920:
+      robot_control:
+        robot_ip: 6.6.7.190
+        pd_cmd_cycle_time_ms: 2
+        publish_cmd_pos_debug: false
+        check_cmd_timestamp: true
+        impedance:
+          left:
+            k:
+            - 3.0
+            - 3.0
+            - 2.4
+            - 2.4
+            - 1.8
+            - 1.8
+            - 1.8
+            d:
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+          right:
+            k:
+            - 3.0
+            - 3.0
+            - 2.4
+            - 2.4
+            - 1.8
+            - 1.8
+            - 1.8
+            d:
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+            - 0.18
+          body:
+            k:
+            - 28.0
+            - 26.0
+            - 28.0
+            - 14.0
+            - 6.0
+            - 4.0
+            d:
+            - 5.5
+            - 3.7
+            - 2.0
+            - 2.2
+            - 2.0
+            - 0.6
+        tool_parameters:
+          left:
+          - 0.73403243
+          - 0.00948
+          - 0.43569
+          - 50.65469
+          - 0.00264171
+          - 4.5e-06
+          - 4.1e-07
+          - 0.00295455
+          - 1.032e-05
+          - 0.00068539
+          right:
+          - 0.73403243
+          - 0.00948
+          - 0.43569
+          - 50.65469
+          - 0.00264171
+          - 4.5e-06
+          - 4.1e-07
+          - 0.00295455
+          - 1.032e-05
+          - 0.00068539
+        speed_ratio: 100
+        accel_ratio: 100
+storage:
+  bag_storage_root: /home/user/BAG_STORAGE
+recording:
+  pro:
+    allowed_topics:
+    - /joint_states
+    - /info/gripper_feedback_L
+    - /info/gripper_feedback_R
+    - /info/eef_left
+    - /info/eef_right
+    - /info/go_home_status
+    - /control/joint_cmd_A
+    - /control/joint_cmd_B
+    - /control/ik_request
+    - /control/gripperValueL
+    - /control/gripperValueR
+    - /hand_left/joint_commands
+    - /hand_left/joint_states
+    - /hand_right/joint_commands
+    - /hand_right/joint_states
+    global_topics:
+    - /hand_left/joint_commands
+    - /hand_left/joint_states
+    - /hand_right/joint_commands
+    - /hand_right/joint_states
+extensions: {}

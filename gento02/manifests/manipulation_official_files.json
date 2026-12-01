@@ -1,0 +1,12 @@
+{
+  "host": "10.252.54.98",
+  "container": "apex-robot",
+  "files": [
+    {
+      "path": "reference/robot_install/marvin_qp_controller/include/marvin_qp_controller/qp_controller_core.hpp",
+      "source": "/opt/kernelmind/apex/install/marvin_qp_controller/include/marvin_qp_controller/qp_controller_core.hpp",
+      "size": 11234,
+      "sha256": "0a2785460d7113af59e552188efbcff89e5acce4f036b99b499ae211b82f70e7"
+    }
+  ]
+}

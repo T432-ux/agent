@@ -1,0 +1,42 @@
+{
+  "velocity_limits": {
+    "Leg_J1_Joint": 0.75,
+    "Leg_J2_Joint": 1.57,
+    "Leg_J3_Joint": 2.31,
+    "Leg_J4_Joint": 1.57,
+    "Leg_J5_Joint": 3.28,
+    "Leg_J6_Joint": 3.28,
+    "Arm_L1_Joint": 3.1416,
+    "Arm_L2_Joint": 3.1416,
+    "Arm_L3_Joint": 3.1416,
+    "Arm_L4_Joint": 3.1416,
+    "Arm_L5_Joint": 3.1416,
+    "Arm_L6_Joint": 3.1416,
+    "Arm_L7_Joint": 3.1416,
+    "Arm_R1_Joint": 3.1416,
+    "Arm_R2_Joint": 3.1416,
+    "Arm_R3_Joint": 3.1416,
+    "Arm_R4_Joint": 3.1416,
+    "Arm_R5_Joint": 3.1416,
+    "Arm_R6_Joint": 3.1416,
+    "Arm_R7_Joint": 3.1416,
+    "Head_J1_joint": 3.665191429,
+    "Head_J2_Joint": 3.665191429
+  },
+  "acceleration_smoothing_costs": {
+    "Leg_J1_Joint": 3.0,
+    "Leg_J2_Joint": 3.0,
+    "Leg_J3_Joint": 3.0,
+    "Leg_J4_Joint": 1.0,
+    "Leg_J5_Joint": 1.0,
+    "Leg_J6_Joint": 1.0
+  },
+  "mechanical_energy_costs": {
+    "Leg_J1_Joint": 0.001,
+    "Leg_J2_Joint": 0.001,
+    "Leg_J3_Joint": 0.001,
+    "Leg_J4_Joint": 0.001,
+    "Leg_J5_Joint": 0.001,
+    "Leg_J6_Joint": 0.001
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "task": "pick_and_place",
+  "object_id": "bread",
+  "target_id": "green_box",
+  "constraints": {
+    "allowed_parts": ["left_arm", "left_gripper"],
+    "return_to_start": true
+  }
+}

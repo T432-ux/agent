@@ -1,0 +1,6 @@
+name: camera
+enabled: true
+execution:
+  type: docker_compose
+  compose_file: /opt/kernelmind/apex_camera/compose/camera-compose.yaml
+  service: camera

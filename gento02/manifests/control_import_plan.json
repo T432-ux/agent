@@ -1,0 +1,21 @@
+{
+  "manifest_name": "control_sources.json",
+  "selections": [
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_ros_control/lib/marvin_ros_control/robot_jog_gui.py",
+      "destination": "reference/control/robot_jog_gui.py"
+    },
+    {
+      "source": "/opt/kernelmind/apex/current/install/marvin_teleop/share/marvin_teleop/home_extension/home_model.py",
+      "destination": "reference/control/home_model.py"
+    },
+    {
+      "source": "/tmp/gento02-nodes.txt",
+      "destination": "observations/control_20261112/ros_nodes.txt"
+    },
+    {
+      "source": "/tmp/gento02-graph.txt",
+      "destination": "observations/control_20261112/ros_graph.txt"
+    }
+  ]
+}

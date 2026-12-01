@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "application_delivery": "deb-mounted",
+  "platform": "n1100",
+  "ros_distro": "jazzy",
+  "version": "1.3.3",
+  "source_sha": "783bfb4111f747dc8aae8bb7b4003202dedb312e",
+  "build_environment": {
+    "mode": "host-native",
+    "platform": "n1100",
+    "ros_distro": "jazzy",
+    "cuda_arch": "110",
+    "source_sha": "783bfb4111f747dc8aae8bb7b4003202dedb312e",
+    "validation": "native-storage-context-build-symlink-install-disabled"
+  }
+}

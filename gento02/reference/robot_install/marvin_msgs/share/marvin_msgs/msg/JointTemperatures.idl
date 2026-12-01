@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from marvin_msgs/msg/JointTemperatures.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module marvin_msgs {
+  module msg {
+    struct JointTemperatures {
+      std_msgs::msg::Header header;
+
+      sequence<string> name;
+
+      @verbatim (language="comment", text=
+        "SDK motor temperature values, copied without scaling; one per name.")
+      sequence<int8> temperature;
+    };
+  };
+};

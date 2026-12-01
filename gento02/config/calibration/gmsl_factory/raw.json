@@ -1,0 +1,136 @@
+{
+  "captured_at_utc": "2026-11-12T05:44:40.048318+00:00",
+  "host": "ms-thor",
+  "method": "V4L2 read-only eeprom_data control",
+  "configuration_changes": 0,
+  "device_tree_modules": {
+    "module00": {
+      "badge": "dual_s56",
+      "position": "centerleft",
+      "status": "okay",
+      "orientation": "1",
+      "name": "module00",
+      "drivernode0/pcl_id": "v4l2_sensor",
+      "drivernode0/status": "okay",
+      "drivernode0/sysfs-device-tree": "/sys/firmware/devicetree/base/bus@0/i2c@810c6d0000/tca9546@70/i2c@0/s56_0_a@20",
+      "drivernode0/name": "drivernode0"
+    },
+    "module01": {
+      "badge": "dual_s56",
+      "position": "bottomleft",
+      "status": "okay",
+      "orientation": "1",
+      "name": "module01",
+      "drivernode0/pcl_id": "v4l2_sensor",
+      "drivernode0/status": "okay",
+      "drivernode0/sysfs-device-tree": "/sys/firmware/devicetree/base/bus@0/i2c@810c6d0000/tca9546@70/i2c@0/s56_0_b@30",
+      "drivernode0/name": "drivernode0"
+    },
+    "module02": {
+      "badge": "dual_s56",
+      "position": "topleft",
+      "status": "okay",
+      "orientation": "1",
+      "name": "module02",
+      "drivernode0/pcl_id": "v4l2_sensor",
+      "drivernode0/status": "okay",
+      "drivernode0/sysfs-device-tree": "/sys/firmware/devicetree/base/bus@0/i2c@810c6d0000/tca9546@70/i2c@0/s56_1_a@21",
+      "drivernode0/name": "drivernode0"
+    },
+    "module03": {
+      "badge": "dual_s56",
+      "position": "centerright",
+      "status": "okay",
+      "orientation": "1",
+      "name": "module03",
+      "drivernode0/pcl_id": "v4l2_sensor",
+      "drivernode0/status": "okay",
+      "drivernode0/sysfs-device-tree": "/sys/firmware/devicetree/base/bus@0/i2c@810c6d0000/tca9546@70/i2c@0/s56_1_b@31",
+      "drivernode0/name": "drivernode0"
+    },
+    "module04": {
+      "badge": "shw5g_rggb",
+      "position": "bottomright",
+      "status": "okay",
+      "orientation": "1",
+      "name": "module04",
+      "drivernode0/pcl_id": "v4l2_sensor",
+      "drivernode0/status": "okay",
+      "drivernode0/sysfs-device-tree": "/sys/firmware/devicetree/base/bus@0/i2c@810c6d0000/tca9546@70/i2c@0/shw5g_a_2@22",
+      "drivernode0/name": "drivernode0"
+    },
+    "module05": {
+      "badge": "shw5g_rggb",
+      "position": "topright",
+      "status": "okay",
+      "orientation": "1",
+      "name": "module05",
+      "drivernode0/pcl_id": "v4l2_sensor",
+      "drivernode0/status": "okay",
+      "drivernode0/sysfs-device-tree": "/sys/firmware/devicetree/base/bus@0/i2c@810c6d0000/tca9546@70/i2c@0/shw5g_a_3@23",
+      "drivernode0/name": "drivernode0"
+    }
+  },
+  "devices": [
+    {
+      "device": "/dev/video12",
+      "name": "vi-output, tj_s56 17-0020",
+      "command": [
+        "v4l2-ctl",
+        "-d",
+        "/dev/video12",
+        "--get-ctrl=eeprom_data"
+      ],
+      "stdout": "eeprom_data: '8300000ac0071e000202ffffffffffffffffffffffffffffffffffffc9f7107f781f850b40000000404d002effffffffffffffffffffffffffffffff552d41d057ec8f3effffffffffffffffffffffffffffffffffffffffffffffffedd63cde000ac0070289ed115a2b6e8e408ac43a95bc718e40fd4cc0dddc4d944033be47ef67838e40ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffb549bddfd399cd3f263ecd82b6c07d3fa0a8245ea222c3bf076add780ac8ac3fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff66a67089493038323931303933ffffffffffffffffffffffffffffffffffffffffffffffff13f352b2ffffffffffffffffffffffffffffffffffffffffffffffffffffffb20c3cba437d8e40deabe03cf77b8e40232e6048f70894409b90660d10498f40ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1a461b727501ce3fdfd3c9cf8e5f91bfcc06db80b632babf67f1683f674da13fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff545857acffffffffff9e79c093d2ffef3f1dcf00826d9066bf03a4f77af07b78bfe834f417c652663f8ec1b3d2deffef3f25c32593d02774bfae44056f0d8a783fa140186a9f16743f82c24224c1ffef3fd2d1f24746f04dc0d03cc9ad7352b8bf07a4449c1c2fddbf4252d10c'\n",
+      "repeat_read_identical": true,
+      "bytes": 644,
+      "sha256": "f5b4f5ab58a8a09ef7270b9284440096c72bd1271e4897e45b823c3b10fca6e2",
+      "hex": "8300000ac0071e000202ffffffffffffffffffffffffffffffffffffc9f7107f781f850b40000000404d002effffffffffffffffffffffffffffffff552d41d057ec8f3effffffffffffffffffffffffffffffffffffffffffffffffedd63cde000ac0070289ed115a2b6e8e408ac43a95bc718e40fd4cc0dddc4d944033be47ef67838e40ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffb549bddfd399cd3f263ecd82b6c07d3fa0a8245ea222c3bf076add780ac8ac3fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff66a67089493038323931303933ffffffffffffffffffffffffffffffffffffffffffffffff13f352b2ffffffffffffffffffffffffffffffffffffffffffffffffffffffb20c3cba437d8e40deabe03cf77b8e40232e6048f70894409b90660d10498f40ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1a461b727501ce3fdfd3c9cf8e5f91bfcc06db80b632babf67f1683f674da13fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff545857acffffffffff9e79c093d2ffef3f1dcf00826d9066bf03a4f77af07b78bfe834f417c652663f8ec1b3d2deffef3f25c32593d02774bfae44056f0d8a783fa140186a9f16743f82c24224c1ffef3fd2d1f24746f04dc0d03cc9ad7352b8bf07a4449c1c2fddbf4252d10c"
+    },
+    {
+      "device": "/dev/video13",
+      "name": "vi-output, tj_s56 17-0030",
+      "command": [
+        "v4l2-ctl",
+        "-d",
+        "/dev/video13",
+        "--get-ctrl=eeprom_data"
+      ],
+      "stdout": "eeprom_data: '8300000ac0071e000202ffffffffffffffffffffffffffffffffffffc9f7107f781f850b40000000404d002effffffffffffffffffffffffffffffff552d41d057ec8f3effffffffffffffffffffffffffffffffffffffffffffffffedd63cde000ac0070289ed115a2b6e8e408ac43a95bc718e40fd4cc0dddc4d944033be47ef67838e40ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffb549bddfd399cd3f263ecd82b6c07d3fa0a8245ea222c3bf076add780ac8ac3fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff66a67089493038323931303933ffffffffffffffffffffffffffffffffffffffffffffffff13f352b2ffffffffffffffffffffffffffffffffffffffffffffffffffffffb20c3cba437d8e40deabe03cf77b8e40232e6048f70894409b90660d10498f40ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1a461b727501ce3fdfd3c9cf8e5f91bfcc06db80b632babf67f1683f674da13fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff545857acffffffffff9e79c093d2ffef3f1dcf00826d9066bf03a4f77af07b78bfe834f417c652663f8ec1b3d2deffef3f25c32593d02774bfae44056f0d8a783fa140186a9f16743f82c24224c1ffef3fd2d1f24746f04dc0d03cc9ad7352b8bf07a4449c1c2fddbf4252d10c'\n",
+      "repeat_read_identical": true,
+      "bytes": 644,
+      "sha256": "f5b4f5ab58a8a09ef7270b9284440096c72bd1271e4897e45b823c3b10fca6e2",
+      "hex": "8300000ac0071e000202ffffffffffffffffffffffffffffffffffffc9f7107f781f850b40000000404d002effffffffffffffffffffffffffffffff552d41d057ec8f3effffffffffffffffffffffffffffffffffffffffffffffffedd63cde000ac0070289ed115a2b6e8e408ac43a95bc718e40fd4cc0dddc4d944033be47ef67838e40ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffb549bddfd399cd3f263ecd82b6c07d3fa0a8245ea222c3bf076add780ac8ac3fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff66a67089493038323931303933ffffffffffffffffffffffffffffffffffffffffffffffff13f352b2ffffffffffffffffffffffffffffffffffffffffffffffffffffffb20c3cba437d8e40deabe03cf77b8e40232e6048f70894409b90660d10498f40ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1a461b727501ce3fdfd3c9cf8e5f91bfcc06db80b632babf67f1683f674da13fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff545857acffffffffff9e79c093d2ffef3f1dcf00826d9066bf03a4f77af07b78bfe834f417c652663f8ec1b3d2deffef3f25c32593d02774bfae44056f0d8a783fa140186a9f16743f82c24224c1ffef3fd2d1f24746f04dc0d03cc9ad7352b8bf07a4449c1c2fddbf4252d10c"
+    },
+    {
+      "device": "/dev/video14",
+      "name": "vi-output, tj_shw5g 17-0022",
+      "command": [
+        "v4l2-ctl",
+        "-d",
+        "/dev/video14",
+        "--get-ctrl=eeprom_data"
+      ],
+      "stdout": "eeprom_data: '8300000ac0071e000202ffffffffffffffffffffffffffffffffffffc9f7107f821f850b40000000404d002effffffffffffffffffffffffffffffff3784e44489d25e3cffffffffffffffffffffffffffffffffffffffffffffffff7f2a81ad000ac00701d150fb2325788e4050c3ffaa517a8e408bf660a9598b9340abe3714314bd8f405f575eb5dcd8e53fcb73a1534727d83fa03a13e84545223f4c33d5c37b7d02bf09340230b100853ff6bbe3dde006e93fc449ff6a8c50e03f7ce0f7efb98cb03fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffd2216614483133304d2d493038323035363634fffffffffffffffffffffffffffffffffffff79dc526ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff'\n",
+      "repeat_read_identical": true,
+      "bytes": 644,
+      "sha256": "413a96902efcdb8ae4186bfef6df36b25cfdadf4286a199e30d29385583c0cbc",
+      "hex": "8300000ac0071e000202ffffffffffffffffffffffffffffffffffffc9f7107f821f850b40000000404d002effffffffffffffffffffffffffffffff3784e44489d25e3cffffffffffffffffffffffffffffffffffffffffffffffff7f2a81ad000ac00701d150fb2325788e4050c3ffaa517a8e408bf660a9598b9340abe3714314bd8f405f575eb5dcd8e53fcb73a1534727d83fa03a13e84545223f4c33d5c37b7d02bf09340230b100853ff6bbe3dde006e93fc449ff6a8c50e03f7ce0f7efb98cb03fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffd2216614483133304d2d493038323035363634fffffffffffffffffffffffffffffffffffff79dc526ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    {
+      "device": "/dev/video15",
+      "name": "vi-output, tj_shw5g 17-0023",
+      "command": [
+        "v4l2-ctl",
+        "-d",
+        "/dev/video15",
+        "--get-ctrl=eeprom_data"
+      ],
+      "stdout": "eeprom_data: '8300000ac0071e000202ffffffffffffffffffffffffffffffffffffc9f7107f821f850b40000000404d002effffffffffffffffffffffffffffffff3784e44417b7513cffffffffffffffffffffffffffffffffffffffffffffffffa8485ef8000ac007013c97daf038738e405c12f413ec758e40c25b924d96da9340157ccca87cf88e4074f73c64aae6e63f5bf945fe62c3dd3f397c5eead11f24bf95aed772b246293f54132fd4fb348e3fce11288cb511ea3f1d3680249429e33ffddf1818aed4b53fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff4d946fa0483133304d2d493038323035353135ffffffffffffffffffffffffffffffffffffff85c51cffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff'\n",
+      "repeat_read_identical": true,
+      "bytes": 644,
+      "sha256": "bb86cc661eeeab359c04ed02be428335ef3b673b9afcfc3e111d28885b3fdde9",
+      "hex": "8300000ac0071e000202ffffffffffffffffffffffffffffffffffffc9f7107f821f850b40000000404d002effffffffffffffffffffffffffffffff3784e44417b7513cffffffffffffffffffffffffffffffffffffffffffffffffa8485ef8000ac007013c97daf038738e405c12f413ec758e40c25b924d96da9340157ccca87cf88e4074f73c64aae6e63f5bf945fe62c3dd3f397c5eead11f24bf95aed772b246293f54132fd4fb348e3fce11288cb511ea3f1d3680249429e33ffddf1818aed4b53fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff4d946fa0483133304d2d493038323035353135ffffffffffffffffffffffffffffffffffffff85c51cffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    }
+  ]
+}

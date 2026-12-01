@@ -1,0 +1,18 @@
+{
+  "schema_version": "g1-geometry-v1",
+  "identity": {
+    "urdf_sha256": "bcbe5d2f65e5be306ea1ce41ed4fc7cc77bb292376a54bdc8239f59eca76c529",
+    "camera_calibration": "unmeasured_camera",
+    "tcp_calibration": "unmeasured_tcp"
+  },
+  "calibration_status": "candidate",
+  "srdf": "../../assets/g1/model.srdf",
+  "link_to_tcp": {},
+  "objects": {},
+  "targets": {},
+  "gripper_profiles": {},
+  "attached_tool_bounds": [],
+  "obstacles": [],
+  "scene_complete": false,
+  "installed_tool_complete": false
+}

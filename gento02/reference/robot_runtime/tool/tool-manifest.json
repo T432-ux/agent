@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "module": "tool",
+  "package_name": "gento-apex-tool",
+  "tool_version": "1.1.7.96",
+  "runtime_abi_family": "humble",
+  "runtime_abi_min": 2,
+  "runtime_abi_max": 2,
+  "module_api_abi_min": 1,
+  "module_api_abi_max": 1,
+  "ros_distro": "humble",
+  "architecture": "arm64",
+  "install_prefix": "/opt/kernelmind/apex_tool/install",
+  "service_unit": "apex-tool-overlay.service",
+  "runtime": "teleoperation-apex-runtime:1.0.3",
+  "independent_tool_runtime": false,
+  "can_msgs": {
+    "can_msgs_version": "2.0.0-4",
+    "can_msgs_release_repo": "https://github.com/ros2-gbp/ros_canopen-release.git",
+    "can_msgs_release_repo_pin": "adb949a615149279383edf8631eff0ad472fdf92",
+    "can_msgs_implemented": true
+  }
+}

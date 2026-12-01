@@ -1,0 +1,256 @@
+module: tool
+schema_version: 1
+revision: 3
+config:
+  tool_type: dm
+  transport: bridge
+  profiles:
+    dm_bridge:
+      left_can_interface: vcan0
+      right_can_interface: vcan1
+      left_motor_id: 1
+      right_motor_id: 2
+      left_command_inverted: true
+      right_command_inverted: true
+      control_rate_hz: 1000.0
+      feedback_rate_hz: 200.0
+      rx_frames_per_cycle: 32
+      vel_cmd: 0.0
+      kp: 3.0
+      kd: 0.12
+      current_limit: 0.0
+      Motor1_min_pos: 0.0
+      Motor1_max_pos: 1.6
+      Motor2_min_pos: 0.0
+      Motor2_max_pos: 1.6
+      auto_calibrate: false
+      disable_on_shutdown: false
+    dm_direct:
+      left_can_interface: can0
+      right_can_interface: can1
+      left_motor_id: 1
+      right_motor_id: 2
+      left_command_inverted: false
+      right_command_inverted: false
+      control_rate_hz: 200.0
+      feedback_rate_hz: 200.0
+      rx_frames_per_cycle: 32
+      vel_cmd: 0.0
+      current_limit: 0.0
+      kp: 3.0
+      kd: 0.12
+      Motor1_min_pos: 0.0
+      Motor1_max_pos: 1.6
+      Motor2_min_pos: 0.0
+      Motor2_max_pos: 1.6
+      auto_calibrate: false
+      disable_on_shutdown: true
+    zy_direct:
+      left_can_interface: can0
+      right_can_interface: can1
+      left_motor_id: 8
+      right_motor_id: 9
+      control_rate_hz: 50.0
+      feedback_rate_hz: 50.0
+      rx_frames_per_cycle: 32
+      vel_cmd: 30.0
+      acc_cmd: 30.0
+      dec_cmd: 30.0
+      current_limit: 2000.0
+      Motor1_min_pos: 0.0
+      Motor1_max_pos: 1.0
+      Motor2_min_pos: 0.0
+      Motor2_max_pos: 1.0
+      auto_calibrate: false
+      auto_flip: false
+      zero_force_on_shutdown: true
+    zy_rs485:
+      left_enabled: true
+      right_enabled: true
+      left_serial_port: /dev/ttysWK1
+      right_serial_port: /dev/ttysWK3
+      left_motor_id: 8
+      right_motor_id: 9
+      baudrate: 115200
+      control_rate_hz: 200.0
+      response_timeout_ms: 50
+      command_timeout_s: 0.5
+      speed_force_byte: 32
+      acceleration_byte: 32
+      deceleration_byte: 32
+    wuji:
+      publish_rate: 1000.0
+      diagnostics_rate: 10.0
+      filter_cutoff_freq: 10.0
+      footkey_topic: control/footkey
+      playback_key_topic: playback_key
+      go_home_status_topic: info/go_home_status
+      home_duration_sec: 2.0
+      right_home_positions:
+      - 0.8953348910775709
+      - 0.305799834646282
+      - 0.05462771758151654
+      - 0.09342778137852749
+      - 0.4458915651170708
+      - -0.19289447911482252
+      - -0.30050248166009413
+      - 0.09169753974438269
+      - 0.33552045570350925
+      - -0.2626513823906149
+      - -0.3134020622233499
+      - 0.13532227662079782
+      - 0.25970207058859024
+      - -0.17713649092060807
+      - -0.37136955706851454
+      - 0.3823057910262295
+      - 0.09118379760518269
+      - -0.022468138446023928
+      - -0.2573303249621161
+      - 0.49302109765240937
+      left_home_positions:
+      - 0.6625350703761997
+      - 0.3625740799545326
+      - 0.04244964454229057
+      - 0.004252263331852026
+      - 0.3746347512436719
+      - 0.11137071231203384
+      - -0.3778270620119117
+      - 0.1688136157934675
+      - 0.31697960339730746
+      - 0.11908777345230503
+      - -0.38018379234403515
+      - 0.265127864741658
+      - 0.23566735841881417
+      - 0.05722061109520381
+      - -0.4875285905235862
+      - 0.3879087713737004
+      - -0.04050937261921191
+      - 0.05342634966681329
+      - -0.1725653639796948
+      - 0.3090446051465414
+    wuji2:
+      side: both
+      left_serial_number: ''
+      right_serial_number: ''
+      home_pose_file: wuji2_home_pose.json
+      state_rate_hz: 50.0
+      kp: 5.0
+      kd: 0.15
+      effort_limit: 1.5
+      position_ema: 0.35
+      command_timeout_sec: 0.5
+      feedback_timeout_sec: 0.5
+      enable_tactile: true
+    can_direct:
+      bitrate: 1000000
+      dbitrate: 5000000
+    can_zy_direct:
+      bitrate: 1000000
+    zy_bridge:
+      vel_cmd: 100.0
+      acc_cmd: 100.0
+      dec_cmd: 100.0
+      current_limit: 10000.0
+      control_rate_hz: 1000.0
+      feedback_rate_hz: 200.0
+      rx_frames_per_cycle: 32
+      left_can_interface: vcan0
+      right_can_interface: vcan1
+      auto_calibrate: false
+      auto_flip: false
+      flip_interval: 2.0
+      Motor1_min_pos: 0.0
+      Motor1_max_pos: 1.0
+      Motor2_min_pos: 0.0
+      Motor2_max_pos: 1.0
+      left_motor_id: 8
+      right_motor_id: 9
+    xhand:
+      common:
+        auto_detect: true
+        usb_adapter_serials:
+        - '*'
+        baudrate: 3000000
+        hand_id: 0
+        auto_enable: true
+        control_rate_hz: 20.0
+        command_timeout_sec: 1.0
+        grasp_mode: linear
+        close_when_high: true
+        thumb_delay_enabled: true
+        transition_time_sec: 1.0
+        release_threshold: 0.0
+        grasp_threshold: 1.0
+        max_speed_deg_s: 110.0
+        kp: 225
+        ki: 0
+        kd: 0
+        tor_max: 100
+        open_deg:
+        - 0.0
+        - 80.66
+        - 33.2
+        - 0.08
+        - 5.11
+        - 0.0
+        - 6.53
+        - 0.0
+        - 6.76
+        - 4.41
+        - 10.13
+        - 0.0
+        grasp_deg:
+        - 11.85
+        - 74.58
+        - 59.68
+        - -3.08
+        - 106.02
+        - 110.0
+        - 109.75
+        - 107.56
+        - 107.66
+        - 110.0
+        - 109.1
+        - 109.15
+        lower_deg:
+        - 0.0
+        - -60.0
+        - -10.0
+        - -10.0
+        - 0.0
+        - 0.0
+        - 0.0
+        - 0.0
+        - 0.0
+        - 0.0
+        - 0.0
+        - 0.0
+        upper_deg:
+        - 105.0
+        - 90.0
+        - 105.0
+        - 10.0
+        - 110.0
+        - 110.0
+        - 110.0
+        - 110.0
+        - 110.0
+        - 110.0
+        - 110.0
+        - 110.0
+      left:
+        device_enabled: false
+        side: left
+        serial_port: ''
+        expected_serial: ''
+      right:
+        device_enabled: true
+        side: right
+        serial_port: ''
+        expected_serial: ''
+migration_notes:
+- imported: true
+  source: /home/user/.tj_config/apex-core/migrations/core-config-v1/000006/generated/current/runtime.env
+  pending_core_config_imported: false
+  source_revision: '6'
+  sha256: a3ceb214ea8c2a5731925315318237d231f7e451edce4e4de4b595af9b74ba9e

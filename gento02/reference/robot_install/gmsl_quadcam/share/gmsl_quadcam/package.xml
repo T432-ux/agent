@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>gmsl_quadcam</name>
+  <version>1.3.3</version>
+  <description>Jetson-utils gmsl_quadcam ROS 2 package.</description>
+  <maintainer email="user@example.com">Maintainer</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>rclcpp_components</depend>
+  <depend>marvin_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>foxglove_msgs</depend>
+  <depend>opencv</depend>
+  <depend>rosbag2_cpp</depend>
+  <depend>rosbag2_storage</depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>rmw_cyclonedds_cpp</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <!-- Deployment DEBs carry websockets 10.4 in a private Python runtime. -->
+  <exec_depend>realsense2_camera</exec_depend>
+  <exec_depend>compressed_depth_image_transport</exec_depend>
+
+  <test_depend>ament_cmake_pytest</test_depend>
+  <test_depend>ament_cmake_test</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

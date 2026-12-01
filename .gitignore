@@ -1,0 +1,20 @@
+.venv/
+.tools/
+.runtime/
+.cache/
+.env
+__pycache__/
+*.py[cod]
+runs/
+g1_connection_*/
+*.log
+
+# Local environments and generated files are preserved in the backup release.
+.venv-*/
+.repositories/
+.pytest_cache/
+.ruff_cache/
+data/
+observations/
+python*.INFO
+python*.log.*

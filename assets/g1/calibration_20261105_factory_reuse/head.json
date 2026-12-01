@@ -1,0 +1,172 @@
+{
+  "schema": "g1_rgbd_factory_reuse_v1",
+  "status": "factory_reuse_pending_physical_accuracy_acceptance",
+  "stream_contract_verified": true,
+  "usable_for_motion": false,
+  "new_calibration_performed": false,
+  "device_binding": {
+    "camera": "head",
+    "sensor_serial": "254122301139",
+    "urdf_sha256": "bcbe5d2f65e5be306ea1ce41ed4fc7cc77bb292376a54bdc8239f59eca76c529"
+  },
+  "camera_geometry": {
+    "width": 1280,
+    "height": 800,
+    "matrix": [
+      [
+        646.13671875,
+        0,
+        642.8201293945312
+      ],
+      [
+        0,
+        645.5155639648438,
+        396.73883056640625
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "distortion": [
+      -0.05257933959364891,
+      0.059929147362709045,
+      -0.0008373991586267948,
+      0.00042934055090881884,
+      -0.01827625185251236
+    ],
+    "distortion_model": "inverse_brown_conrady",
+    "base_from_camera": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "depth_scale_m": 0.001,
+    "depth_value_frame": "depth_optical",
+    "color_from_depth": [
+      [
+        0.9999964833259583,
+        8.71576921781525e-05,
+        -0.0026504171546548605,
+        -0.05914795771241188
+      ],
+      [
+        -8.043593697948381e-05,
+        0.9999967813491821,
+        0.0025361133739352226,
+        9.595595474820584e-05
+      ],
+      [
+        0.002650629496201873,
+        -0.002535891253501177,
+        0.9999932646751404,
+        -4.213851207168773e-05
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_id": "g1_head_254122301139_factory_reuse_20261105",
+    "validated_for_device": false,
+    "rgb_depth_registered": true
+  },
+  "mount_link": "head_link2",
+  "link_from_camera": [
+    [
+      -0.002312149196253422,
+      0.018582269806982025,
+      0.9998246612356166,
+      0.0915254995168175
+    ],
+    [
+      0.0015477341896671622,
+      0.9998262027524552,
+      -0.018578719236948614,
+      -0.0487438140995181
+    ],
+    [
+      -0.9999961292349951,
+      0.0015045060411156526,
+      -0.0023405077653895477,
+      -0.013503459787623975
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "mount_resolution_status": "factory_reference_adapted_to_current_URDF_and_historical_grasp_projection_checked",
+  "verification": {
+    "depth_scale": "inspected_active_publisher_aligner_contract; /home/lzf/workspace/runs/g1_rgbd_geometry_20261105/publisher_contract.json",
+    "rgb_depth_registration": "inspected publisher aligns depth to color grid; see publisher_contract.json",
+    "camera_to_robot": "factory calibration reused; metric accuracy acceptance remains pending"
+  },
+  "physical_accuracy": {
+    "measured_current_error_m": null,
+    "accepted_for_1_5mm_alignment": false
+  },
+  "source_extrinsic": {
+    "device_path": "/data/calib/head_d457/extrinsic_params.json",
+    "sha256": "f6eb242c92b03bcd25213192be9bff510144b10ecca4dcd3818a734f0f16d083"
+  },
+  "tool_calibration": {
+    "validated_for_device": false,
+    "link": "arm_left_link7",
+    "link_to_contact": [
+      [
+        -0.5010096537682494,
+        0.8654140620295393,
+        -0.006915784304870276,
+        -0.002481024842029224
+      ],
+      [
+        -0.8652504434092607,
+        -0.5010509319013857,
+        -0.017018631579272886,
+        -0.004033954102726728
+      ],
+      [
+        -0.018193323255987052,
+        -0.0025426132788291533,
+        0.9998312548158403,
+        0.1463620502506766
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "surface_to_contact_m": null,
+    "evidence": "/home/lzf/workspace/runs/g1_rgbd_geometry_20261105/previous_grasp_comparison.json",
+    "note": "Existing OmniPicker operation center is a reusable candidate; it is not yet the measured contact for this marker."
+  }
+}

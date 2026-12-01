@@ -1,0 +1,799 @@
+{
+  "audit_date": "2026-10-27",
+  "task_directory": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718",
+  "method": "Adjacent result.json started_at/ended_at timestamps; missing endpoints are not imputed. Includes initialization, feedback waits, and cleanup inside recorded intervals. Does not identify LLM inference duration.",
+  "result_count": 52,
+  "complete_interval_count": 51,
+  "known_interval_sum_s": 244.536784,
+  "first_to_last_executor_span_s": 7290.194164,
+  "valid_adjacent_gap_count": 50,
+  "adjacent_gap_median_s": 104.4033095,
+  "adjacent_gap_p90_s": 254.50703280000005,
+  "adjacent_gap_max_s": 810.825468,
+  "gaps_over_30_s": 46,
+  "gaps_over_60_s": 40,
+  "unknown_end_actions": [
+    "verify_lift"
+  ],
+  "gaps": [
+    {
+      "previous_action": "lift_30mm",
+      "next_action": "rotate_down",
+      "gap_s": 286.197588
+    },
+    {
+      "previous_action": "rotate_down",
+      "next_action": "above_bread",
+      "gap_s": 190.450886
+    },
+    {
+      "previous_action": "above_bread",
+      "next_action": "open_left",
+      "gap_s": 237.077544
+    },
+    {
+      "previous_action": "open_left",
+      "next_action": "descend_40",
+      "gap_s": 64.86562
+    },
+    {
+      "previous_action": "descend_40",
+      "next_action": "level_fingers",
+      "gap_s": 106.655552
+    },
+    {
+      "previous_action": "level_fingers",
+      "next_action": "descend_35",
+      "gap_s": 70.094781
+    },
+    {
+      "previous_action": "descend_35",
+      "next_action": "grasp_height",
+      "gap_s": 56.854932
+    },
+    {
+      "previous_action": "grasp_height",
+      "next_action": "grasp_close",
+      "gap_s": 64.781988
+    },
+    {
+      "previous_action": "grasp_close",
+      "next_action": "grasp_contact",
+      "gap_s": 62.329809
+    },
+    {
+      "previous_action": "grasp_contact",
+      "next_action": "verify_lift",
+      "gap_s": 33.30927
+    },
+    {
+      "previous_action": "verify_lift",
+      "next_action": "reopen_for_alignment",
+      "gap_s": null
+    },
+    {
+      "previous_action": "reopen_for_alignment",
+      "next_action": "align_deeper",
+      "gap_s": 22.061877
+    },
+    {
+      "previous_action": "align_deeper",
+      "next_action": "fine_grasp",
+      "gap_s": 102.603201
+    },
+    {
+      "previous_action": "fine_grasp",
+      "next_action": "second_grasp_close",
+      "gap_s": 75.204988
+    },
+    {
+      "previous_action": "second_grasp_close",
+      "next_action": "second_verify_lift",
+      "gap_s": 102.655016
+    },
+    {
+      "previous_action": "second_verify_lift",
+      "next_action": "open_for_vertical",
+      "gap_s": 167.345712
+    },
+    {
+      "previous_action": "open_for_vertical",
+      "next_action": "vertical_approach",
+      "gap_s": 93.936139
+    },
+    {
+      "previous_action": "vertical_approach",
+      "next_action": "lean_compensated",
+      "gap_s": 291.413335
+    },
+    {
+      "previous_action": "lean_compensated",
+      "next_action": "vertical_above_bread",
+      "gap_s": 64.823095
+    },
+    {
+      "previous_action": "vertical_above_bread",
+      "next_action": "user_waist_recovery",
+      "gap_s": 349.52865
+    },
+    {
+      "previous_action": "user_waist_recovery",
+      "next_action": "vertical_descent_35",
+      "gap_s": 203.656982
+    },
+    {
+      "previous_action": "vertical_descent_35",
+      "next_action": "vertical_descent_25",
+      "gap_s": 131.903791
+    },
+    {
+      "previous_action": "vertical_descent_25",
+      "next_action": "vertical_descent_final25",
+      "gap_s": 146.081237
+    },
+    {
+      "previous_action": "vertical_descent_final25",
+      "next_action": "vertical_close",
+      "gap_s": 132.557499
+    },
+    {
+      "previous_action": "vertical_close",
+      "next_action": "reopen_lower_vertical",
+      "gap_s": 113.484792
+    },
+    {
+      "previous_action": "reopen_lower_vertical",
+      "next_action": "vertical_lower20",
+      "gap_s": 45.109924
+    },
+    {
+      "previous_action": "vertical_lower20",
+      "next_action": "vertical_lower5",
+      "gap_s": 106.151603
+    },
+    {
+      "previous_action": "vertical_lower5",
+      "next_action": "confirmed_height_grasp",
+      "gap_s": 165.940015
+    },
+    {
+      "previous_action": "confirmed_height_grasp",
+      "next_action": "confirmed_grasp_lift",
+      "gap_s": 123.22183
+    },
+    {
+      "previous_action": "confirmed_grasp_lift",
+      "next_action": "reopen_additional5",
+      "gap_s": 204.390502
+    },
+    {
+      "previous_action": "reopen_additional5",
+      "next_action": "previous_grasp_minus5",
+      "gap_s": 73.571166
+    },
+    {
+      "previous_action": "previous_grasp_minus5",
+      "next_action": "next5_vertical",
+      "gap_s": 141.3664
+    },
+    {
+      "previous_action": "next5_vertical",
+      "next_action": "lower10_vertical",
+      "gap_s": 139.990091
+    },
+    {
+      "previous_action": "lower10_vertical",
+      "next_action": "firm_grasp_lower_height",
+      "gap_s": 183.505999
+    },
+    {
+      "previous_action": "firm_grasp_lower_height",
+      "next_action": "firm_grasp_proof10",
+      "gap_s": 117.907469
+    },
+    {
+      "previous_action": "firm_grasp_proof10",
+      "next_action": "carry_lift50",
+      "gap_s": 250.98586
+    },
+    {
+      "previous_action": "carry_lift50",
+      "next_action": "right_clearance150",
+      "gap_s": 552.055657
+    },
+    {
+      "previous_action": "right_clearance150",
+      "next_action": "clear_rim_lift60",
+      "gap_s": 126.629034
+    },
+    {
+      "previous_action": "clear_rim_lift60",
+      "next_action": "resume_1721/raise25",
+      "gap_s": 810.825468
+    },
+    {
+      "previous_action": "resume_1721/raise25",
+      "next_action": "resume_1721/toward_box110",
+      "gap_s": 29.843059
+    },
+    {
+      "previous_action": "resume_1721/toward_box110",
+      "next_action": "resume_1721/above_box",
+      "gap_s": 51.369615
+    },
+    {
+      "previous_action": "resume_1721/above_box",
+      "next_action": "resume_1721/lower40",
+      "gap_s": 89.506593
+    },
+    {
+      "previous_action": "resume_1721/lower40",
+      "next_action": "resume_1721/release_in_box",
+      "gap_s": 88.869881
+    },
+    {
+      "previous_action": "resume_1721/release_in_box",
+      "next_action": "resume_1721/user_left100",
+      "gap_s": 133.883771
+    },
+    {
+      "previous_action": "resume_1721/user_left100",
+      "next_action": "resume_1721/user_left_clear",
+      "gap_s": 31.318054
+    },
+    {
+      "previous_action": "resume_1721/user_left_clear",
+      "next_action": "resume_1721/user_down80",
+      "gap_s": 38.65956
+    },
+    {
+      "previous_action": "resume_1721/user_down80",
+      "next_action": "resume_1721/restore_lateral",
+      "gap_s": 99.811631
+    },
+    {
+      "previous_action": "resume_1721/restore_lateral",
+      "next_action": "resume_1721/restore_gripper",
+      "gap_s": 24.491224
+    },
+    {
+      "previous_action": "resume_1721/restore_gripper",
+      "next_action": "resume_1721/restore_gripper_final",
+      "gap_s": 76.66933
+    },
+    {
+      "previous_action": "resume_1721/restore_gripper_final",
+      "next_action": "resume_1721/restore_left_final",
+      "gap_s": 15.204345
+    },
+    {
+      "previous_action": "resume_1721/restore_left_final",
+      "next_action": "resume_1721/restore_right",
+      "gap_s": 66.0329
+    }
+  ],
+  "actions": [
+    {
+      "name": "lift_30mm",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/lift_30mm/result.json",
+      "source_sha256": "c91c874a4787442ff91f0617ccc0f522632d0db77bcbd95226e0274f1dcf7271",
+      "started_at": "2026-10-26T15:35:44.553490+08:00",
+      "ended_at": "2026-10-26T15:35:48.128640+08:00",
+      "recorded_interval_s": 3.57515,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "rotate_down",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/rotate_down/result.json",
+      "source_sha256": "736b818d3ddeb520fe022fbb9d5c6314b71ac258d672cf1ffc040ce5661b4255",
+      "started_at": "2026-10-26T15:40:34.326228+08:00",
+      "ended_at": "2026-10-26T15:40:49.155930+08:00",
+      "recorded_interval_s": 14.829702,
+      "result": "failed",
+      "failure": "RuntimeError: Final left-arm joint target was not reached"
+    },
+    {
+      "name": "above_bread",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/above_bread/result.json",
+      "source_sha256": "c3be6929efb9c37931aa6fa66285e99608af34dcad0da712113b901db9b8c645",
+      "started_at": "2026-10-26T15:43:59.606816+08:00",
+      "ended_at": "2026-10-26T15:44:09.360484+08:00",
+      "recorded_interval_s": 9.753668,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "open_left",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/open_left/result.json",
+      "source_sha256": "ae1ec3638db936aef198678ffc3750d630da1aa3f295c5a534acd9fba140ce21",
+      "started_at": "2026-10-26T15:48:06.438028+08:00",
+      "ended_at": "2026-10-26T15:48:09.872584+08:00",
+      "recorded_interval_s": 3.434556,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "descend_40",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/descend_40/result.json",
+      "source_sha256": "97fa0e034c980556439a654ae18e987a4b839a8756211e048ebbc40c1cd85f8c",
+      "started_at": "2026-10-26T15:49:14.738204+08:00",
+      "ended_at": "2026-10-26T15:49:18.091894+08:00",
+      "recorded_interval_s": 3.35369,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "level_fingers",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/level_fingers/result.json",
+      "source_sha256": "160e55b5e66a64e15ff27348e3464284d57bab5e1005511ba949bdfb730ddff6",
+      "started_at": "2026-10-26T15:51:04.747446+08:00",
+      "ended_at": "2026-10-26T15:51:16.746811+08:00",
+      "recorded_interval_s": 11.999365,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "descend_35",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/descend_35/result.json",
+      "source_sha256": "175760839a49b4e22937e6d003e406a063bf0d34df3f846825c8f3dcd8388b37",
+      "started_at": "2026-10-26T15:52:26.841592+08:00",
+      "ended_at": "2026-10-26T15:52:30.154756+08:00",
+      "recorded_interval_s": 3.313164,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "grasp_height",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/grasp_height/result.json",
+      "source_sha256": "77f419b1c63a9527219eb771e5ef201a7ab39e54b039ac3cd36cba00b1098087",
+      "started_at": "2026-10-26T15:53:27.009688+08:00",
+      "ended_at": "2026-10-26T15:53:30.041892+08:00",
+      "recorded_interval_s": 3.032204,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "grasp_close",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/grasp_close/result.json",
+      "source_sha256": "88abf024891f4d9b203f24f563fb00f56f26daaf401e2042d42826c4f86633dc",
+      "started_at": "2026-10-26T15:54:34.823880+08:00",
+      "ended_at": "2026-10-26T15:54:37.406182+08:00",
+      "recorded_interval_s": 2.582302,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "grasp_contact",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/grasp_contact/result.json",
+      "source_sha256": "4f3effc7113d60206ccd642c59b083cb1984a6a3ef0896f8fe03829809db3a8c",
+      "started_at": "2026-10-26T15:55:39.735991+08:00",
+      "ended_at": "2026-10-26T15:55:41.572527+08:00",
+      "recorded_interval_s": 1.836536,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "verify_lift",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/verify_lift/result.json",
+      "source_sha256": "88bbf32bc0147ab7ee7889f07434d338db34a5aa982f1e81bc7c496371b9e49f",
+      "started_at": "2026-10-26T15:56:14.881797+08:00",
+      "ended_at": null,
+      "recorded_interval_s": null,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "reopen_for_alignment",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/reopen_for_alignment/result.json",
+      "source_sha256": "74bf10ca45536d5e7a0e6a4c0deb5c5967ee39c8839bcc858da39f258db84493",
+      "started_at": "2026-10-26T15:57:43.353912+08:00",
+      "ended_at": "2026-10-26T15:57:45.397214+08:00",
+      "recorded_interval_s": 2.043302,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "align_deeper",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/align_deeper/result.json",
+      "source_sha256": "bf5147e4a04e2359c2e07587a2a81b2e90709e95437701973633b7e22ec8941b",
+      "started_at": "2026-10-26T15:58:07.459091+08:00",
+      "ended_at": "2026-10-26T15:58:12.606327+08:00",
+      "recorded_interval_s": 5.147236,
+      "result": "failed",
+      "failure": "RuntimeError: Final left-arm joint target was not reached"
+    },
+    {
+      "name": "fine_grasp",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/fine_grasp/result.json",
+      "source_sha256": "3fbbba4f14e00192e4e555ea5cbcdf0ff09dd02677e375b6325ae46a321a6c13",
+      "started_at": "2026-10-26T15:59:55.209528+08:00",
+      "ended_at": "2026-10-26T15:59:58.118045+08:00",
+      "recorded_interval_s": 2.908517,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "second_grasp_close",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/second_grasp_close/result.json",
+      "source_sha256": "91c66c57d4b3536a86a586178ae870d0d183c73c77864624b7028b9ae82d0db4",
+      "started_at": "2026-10-26T16:01:13.323033+08:00",
+      "ended_at": "2026-10-26T16:01:16.054182+08:00",
+      "recorded_interval_s": 2.731149,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "second_verify_lift",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/second_verify_lift/result.json",
+      "source_sha256": "653a9e9c8599605877ddcfcfb487e757d9a0e17bb250de79e51eabe7aa936468",
+      "started_at": "2026-10-26T16:02:58.709198+08:00",
+      "ended_at": "2026-10-26T16:03:02.019982+08:00",
+      "recorded_interval_s": 3.310784,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "open_for_vertical",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/open_for_vertical/result.json",
+      "source_sha256": "2d4a1286c1c289cc510e9432fc02c3b7a3abdc4de798d40c94253687651d5851",
+      "started_at": "2026-10-26T16:05:49.365694+08:00",
+      "ended_at": "2026-10-26T16:05:51.454914+08:00",
+      "recorded_interval_s": 2.08922,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "vertical_approach",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/vertical_approach/result.json",
+      "source_sha256": "b2721b069daada677e9b7240d782cdc5903d039a1d0b910366271dad227fbd59",
+      "started_at": "2026-10-26T16:07:25.391053+08:00",
+      "ended_at": "2026-10-26T16:07:35.146354+08:00",
+      "recorded_interval_s": 9.755301,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "lean_compensated",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/lean_compensated/result.json",
+      "source_sha256": "e4c9ff1d41a7f5c1219b9a0013eebb534261d7ecd1eef63c91867d43cd96e7c5",
+      "started_at": "2026-10-26T16:12:26.559689+08:00",
+      "ended_at": "2026-10-26T16:12:34.756129+08:00",
+      "recorded_interval_s": 8.19644,
+      "result": "left_arm_and_waist_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "vertical_above_bread",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/vertical_above_bread/result.json",
+      "source_sha256": "4b9834a8165af2be3c6eeba9aee3b0e8bbd2ae4a3af7705a2ea26a01f893d41e",
+      "started_at": "2026-10-26T16:13:39.579224+08:00",
+      "ended_at": "2026-10-26T16:13:47.574992+08:00",
+      "recorded_interval_s": 7.995768,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "user_waist_recovery",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/user_waist_recovery/result.json",
+      "source_sha256": "5de3daa1dd848de08b51d90d6380994782e21be789ec71667f97600b2f033ad6",
+      "started_at": "2026-10-26T16:19:37.103642+08:00",
+      "ended_at": "2026-10-26T16:19:42.225099+08:00",
+      "recorded_interval_s": 5.121457,
+      "result": "left_arm_and_waist_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "vertical_descent_35",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/vertical_descent_35/result.json",
+      "source_sha256": "7a6502473d00e3b50d393f60c265d3c9beb68112c4edd0d800dd997a2be13373",
+      "started_at": "2026-10-26T16:23:05.882081+08:00",
+      "ended_at": "2026-10-26T16:23:08.970569+08:00",
+      "recorded_interval_s": 3.088488,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "vertical_descent_25",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/vertical_descent_25/result.json",
+      "source_sha256": "4725719c19a70b582ad200eec1dd39c610547997c146aacd7162298a617b08d9",
+      "started_at": "2026-10-26T16:25:20.874360+08:00",
+      "ended_at": "2026-10-26T16:25:23.767063+08:00",
+      "recorded_interval_s": 2.892703,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "vertical_descent_final25",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/vertical_descent_final25/result.json",
+      "source_sha256": "476efb4ae1ef46667482afe7feb53f26235a442f3c44a8a63f686e282604bbf1",
+      "started_at": "2026-10-26T16:27:49.848300+08:00",
+      "ended_at": "2026-10-26T16:27:52.737221+08:00",
+      "recorded_interval_s": 2.888921,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "vertical_close",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/vertical_close/result.json",
+      "source_sha256": "60cce1bf7cc3b6048900657ac3b80c34d040ac111d9fff33b32e9123ef294aa3",
+      "started_at": "2026-10-26T16:30:05.294720+08:00",
+      "ended_at": "2026-10-26T16:30:08.029787+08:00",
+      "recorded_interval_s": 2.735067,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "reopen_lower_vertical",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/reopen_lower_vertical/result.json",
+      "source_sha256": "920a18ffaad0fa9422a2da7671a15f432d2378735f30bcfccacec13042973823",
+      "started_at": "2026-10-26T16:32:01.514579+08:00",
+      "ended_at": "2026-10-26T16:32:03.660895+08:00",
+      "recorded_interval_s": 2.146316,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "vertical_lower20",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/vertical_lower20/result.json",
+      "source_sha256": "ed09fca2a7c23a6371e9ef528db4d0cd05f2de70ddcb722e420a714446943ead",
+      "started_at": "2026-10-26T16:32:48.770819+08:00",
+      "ended_at": "2026-10-26T16:32:51.545065+08:00",
+      "recorded_interval_s": 2.774246,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "vertical_lower5",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/vertical_lower5/result.json",
+      "source_sha256": "d6d32d4e52d6440981353e75419b91a3324d5dc1328018de03f019228db6f881",
+      "started_at": "2026-10-26T16:34:37.696668+08:00",
+      "ended_at": "2026-10-26T16:34:39.943809+08:00",
+      "recorded_interval_s": 2.247141,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "confirmed_height_grasp",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/confirmed_height_grasp/result.json",
+      "source_sha256": "893bf794c0bd7600172da299d7984b1f37ee1fe0db02a96b2611a388850292f5",
+      "started_at": "2026-10-26T16:37:25.883824+08:00",
+      "ended_at": "2026-10-26T16:37:28.642872+08:00",
+      "recorded_interval_s": 2.759048,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "confirmed_grasp_lift",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/confirmed_grasp_lift/result.json",
+      "source_sha256": "af679f0dd3ed4faa7afd8ec7d26d08376aff9ef341bc4e44e3531ea7e9d65c17",
+      "started_at": "2026-10-26T16:39:31.864702+08:00",
+      "ended_at": "2026-10-26T16:39:35.162521+08:00",
+      "recorded_interval_s": 3.297819,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "reopen_additional5",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/reopen_additional5/result.json",
+      "source_sha256": "accb2625aa2ec86a061e9b7a37f83e9a98d285f0f6bda97dcd6dca9e6218c089",
+      "started_at": "2026-10-26T16:42:59.553023+08:00",
+      "ended_at": "2026-10-26T16:43:01.642732+08:00",
+      "recorded_interval_s": 2.089709,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "previous_grasp_minus5",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/previous_grasp_minus5/result.json",
+      "source_sha256": "70127ff058fe94c18e5c03810721fcb24cea9165952ae4000a1bc21b5df74dde",
+      "started_at": "2026-10-26T16:44:15.213898+08:00",
+      "ended_at": "2026-10-26T16:44:18.466237+08:00",
+      "recorded_interval_s": 3.252339,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "next5_vertical",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/next5_vertical/result.json",
+      "source_sha256": "27cf448faf8955b3d58f6ebeecbf9ec303593eea70bab756d0416369c22cf87f",
+      "started_at": "2026-10-26T16:46:39.832637+08:00",
+      "ended_at": "2026-10-26T16:46:42.108712+08:00",
+      "recorded_interval_s": 2.276075,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "lower10_vertical",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/lower10_vertical/result.json",
+      "source_sha256": "c815fe09adee07002376359c0cd287c6f391001c45a4a18c058936a7754e619d",
+      "started_at": "2026-10-26T16:49:02.098803+08:00",
+      "ended_at": "2026-10-26T16:49:04.639536+08:00",
+      "recorded_interval_s": 2.540733,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "firm_grasp_lower_height",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/firm_grasp_lower_height/result.json",
+      "source_sha256": "06962eed6ca3e1c9018eef47ebd4d36825793dae9b0ac47670daee0261ba30cf",
+      "started_at": "2026-10-26T16:52:08.145535+08:00",
+      "ended_at": "2026-10-26T16:52:10.784848+08:00",
+      "recorded_interval_s": 2.639313,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "firm_grasp_proof10",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/firm_grasp_proof10/result.json",
+      "source_sha256": "036d3bdf860f75ed702ee049f0fb229ca7e9e76f8aec57681fbad8c8fca985fe",
+      "started_at": "2026-10-26T16:54:08.692317+08:00",
+      "ended_at": "2026-10-26T16:54:11.304755+08:00",
+      "recorded_interval_s": 2.612438,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "carry_lift50",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/carry_lift50/result.json",
+      "source_sha256": "282683116acb7af480384e14a657be08b63af68d19737eaa1e5c46bfc8468853",
+      "started_at": "2026-10-26T16:58:22.290615+08:00",
+      "ended_at": "2026-10-26T16:58:26.790721+08:00",
+      "recorded_interval_s": 4.500106,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "right_clearance150",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/right_clearance150/result.json",
+      "source_sha256": "318b7376e3637797f874270ca1ec9e775da6c04a8dfd7a2247b7e57196bc7164",
+      "started_at": "2026-10-26T17:07:38.846378+08:00",
+      "ended_at": "2026-10-26T17:07:44.388861+08:00",
+      "recorded_interval_s": 5.542483,
+      "result": "right_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "clear_rim_lift60",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/clear_rim_lift60/result.json",
+      "source_sha256": "db0477503c76404e672b8bbe357f31e6ef0806f35b261c7b435c892b544321bc",
+      "started_at": "2026-10-26T17:09:51.017895+08:00",
+      "ended_at": "2026-10-26T17:09:55.503764+08:00",
+      "recorded_interval_s": 4.485869,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "resume_1721/raise25",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/raise25/result.json",
+      "source_sha256": "c9f6b9dd5af20fe675484cb03ff98c5c246f365076ce0e0b45c8ef1517808877",
+      "started_at": "2026-10-26T17:23:26.329232+08:00",
+      "ended_at": "2026-10-26T17:23:30.424655+08:00",
+      "recorded_interval_s": 4.095423,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "resume_1721/toward_box110",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/toward_box110/result.json",
+      "source_sha256": "5f315421001bc27045e8209edaa6c0bd94058e91b1d781984bffd108abdcbcf6",
+      "started_at": "2026-10-26T17:24:00.267714+08:00",
+      "ended_at": "2026-10-26T17:24:05.952291+08:00",
+      "recorded_interval_s": 5.684577,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "resume_1721/above_box",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/above_box/result.json",
+      "source_sha256": "8e71a65a9e09bd5abfc99e6712fc0d00ec2afa004b694eaf0757c1ecc35f66ea",
+      "started_at": "2026-10-26T17:24:57.321906+08:00",
+      "ended_at": "2026-10-26T17:25:08.685404+08:00",
+      "recorded_interval_s": 11.363498,
+      "result": "failed",
+      "failure": "RuntimeError: Final left arm joint target was not reached"
+    },
+    {
+      "name": "resume_1721/lower40",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/lower40/result.json",
+      "source_sha256": "49261a4671c73140cee724494c755a124d44b9b5309a77d699a3cc67e34040c0",
+      "started_at": "2026-10-26T17:26:38.191997+08:00",
+      "ended_at": "2026-10-26T17:26:39.229577+08:00",
+      "recorded_interval_s": 1.03758,
+      "result": "failed",
+      "failure": "RuntimeError: Robot moved after task-issued stop"
+    },
+    {
+      "name": "resume_1721/release_in_box",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/release_in_box/result.json",
+      "source_sha256": "137b17172a09dd965af7f98d41e11f788a3806b7da4721c8a2d3ce9e0d579a3d",
+      "started_at": "2026-10-26T17:28:08.099458+08:00",
+      "ended_at": "2026-10-26T17:28:10.756053+08:00",
+      "recorded_interval_s": 2.656595,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "resume_1721/user_left100",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/user_left100/result.json",
+      "source_sha256": "595d7b39631dfd4c749258c3e7d40d4261907c63e4aec65efd0c93c7a9c3ed53",
+      "started_at": "2026-10-26T17:30:24.639824+08:00",
+      "ended_at": "2026-10-26T17:30:36.637082+08:00",
+      "recorded_interval_s": 11.997258,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "resume_1721/user_left_clear",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/user_left_clear/result.json",
+      "source_sha256": "b9c6ab53c11843d664456a235a782ec8e0e38ef75220b8981548e54c89d468ee",
+      "started_at": "2026-10-26T17:31:07.955136+08:00",
+      "ended_at": "2026-10-26T17:31:13.939875+08:00",
+      "recorded_interval_s": 5.984739,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "resume_1721/user_down80",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/user_down80/result.json",
+      "source_sha256": "de9abd2846abe698f83df20ca4926ae2d253c1a27dc9e3c86924aa90ff11bbca",
+      "started_at": "2026-10-26T17:31:52.599435+08:00",
+      "ended_at": "2026-10-26T17:31:57.137372+08:00",
+      "recorded_interval_s": 4.537937,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "resume_1721/restore_lateral",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/restore_lateral/result.json",
+      "source_sha256": "824a68d68a47674025b257371eb784b606f6dcc77ef49b69a96d2fb306262621",
+      "started_at": "2026-10-26T17:33:36.949003+08:00",
+      "ended_at": "2026-10-26T17:33:42.399533+08:00",
+      "recorded_interval_s": 5.45053,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "resume_1721/restore_gripper",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/restore_gripper/result.json",
+      "source_sha256": "46881915a232aa87e77d5e45bb9a49cf33d1105f90cdf4e35b216437ce7fa93c",
+      "started_at": "2026-10-26T17:34:06.890757+08:00",
+      "ended_at": "2026-10-26T17:34:12.144887+08:00",
+      "recorded_interval_s": 5.25413,
+      "result": "failed",
+      "failure": "RuntimeError: Left-gripper target has not settled"
+    },
+    {
+      "name": "resume_1721/restore_gripper_final",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/restore_gripper_final/result.json",
+      "source_sha256": "6dd939f77bda4fa2395b8e002c9f99c70268ff7e2e94ed4ae06e0f3c6c109656",
+      "started_at": "2026-10-26T17:35:28.814217+08:00",
+      "ended_at": "2026-10-26T17:35:30.958121+08:00",
+      "recorded_interval_s": 2.143904,
+      "result": "left_gripper_feedback_settled_object_hold_not_inferred",
+      "failure": null
+    },
+    {
+      "name": "resume_1721/restore_left_final",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/restore_left_final/result.json",
+      "source_sha256": "08327ed9c9002045911fb87edb1dc88bf4ddce9096c5b6a4e9081e3a952c89ba",
+      "started_at": "2026-10-26T17:35:46.162466+08:00",
+      "ended_at": "2026-10-26T17:36:03.049178+08:00",
+      "recorded_interval_s": 16.886712,
+      "result": "left_arm_target_feedback_confirmed",
+      "failure": null
+    },
+    {
+      "name": "resume_1721/restore_right",
+      "source": "/home/lzf/workspace/runs/left_bread_to_green_box_20261026_152718/resume_1721/restore_right/result.json",
+      "source_sha256": "39c9d4180b1d4d348f55c64cf32dc68028f83972c9f25c7e79730043c137f4ee",
+      "started_at": "2026-10-26T17:37:09.082078+08:00",
+      "ended_at": "2026-10-26T17:37:14.747654+08:00",
+      "recorded_interval_s": 5.665576,
+      "result": "right_arm_target_feedback_confirmed",
+      "failure": null
+    }
+  ],
+  "inference_latency_measured": false,
+  "robot_commands_sent_by_audit": 0
+}

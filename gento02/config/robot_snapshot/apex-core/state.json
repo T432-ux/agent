@@ -1,0 +1,12 @@
+{
+  "applied_revision": 7,
+  "pending_modules": [
+    "robot"
+  ],
+  "migration_notes": [
+    "schema_v1_to_v2",
+    "schema_v2_to_v3",
+    "Module configuration archived at /config/migrations/core-config-v1/000006"
+  ],
+  "candidate_revision": 9
+}

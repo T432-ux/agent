@@ -1,0 +1,142 @@
+{
+  "schema_version": "g1-integration-validation-v1",
+  "recorded_at": "2026-10-27T09:44:43.027633+00:00",
+  "workspace": "/home/lzf/workspace",
+  "hardware_execution_ready": false,
+  "hardware_motion_commands_sent": 0,
+  "paid_model_requests": 0,
+  "software_components": [
+    "persistent_native_transport",
+    "joint_and_gripper_feedback_skills",
+    "calibration_estimators",
+    "rgbd_worker",
+    "urdf_fk_ik",
+    "conservative_sampled_collision_planner",
+    "geometric_pick_place_compiler",
+    "rpent_registry_toolkit_cli",
+    "scoped_candidate_retrieval_and_evaluation"
+  ],
+  "workspace_tests": {
+    "passed": 85,
+    "log": "docs/reference/g1_integration_unittest_20261027.txt",
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:vendor/python PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m unittest discover -s tests -v"
+  },
+  "rpent_tests": {
+    "passed": 290,
+    "skipped": 4,
+    "log": "docs/reference/rpent_g1_pytest_20261027.txt",
+    "command": "../../.venv-rpent/bin/python -m pytest tests/unit_tests/robots/g1 tests/unit_tests/rpent/robots tests/unit_tests/rpent/tools tests/unit_tests/rpent/session tests/unit_tests/rpent/cli/test_main_contracts.py --ignore=tests/unit_tests/rpent/robots/components/test_pi05_vla_server_contracts.py -q",
+    "cwd": "integrations/RPent",
+    "excluded": "Unchanged pi05 VLA service module requires Torch, intentionally absent",
+    "skipped_reason": "Optional video encoding dependencies (av / imageio_ffmpeg) unavailable"
+  },
+  "rpent_revision": "a744bd5f128ebef3cb8c6736cf7cd98adff681f1",
+  "rpent_branch": "gpt-g1-integration-20261027",
+  "rpent_git_store": "/home/lzf/workspace/.repositories/RPent.git",
+  "rpent_policy_chain": {
+    "report": "runs/rpent_policy_chain_20261027/integration_report.json",
+    "planner": "scripted_localhost",
+    "model_tool_calls": 2,
+    "synthetic_actions": 9,
+    "scripted_finish_status": "stuck",
+    "actual_mock_task_status": "completed",
+    "note": "Shared bounded policy test deliberately calls finish(stuck); separate toolkit test verifies recorded success -> finish(success)"
+  },
+  "native_readonly": {
+    "report": "runs/rpent_g1_readonly_verified_20261027/report.json",
+    "ok": true,
+    "all_topics_fresh": true,
+    "rgb_cameras": 3,
+    "can_command": false,
+    "command_publishers_created": 0,
+    "commands_sent": 0,
+    "child_exit_code": 0,
+    "shutdown_s": 0.16354126506485045,
+    "source_clock_sync_verified": false
+  },
+  "native_shutdown_regression": {
+    "early_failed_reports": [
+      "runs/rpent_g1_readonly_20261027/report.json",
+      "runs/g1_service_shutdown_audit_20261027/result.json",
+      "runs/g1_service_shutdown_fix_20261027/result.json"
+    ],
+    "resolution": "Use pinned nonblocking native subscriber receive in a joined owner thread; no foreign Python callbacks during deletion",
+    "verified_report": "runs/g1_service_polling_20261027/result.json"
+  },
+  "replay_reports": [
+    "runs/g1_replay_20261027/readonly.json",
+    "runs/g1_replay_20261027/historical_lift.json"
+  ],
+  "numeric_and_pipeline_evidence": {
+    "tests": [
+      "tests/test_g1_geometry.py",
+      "tests/test_g1_manipulation.py"
+    ],
+    "actual_g1_urdf": "FK/IK round trip with recorded joints and explicit synthetic TCP offset",
+    "full_task_fixture": "CartesianFixture synthetic kinematics and simulated detectors, not a G1 physics simulator",
+    "calibration_cli": "runs/g1_calibration_cli_20261027/candidate.json"
+  },
+  "mock_timing": {
+    "validation_scope": "simulation_only",
+    "stage_transition_gaps": {
+      "count": 6,
+      "max_s": 0.03395324700977653,
+      "p95_s": 0.03395324700977653,
+      "median_s": 0.03337851248215884
+    },
+    "command_gaps_including_local_verification": {
+      "count": 8,
+      "max_s": 0.23405915196053684,
+      "p95_s": 0.23405915196053684,
+      "median_s": 0.1584699525265023
+    },
+    "executor_wall_s": 1.7491038430016488,
+    "mock_virtual_duration_s": 46.133333333379056,
+    "interpretation": "Local executor scheduling within the stated scope; excludes uninstrumented model/operator time",
+    "planning_wall_s": 0.03286299097817391
+  },
+  "known_physical_gaps": [
+    "independently_validated_current_camera_and_tcp_calibration",
+    "verified_depth_scale_rgbd_registration_and_exposure_joint_alignment",
+    "complete_installed_tool_and_environment_geometry",
+    "calibrated_independent_support_sensor",
+    "physical_tracking_stop_and_grasp_place_accuracy_trials"
+  ],
+  "collision_limits": [
+    "conservative_sphere_bounds_can_reject_feasible_paths",
+    "sampled_checks_do_not_certify_continuous_collision_freedom"
+  ],
+  "vendor_files_unchanged": true,
+  "vendor_files_checked": 651,
+  "source_sha256": {
+    "integrations/RPent/robots/g1/__init__.py": "d3e9e3554f0299d39bbb3db4d4c0f72a131e2c3de55bbd658a877e688e5afcdd",
+    "integrations/RPent/robots/g1/robot_spec.py": "3d2ff8ab3c32e7848ba85717cbc8a0ba34df7ede1ba2d9b24c8ef0d02d2a54eb",
+    "integrations/RPent/robots/g1/toolkit.py": "f5e547a10f515fa412d6d1ddab1052f3f97bcc1383dc90ef4cbba61fa01673f6",
+    "integrations/RPent/rpent/cli/main.py": "60eea332825cc87bb929fe084ee5cbd035cf72c157881c50c5487f9e75d176ca",
+    "integrations/RPent/rpent/robots/robot_spec.py": "ad337afeca56a8f8b02d938e9af2cee40879b8878e4eb73fd0324582fed9fdd9",
+    "src/gpt_g1/__main__.py": "a202f695b7a40c4d50a9b8b2ef332a4e71232b745bc87f9eebb691e37d1e838d",
+    "src/gpt_g1/agent_backend.py": "857d11beecb00d15e27d3bfea34d2dece494711a50f6acea3a858cab26b4a265",
+    "src/gpt_g1/agent_cli.py": "e0376dd304454d82f33714a177a72c094c0e2920a24b754d481e3530feab460b",
+    "src/gpt_g1/agent_client.py": "0c84338cd6f9858f1ba5151f734285320c729996d6aa8fec87501d6f8bd0c6cc",
+    "src/gpt_g1/agent_contracts.py": "3f03b188b0635a0cc61522347fcebf5711f3e9282749083de614f8d17678bb9b",
+    "src/gpt_g1/agent_memory.py": "6bd369c82c6d89dadb563a5e34a17066c7f74adc8c8b328f696ab91db1e6ab20",
+    "src/gpt_g1/agent_policy.py": "3d92a85214cd0ac42106765148c56538db1552ce3f7f9b0ec477cc96ae0ead10",
+    "src/gpt_g1/agent_runtime.py": "50c05e62015162063562eefe72655f6848a99a7ac1ffba5993535db1150e53fe",
+    "src/gpt_g1/agent_skill.py": "0d7c8bc0827d536698b77c27d6642e76ad01ff227205f78239eb889ed7fd01d3",
+    "src/gpt_g1/agent_tool.py": "94b2cde1b523ebfe0be0d228673f46919614fd68139ca4323a73297a438b003a",
+    "src/gpt_g1/agent_trajectory.py": "1f950bdc1d30822cbae3b66f9b9cd9150659eee4b8cecd0021d66dc1040df7f0",
+    "src/gpt_g1/g1_backend.py": "923196a4aac111cd441f81ba499997213e2d21ab3ab11c58d1eb9e93d4050e69",
+    "src/gpt_g1/g1_cli.py": "8c19c3af3ca6f1841629087eadea3179663a11bff2cddc391ec9e307a6cd0ef2",
+    "src/gpt_g1/g1_collision.py": "cfe57966e85b4747f53945e5e25d72f4de37fa6c599fd674af4f8446eabe759b",
+    "src/gpt_g1/g1_feedback.py": "b47ba4037b7e85d2431fa5ca9928dcac437ded69c08c906ae902eb3100a3b6ef",
+    "src/gpt_g1/g1_kinematics.py": "19d8bd911e71961723c61d08a33b019c5a6da099e26458f1ee0e9e81223840d0",
+    "src/gpt_g1/g1_manipulation.py": "eb9c78bb0e2388043b42ece7cf1cdf418fee1b7486158816387c40b929aacfac",
+    "src/gpt_g1/g1_perception.py": "ae232cedf3a9f981cd08e6a56f3062fa388d0d125a28b7a484bea41b8b115c9c",
+    "src/gpt_g1/g1_perception_worker.py": "87586161610d3e3e1883b78d9377e26cd36770f2e39c4cf32e2bc461ee7013f7",
+    "src/gpt_g1/g1_skill.py": "f7240c1133efad0ed190928584e23be9ee688352bc0e67adde77b835fe8bb712",
+    "src/gpt_g1/g1_transport.py": "171c6cda373f2eb1a471684a2d7c151736d571559751fd9f35978c0364374518",
+    "tests/test_g1_backend.py": "e389e4944bc80f72e132ac78d12d1c7bf4f041ece51bf6bbea44a5f53f93db86",
+    "tests/test_g1_geometry.py": "fd7c052417d9b7e1c8bb7d3b052952e2ddf4f8963c5a3bf711c92249b5ea54e3",
+    "tests/test_g1_manipulation.py": "9b0b7a19384cb3e8dc9af3e86f2b4893b9572c32b9bb5c609674983aefb3725d"
+  }
+}

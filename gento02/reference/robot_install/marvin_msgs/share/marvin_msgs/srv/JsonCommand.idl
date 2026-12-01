@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from marvin_msgs/srv/JsonCommand.srv
+// generated code does not contain a copyright notice
+
+
+module marvin_msgs {
+  module srv {
+    struct JsonCommand_Request {
+      string command_json;
+    };
+    struct JsonCommand_Response {
+      boolean success;
+
+      string message;
+
+      string result_json;
+    };
+  };
+};

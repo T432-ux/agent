@@ -1,0 +1,1478 @@
+{
+  "host": "ms-thor",
+  "architecture": "aarch64",
+  "captured_at_utc": "2026-11-12T03:22:01.219005+00:00",
+  "release_path": "/opt/kernelmind/apex/releases/1.1.7.4",
+  "files": [
+    {
+      "path": "assets/marvin_description/launch/description_only_GentoLunaV3_680.launch.py",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/launch/description_only_GentoLunaV3_680.launch.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/launch/description_only_GentoLunaV3_680.launch.py",
+      "size": 1987,
+      "sha256": "047f730e51e7500fefa9e5fa8fde3bd6ab066fe4195c313cb6066637610987e0"
+    },
+    {
+      "path": "assets/marvin_description/launch/displayGentoLunaV3_680.launch.py",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/launch/displayGentoLunaV3_680.launch.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/launch/displayGentoLunaV3_680.launch.py",
+      "size": 1757,
+      "sha256": "ad03e5dbb8e053b94bad2710fe2f8f151e5185bfbf1b17258e12cb75458af96c"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Base_L.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Base_L.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Base_L.STL",
+      "size": 1664584,
+      "sha256": "268a09e335f69f1509be7cc47e2c039e00647f8fb49c7fafadcf53f164532baa"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Base_R.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Base_R.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Base_R.STL",
+      "size": 1664584,
+      "sha256": "268a09e335f69f1509be7cc47e2c039e00647f8fb49c7fafadcf53f164532baa"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C1_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C1_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C1_Link.STL",
+      "size": 233684,
+      "sha256": "052e10cd98861a71715555bf814c5ede75c69e8b05ee98c882bf750eea475e11"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C2_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C2_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C2_Link.STL",
+      "size": 233684,
+      "sha256": "1c023ddca5078ee68870275a4a899b3752adb361f234f09d0ca68c0b0dd92ac1"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C3_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C3_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C3_Link.STL",
+      "size": 233684,
+      "sha256": "ce48f0cf8debce8f9d644fde89e0ff10e3547c6a7ffb9ac33a7579672e80083f"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C4_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C4_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C4_Link.STL",
+      "size": 233684,
+      "sha256": "6d8d51b867a6d853c4fac66dafeb7fa5ad4b5031b194e2c8de4fb53c03d54ca9"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C5_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C5_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C5_Link.STL",
+      "size": 233684,
+      "sha256": "d4f52d00c87517fe06c7ec49d18aba5b2dbf0286e40b47e33c90e94f3780b0bf"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C6_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C6_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C6_Link.STL",
+      "size": 233684,
+      "sha256": "c2393f3db18f262e7da5894eb57ba64913909875788bf5c7999cecf788f61921"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C7_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C7_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C7_Link.STL",
+      "size": 233684,
+      "sha256": "e810a876a92f6967dec2869372acd38b79e3af28292ebb1147f95a0ae701555e"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C8_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C8_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/C8_Link.STL",
+      "size": 233684,
+      "sha256": "3f6d07c99ff997421c3df5a08ba800ccc0e4a51b84110b0068e7e5f331e42788"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Head_J1_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Head_J1_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Head_J1_Link.STL",
+      "size": 132884,
+      "sha256": "68428561addf6ef7b374e2b330129b40e21a3f941a7d450555c0ececb2886cb9"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Head_J2_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Head_J2_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Head_J2_Link.STL",
+      "size": 599284,
+      "sha256": "85a2a05d54bd7beb1ab626a4d6178b2b12888fe7ab55bbfe67fb2beb26430bcd"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/IMU_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/IMU_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/IMU_Link.STL",
+      "size": 1856084,
+      "sha256": "f8c62f71280e75762ba9e2461fce09d185941b1e07f5bdd24091f54e33e184a9"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Leg_J1_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Leg_J1_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Leg_J1_Link.STL",
+      "size": 1578384,
+      "sha256": "d1fcc3d776957305ecd6e2745cf91657ccaaf9d2998a434bb9fda0b5fa18552d"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Leg_J2_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Leg_J2_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Leg_J2_Link.STL",
+      "size": 1250584,
+      "sha256": "5971b7c956ff06ef93685b11707a219afadb4c13dfb575af470eed1b28e5cea2"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Leg_J3_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Leg_J3_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Leg_J3_Link.STL",
+      "size": 1469784,
+      "sha256": "25914336d282224b84d8b1ab4ce2f04d0f15e499a81a14a17051c8b219e063f2"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Leg_J4_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Leg_J4_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Leg_J4_Link.STL",
+      "size": 846584,
+      "sha256": "8898bbeffe7c4e439ff982e7974016406bafd4d6faf768dfe03cf25e556edbf6"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Leg_J5_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Leg_J5_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Leg_J5_Link.STL",
+      "size": 1776684,
+      "sha256": "6adb91d160a7e9b3adb06da3a7736e41c657a170b7ecd6e372d6358316ca4742"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Leg_J6_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Leg_J6_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Leg_J6_Link.STL",
+      "size": 539684,
+      "sha256": "1280c036702117c3945f8721150f8b21816535de57fa3642a4b3fd8e16f8f5cb"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link1_L.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link1_L.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link1_L.STL",
+      "size": 658384,
+      "sha256": "d34b22db1280e233435425c8ecc94f4323652458dbae6a767cd04ed18c9b1f81"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link1_R.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link1_R.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link1_R.STL",
+      "size": 658384,
+      "sha256": "3e64da8f8dfbd1d1ed4ff9deb41d5ba6a48f28f2fdb7c31cdf68e1ddec191a76"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link2_L.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link2_L.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link2_L.STL",
+      "size": 2771184,
+      "sha256": "75e99bb1a7d2ef0d5c4e5bfc30afc5e396acfa6b5cfd3ad9973b01d551550ed0"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link2_R.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link2_R.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link2_R.STL",
+      "size": 2771184,
+      "sha256": "75e99bb1a7d2ef0d5c4e5bfc30afc5e396acfa6b5cfd3ad9973b01d551550ed0"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link3_L.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link3_L.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link3_L.STL",
+      "size": 890484,
+      "sha256": "9c17cdd2c293f8d0ef9535c892edf09dae65a209b7a740504abfb34fffa13cf7"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link3_R.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link3_R.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link3_R.STL",
+      "size": 890484,
+      "sha256": "9c17cdd2c293f8d0ef9535c892edf09dae65a209b7a740504abfb34fffa13cf7"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link4_L.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link4_L.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link4_L.STL",
+      "size": 2937684,
+      "sha256": "aafd2b1869e350979c38f540e4f8c38a948dd3abb043cd66034d87066737ea54"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link4_R.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link4_R.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link4_R.STL",
+      "size": 2937684,
+      "sha256": "aafd2b1869e350979c38f540e4f8c38a948dd3abb043cd66034d87066737ea54"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link5_L.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link5_L.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link5_L.STL",
+      "size": 1108284,
+      "sha256": "f69eaea9cfe6ff92ef49cd7b77ac576a3a1d67aa1e80c8b6ba42dc92833b3884"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link5_R.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link5_R.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link5_R.STL",
+      "size": 1200084,
+      "sha256": "5c2b41a04aa6116813990720d07ac9c73b54da427c7bfd004fd6c1441f60a17b"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link6_L.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link6_L.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link6_L.STL",
+      "size": 513584,
+      "sha256": "370d1ca5e176d3661d72acb06805b9e7066380358995ff44612b0f114127820d"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link6_R.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link6_R.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link6_R.STL",
+      "size": 513584,
+      "sha256": "b358d960a7b48bc01a91ba8595601ba8636eaef6374c440ee47b59d3d94d96c3"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link7_L.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link7_L.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link7_L.STL",
+      "size": 3305684,
+      "sha256": "9a304a3eddd05288f92318b3bdab57fe43e6ced8b45ab5c6fe9ed682e85e68e6"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link7_R.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link7_R.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/Link7_R.STL",
+      "size": 3258584,
+      "sha256": "b5800d74d62b8749c6449d8cef9a4ab9e6a78fe32bf2277ee29ca27d4e55a0ff"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/TCP_Link_L.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/TCP_Link_L.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/TCP_Link_L.STL",
+      "size": 6284,
+      "sha256": "131ee3817f88b2f8e72f7f4831b8779f4dfae2afabaf170a7a0a7306a2e2e309"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/TCP_Link_R.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/TCP_Link_R.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/TCP_Link_R.STL",
+      "size": 6284,
+      "sha256": "131ee3817f88b2f8e72f7f4831b8779f4dfae2afabaf170a7a0a7306a2e2e309"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/XJ_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/XJ_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/XJ_Link.STL",
+      "size": 348384,
+      "sha256": "458eaae82acd2fc5e235cf54cf8c9bbbe9ba346d7ccb3f1850ba1578634fa308"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/YLD_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/YLD_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/YLD_Link.STL",
+      "size": 2155934,
+      "sha256": "2bc6a28ab1d2a1901a5210b0f70070d732e015637054f53ce294db999317470a"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/ZLD_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/ZLD_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/ZLD_Link.STL",
+      "size": 2155934,
+      "sha256": "a65012bf675ac01af4f1301c5ba26ac0ab627068160eac89a86650d8c200abcd"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/base_Link.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/base_Link.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/base_Link.STL",
+      "size": 26914534,
+      "sha256": "d938da996e64d7ca106f6033ff2127c2e0effe04fc2a264ad1b59f1eb9c89694"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/base_link_vis_1.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/base_link_vis_1.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/base_link_vis_1.STL",
+      "size": 9500084,
+      "sha256": "35ef4bcdd893d89ad5c24df0c29b134d2a967f7f9604bc68d61bb281eeb57cf7"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/base_link_vis_2.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/base_link_vis_2.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/base_link_vis_2.STL",
+      "size": 9500084,
+      "sha256": "c78375556bf5035210d065200d5cd376327d4289d7ed2d44d9931d9950be0cef"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/base_link_vis_3.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/base_link_vis_3.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/base_link_vis_3.STL",
+      "size": 7914534,
+      "sha256": "e0c9a4dad78166283768e20d93e54f68acf573a4bd5474ac45d66310fea88be9"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/front_left_wheel_Link_1.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/front_left_wheel_Link_1.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/front_left_wheel_Link_1.STL",
+      "size": 666484,
+      "sha256": "5183fe8fb167710d35468702890d61d0cf565ede45a96a0fcb68e49b3f2f3155"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/front_left_wheel_Link_2.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/front_left_wheel_Link_2.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/front_left_wheel_Link_2.STL",
+      "size": 723984,
+      "sha256": "a913e79a4bfee9f5cf8424a6e12a06c51f4bd00e0c664801866147bbdf1feab5"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/front_right_wheel_Link_1.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/front_right_wheel_Link_1.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/front_right_wheel_Link_1.STL",
+      "size": 666484,
+      "sha256": "d595cd013bcdd4a2d5a82ab7634ce22368f1185363c05c39b1a0825abbfa600e"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/front_right_wheel_Link_2.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/front_right_wheel_Link_2.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/front_right_wheel_Link_2.STL",
+      "size": 723984,
+      "sha256": "f2abde35be39a1502783f24155e04ac9e2048dbdcbb89c6a665c94e5f8ed2049"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/rear_left_wheel_Link_1.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/rear_left_wheel_Link_1.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/rear_left_wheel_Link_1.STL",
+      "size": 666484,
+      "sha256": "5183fe8fb167710d35468702890d61d0cf565ede45a96a0fcb68e49b3f2f3155"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/rear_left_wheel_Link_2.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/rear_left_wheel_Link_2.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/rear_left_wheel_Link_2.STL",
+      "size": 723984,
+      "sha256": "31680aa1241598fa81e5fa15f0414bed48254d6b42c2f374c1b52ac6cb48b64b"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/rear_right_wheel_Link_1.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/rear_right_wheel_Link_1.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/rear_right_wheel_Link_1.STL",
+      "size": 666484,
+      "sha256": "d595cd013bcdd4a2d5a82ab7634ce22368f1185363c05c39b1a0825abbfa600e"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/rear_right_wheel_Link_2.STL",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/rear_right_wheel_Link_2.STL",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/meshes/Gento_Luna_v3_680/rear_right_wheel_Link_2.STL",
+      "size": 723984,
+      "sha256": "3097cf99d2d418323bae7ccb98d78077d53125ce2689eae625beb1cd291401f3"
+    },
+    {
+      "path": "assets/marvin_description/mjcf/Gento_Luna_v3_680/Gento_Luna_v3_680.xml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/mjcf/Gento_Luna_v3_680/Gento_Luna_v3_680.xml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/mjcf/Gento_Luna_v3_680/Gento_Luna_v3_680.xml",
+      "size": 45495,
+      "sha256": "7602f2cad18832840d93c7a599f4e8d17f1a12e2a0dd3405b2219cba265c3008"
+    },
+    {
+      "path": "assets/marvin_description/mjcf/Gento_Luna_v3_680/Gento_Luna_v3_680_sim.xml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/mjcf/Gento_Luna_v3_680/Gento_Luna_v3_680_sim.xml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/mjcf/Gento_Luna_v3_680/Gento_Luna_v3_680_sim.xml",
+      "size": 42535,
+      "sha256": "ba66cb868974856ded76597b3649377e1a20eb27487a21d9d0f338ab12055aa7"
+    },
+    {
+      "path": "assets/marvin_description/mjcf/Gento_Luna_v3_680/scene_teleop_luna_v3_680.xml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/mjcf/Gento_Luna_v3_680/scene_teleop_luna_v3_680.xml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/mjcf/Gento_Luna_v3_680/scene_teleop_luna_v3_680.xml",
+      "size": 2493,
+      "sha256": "fe61948b3c5b1cedfca844a85f54114a68f5982f0bdd1d13c06918f272b690e5"
+    },
+    {
+      "path": "assets/marvin_description/mjcf/Gento_Luna_v3_680/scene_teleop_luna_v3_680_sim.xml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/mjcf/Gento_Luna_v3_680/scene_teleop_luna_v3_680_sim.xml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/mjcf/Gento_Luna_v3_680/scene_teleop_luna_v3_680_sim.xml",
+      "size": 2497,
+      "sha256": "ae95c9948f8541c6502390cc1b0ef8ecdbfcb25c18d99c41553f94d10962b970"
+    },
+    {
+      "path": "assets/marvin_description/package.xml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/package.xml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/package.xml",
+      "size": 528,
+      "sha256": "9b1ca4394145ce0fa6cda42f43c7478c389a6e35e88e1c0f4b3e17628f164251"
+    },
+    {
+      "path": "assets/marvin_description/urdf/Gento_Luna_v3_680/Gento_Luna_v3_680.urdf",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/urdf/Gento_Luna_v3_680/Gento_Luna_v3_680.urdf",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/urdf/Gento_Luna_v3_680/Gento_Luna_v3_680.urdf",
+      "size": 54160,
+      "sha256": "5d7042aae5372321a7fb784f83ba4c7d6c5b229b3915fec2d7bef7f04d38b75b"
+    },
+    {
+      "path": "assets/marvin_description/urdf/Gento_Luna_v3_680/joint_signs.json",
+      "source": "/opt/kernelmind/apex/current/install/marvin_description/share/marvin_description/urdf/Gento_Luna_v3_680/joint_signs.json",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_description/share/marvin_description/urdf/Gento_Luna_v3_680/joint_signs.json",
+      "size": 468,
+      "sha256": "b0a35d5d650391a50bfb4b3ceb95419f0f3143491896c201a0311a33191d5f1b"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/applied/qp_controller.yaml",
+      "source": "/home/user/.tj_config/apex-core/generated/current/qp_controller.yaml",
+      "resolved_source": "/home/user/.tj_config/apex-core/generated/revisions/000007/qp_controller.yaml",
+      "size": 27,
+      "sha256": "e31367284905611293faaf32727200b827fb7d7aa4e40cfb77d564b2e5674a53"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/applied/qp_ik_tasks.yaml",
+      "source": "/home/user/.tj_config/apex-core/generated/current/qp_ik_tasks.yaml",
+      "resolved_source": "/home/user/.tj_config/apex-core/generated/revisions/000007/qp_ik_tasks.yaml",
+      "size": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/applied/recording_playback.yaml",
+      "source": "/home/user/.tj_config/apex-core/generated/current/recording_playback.yaml",
+      "resolved_source": "/home/user/.tj_config/apex-core/generated/revisions/000007/recording_playback.yaml",
+      "size": 623,
+      "sha256": "beba32f207e55f032347a2f7eb9cf35664237bc26134abd3bd9d069515e15a9c"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/applied/robot_control.yaml",
+      "source": "/home/user/.tj_config/apex-core/generated/current/robot_control.yaml",
+      "resolved_source": "/home/user/.tj_config/apex-core/generated/revisions/000007/robot_control.yaml",
+      "size": 1116,
+      "sha256": "e8932a5a1f38d79df01d9cd7caaf782bc7d98a002b4924a2b247278ce2157b62"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/applied/teleop.yaml",
+      "source": "/home/user/.tj_config/apex-core/generated/current/teleop.yaml",
+      "resolved_source": "/home/user/.tj_config/apex-core/generated/revisions/000007/teleop.yaml",
+      "size": 27,
+      "sha256": "e31367284905611293faaf32727200b827fb7d7aa4e40cfb77d564b2e5674a53"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/config.yaml",
+      "source": "/home/user/.tj_config/apex-core/config.yaml",
+      "resolved_source": "/home/user/.tj_config/apex-core/config.yaml",
+      "size": 26906,
+      "sha256": "b05c6d6db7f174d990add1523d9ae36a96b2214360518d72f1050155ef63bcf9"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/state.json",
+      "source": "/home/user/.tj_config/apex-core/state.json",
+      "resolved_source": "/home/user/.tj_config/apex-core/state.json",
+      "size": 249,
+      "sha256": "c5f6b4fb1168e26bb29e169604645d5d85498fabca854a754891cc45d9722eb5"
+    },
+    {
+      "path": "config/robot_snapshot/apex-tool/applied/dm_gripper.yaml",
+      "source": "/home/user/.tj_config/apex-tool/generated/current/dm_gripper.yaml",
+      "resolved_source": "/home/user/.tj_config/apex-tool/generated/revisions/000003/dm_gripper.yaml",
+      "size": 517,
+      "sha256": "13985eeade621213fb5de83472deed004565bf8320af41c145a2975883b16128"
+    },
+    {
+      "path": "config/robot_snapshot/apex-tool/config.yaml",
+      "source": "/home/user/.tj_config/apex-tool/config.yaml",
+      "resolved_source": "/home/user/.tj_config/apex-tool/config.yaml",
+      "size": 6179,
+      "sha256": "04047715b3e286b102a24598be1e178fafec2e9e8d6f7057ee40bb731e093516"
+    },
+    {
+      "path": "config/robot_snapshot/apex-tool/state.json",
+      "source": "/home/user/.tj_config/apex-tool/state.json",
+      "resolved_source": "/home/user/.tj_config/apex-tool/state.json",
+      "size": 23,
+      "sha256": "6a864d9b41cfa359d5543474ee57f9779d3ba2b9bfa0240339542245187f0207"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/__init__.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/__init__.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/__init__.py",
+      "size": 36,
+      "sha256": "212f2a44940c14342d8258b6847616fd8af9401c4a8cc2d0b433a1b836f14c3d"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/backend.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/backend.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/backend.py",
+      "size": 48778,
+      "sha256": "d63a0d4fdfacc0dd003451a95aff90179bfeccc2622a321f48fc9463cabf776e"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_installer.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_installer.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_installer.py",
+      "size": 5937,
+      "sha256": "fb193df8a5b69d28932cf773e4c50c7b28f65a6a9c0d1192a8c54a05c9b4fe8d"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_legacy.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_legacy.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_legacy.py",
+      "size": 10270,
+      "sha256": "b65a528f7c86d05f6d8881f9c5f036260c81216cea4d6e7dcf9afe6efe725031"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_manager.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_manager.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_manager.py",
+      "size": 31411,
+      "sha256": "4da7940feb69ca4fe7c4d09d5a54933c9ce8261fbd199816ca2ee1a8adce70e4"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_migrations.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_migrations.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_migrations.py",
+      "size": 5340,
+      "sha256": "78e821340f16cc2c4fea904f9afd8897d75eac95a611e872d14d8d1f4579bdad"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_models.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_models.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_models.py",
+      "size": 11659,
+      "sha256": "11c2f246acccc900727e6e815d6cdb716befb3debfe3733b42cc3b2f9d25ac96"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_renderer.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_renderer.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_renderer.py",
+      "size": 6953,
+      "sha256": "9d282f07dda98ca7bc357753170581fce3b057f37f175da37db879daee5675ec"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_routes.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_routes.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_routes.py",
+      "size": 10261,
+      "sha256": "f464c7d9ce661444a65dcb8590a987ada97064890cdbc56ee1640c3a671ca9ad"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_schema.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_schema.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_schema.py",
+      "size": 14951,
+      "sha256": "c5763c0568253f533a73b16a8e84f36237b108e0e6d4ebf924c2a93e7c9ad4d4"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_validation.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_validation.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/config_validation.py",
+      "size": 20046,
+      "sha256": "07cf38a361372c31784fe962e6559e15a4980ddc947e385d740f41d5bbf1fdae"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/host_control.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/host_control.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/host_control.py",
+      "size": 5803,
+      "sha256": "a86b301b51a903695231698c2e2dcaca8837bd3380584599cffb5fe4c8369aee"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/module_config_provider.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/module_config_provider.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/module_config_provider.py",
+      "size": 5121,
+      "sha256": "1123fc44b96ed10366c1d7d9295704d5ad5da678f39ae7f58f048c15200c5c92"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/module_config_routes.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/module_config_routes.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/module_config_routes.py",
+      "size": 3350,
+      "sha256": "e8350f6b3d71d6a9222483cf824f9f8cbe239f75ea42c4f58a095e83ecc04a3c"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/module_lifecycle.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/module_lifecycle.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/module_lifecycle.py",
+      "size": 25180,
+      "sha256": "55aae0e13c70d8f6471e7f63df3761c24792f6d2d76c30826b464c596fc7d307"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/ros_names.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/ros_names.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/ros_names.py",
+      "size": 1565,
+      "sha256": "65a4d64e6b7e270c755268701dd5da9cf8c382893f2b7c956ba4bb3757b77e82"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/ros_state.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/ros_state.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/ros_state.py",
+      "size": 52516,
+      "sha256": "be4ba07eba78943bdb2e3d0d3d9746fcab0cd74e3173a00207d4b501ac0079de"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/service_manager.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/service_manager.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/service_manager.py",
+      "size": 29188,
+      "sha256": "8af2952f09104e982326f71b164ebcf0aa3666ed3927f6e3de473ea282a7de34"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/teleop_guard.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/teleop_guard.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/teleop_guard.py",
+      "size": 1248,
+      "sha256": "4dffd69b313c9155aa6562de7596a754484bd0fd1f5889f8cbdc659b0b034945"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/tool_context.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/tool_context.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/tool_context.py",
+      "size": 2035,
+      "sha256": "84c549c8a4e48cdaba931c8c8eb6cf8cc342bc547d3d423683350397410a50fb"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/topic_bridge.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/lib/python3.10/site-packages/apex_backend/topic_bridge.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/lib/python3.10/site-packages/apex_backend/topic_bridge.py",
+      "size": 12611,
+      "sha256": "f8b3afa9fdd4098b7e95dc811058d890b27d3feb91c930a4fec5fa5b5170cece"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/config/cyclonedds.xml",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/config/cyclonedds.xml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/config/cyclonedds.xml",
+      "size": 1837,
+      "sha256": "0852feebb555834983a06dca9bb1e0e959f45f66dabe6bb5b6f00ad97bada409"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docker/compose.gento.humble.yaml",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docker/compose.gento.humble.yaml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docker/compose.gento.humble.yaml",
+      "size": 7133,
+      "sha256": "0c79924eb293e3f7ded83964a3b7b9cd6d74f508a7ae3ea8d5e535815df725d8"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/APEX_CONFIG_FRONTEND_HANDOFF.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/APEX_CONFIG_FRONTEND_HANDOFF.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/APEX_CONFIG_FRONTEND_HANDOFF.md",
+      "size": 19908,
+      "sha256": "f90346d64ce2b8cf75f18df57872ad8f6aecd93d269fe2f67f09b85a275ab864"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/APEX_CONFIG_FRONTEND_OPEN_QUESTIONS_RESPONSE.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/APEX_CONFIG_FRONTEND_OPEN_QUESTIONS_RESPONSE.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/APEX_CONFIG_FRONTEND_OPEN_QUESTIONS_RESPONSE.md",
+      "size": 19467,
+      "sha256": "982a9e48d5f30bbd7556abc2970b95bb9698234bc507dbc84210f89a4cadd6e1"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/APEX_CONFIG_INTEGRATION.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/APEX_CONFIG_INTEGRATION.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/APEX_CONFIG_INTEGRATION.md",
+      "size": 297634,
+      "sha256": "aa1ac19878cc7ed18dd0f15541f38a57ecd184a60a7510b6d59302fb9baf1bc4"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/APEX_MODULE_CONFIG_FRONTEND_API.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/APEX_MODULE_CONFIG_FRONTEND_API.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/APEX_MODULE_CONFIG_FRONTEND_API.md",
+      "size": 36744,
+      "sha256": "4986e0f0e65473e1dc8c7b2b44ef6bb1d7a7ffc0aabe25099dbdae487b8e2581"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/API.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/API.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/API.md",
+      "size": 58592,
+      "sha256": "83b1cc5f1799415874f7dd7c29f133bca1ae1b34d81b408fc5d9db1ca8202714"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/MODULE_CONTROL_FRONTEND_API.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/MODULE_CONTROL_FRONTEND_API.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/MODULE_CONTROL_FRONTEND_API.md",
+      "size": 8546,
+      "sha256": "11409fffba2b1911be7d166c321bf8ffa8bebba6241eb13f04eb400be5a6b0a0"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260910_config_safety_mvp.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260910_config_safety_mvp.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260910_config_safety_mvp.md",
+      "size": 9897,
+      "sha256": "56807201d123496daf5703fc56b1b27bdb7b0f5a7e62bcd20c29700640ea9dbc"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260910_unsecured_config_writes_switch.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260910_unsecured_config_writes_switch.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260910_unsecured_config_writes_switch.md",
+      "size": 3549,
+      "sha256": "b07ebb06b5dfcb7893b894c31c28350b9869258212c425ff57144b9f795acb41"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_cors_and_pro_robot_ip_defaults.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_cors_and_pro_robot_ip_defaults.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_cors_and_pro_robot_ip_defaults.md",
+      "size": 2159,
+      "sha256": "152c85c9758c1da522e38dd3f09d772a8c16c019e833dd3bd5c3480c8f46e2a2"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_docker_module_runtime.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_docker_module_runtime.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_docker_module_runtime.md",
+      "size": 7765,
+      "sha256": "b0ed36e7287a18706e9efe880435a911bb50122a4e086832fd47512b8c52be3b"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_dynamic_backend_bag_mount.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_dynamic_backend_bag_mount.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_dynamic_backend_bag_mount.md",
+      "size": 3742,
+      "sha256": "4338c9058b85dd063be08cd21e63da1da9412dc3d91aa2e4d4078d0946884d8f"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_runtime_paths_security_camera_slots.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_runtime_paths_security_camera_slots.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_runtime_paths_security_camera_slots.md",
+      "size": 4104,
+      "sha256": "a7a840c0fa4f678ed53e309e1d9729d190572c1b3e0c4dc995cc903f20f9dc82"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_tj_config_bag_storage_root.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_tj_config_bag_storage_root.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_tj_config_bag_storage_root.md",
+      "size": 2559,
+      "sha256": "cfe93abd2d8822cf61c2d2844a2d7e06160ba7010f81066b1c568e836a923fe5"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260914_beta_runtime_revision_dds.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260914_beta_runtime_revision_dds.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260914_beta_runtime_revision_dds.md",
+      "size": 6923,
+      "sha256": "30aa30f0f355a859eafb6e878e4c1db50c4d66b3edaebc8fef2b39ef231adb21"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260915_pro_recording_topic_whitelist.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260915_pro_recording_topic_whitelist.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260915_pro_recording_topic_whitelist.md",
+      "size": 6883,
+      "sha256": "76d6ba86828f41ba1dae25bd82e0235c3ea9ff5e0c81a87a6423d534bc32b56f"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260920_backend_connect_stand_geometry.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260920_backend_connect_stand_geometry.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260920_backend_connect_stand_geometry.md",
+      "size": 4456,
+      "sha256": "035d22053e0afd8b9330525bdda7329df7904d58d8ec8f15b805167a07c67c95"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260920_module_status_stopped_health.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260920_module_status_stopped_health.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260920_module_status_stopped_health.md",
+      "size": 6694,
+      "sha256": "67f03d99c9eb53d82fb67bc93c9ebf033878c79d5f6b8a66576365b87122240d"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260920_user_stand_derived_geometry.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260920_user_stand_derived_geometry.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260920_user_stand_derived_geometry.md",
+      "size": 8151,
+      "sha256": "3be57ceefc129ffa381d486ff47b71aea6dd3632f8a716135269f37d2d5820c0"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261009_camera_service_ownership.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261009_camera_service_ownership.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261009_camera_service_ownership.md",
+      "size": 8718,
+      "sha256": "4d0f03bb5944f547e3338a7301f0d7dce4f06c1132ed54656501e041b95034d0"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261009_unified_module_executor.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261009_unified_module_executor.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261009_unified_module_executor.md",
+      "size": 9758,
+      "sha256": "2dad1ddcf8ce667b1879de2246c11aef4fe7ad433622aacc4f8a7bac39565369"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261010_backend_boot_readiness.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261010_backend_boot_readiness.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261010_backend_boot_readiness.md",
+      "size": 7676,
+      "sha256": "8bff037bffeff167ab464725f46bf5d483d45cfa5f23cb2290b256bac787c384"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261010_common_runtime_identity.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261010_common_runtime_identity.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261010_common_runtime_identity.md",
+      "size": 7450,
+      "sha256": "585f4edc85fa3fbafb48944195b233435799f6bc2c30d0320470b1284980288b"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261012_tool_package_runtime.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261012_tool_package_runtime.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261012_tool_package_runtime.md",
+      "size": 4957,
+      "sha256": "a45ebabfee8a3a04042786dbd620670076b885ec977d1077c0a590a1258a50ee"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261013_recording_default_acl_other_closed.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261013_recording_default_acl_other_closed.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261013_recording_default_acl_other_closed.md",
+      "size": 6584,
+      "sha256": "094588edbc73fe68aa551d905e8f4b0abb817805e666a706d5c70e5606500f54"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261013_recording_setgid_runtime_group.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261013_recording_setgid_runtime_group.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261013_recording_setgid_runtime_group.md",
+      "size": 6329,
+      "sha256": "65514497eddd6ab5074c6db5aca71adccc0fa53c777142d33c3833e3ac6029a8"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261013_recording_start_failure_propagation.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261013_recording_start_failure_propagation.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261013_recording_start_failure_propagation.md",
+      "size": 5263,
+      "sha256": "f7c22670a184f2945420e28f884da86b62033c25dca11afceec0b101642d1dd0"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_config_apply_storage_preflight.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_config_apply_storage_preflight.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_config_apply_storage_preflight.md",
+      "size": 7054,
+      "sha256": "db8a0b83abd47eab14285f8bf235f9a782319bda53e0aac6dc5978a5caae5959"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_dnsmasq_graceful_stop.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_dnsmasq_graceful_stop.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_dnsmasq_graceful_stop.md",
+      "size": 5984,
+      "sha256": "5a688ee1a78a3b20bd1e2d3d5e0ed6c80f47b9a0341e6f9c78ae74d8eef48dfa"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_module_lifecycle_lock_scope.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_module_lifecycle_lock_scope.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_module_lifecycle_lock_scope.md",
+      "size": 7748,
+      "sha256": "5d89bb2d546df199e6d2c58fd4c6a298cf6dcd37234562c99c109476dbfe59e1"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_module_log_output_lifecycle.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_module_log_output_lifecycle.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_module_log_output_lifecycle.md",
+      "size": 7422,
+      "sha256": "e5d3180fbc7a9c1eb8705a9cfb54032063725a087264b64d2922d9e9515a4d16"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_module_log_precreate.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_module_log_precreate.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_module_log_precreate.md",
+      "size": 5391,
+      "sha256": "42589edd493c2174e93fcc545b453796964ee1090ef57c1800fc6479ac8fdaa1"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261015_gento_native_camera_core_adapter.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261015_gento_native_camera_core_adapter.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261015_gento_native_camera_core_adapter.md",
+      "size": 4396,
+      "sha256": "40740dcc9279ee8124a3eb0ae84cc5256a71d39cc433f0bf8ecc3f0f1266061a"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261016_gento_model_names.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261016_gento_model_names.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261016_gento_model_names.md",
+      "size": 2140,
+      "sha256": "a676c2e3044499a53a8b205015ea967be8cb0e140a571f17a3e2a2ab74d8815c"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261017_core_owned_sdk_runtime.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261017_core_owned_sdk_runtime.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261017_core_owned_sdk_runtime.md",
+      "size": 8272,
+      "sha256": "8fcae8d3d5aeee41ac042deeb45fc1148df55114faab0db728661aaf60fbcfba"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261030_independent_camera_configuration.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261030_independent_camera_configuration.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261030_independent_camera_configuration.md",
+      "size": 3015,
+      "sha256": "204b9c83365a31f4c625aa3f03b143473e0c360c1e5971fb6d43d107fc988eb5"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261031_independent_tool_configuration.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261031_independent_tool_configuration.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261031_independent_tool_configuration.md",
+      "size": 2241,
+      "sha256": "07885a899d753fa4fcd4682106ce2fd41b80c15ab0c411894f42dba86945f683"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261105_core_recording_storage_context.md",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261105_core_recording_storage_context.md",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261105_core_recording_storage_context.md",
+      "size": 4438,
+      "sha256": "93cdc098a2a31c02f8563193d7faacc5d09eda438a502a6c880f2af63dd8ba03"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/module_manifests/camera.docker_compose.yaml",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/module_manifests/camera.docker_compose.yaml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/module_manifests/camera.docker_compose.yaml",
+      "size": 151,
+      "sha256": "6c8fcd040e6ed2480c109db2956895a276407eb004cd54fb892ebe774e3ba4bf"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/module_manifests/camera.systemd.yaml",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/docs/module_manifests/camera.systemd.yaml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/docs/module_manifests/camera.systemd.yaml",
+      "size": 82,
+      "sha256": "24ed6087527065e7ea8856986e00e39ece1c87323321f48d677c4490d24c07c5"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/launch/robot_service.launch.py",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/launch/robot_service.launch.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/launch/robot_service.launch.py",
+      "size": 6499,
+      "sha256": "95e247845406400b08a10fb77fda1f156dd2d81164fd32050149fb3b6acbd5e6"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/package.xml",
+      "source": "/opt/kernelmind/apex/current/install/apex_backend/share/apex_backend/package.xml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/apex_backend/share/apex_backend/package.xml",
+      "size": 1408,
+      "sha256": "2266d664688c25b39d012c5b721b00f2f0ef5e8d161a1e00db47dd7e0658c385"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/Collimarker.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/Collimarker.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/Collimarker.idl",
+      "size": 330,
+      "sha256": "b763457d8f75b5387942b1d7a12cb3471414efb79b68a1513a092a3eb9076717"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/Collimarker.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/Collimarker.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/Collimarker.msg",
+      "size": 33,
+      "sha256": "464503307f2712784c7c454c63a83dd6ebcce2b43f1e6144b154df94f4ad71b4"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/IKRequest.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/IKRequest.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/IKRequest.idl",
+      "size": 1021,
+      "sha256": "729d3d38ce2b81a7a379224751fd5579abc10a0370e11d230c96cb9cdbefc0f5"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/IKRequest.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/IKRequest.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/IKRequest.msg",
+      "size": 460,
+      "sha256": "44b9178a17dbdf225e20f1375efd289eafc0323958a4ad299643528ffe094e2f"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/IKResult.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/IKResult.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/IKResult.idl",
+      "size": 459,
+      "sha256": "8346c9569c641bb84f9911a5a566b584313b4db9118c60dc3332ac06504bfb2d"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/IKResult.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/IKResult.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/IKResult.msg",
+      "size": 80,
+      "sha256": "27202f0cf5ac77e8654d3c023c581206f09a00a12684547bf7c9e433463009b4"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointTemperatures.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/JointTemperatures.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/JointTemperatures.idl",
+      "size": 506,
+      "sha256": "4f677394b2e9723919a46fcb35657ef803b05594494909195d0d545b058d5376"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointTemperatures.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/JointTemperatures.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/JointTemperatures.msg",
+      "size": 126,
+      "sha256": "1785720d09ace24e8d832ef82c66b9b7bb4367b402043d5cfddad1a79f3f49b3"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/Jointcmd.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/Jointcmd.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/Jointcmd.idl",
+      "size": 362,
+      "sha256": "4d70b33bd8f4fc873efdb1d6297f298b2cf88ed85ad64aef43c7ae69b2cd2054"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/Jointcmd.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/Jointcmd.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/Jointcmd.msg",
+      "size": 44,
+      "sha256": "fdadab2f130c79ec16aca8f312d03c58c1c26c99d4a1346d20b1a998540a87c2"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdArm.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/JointcmdArm.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/JointcmdArm.idl",
+      "size": 368,
+      "sha256": "537c807dbfc29325dc31ceb8a2516c144e1db2caa6abdcac1f13bc02a27ec200"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdArm.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/JointcmdArm.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/JointcmdArm.msg",
+      "size": 44,
+      "sha256": "fdadab2f130c79ec16aca8f312d03c58c1c26c99d4a1346d20b1a998540a87c2"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdBody.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/JointcmdBody.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/JointcmdBody.idl",
+      "size": 370,
+      "sha256": "a1f7a9fe4d626905aeef0edd37bcff799e73ee51f5b1e6755bde58cb15e2fe23"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdBody.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/JointcmdBody.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/JointcmdBody.msg",
+      "size": 46,
+      "sha256": "fc9e7f6505569483db29e86cb9840e69536556f351f4544a369d37126ba8070e"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdHead.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/JointcmdHead.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/JointcmdHead.idl",
+      "size": 370,
+      "sha256": "f08350210845683f565e48b258529e84e7836b24376c3ab95ed99e6997904ac3"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdHead.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/JointcmdHead.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/JointcmdHead.msg",
+      "size": 46,
+      "sha256": "914e4caea2b2905d573db957c646df67db3d44a6525fe4b712839ded91e82bbe"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdLift.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/JointcmdLift.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/JointcmdLift.idl",
+      "size": 370,
+      "sha256": "7b29fbc868c257b1eab411955ab06e2c72e273f91d394111344022dcba4a8bee"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdLift.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/JointcmdLift.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/JointcmdLift.msg",
+      "size": 46,
+      "sha256": "d34810e405ae102b186e7f8741dd65e4d235c10fc0bd21eebbe8eb5f787f2a4f"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/Jointfeedback.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/Jointfeedback.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/Jointfeedback.idl",
+      "size": 808,
+      "sha256": "e5b330ac15223a8a813954e7280282de0df5c4968ea4793191b7154d4971f7ff"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/Jointfeedback.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/Jointfeedback.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/Jointfeedback.msg",
+      "size": 312,
+      "sha256": "2a6a6a3bc64f918dcbba2b2517a145cf554304e10685feaeddd3f6cffd70e3f1"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/RobotFault.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/RobotFault.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/RobotFault.idl",
+      "size": 419,
+      "sha256": "0cd93cf1d61635258ffd6cc0f7f2724cf0e6c5bf3b6032786237821a41b6f366"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/RobotFault.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/RobotFault.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/RobotFault.msg",
+      "size": 127,
+      "sha256": "a75d0b41dd4f0ad839fd873cc42f1fed2b600cb17967fc5c30941fe6c52200fc"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/RobotInfo.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/RobotInfo.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/RobotInfo.idl",
+      "size": 401,
+      "sha256": "6094bf31d9ce4de3feb3a9717371e1c70cbc36b7fa3c27d101db522c9d31d54f"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/RobotInfo.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/RobotInfo.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/RobotInfo.msg",
+      "size": 101,
+      "sha256": "f92616e84275bbeb8caf403378e1fd14973d12c3c080013665d6125e53e163a9"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/VrBody.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/VrBody.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/VrBody.idl",
+      "size": 824,
+      "sha256": "5d9d92ce7354a35b2ad27c917d523355407230ecf92e6ef92cbacb7b449758d8"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/VrBody.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/VrBody.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/VrBody.msg",
+      "size": 352,
+      "sha256": "4ef7727adf6410f6f2f45f654bebe1039737642a3a78c7e4fb989b86bdbfd753"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/VrController.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/VrController.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/VrController.idl",
+      "size": 876,
+      "sha256": "d467670e0f0db4b6212521e3bead684186c959cccf4cc50800b024c6bab03e6b"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/VrController.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/msg/VrController.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/msg/VrController.msg",
+      "size": 264,
+      "sha256": "830e500cfb09804cb0c6d7738cc0f6160f4f924452fb27c6c8cc0e22244914e4"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/package.xml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/package.xml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/package.xml",
+      "size": 798,
+      "sha256": "919ebe75b26ec82f71596962c1550f1f93be67a2dc4aa764620145c91562fce5"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GentoReplay.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/GentoReplay.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/GentoReplay.idl",
+      "size": 394,
+      "sha256": "bc4647342ef8b5aeded770b7c71312c648367666bc50c5517e21868e81646521"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GentoReplay.srv",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/GentoReplay.srv",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/GentoReplay.srv",
+      "size": 78,
+      "sha256": "f8786e7efa49ecc692ecea478a59cf28f7c778c39106d32d8b4d79f6d1a39db9"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GentoReplay_Request.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/GentoReplay_Request.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/GentoReplay_Request.msg",
+      "size": 23,
+      "sha256": "1142c9a433a02431c249fe60c2cced83f83d69dd434554abfbaaead9497a84ba"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GentoReplay_Response.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/GentoReplay_Response.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/GentoReplay_Response.msg",
+      "size": 46,
+      "sha256": "43d1b797a921f2858de218622aa06c2c9f64b94577f4b3c2b419a0bce751cfe7"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults.idl",
+      "size": 510,
+      "sha256": "c6f87a8b8e81a902d8be562f4f42e83a80158aff117de32b3176bc294c33cd51"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults.srv",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults.srv",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults.srv",
+      "size": 81,
+      "sha256": "52cc6fa3c463397975f1938866d07e9502fd627ba352c4847a510115891885a7"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults_Request.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults_Request.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults_Request.msg",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults_Response.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults_Response.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults_Response.msg",
+      "size": 78,
+      "sha256": "86f333cb964a071c2e7863184322c16ef12061b3dadf23a06fce104d159d38e3"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Int.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/Int.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/Int.idl",
+      "size": 350,
+      "sha256": "8c1e3864dd153e3e2e59eb7e28b9c7a369af0bb946b4b0c9f15f2ff387bcabae"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Int.srv",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/Int.srv",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/Int.srv",
+      "size": 65,
+      "sha256": "ca0a5004b96a3183cd4ba365fefa5eea40dff0eaf4fe3912635af3578b5c2d57"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Int_Request.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/Int_Request.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/Int_Request.msg",
+      "size": 11,
+      "sha256": "12be18e5ee5606b19a9c2a8c3e05ad193c10dff60878ea4c421e98e8987be660"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Int_Response.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/Int_Response.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/Int_Response.msg",
+      "size": 46,
+      "sha256": "43d1b797a921f2858de218622aa06c2c9f64b94577f4b3c2b419a0bce751cfe7"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/JsonCommand.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/JsonCommand.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/JsonCommand.idl",
+      "size": 385,
+      "sha256": "39bb0dc401a192f1bfbe66fae5a6cf546eab569821e2db08e1197d1ed2b3b5c6"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/JsonCommand.srv",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/JsonCommand.srv",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/JsonCommand.srv",
+      "size": 71,
+      "sha256": "06298d56cc3f60d25cbc28b6a4c6aaa19ea61b390a372aac1c81d9a91b309dc3"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/JsonCommand_Request.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/JsonCommand_Request.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/JsonCommand_Request.msg",
+      "size": 20,
+      "sha256": "97ce4eb51a11c76944a36a6f7224d064a0b1b7df4500e43e2dfa94b451f26cff"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/JsonCommand_Response.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/JsonCommand_Response.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/JsonCommand_Response.msg",
+      "size": 48,
+      "sha256": "957c4ad7c1ad7ac67c973cdf4e73b49370dc30384dd608c91a89dac4a086f1d8"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode.idl",
+      "size": 418,
+      "sha256": "807fb1072b63386f05e2d55a20a93ae0093033a69f6e498cfa90061fb1880a0a"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode.srv",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode.srv",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode.srv",
+      "size": 55,
+      "sha256": "93678e5c14f072ec3794bd2a50a88d7fef420fa8377883105b942f98dd50a947"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode_Request.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode_Request.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode_Request.msg",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode_Response.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode_Response.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode_Response.msg",
+      "size": 48,
+      "sha256": "d2108478b9889c7d0648ac74254aeb9ce333d957c142865b2cf8c0fe9a9d9f43"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MoveJ.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/MoveJ.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/MoveJ.idl",
+      "size": 356,
+      "sha256": "f379639f6cd95496bde34a82f840ad60e054fc0bf2cc9e8bfe865aceec838b4e"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MoveJ.srv",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/MoveJ.srv",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/MoveJ.srv",
+      "size": 45,
+      "sha256": "db9f798f2db96d7d18dfc245218a2171bd3ba4d1fe47d620808c5090b431e68b"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MoveJ_Request.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/MoveJ_Request.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/MoveJ_Request.msg",
+      "size": 25,
+      "sha256": "92cb7e0f9f5f3a66981f5e6daf49f369144b54be5561f44673716acbe1a00f9b"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MoveJ_Response.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/MoveJ_Response.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/MoveJ_Response.msg",
+      "size": 14,
+      "sha256": "7cbdbb4008a7ffae3e9de91d3f76c149468f7184c38af6a719008cfd65cb4340"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Velratio.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/Velratio.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/Velratio.idl",
+      "size": 382,
+      "sha256": "39504c24f945f6e048282efe70446a29d71f981c3ef2d245c5d66db038361e58"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Velratio.srv",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/Velratio.srv",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/Velratio.srv",
+      "size": 75,
+      "sha256": "ee8d34966a50bbf425edb1250359c50ae10aa737aecc6df959eb9bf4eb37a123"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Velratio_Request.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/Velratio_Request.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/Velratio_Request.msg",
+      "size": 20,
+      "sha256": "6b07d48757fb27932e4f521cfa631c437e54cd19114624cca7a1fdc93b0c1086"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Velratio_Response.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/Velratio_Response.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/Velratio_Response.msg",
+      "size": 46,
+      "sha256": "43d1b797a921f2858de218622aa06c2c9f64b94577f4b3c2b419a0bce751cfe7"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/VideoCapture.idl",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/VideoCapture.idl",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/VideoCapture.idl",
+      "size": 384,
+      "sha256": "21424a2c63fda64ce57e867aa92ccac1ffbb366088027659454983e73f972ba6"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/VideoCapture.srv",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/VideoCapture.srv",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/VideoCapture.srv",
+      "size": 69,
+      "sha256": "928a2de533b2309b6d533fbfabef6de7570122d141039ffca406203aae83738c"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/VideoCapture_Request.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/VideoCapture_Request.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/VideoCapture_Request.msg",
+      "size": 32,
+      "sha256": "90ba3971b4adb8fb6b15949bd88afd0e9089c7428b419834638d3cb5cd8be0db"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/VideoCapture_Response.msg",
+      "source": "/opt/kernelmind/apex/current/install/marvin_msgs/share/marvin_msgs/srv/VideoCapture_Response.msg",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_msgs/share/marvin_msgs/srv/VideoCapture_Response.msg",
+      "size": 29,
+      "sha256": "569e72c53e47be4c4b3345de04468a67d44a8b3533a4d40b243b3a6e85911e58"
+    },
+    {
+      "path": "reference/robot_install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/collision_pairs.json",
+      "source": "/opt/kernelmind/apex/current/install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/collision_pairs.json",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/collision_pairs.json",
+      "size": 200,
+      "sha256": "b02fb9e62086ec920bfcc445c7f887628913cd385722a1f7b932c66b7045a727"
+    },
+    {
+      "path": "reference/robot_install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/ik_tasks.yaml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/ik_tasks.yaml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/ik_tasks.yaml",
+      "size": 3520,
+      "sha256": "61988922be6511a3607837cf6257e38ab6a2c9a71b61bf81df597ca95c190242"
+    },
+    {
+      "path": "reference/robot_install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/robot_param.yaml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/robot_param.yaml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/robot_param.yaml",
+      "size": 1340,
+      "sha256": "df60a448b24f31752026e5a57320e3d69c24450d65164b35fcfb78eee01c644f"
+    },
+    {
+      "path": "reference/robot_install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/velocity_limits.json",
+      "source": "/opt/kernelmind/apex/current/install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/velocity_limits.json",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/velocity_limits.json",
+      "size": 1033,
+      "sha256": "af597f7b46772e41d9a2cba612ab03e361241d1e192ac9d83ca21522b3827303"
+    },
+    {
+      "path": "reference/robot_install/marvin_qp_controller/share/marvin_qp_controller/package.xml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_qp_controller/share/marvin_qp_controller/package.xml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_qp_controller/share/marvin_qp_controller/package.xml",
+      "size": 1531,
+      "sha256": "d1def5bbad694718c62ea6459b8eff0362046f8d10531a23b7a7235e0178c0f9"
+    },
+    {
+      "path": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/config/marvin_robot.srdf",
+      "source": "/opt/kernelmind/apex/current/install/marvin_ros_control/share/marvin_ros_control/config/marvin_robot.srdf",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_ros_control/share/marvin_ros_control/config/marvin_robot.srdf",
+      "size": 8585,
+      "sha256": "b6d11b7f92c5420804d57a37153ec6b07d4dab061c4bef0efd1efe3b63c5a1ad"
+    },
+    {
+      "path": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/config/robot_param_luna_v3_680.yaml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_ros_control/share/marvin_ros_control/config/robot_param_luna_v3_680.yaml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_ros_control/share/marvin_ros_control/config/robot_param_luna_v3_680.yaml",
+      "size": 1486,
+      "sha256": "187d500e139dccb46d42b9080e3f798ebc2fbd6599c05531e4cfa4f7aff6537a"
+    },
+    {
+      "path": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/launch/bringup_control_gento_luna_v3_680.launch.py",
+      "source": "/opt/kernelmind/apex/current/install/marvin_ros_control/share/marvin_ros_control/launch/bringup_control_gento_luna_v3_680.launch.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_ros_control/share/marvin_ros_control/launch/bringup_control_gento_luna_v3_680.launch.py",
+      "size": 2503,
+      "sha256": "f7ccdbe4777c8ba1f2faf9c860500c31e7c0fe60c9b256d0069ae6f352e7e05a"
+    },
+    {
+      "path": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/package.xml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_ros_control/share/marvin_ros_control/package.xml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_ros_control/share/marvin_ros_control/package.xml",
+      "size": 1107,
+      "sha256": "3ec8be0234bd5fe563ba47deeb4b8d9c969a2932290e2537b9f77b71a4975d23"
+    },
+    {
+      "path": "reference/robot_install/marvin_teleop/share/marvin_teleop/config/luna_v3_680/robot_param.yaml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_teleop/share/marvin_teleop/config/luna_v3_680/robot_param.yaml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_teleop/share/marvin_teleop/config/luna_v3_680/robot_param.yaml",
+      "size": 1270,
+      "sha256": "e1d22c176aeccb393e8320db0d141ec242f6b2995ca33f6674e4db7c2825c70b"
+    },
+    {
+      "path": "reference/robot_install/marvin_teleop/share/marvin_teleop/launch/teleop_luna_v3_680.launch.py",
+      "source": "/opt/kernelmind/apex/current/install/marvin_teleop/share/marvin_teleop/launch/teleop_luna_v3_680.launch.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_teleop/share/marvin_teleop/launch/teleop_luna_v3_680.launch.py",
+      "size": 9831,
+      "sha256": "e1c14cf004af0984b11ba99ff0524f26724557987e34cc868b68e8914778049e"
+    },
+    {
+      "path": "reference/robot_install/marvin_teleop/share/marvin_teleop/package.xml",
+      "source": "/opt/kernelmind/apex/current/install/marvin_teleop/share/marvin_teleop/package.xml",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_teleop/share/marvin_teleop/package.xml",
+      "size": 1631,
+      "sha256": "000fe31812f7c582009412a188e8a79335a5e5b08cb6fbcecf16b70168e58c3b"
+    },
+    {
+      "path": "reference/robot_runtime/camera/README",
+      "source": "/opt/kernelmind/apex/camera/n1100/README",
+      "resolved_source": "/opt/kernelmind/apex/camera/n1100/README",
+      "size": 1092,
+      "sha256": "11064a215e2ee0f27277c11aa338dae55f9a94de23e99e033b27fd014c9460b5"
+    },
+    {
+      "path": "reference/robot_runtime/camera/camera-manifest-n1100.json",
+      "source": "/opt/kernelmind/apex/camera/n1100/camera-manifest-n1100.json",
+      "resolved_source": "/opt/kernelmind/apex/camera/n1100/camera-manifest-n1100.json",
+      "size": 953,
+      "sha256": "43c5ee967d343e7ddba1d29c1c6abdd82854887de19ad5890c6afa01af937d0e"
+    },
+    {
+      "path": "reference/robot_runtime/sdk/lib/libGentoSDK.so",
+      "source": "/opt/kernelmind/apex/current/sdk/lib/libGentoSDK.so",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/sdk/lib/libGentoSDK.so",
+      "size": 675728,
+      "sha256": "3a60f8f80f69a9168817e5cba1dacd27d4437f973c2dceee0b875b1577aad256"
+    },
+    {
+      "path": "reference/robot_runtime/sdk/sdk-manifest.json",
+      "source": "/opt/kernelmind/apex/current/sdk/sdk-manifest.json",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/sdk/sdk-manifest.json",
+      "size": 246,
+      "sha256": "8e014587cdea90219edec51fb160ea8a0f5561728c2f0aa465ab561b4c79561f"
+    }
+  ]
+}

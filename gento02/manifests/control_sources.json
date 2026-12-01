@@ -1,0 +1,36 @@
+{
+  "host": "ms-thor",
+  "architecture": "aarch64",
+  "captured_at_utc": "2026-11-12T06:01:47.966290+00:00",
+  "release_path": "/opt/kernelmind/apex/releases/1.1.7.4",
+  "files": [
+    {
+      "path": "observations/control_20261112/ros_graph.txt",
+      "source": "/tmp/gento02-graph.txt",
+      "resolved_source": "/tmp/gento02-graph.txt",
+      "size": 14602,
+      "sha256": "32b6f3cecac898ab32834cdd922b325d83778738fe070d42a3587e8e5cae38f8"
+    },
+    {
+      "path": "observations/control_20261112/ros_nodes.txt",
+      "source": "/tmp/gento02-nodes.txt",
+      "resolved_source": "/tmp/gento02-nodes.txt",
+      "size": 4298,
+      "sha256": "dddf491a2de261598ad28556d92736f4fb73bdf454f1680896a95b119dfc561a"
+    },
+    {
+      "path": "reference/control/home_model.py",
+      "source": "/opt/kernelmind/apex/current/install/marvin_teleop/share/marvin_teleop/home_extension/home_model.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_teleop/share/marvin_teleop/home_extension/home_model.py",
+      "size": 7425,
+      "sha256": "5c561342b587788077ae246854fb0d472316ac85473a28b3e353f7452d7adbf4"
+    },
+    {
+      "path": "reference/control/robot_jog_gui.py",
+      "source": "/opt/kernelmind/apex/current/install/marvin_ros_control/lib/marvin_ros_control/robot_jog_gui.py",
+      "resolved_source": "/opt/kernelmind/apex/releases/1.1.7.4/install/marvin_ros_control/lib/marvin_ros_control/robot_jog_gui.py",
+      "size": 9746,
+      "sha256": "9f3945f4309626b1dc067278361d6fc7133708d1a7a99a6d223696994defa8da"
+    }
+  ]
+}

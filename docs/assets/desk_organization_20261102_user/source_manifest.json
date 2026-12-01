@@ -1,0 +1,356 @@
+{
+  "source": "user_provided_photos",
+  "source_message_time_utc": "2026-11-02T08:37:10.020Z",
+  "photo_count": 9,
+  "task_order": [
+    "大头笔",
+    "橡皮擦",
+    "充电器",
+    "涂改液",
+    "笔袋",
+    "订书机",
+    "书本",
+    "纸巾"
+  ],
+  "photos": [
+    {
+      "user_photo_number": 1,
+      "file": "01_initial.png",
+      "sha256": "6632bc4a97df6354123b5375d0fc80c4af1070c5f0a1e98c546ec6354009df9c",
+      "dimensions": [
+        1707,
+        1280
+      ],
+      "role": "initial",
+      "step": null
+    },
+    {
+      "user_photo_number": 2,
+      "file": "02_step_01_pen.png",
+      "sha256": "0b02314495914508ef0d0cfe070e7b70ed7172dfdf88afe213680a6f4df45744",
+      "dimensions": [
+        1707,
+        1280
+      ],
+      "role": "after_step",
+      "step": 1
+    },
+    {
+      "user_photo_number": 3,
+      "file": "03_step_02_eraser.png",
+      "sha256": "614f5b5c6f832afd5a8aefae91878f845832f147e8f24171dd31a099fca642c6",
+      "dimensions": [
+        1707,
+        1280
+      ],
+      "role": "after_step",
+      "step": 2
+    },
+    {
+      "user_photo_number": 4,
+      "file": "04_step_03_charger.png",
+      "sha256": "8d8fee0a4cde886d8bbd34b5169a549d74e9b346b5eedf040b3482be28f102bd",
+      "dimensions": [
+        1707,
+        1280
+      ],
+      "role": "after_step",
+      "step": 3
+    },
+    {
+      "user_photo_number": 5,
+      "file": "05_step_04_correction_fluid.png",
+      "sha256": "5433aa6929cb195fd69995b8b6cb27a24d9b3a61435653cbab3009dbd775c475",
+      "dimensions": [
+        1707,
+        1280
+      ],
+      "role": "after_step",
+      "step": 4
+    },
+    {
+      "user_photo_number": 6,
+      "file": "06_step_05_pencil_case.png",
+      "sha256": "608a2d506ed356c18cbff5e76ce85da23ba2d5ab9927ba9296e9fa1865290860",
+      "dimensions": [
+        1707,
+        1280
+      ],
+      "role": "after_step",
+      "step": 5
+    },
+    {
+      "user_photo_number": 7,
+      "file": "07_step_06_stapler.png",
+      "sha256": "e88c03fedc54ac4933e7edc9a9d8e6bef81cc94cfc13d998ffe617969114c55e",
+      "dimensions": [
+        1707,
+        1280
+      ],
+      "role": "after_step",
+      "step": 6
+    },
+    {
+      "user_photo_number": 8,
+      "file": "08_step_07_book.png",
+      "sha256": "5ccbd18d7489c86f85be5f2f52f8c566199238dbbf1701419cac5c6dbcf9ded6",
+      "dimensions": [
+        1707,
+        1280
+      ],
+      "role": "after_step",
+      "step": 7
+    },
+    {
+      "user_photo_number": 9,
+      "file": "09_step_08_tissue.png",
+      "sha256": "334704924ff0a1a29f5a20f99180934cc0fa8b5aa30112c2020548f716f42011",
+      "dimensions": [
+        1707,
+        1280
+      ],
+      "role": "after_step",
+      "step": 8
+    }
+  ],
+  "annotations": [
+    {
+      "file": "initial_annotated.jpg",
+      "source_photo": "01_initial.png",
+      "label_meaning": "task_step_1_to_8",
+      "boxes_in_source_pixels": [
+        {
+          "step": 1,
+          "object": "大头笔",
+          "xyxy": [
+            572,
+            841,
+            661,
+            1187
+          ],
+          "badge_xy": [
+            555,
+            854
+          ]
+        },
+        {
+          "step": 2,
+          "object": "橡皮擦",
+          "xyxy": [
+            732,
+            1055,
+            827,
+            1121
+          ],
+          "badge_xy": [
+            854,
+            1114
+          ]
+        },
+        {
+          "step": 3,
+          "object": "充电器",
+          "xyxy": [
+            752,
+            806,
+            842,
+            916
+          ],
+          "badge_xy": [
+            870,
+            815
+          ]
+        },
+        {
+          "step": 4,
+          "object": "涂改液",
+          "xyxy": [
+            367,
+            881,
+            483,
+            1150
+          ],
+          "badge_xy": [
+            348,
+            881
+          ]
+        },
+        {
+          "step": 5,
+          "object": "笔袋",
+          "xyxy": [
+            3,
+            673,
+            355,
+            1257
+          ],
+          "badge_xy": [
+            55,
+            690
+          ]
+        },
+        {
+          "step": 6,
+          "object": "订书机",
+          "xyxy": [
+            930,
+            862,
+            1030,
+            1190
+          ],
+          "badge_xy": [
+            1053,
+            891
+          ]
+        },
+        {
+          "step": 7,
+          "object": "书本",
+          "xyxy": [
+            1119,
+            802,
+            1600,
+            1277
+          ],
+          "badge_xy": [
+            1102,
+            808
+          ]
+        },
+        {
+          "step": 8,
+          "object": "纸巾",
+          "xyxy": [
+            1510,
+            716,
+            1690,
+            891
+          ],
+          "badge_xy": [
+            1670,
+            698
+          ]
+        }
+      ]
+    },
+    {
+      "file": "final_annotated.jpg",
+      "source_photo": "09_step_08_tissue.png",
+      "label_meaning": "task_step_1_to_8",
+      "boxes_in_source_pixels": [
+        {
+          "step": 1,
+          "object": "大头笔",
+          "xyxy": [
+            400,
+            137,
+            581,
+            366
+          ],
+          "badge_xy": [
+            377,
+            147
+          ]
+        },
+        {
+          "step": 2,
+          "object": "橡皮擦",
+          "xyxy": [
+            456,
+            377,
+            538,
+            433
+          ],
+          "badge_xy": [
+            434,
+            398
+          ]
+        },
+        {
+          "step": 3,
+          "object": "充电器",
+          "xyxy": [
+            604,
+            330,
+            685,
+            428
+          ],
+          "badge_xy": [
+            710,
+            332
+          ]
+        },
+        {
+          "step": 4,
+          "object": "涂改液",
+          "xyxy": [
+            506,
+            437,
+            733,
+            491
+          ],
+          "badge_xy": [
+            756,
+            470
+          ]
+        },
+        {
+          "step": 5,
+          "object": "笔袋",
+          "xyxy": [
+            418,
+            496,
+            667,
+            732
+          ],
+          "badge_xy": [
+            404,
+            708
+          ]
+        },
+        {
+          "step": 6,
+          "object": "订书机",
+          "xyxy": [
+            686,
+            497,
+            756,
+            675
+          ],
+          "badge_xy": [
+            777,
+            640
+          ]
+        },
+        {
+          "step": 7,
+          "object": "书本",
+          "xyxy": [
+            877,
+            234,
+            979,
+            678
+          ],
+          "badge_xy": [
+            1006,
+            309
+          ]
+        },
+        {
+          "step": 8,
+          "object": "纸巾",
+          "xyxy": [
+            1141,
+            456,
+            1491,
+            725
+          ],
+          "badge_xy": [
+            1524,
+            471
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4992 @@
+{
+  "created_at_utc": "2026-11-12T10:51:19.765094+00:00",
+  "purpose": "Gento implementation, official resources and verification evidence; shared G1 code stays in workspace",
+  "excluded_directories": [
+    ".pytest_cache",
+    ".ruff_cache",
+    ".runtime",
+    "__pycache__",
+    "runs"
+  ],
+  "excluded_files": [
+    "*.pyc",
+    "manifests/bundle_files.json"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 35,
+      "sha256": "f39205c2f7f2d00ceac76bb49985439a4e9defb6fd1cb4aa399b639f4fc6383c"
+    },
+    {
+      "path": "README.md",
+      "size": 7030,
+      "sha256": "15d4e653e681253f42219d5851b043b3cff18b08a986f0cfb5be6879b4e2ce19"
+    },
+    {
+      "path": "assets/marvin_description/launch/description_only_GentoLunaV3_680.launch.py",
+      "size": 1987,
+      "sha256": "047f730e51e7500fefa9e5fa8fde3bd6ab066fe4195c313cb6066637610987e0"
+    },
+    {
+      "path": "assets/marvin_description/launch/displayGentoLunaV3_680.launch.py",
+      "size": 1757,
+      "sha256": "ad03e5dbb8e053b94bad2710fe2f8f151e5185bfbf1b17258e12cb75458af96c"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Base_L.STL",
+      "size": 1664584,
+      "sha256": "268a09e335f69f1509be7cc47e2c039e00647f8fb49c7fafadcf53f164532baa"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Base_R.STL",
+      "size": 1664584,
+      "sha256": "268a09e335f69f1509be7cc47e2c039e00647f8fb49c7fafadcf53f164532baa"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C1_Link.STL",
+      "size": 233684,
+      "sha256": "052e10cd98861a71715555bf814c5ede75c69e8b05ee98c882bf750eea475e11"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C2_Link.STL",
+      "size": 233684,
+      "sha256": "1c023ddca5078ee68870275a4a899b3752adb361f234f09d0ca68c0b0dd92ac1"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C3_Link.STL",
+      "size": 233684,
+      "sha256": "ce48f0cf8debce8f9d644fde89e0ff10e3547c6a7ffb9ac33a7579672e80083f"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C4_Link.STL",
+      "size": 233684,
+      "sha256": "6d8d51b867a6d853c4fac66dafeb7fa5ad4b5031b194e2c8de4fb53c03d54ca9"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C5_Link.STL",
+      "size": 233684,
+      "sha256": "d4f52d00c87517fe06c7ec49d18aba5b2dbf0286e40b47e33c90e94f3780b0bf"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C6_Link.STL",
+      "size": 233684,
+      "sha256": "c2393f3db18f262e7da5894eb57ba64913909875788bf5c7999cecf788f61921"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C7_Link.STL",
+      "size": 233684,
+      "sha256": "e810a876a92f6967dec2869372acd38b79e3af28292ebb1147f95a0ae701555e"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/C8_Link.STL",
+      "size": 233684,
+      "sha256": "3f6d07c99ff997421c3df5a08ba800ccc0e4a51b84110b0068e7e5f331e42788"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Head_J1_Link.STL",
+      "size": 132884,
+      "sha256": "68428561addf6ef7b374e2b330129b40e21a3f941a7d450555c0ececb2886cb9"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Head_J2_Link.STL",
+      "size": 599284,
+      "sha256": "85a2a05d54bd7beb1ab626a4d6178b2b12888fe7ab55bbfe67fb2beb26430bcd"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/IMU_Link.STL",
+      "size": 1856084,
+      "sha256": "f8c62f71280e75762ba9e2461fce09d185941b1e07f5bdd24091f54e33e184a9"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Leg_J1_Link.STL",
+      "size": 1578384,
+      "sha256": "d1fcc3d776957305ecd6e2745cf91657ccaaf9d2998a434bb9fda0b5fa18552d"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Leg_J2_Link.STL",
+      "size": 1250584,
+      "sha256": "5971b7c956ff06ef93685b11707a219afadb4c13dfb575af470eed1b28e5cea2"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Leg_J3_Link.STL",
+      "size": 1469784,
+      "sha256": "25914336d282224b84d8b1ab4ce2f04d0f15e499a81a14a17051c8b219e063f2"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Leg_J4_Link.STL",
+      "size": 846584,
+      "sha256": "8898bbeffe7c4e439ff982e7974016406bafd4d6faf768dfe03cf25e556edbf6"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Leg_J5_Link.STL",
+      "size": 1776684,
+      "sha256": "6adb91d160a7e9b3adb06da3a7736e41c657a170b7ecd6e372d6358316ca4742"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Leg_J6_Link.STL",
+      "size": 539684,
+      "sha256": "1280c036702117c3945f8721150f8b21816535de57fa3642a4b3fd8e16f8f5cb"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link1_L.STL",
+      "size": 658384,
+      "sha256": "d34b22db1280e233435425c8ecc94f4323652458dbae6a767cd04ed18c9b1f81"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link1_R.STL",
+      "size": 658384,
+      "sha256": "3e64da8f8dfbd1d1ed4ff9deb41d5ba6a48f28f2fdb7c31cdf68e1ddec191a76"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link2_L.STL",
+      "size": 2771184,
+      "sha256": "75e99bb1a7d2ef0d5c4e5bfc30afc5e396acfa6b5cfd3ad9973b01d551550ed0"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link2_R.STL",
+      "size": 2771184,
+      "sha256": "75e99bb1a7d2ef0d5c4e5bfc30afc5e396acfa6b5cfd3ad9973b01d551550ed0"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link3_L.STL",
+      "size": 890484,
+      "sha256": "9c17cdd2c293f8d0ef9535c892edf09dae65a209b7a740504abfb34fffa13cf7"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link3_R.STL",
+      "size": 890484,
+      "sha256": "9c17cdd2c293f8d0ef9535c892edf09dae65a209b7a740504abfb34fffa13cf7"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link4_L.STL",
+      "size": 2937684,
+      "sha256": "aafd2b1869e350979c38f540e4f8c38a948dd3abb043cd66034d87066737ea54"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link4_R.STL",
+      "size": 2937684,
+      "sha256": "aafd2b1869e350979c38f540e4f8c38a948dd3abb043cd66034d87066737ea54"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link5_L.STL",
+      "size": 1108284,
+      "sha256": "f69eaea9cfe6ff92ef49cd7b77ac576a3a1d67aa1e80c8b6ba42dc92833b3884"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link5_R.STL",
+      "size": 1200084,
+      "sha256": "5c2b41a04aa6116813990720d07ac9c73b54da427c7bfd004fd6c1441f60a17b"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link6_L.STL",
+      "size": 513584,
+      "sha256": "370d1ca5e176d3661d72acb06805b9e7066380358995ff44612b0f114127820d"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link6_R.STL",
+      "size": 513584,
+      "sha256": "b358d960a7b48bc01a91ba8595601ba8636eaef6374c440ee47b59d3d94d96c3"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link7_L.STL",
+      "size": 3305684,
+      "sha256": "9a304a3eddd05288f92318b3bdab57fe43e6ced8b45ab5c6fe9ed682e85e68e6"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/Link7_R.STL",
+      "size": 3258584,
+      "sha256": "b5800d74d62b8749c6449d8cef9a4ab9e6a78fe32bf2277ee29ca27d4e55a0ff"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/TCP_Link_L.STL",
+      "size": 6284,
+      "sha256": "131ee3817f88b2f8e72f7f4831b8779f4dfae2afabaf170a7a0a7306a2e2e309"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/TCP_Link_R.STL",
+      "size": 6284,
+      "sha256": "131ee3817f88b2f8e72f7f4831b8779f4dfae2afabaf170a7a0a7306a2e2e309"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/XJ_Link.STL",
+      "size": 348384,
+      "sha256": "458eaae82acd2fc5e235cf54cf8c9bbbe9ba346d7ccb3f1850ba1578634fa308"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/YLD_Link.STL",
+      "size": 2155934,
+      "sha256": "2bc6a28ab1d2a1901a5210b0f70070d732e015637054f53ce294db999317470a"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/ZLD_Link.STL",
+      "size": 2155934,
+      "sha256": "a65012bf675ac01af4f1301c5ba26ac0ab627068160eac89a86650d8c200abcd"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/base_Link.STL",
+      "size": 26914534,
+      "sha256": "d938da996e64d7ca106f6033ff2127c2e0effe04fc2a264ad1b59f1eb9c89694"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/base_link_vis_1.STL",
+      "size": 9500084,
+      "sha256": "35ef4bcdd893d89ad5c24df0c29b134d2a967f7f9604bc68d61bb281eeb57cf7"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/base_link_vis_2.STL",
+      "size": 9500084,
+      "sha256": "c78375556bf5035210d065200d5cd376327d4289d7ed2d44d9931d9950be0cef"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/base_link_vis_3.STL",
+      "size": 7914534,
+      "sha256": "e0c9a4dad78166283768e20d93e54f68acf573a4bd5474ac45d66310fea88be9"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/front_left_wheel_Link_1.STL",
+      "size": 666484,
+      "sha256": "5183fe8fb167710d35468702890d61d0cf565ede45a96a0fcb68e49b3f2f3155"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/front_left_wheel_Link_2.STL",
+      "size": 723984,
+      "sha256": "a913e79a4bfee9f5cf8424a6e12a06c51f4bd00e0c664801866147bbdf1feab5"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/front_right_wheel_Link_1.STL",
+      "size": 666484,
+      "sha256": "d595cd013bcdd4a2d5a82ab7634ce22368f1185363c05c39b1a0825abbfa600e"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/front_right_wheel_Link_2.STL",
+      "size": 723984,
+      "sha256": "f2abde35be39a1502783f24155e04ac9e2048dbdcbb89c6a665c94e5f8ed2049"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/rear_left_wheel_Link_1.STL",
+      "size": 666484,
+      "sha256": "5183fe8fb167710d35468702890d61d0cf565ede45a96a0fcb68e49b3f2f3155"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/rear_left_wheel_Link_2.STL",
+      "size": 723984,
+      "sha256": "31680aa1241598fa81e5fa15f0414bed48254d6b42c2f374c1b52ac6cb48b64b"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/rear_right_wheel_Link_1.STL",
+      "size": 666484,
+      "sha256": "d595cd013bcdd4a2d5a82ab7634ce22368f1185363c05c39b1a0825abbfa600e"
+    },
+    {
+      "path": "assets/marvin_description/meshes/Gento_Luna_v3_680/rear_right_wheel_Link_2.STL",
+      "size": 723984,
+      "sha256": "3097cf99d2d418323bae7ccb98d78077d53125ce2689eae625beb1cd291401f3"
+    },
+    {
+      "path": "assets/marvin_description/mjcf/Gento_Luna_v3_680/Gento_Luna_v3_680.xml",
+      "size": 45495,
+      "sha256": "7602f2cad18832840d93c7a599f4e8d17f1a12e2a0dd3405b2219cba265c3008"
+    },
+    {
+      "path": "assets/marvin_description/mjcf/Gento_Luna_v3_680/Gento_Luna_v3_680_sim.xml",
+      "size": 42535,
+      "sha256": "ba66cb868974856ded76597b3649377e1a20eb27487a21d9d0f338ab12055aa7"
+    },
+    {
+      "path": "assets/marvin_description/mjcf/Gento_Luna_v3_680/scene_teleop_luna_v3_680.xml",
+      "size": 2493,
+      "sha256": "fe61948b3c5b1cedfca844a85f54114a68f5982f0bdd1d13c06918f272b690e5"
+    },
+    {
+      "path": "assets/marvin_description/mjcf/Gento_Luna_v3_680/scene_teleop_luna_v3_680_sim.xml",
+      "size": 2497,
+      "sha256": "ae95c9948f8541c6502390cc1b0ef8ecdbfcb25c18d99c41553f94d10962b970"
+    },
+    {
+      "path": "assets/marvin_description/package.xml",
+      "size": 528,
+      "sha256": "9b1ca4394145ce0fa6cda42f43c7478c389a6e35e88e1c0f4b3e17628f164251"
+    },
+    {
+      "path": "assets/marvin_description/urdf/Gento_Luna_v3_680/Gento_Luna_v3_680.urdf",
+      "size": 54160,
+      "sha256": "5d7042aae5372321a7fb784f83ba4c7d6c5b229b3915fec2d7bef7f04d38b75b"
+    },
+    {
+      "path": "assets/marvin_description/urdf/Gento_Luna_v3_680/joint_signs.json",
+      "size": 468,
+      "sha256": "b0a35d5d650391a50bfb4b3ceb95419f0f3143491896c201a0311a33191d5f1b"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/argus_devices.json",
+      "size": 408,
+      "sha256": "65a5281a818a003ad5235a0f4677863bd92312671a0a7dab3b35422dd2a55a1b"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/calibration.json",
+      "size": 10382,
+      "sha256": "152df3939c564a5fad9011a1188f276c830e365c752f6a7961f30cd5d63dc70b"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/raw.json",
+      "size": 14528,
+      "sha256": "4d32e053c24625e4d913fc74d11260c36dc19dfcd47e56fe9a55e5abf673f760"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/video12.bin",
+      "size": 644,
+      "sha256": "f5b4f5ab58a8a09ef7270b9284440096c72bd1271e4897e45b823c3b10fca6e2"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/video13.bin",
+      "size": 644,
+      "sha256": "f5b4f5ab58a8a09ef7270b9284440096c72bd1271e4897e45b823c3b10fca6e2"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/video14.bin",
+      "size": 644,
+      "sha256": "413a96902efcdb8ae4186bfef6df36b25cfdadf4286a199e30d29385583c0cbc"
+    },
+    {
+      "path": "config/calibration/gmsl_factory/video15.bin",
+      "size": 644,
+      "sha256": "bb86cc661eeeab359c04ed02be428335ef3b673b9afcfc3e111d28885b3fdde9"
+    },
+    {
+      "path": "config/calibration/index.json",
+      "size": 17911,
+      "sha256": "d7c41e63b553927c6d1d26a42760cf859cee1ff8e95eda53417d995edeee0756"
+    },
+    {
+      "path": "config/calibration/realsense_enumerate_devices.txt",
+      "size": 42916,
+      "sha256": "4ee677a30579aee80999e75687484f911fb3fcfe5975d6f1f3b33a38e06727ca"
+    },
+    {
+      "path": "config/calibration/realsense_factory.json",
+      "size": 390098,
+      "sha256": "2be7572166e3888a6605ba9bf27a79c7826638e0c93f4e52c8bae538ca8cac16"
+    },
+    {
+      "path": "config/joint_mapping.json",
+      "size": 12464,
+      "sha256": "22d663f0e46734f6b6f4eb148d5f9068b4eed95638092806513fca7a3f596d60"
+    },
+    {
+      "path": "config/robot.json",
+      "size": 10074,
+      "sha256": "c95d3658d4ef517e40b2db4779e77eedd5c957d6b440cd7d44e89fc50c7ec7e0"
+    },
+    {
+      "path": "config/robot_snapshot/apex-camera/applied/params.yaml",
+      "size": 3486,
+      "sha256": "1b913b81622ebcc890b85ba30bf26d2f406e5c5cad6eff3aed07de2fc3731993"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/applied/qp_controller.yaml",
+      "size": 27,
+      "sha256": "e31367284905611293faaf32727200b827fb7d7aa4e40cfb77d564b2e5674a53"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/applied/qp_ik_tasks.yaml",
+      "size": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/applied/recording_playback.yaml",
+      "size": 623,
+      "sha256": "beba32f207e55f032347a2f7eb9cf35664237bc26134abd3bd9d069515e15a9c"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/applied/robot_control.yaml",
+      "size": 1116,
+      "sha256": "e8932a5a1f38d79df01d9cd7caaf782bc7d98a002b4924a2b247278ce2157b62"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/applied/runtime_selected.json",
+      "size": 751,
+      "sha256": "c5738cd621dff1a4210093202685d7be9d56f605529e0af8123cdb5a9af861e1"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/applied/teleop.yaml",
+      "size": 27,
+      "sha256": "e31367284905611293faaf32727200b827fb7d7aa4e40cfb77d564b2e5674a53"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/config.yaml",
+      "size": 26906,
+      "sha256": "b05c6d6db7f174d990add1523d9ae36a96b2214360518d72f1050155ef63bcf9"
+    },
+    {
+      "path": "config/robot_snapshot/apex-core/state.json",
+      "size": 249,
+      "sha256": "c5f6b4fb1168e26bb29e169604645d5d85498fabca854a754891cc45d9722eb5"
+    },
+    {
+      "path": "config/robot_snapshot/apex-tool/applied/dm_gripper.yaml",
+      "size": 517,
+      "sha256": "13985eeade621213fb5de83472deed004565bf8320af41c145a2975883b16128"
+    },
+    {
+      "path": "config/robot_snapshot/apex-tool/config.yaml",
+      "size": 6179,
+      "sha256": "04047715b3e286b102a24598be1e178fafec2e9e8d6f7057ee40bb731e093516"
+    },
+    {
+      "path": "config/robot_snapshot/apex-tool/state.json",
+      "size": 23,
+      "sha256": "6a864d9b41cfa359d5543474ee57f9779d3ba2b9bfa0240339542245187f0207"
+    },
+    {
+      "path": "config/robot_snapshot/api/camera_config.json",
+      "size": 5336,
+      "sha256": "657514bfbeb6e5959bf673373f9aa894d769a27fceadb85d1411d01a0ca75b2a"
+    },
+    {
+      "path": "config/robot_snapshot/api/camera_runtime.json",
+      "size": 846,
+      "sha256": "9299c01b108a188682450b97a843af7881293234b01cef4b3466fa0137448bad"
+    },
+    {
+      "path": "config/robot_snapshot/api/modules.json",
+      "size": 5152,
+      "sha256": "fd1bbd8706b49b8d7bb861a1fe0a7e7f6ee6e8930e63797bf21d88927a4c6a40"
+    },
+    {
+      "path": "config/robot_snapshot/api/openapi.json",
+      "size": 51620,
+      "sha256": "96358e2b7583ddf4390251680dde8fe04805f56a0977f0c5cd65521588be8dc0"
+    },
+    {
+      "path": "config/robot_snapshot/api/robot_status.json",
+      "size": 2003,
+      "sha256": "d7de394f0f16de846081784f878cbce8405cead49b5348ae1f1e8d70d7da27b8"
+    },
+    {
+      "path": "config/robot_snapshot/api/tool_runtime.json",
+      "size": 313,
+      "sha256": "25e0eecac444bf515eaf115ec367f13ed896ae5eb25e50f8e2af48d3fa06f716"
+    },
+    {
+      "path": "config/ssh_known_hosts",
+      "size": 94,
+      "sha256": "c9a8122da889ddc3491458b2e9b96ca18b25731306d00c7d6706d98bdef196cb"
+    },
+    {
+      "path": "docs/CAMERA_CALIBRATION.md",
+      "size": 9105,
+      "sha256": "ea60e8d49620d0a51a4f702449b7a43e5d056d98b05f293900502017f98d90db"
+    },
+    {
+      "path": "docs/CONTROL.md",
+      "size": 19306,
+      "sha256": "6cf4e42953cbfe2bcce93c0a40426392deea4a82d82bc731f8920f503263be95"
+    },
+    {
+      "path": "docs/INTEGRATION.md",
+      "size": 11465,
+      "sha256": "30e7801819e4a1c3ca004f860893036de1c18b4adecf16bd034238ea4c182cad"
+    },
+    {
+      "path": "docs/MANIPULATION.md",
+      "size": 7019,
+      "sha256": "b784bcb1ba5ede082e165b5cc07e8da542c0e57c11c9cd0ac1aa57946b9da485"
+    },
+    {
+      "path": "gento_agent/__init__.py",
+      "size": 71,
+      "sha256": "2872552db86d90491663aa481cedb4d560d3ae3d757cc457223419337053bc8c"
+    },
+    {
+      "path": "gento_agent/backend.py",
+      "size": 11060,
+      "sha256": "6a3ea04056422cf3d2f52126fd90b0475dc22f1a07537cc7f6ab2ae0072f1337"
+    },
+    {
+      "path": "gento_agent/bridge.py",
+      "size": 16943,
+      "sha256": "e81a57466a6d8585f59c140ab25173342a9a7ddd0f4a630259b11fc3dfc2ea83"
+    },
+    {
+      "path": "gento_agent/bridge_core.py",
+      "size": 12930,
+      "sha256": "3a8ff2d4b8482bdbee0077ecac13b8143041ad7a8f6aebcadc8a743222b1ef64"
+    },
+    {
+      "path": "gento_agent/camera.py",
+      "size": 5380,
+      "sha256": "514cc778c9804d97363082a0a00932905d0e10321dad555c22f21ba473ae268c"
+    },
+    {
+      "path": "gento_agent/camera_cache.py",
+      "size": 4197,
+      "sha256": "5e2e07a5919c01b33edfbab406f837cce81496e6b356ba6b725bf4bda43e3377"
+    },
+    {
+      "path": "gento_agent/camera_server.py",
+      "size": 3414,
+      "sha256": "9e3ae9bd2ac6e1af4ba3fdde17eb906150c5ad1e9b59b14bf21839809ffad91a"
+    },
+    {
+      "path": "gento_agent/cartesian.py",
+      "size": 4206,
+      "sha256": "a98ab55fcee94355e6aabeb84edc14f094633b00f3fc32b252418c7301ac6633"
+    },
+    {
+      "path": "gento_agent/control.py",
+      "size": 4612,
+      "sha256": "ae55c219c29e08935a6a1829caf19bd3fb2bc4bf1da30a92c4dabc0a6475549a"
+    },
+    {
+      "path": "gento_agent/geometry_worker.py",
+      "size": 7245,
+      "sha256": "086d991a3ed6a3fa514aca830187e5479224bcbbe37638773d34d84ded627c2a"
+    },
+    {
+      "path": "gento_agent/gripper.py",
+      "size": 11081,
+      "sha256": "a7c5c4af93a48784bb0acb96123f8fe41e373c1b62edb3c8d7458bb796e11fef"
+    },
+    {
+      "path": "gento_agent/kinematics.py",
+      "size": 1770,
+      "sha256": "43d7de9aa31a88dbe60b15c747cbdf4f641d585e674a381e1981b5f3b5b317cd"
+    },
+    {
+      "path": "gento_agent/manipulation.py",
+      "size": 6748,
+      "sha256": "77219e8b508eacedf17ea70f1d5ba0cd492e7c6adaaf756fbe05f40e29c5017e"
+    },
+    {
+      "path": "gento_agent/robot_bootstrap.py",
+      "size": 1848,
+      "sha256": "50fa38c2f7c59f587218b7b2aa3569c6729c4700bc49a9d821fd4e8353c483ef"
+    },
+    {
+      "path": "gento_agent/skill.py",
+      "size": 9014,
+      "sha256": "f2f3b2420a3299b3238ee36e9f7a415244a1420ca7d539d72d07a30f08e02854"
+    },
+    {
+      "path": "gento_agent/transport.py",
+      "size": 2841,
+      "sha256": "7db61711c702204e8a187a2282d5d6286e18fde2d6adfc02055fa4b90ed0da92"
+    },
+    {
+      "path": "manifests/api_capture.json",
+      "size": 1152,
+      "sha256": "0035d3e5d246b4cffffceb29539c0f825e1e5008796da0538782cafcc38798a7"
+    },
+    {
+      "path": "manifests/camera_evidence.json",
+      "size": 4756,
+      "sha256": "b733569506574e07de1b6a5e914b1a45f5739411acb61b937f3b0e9c416601f1"
+    },
+    {
+      "path": "manifests/camera_tool_files.json",
+      "size": 13399,
+      "sha256": "db04999f8d77d6040f780348486da8921a0dcf81ba8e8633a170e9f0770f049b"
+    },
+    {
+      "path": "manifests/camera_tool_import_plan.json",
+      "size": 6265,
+      "sha256": "abeed118624f57dca1a258e5a73e6831d422d9b18c65056c010d8c3cb7c03f49"
+    },
+    {
+      "path": "manifests/control_import_plan.json",
+      "size": 685,
+      "sha256": "91835e97955820ab53ef1706b02058e9e7c33bbef25a9a0338b42b3cda7d4c9a"
+    },
+    {
+      "path": "manifests/control_sources.json",
+      "size": 1564,
+      "sha256": "aeefa8578955b3dd809a309e6327b299c2df52941a4070945a94ec0bec4f43ae"
+    },
+    {
+      "path": "manifests/gmsl_evidence.json",
+      "size": 7518,
+      "sha256": "f680b3a36629e9469fe478b727ed1fb6baee2b4dcb3710520738a09eb9bd84fb"
+    },
+    {
+      "path": "manifests/gripper_official_files.json",
+      "size": 987,
+      "sha256": "4d0f7b3b444937e7cdba835803b5fcfee56823c2259a5ba6a5f82b7f1a2cc93d"
+    },
+    {
+      "path": "manifests/manipulation_official_files.json",
+      "size": 427,
+      "sha256": "8a9a9ec1a0f072e49bf2ff4869420b8e485134833aa6487e5d6bf67884d5995d"
+    },
+    {
+      "path": "manifests/official_camera_files.json",
+      "size": 3756,
+      "sha256": "6232cd96ab781c9dcb62afbbd9238b54d1c119eeed5ce443b9ea700b021b6214"
+    },
+    {
+      "path": "manifests/official_camera_import_plan.json",
+      "size": 1588,
+      "sha256": "17d19ce01de7429e0e506d4f18525bf507c38be4d1885853c17ad1a5335c4a51"
+    },
+    {
+      "path": "manifests/robot_files.json",
+      "size": 101694,
+      "sha256": "05e3b5a183b3d2e01b10e3b1f8af94579c2bef04b646b073f6a015e06276e5e6"
+    },
+    {
+      "path": "manifests/robot_import_plan.json",
+      "size": 7572,
+      "sha256": "9572218d969ac7b3350efdc82dafcdcdd490e943d3dd981ac19ca1b59a724db3"
+    },
+    {
+      "path": "manifests/sdk_python310_check.json",
+      "size": 367,
+      "sha256": "a86806cd6451c1e1477da79e025f32b8e58cf3909f57d754b4a79d470bd922be"
+    },
+    {
+      "path": "manifests/sensing_official_files.json",
+      "size": 2456,
+      "sha256": "a826f88e9ca3e858f2393a94bf5860690c6635f4657f1938fee9541772e271ca"
+    },
+    {
+      "path": "manifests/verification.json",
+      "size": 1466,
+      "sha256": "05d844aa482435de2347a9de187539b34d2505655a1120b642718756f78157e6"
+    },
+    {
+      "path": "native/CMakeLists.txt",
+      "size": 372,
+      "sha256": "441340c1067d7038cb3359913dd6ef1d9f1b6e602e62e890e928baba4625b978"
+    },
+    {
+      "path": "native/capture_realsense.cpp",
+      "size": 4805,
+      "sha256": "98ead922e593f65c332c75a2640f66050b61fce6d11d7a22f26b70ce37fd55be"
+    },
+    {
+      "path": "native/deproject_realsense.py",
+      "size": 1827,
+      "sha256": "2bdeab25abc3152802075af2134be5e58c7a2e63079147b6e1f5457ff96b1b67"
+    },
+    {
+      "path": "native/writer.cpp",
+      "size": 5671,
+      "sha256": "96707985e2ab1f0c0882cd03aa32a329109aa89385cda17b981a47a3db492b7c"
+    },
+    {
+      "path": "observations/basic_control_20261112/acceptance.json",
+      "size": 5126,
+      "sha256": "1ea88f4d5137a5c5a87d078fa3f5e7281e2dfcc76d2abed6aa6f11e0dba092f3"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/head_left/head_left_72bf18825d4148ac8ce69aa12dbd7242/frame.jpg",
+      "size": 108138,
+      "sha256": "159a05f5e4d95648965114709abf208b080c1332dbb4732fe2152c289e965c57"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/head_left/head_left_72bf18825d4148ac8ce69aa12dbd7242/metadata.json",
+      "size": 1275,
+      "sha256": "d00585f7014dd7207e8c7dc2c8a894ac8f50e261a778f128caa30397b2a59ba7"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/head_left/head_left_72bf18825d4148ac8ce69aa12dbd7242/source.h264",
+      "size": 631015,
+      "sha256": "b2b57d2adf069b622cb90e4238f54150a3868330bcb2930ae7af1f3329b7de7c"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/head_right/head_right_25c58d2c248b45be80425fbe20ed783a/frame.jpg",
+      "size": 101223,
+      "sha256": "abe1e70f170d7208139ab8d0552d32e74ce9c2ba811711e7c601bda27485ed8f"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/head_right/head_right_25c58d2c248b45be80425fbe20ed783a/metadata.json",
+      "size": 1283,
+      "sha256": "61db717fbba3e31bb10fba5afe8341a08604f3ba42ef560a1d36f54f5f7692cf"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/head_right/head_right_25c58d2c248b45be80425fbe20ed783a/source.h264",
+      "size": 982137,
+      "sha256": "edc8852b9a1e1f7379d1d67e11caf506ab6bc4a1ed28fe4e22656cdd7b3c1215"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/report.json",
+      "size": 5375,
+      "sha256": "ff6782d42a9a6164c2244df4e881e10772b13241acfd4f8ed39839c0897fabaa"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/wrist_left/wrist_left_8d451ae426f141c1b4812f7a8bed6a53/frame.jpg",
+      "size": 64266,
+      "sha256": "dc413e7e9d414f8f41b664fa230ee7f3bee2045ed677246af7e17c2ada0c4aef"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/wrist_left/wrist_left_8d451ae426f141c1b4812f7a8bed6a53/metadata.json",
+      "size": 1284,
+      "sha256": "5917c0827ad4efac2812156939f9cd6ab9dd403b998f0039533d15de7bdf82cf"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/wrist_left/wrist_left_8d451ae426f141c1b4812f7a8bed6a53/source.h264",
+      "size": 591223,
+      "sha256": "03f6c21a6abea2dad5da84bb47fcd29af9a1cbd7d075e687b249f40f6dd55600"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/wrist_right/wrist_right_c9eddaf964be419da6b8a1307866712f/frame.jpg",
+      "size": 128692,
+      "sha256": "62af51a940d2e1386a405b47e217ac5154fdd4f7dbb73aa7cb0216ec03655a0b"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/wrist_right/wrist_right_c9eddaf964be419da6b8a1307866712f/metadata.json",
+      "size": 1294,
+      "sha256": "085c38ebe43d90e861b17914a2be347695e37a39a5572432d0b7ca3c4a0fffad"
+    },
+    {
+      "path": "observations/basic_control_20261112/cameras_before/wrist_right/wrist_right_c9eddaf964be419da6b8a1307866712f/source.h264",
+      "size": 488094,
+      "sha256": "bfa8c91b42a36ca617e0e0639e107683c51132268fdee79cf3e4aaba958794e4"
+    },
+    {
+      "path": "observations/basic_control_20261112/candidate_previews.json",
+      "size": 10219,
+      "sha256": "5d7967f39dc8f239b9322ab6201ff95b2a6b6dac6c4159b9817b02d6f5c7cb98"
+    },
+    {
+      "path": "observations/basic_control_20261112/control_ready.json",
+      "size": 35256,
+      "sha256": "f73812ba15ba5fc36825ee0033ee7dbf7ac1824c3550efd90db0b9e47569aa03"
+    },
+    {
+      "path": "observations/basic_control_20261112/deployment.json",
+      "size": 476,
+      "sha256": "5b44b100e2eed6c8ae9edf97ef3571a16ae84a37a7dadee2793688b2643dc84c"
+    },
+    {
+      "path": "observations/basic_control_20261112/final_control_ready.json",
+      "size": 35582,
+      "sha256": "ef2d5973851f722841346b70be572048dc92376743a814b7b073846de697da6a"
+    },
+    {
+      "path": "observations/basic_control_20261112/handoff_control_ready.json",
+      "size": 35278,
+      "sha256": "c5e9faedf7d062e75580d6fc4954bef5fdb9425d46fd50440a15d44abbe31f44"
+    },
+    {
+      "path": "observations/basic_control_20261112/handoff_state.json",
+      "size": 4519,
+      "sha256": "d86d8dfc902a5e750a1337b5e6b3c7bb249cd7c37a33b94423e159a3231296c5"
+    },
+    {
+      "path": "observations/basic_control_20261112/left_inverse_offset_trial/offset.jpg",
+      "size": 61934,
+      "sha256": "1c6ddbb4810d9829e10b5815c386a9ee8c93f23d8033f8ff2f4eea4756ce8e7f"
+    },
+    {
+      "path": "observations/basic_control_20261112/left_inverse_offset_trial/report.json",
+      "size": 75950,
+      "sha256": "aae542c411ce233cc198e7f8a76b9d358eff30314339ddf245cc4dc196c5f7cc"
+    },
+    {
+      "path": "observations/basic_control_20261112/left_inverse_offset_trial/return.jpg",
+      "size": 61538,
+      "sha256": "44466b4b1860d998a86018a198786c58dc4e4f36f8aaf177d6901d8d23186229"
+    },
+    {
+      "path": "observations/basic_control_20261112/left_joint_return.json",
+      "size": 34970,
+      "sha256": "8729c7430f93236dd91917e714ca93e77e9279618b8ec8cb8f4c856ad87093a1"
+    },
+    {
+      "path": "observations/basic_control_20261112/left_rotation_diagnostics.json",
+      "size": 11873,
+      "sha256": "9908e8561a4f34b9f913ecdbaa6ddf90486a05b5591b7b72f4388408b98ec52a"
+    },
+    {
+      "path": "observations/basic_control_20261112/left_rotation_trial/offset.jpg",
+      "size": 64941,
+      "sha256": "9f3b30f1877dc05b31ee32949b79044b2173a6529b9ee4eff448da9359368a62"
+    },
+    {
+      "path": "observations/basic_control_20261112/left_rotation_trial/report.json",
+      "size": 82674,
+      "sha256": "fd688f8cbeb68c6ece0d614f06b689945c682092fcc40bc0be2c24162d1cfaef"
+    },
+    {
+      "path": "observations/basic_control_20261112/left_tool_trial/report.json",
+      "size": 19249,
+      "sha256": "8f838fae5983e01eff21444a93739aa6bd4b97f7218052f1c3ce14c80dacaec9"
+    },
+    {
+      "path": "observations/basic_control_20261112/live_gripper_agent/exec_bf7146596a1d4b40b9c793790c4c896e.json",
+      "size": 7428,
+      "sha256": "e2f6dd32fafc6ae377644f4ddfcce2ee8ee384ba62204fa1ba9eee7bb23ec569"
+    },
+    {
+      "path": "observations/basic_control_20261112/live_gripper_agent/exec_c899081f19b646b1aeb574c452e32ef0.json",
+      "size": 7446,
+      "sha256": "b8a70a7eb0cc143af2bd184bd465ad61099d736224d365efdaa0695f0490a187"
+    },
+    {
+      "path": "observations/basic_control_20261112/live_gripper_agent/operator_task.txt",
+      "size": 1038,
+      "sha256": "b680b050fae2402d2926bd0197ed1519250acc443532b0628a7f269a7eadaaf1"
+    },
+    {
+      "path": "observations/basic_control_20261112/live_gripper_agent/report.json",
+      "size": 5940,
+      "sha256": "4713c19646ee6404030d424ec21399e2ce44cfadac4164e86560cfbfe4768326"
+    },
+    {
+      "path": "observations/basic_control_20261112/live_gripper_agent/states.json",
+      "size": 20573,
+      "sha256": "1d7cc9e864ec82203d8f8eeaf0ee05449323b19d50b0d3f3f5d38dfeb38daded"
+    },
+    {
+      "path": "observations/basic_control_20261112/live_gripper_agent/task_assessment.json",
+      "size": 1979,
+      "sha256": "7b23735cc037ae4a71ff7747a3bd3169ddbb683c5cc450fe1afb471336b33e51"
+    },
+    {
+      "path": "observations/basic_control_20261112/live_gripper_agent/transcript_gento_joint_task.json",
+      "size": 39413,
+      "sha256": "0c810c2d202c0408bc31ca632c7f94fc36f1928188dde97288eba199bcba569b"
+    },
+    {
+      "path": "observations/basic_control_20261112/live_gripper_agent/wrist_left_1794480029367628243.png",
+      "size": 524597,
+      "sha256": "9879977a780ed5dd8551f92d856c1bcdc478bb265b84d5e71abc9a05f2c6b1cd"
+    },
+    {
+      "path": "observations/basic_control_20261112/live_gripper_agent/wrist_left_1794480053000992835.png",
+      "size": 510175,
+      "sha256": "1286b4dea955e7b5732542a34b73b8a4440d96fccaeb14159040787441cede13"
+    },
+    {
+      "path": "observations/basic_control_20261112/right_translation_trial/offset.jpg",
+      "size": 133022,
+      "sha256": "cee4681ec26ed0175919c0bf0a3db5de864145600f065cd0fb6a8709521688ed"
+    },
+    {
+      "path": "observations/basic_control_20261112/right_translation_trial/report.json",
+      "size": 75697,
+      "sha256": "c48dea4c8e4b676935e46357b549fa8001d1506c04d2aa6ec494093b0cc005b0"
+    },
+    {
+      "path": "observations/basic_control_20261112/right_translation_trial/return.jpg",
+      "size": 132197,
+      "sha256": "7a606387380e06975ecb84f9b07ef5cdf918e33956489c49f56c00ec6a10893a"
+    },
+    {
+      "path": "observations/basic_control_20261112/validation.json",
+      "size": 2320,
+      "sha256": "de59709e5fe37a90f8fa9a6989608dbf42732332c349ccd8f1a00e010203a548"
+    },
+    {
+      "path": "observations/cameras_20261112/head_left.h264",
+      "size": 6008110,
+      "sha256": "3e4227104f8d6a6d0d0c30b9b5c2da71eecdd8bdf645d1de5e86d56350acb6d5"
+    },
+    {
+      "path": "observations/cameras_20261112/head_left.jpg",
+      "size": 99475,
+      "sha256": "7452c62b1d0b0fb3e66bb586bf0533e8f5cb8461e294d3056c1e8053ec9c379f"
+    },
+    {
+      "path": "observations/cameras_20261112/head_left_decoder.log",
+      "size": 1548,
+      "sha256": "02f7ed8c4e988213945e041acb4be47b16667021fcdd8294cf9ae6c2c324ebcb"
+    },
+    {
+      "path": "observations/cameras_20261112/head_right.h264",
+      "size": 6029978,
+      "sha256": "fbfac31a363615621c9f22ad96e44ad7b592e319bd55d802545c8b5d18b2a2e0"
+    },
+    {
+      "path": "observations/cameras_20261112/head_right.jpg",
+      "size": 98700,
+      "sha256": "39386a39905c86fd964230de367f3d26e9225cb9eb73892d16dc63511215f2ce"
+    },
+    {
+      "path": "observations/cameras_20261112/head_right_decoder.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "observations/cameras_20261112/manifest.json",
+      "size": 23992,
+      "sha256": "94283a392b3bd234654b961cffa85cfb85f51bfc553ea84f990632b5651cbeb6"
+    },
+    {
+      "path": "observations/cameras_20261112/preview.jpg",
+      "size": 98371,
+      "sha256": "211117875c5fd817944dbd2b127bd123ec42e37df4a8743a0d3b78db851aa729"
+    },
+    {
+      "path": "observations/cameras_20261112/reader_stderr.log",
+      "size": 298,
+      "sha256": "2e60fe37023d943fbd1766ecb9ceaca098914ff517e7051cad2842f9350da144"
+    },
+    {
+      "path": "observations/cameras_20261112/runtime.json",
+      "size": 14302,
+      "sha256": "1c11fbc8977941e6c82bc56bec0e75259e2aab0a5d2c9c8648955a05d5ac1658"
+    },
+    {
+      "path": "observations/cameras_20261112/runtime_reader_stderr.log",
+      "size": 298,
+      "sha256": "093a58b5b7d9082c338a23f2c62def5047ee7e5f2b06414661183c79fb54b423"
+    },
+    {
+      "path": "observations/cameras_20261112/vendor_archive_search.json",
+      "size": 2622,
+      "sha256": "79c3fa2515260fc9b83e3908655efb802e05e0c5391504f1baddbd6ae9274e56"
+    },
+    {
+      "path": "observations/cameras_20261112/wrist_left.h264",
+      "size": 6027712,
+      "sha256": "d0427eceebc240b88a11636b04d0cb0b07f86231decf8eddf5b4d3fca171d19d"
+    },
+    {
+      "path": "observations/cameras_20261112/wrist_left.jpg",
+      "size": 86144,
+      "sha256": "f9aeb2a06bc674a1d1ac2fe93bb54c6dcb049e8db26141164b7eaca6880cf410"
+    },
+    {
+      "path": "observations/cameras_20261112/wrist_left_decoder.log",
+      "size": 860,
+      "sha256": "d368918254216351773e3a50c64218a3b55dfc4c02a4dd0c26cdc815576966c8"
+    },
+    {
+      "path": "observations/cameras_20261112/wrist_right.h264",
+      "size": 6028518,
+      "sha256": "6d16134fc05c013ef5ca35878a8a3bcd295fc905351df99c6c17b2e8bba6ae1a"
+    },
+    {
+      "path": "observations/cameras_20261112/wrist_right.jpg",
+      "size": 139083,
+      "sha256": "15bc7e809411698258a7e2d421aeb469869e7a46813867d09531bc7d8c8b17b0"
+    },
+    {
+      "path": "observations/cameras_20261112/wrist_right_decoder.log",
+      "size": 1548,
+      "sha256": "23806e3583a86f512b5eef5b84ab9250b1db8bc17c93e1db0ca33b20f1d3b71e"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/head_left.h264",
+      "size": 5992966,
+      "sha256": "b4a3792ae503bf5cef74c826c76d0c788776993dd6c45e9401ce0f4b92ca6486"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/head_left.jpg",
+      "size": 105365,
+      "sha256": "37e3873724cefcd9c266156f71c513e01b73eaf47bcb35dfae49cdf623f04c2c"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/head_left_decoder.log",
+      "size": 4988,
+      "sha256": "f78bd8b8b8a6170340e27783d75227af371125c0c5d6d256e3aa0a9b9de4a573"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/head_right.h264",
+      "size": 5958120,
+      "sha256": "632f9b81565bc8aa843d9f2e038cd86323abbac8f56ac743c0f5e5dfcf6bc3a2"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/head_right.jpg",
+      "size": 106263,
+      "sha256": "55fb8bfeee96c6f495354ebf4457b335345f98ac17648e4e9085c8860322dd1e"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/head_right_decoder.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/manifest.json",
+      "size": 128508,
+      "sha256": "449d11e763e190446dd541dae2661a645e80b1959e00f6082686989a7006d35f"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/reader_stderr.log",
+      "size": 298,
+      "sha256": "953bc56f3ff450d0aa3b14b8e337d5d08f8639dd1a6b40b40327289f32faff9e"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/wrist_left.h264",
+      "size": 5996754,
+      "sha256": "1dcf4153fe8c0d8b9304d89772c3b3f7719ca858ff2b4297507caf5d80355f5a"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/wrist_left.jpg",
+      "size": 76272,
+      "sha256": "42ef3f6afdc188e30eb363f78fedcf1bbfcf83e46496560306aaade9e0aae3bf"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/wrist_left_decoder.log",
+      "size": 4644,
+      "sha256": "fdaaeb050b423eb43f17602dcb7588dba279db702b1aa94013a58574a070693a"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/wrist_right.h264",
+      "size": 6035604,
+      "sha256": "81fb4f85ab2ab00478cf80563f6bb633bf42882ec2633a1f8c63b5e460d04fdc"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/wrist_right.jpg",
+      "size": 135236,
+      "sha256": "68e2c60db74ed1d62577a7b15ce5ea16665f97114f4a1b4f1f58714ba4b3f68f"
+    },
+    {
+      "path": "observations/cameras_eeprom_20261112/wrist_right_decoder.log",
+      "size": 2064,
+      "sha256": "5e26946c7629db6f5623a21ede67d757e4672f5d364c5bb43f81877e87ff5889"
+    },
+    {
+      "path": "observations/control_20261112/acceptance.json",
+      "size": 7399,
+      "sha256": "480dfb8f03ab49f4f02dbdfe973eadcaef429fba507ec56f65536b5c3daeb433"
+    },
+    {
+      "path": "observations/control_20261112/agent_link_check.json",
+      "size": 36761,
+      "sha256": "5830df4946e41cbc2f2af0ce63c9f23d70d981d204efef55cfbf541840f13ccb"
+    },
+    {
+      "path": "observations/control_20261112/clear_fault_implementation.txt",
+      "size": 4829,
+      "sha256": "6d933b940ab31c8abc0aa320f202d91c151e12437463fda0fad61e01561ddb5b"
+    },
+    {
+      "path": "observations/control_20261112/final_link_check.json",
+      "size": 25874,
+      "sha256": "2f7cbe5d478d5089c42c18fe42a0a68701a15d7e798af43dc93813d7d6b0ee83"
+    },
+    {
+      "path": "observations/control_20261112/impedance_mode_hold.json",
+      "size": 66203,
+      "sha256": "3f7298e12fbc1ce2b450e6c580a8b9874a49f37fb6e2dae3f8e945f3a4cf01e1"
+    },
+    {
+      "path": "observations/control_20261112/input_idle_before_enable.json",
+      "size": 177,
+      "sha256": "8c43ea8b120aa9d92bb13bd82192f662a3ae8bbeca19501407b7cbbb0125db91"
+    },
+    {
+      "path": "observations/control_20261112/input_service_trace.json",
+      "size": 899,
+      "sha256": "df79c186b941c6db5f37df62838113659fe6aff77537788b94bc5a5c092cd8fc"
+    },
+    {
+      "path": "observations/control_20261112/joint_feedback_inspect.json",
+      "size": 2746,
+      "sha256": "1a169088de7382dcd3afa85539783129af1bd7eb5fdad8432f0c9e2562b5265a"
+    },
+    {
+      "path": "observations/control_20261112/official_clear_fault_once.json",
+      "size": 9571,
+      "sha256": "2779acbd7fc42af20a7f0a377b07f5bd506a837f7ec91ac56ee05fd4e1cf3f5e"
+    },
+    {
+      "path": "observations/control_20261112/position_mode_hold.json",
+      "size": 51755,
+      "sha256": "ef258bb357bd0e616fbdca94f0bf6937274ebe0e6b9a70df347f57cbc3b7cb35"
+    },
+    {
+      "path": "observations/control_20261112/ros_graph.txt",
+      "size": 14602,
+      "sha256": "32b6f3cecac898ab32834cdd922b325d83778738fe070d42a3587e8e5cae38f8"
+    },
+    {
+      "path": "observations/control_20261112/ros_nodes.txt",
+      "size": 4298,
+      "sha256": "dddf491a2de261598ad28556d92736f4fb73bdf454f1680896a95b119dfc561a"
+    },
+    {
+      "path": "observations/control_20261112/rpent_link_check.json",
+      "size": 27905,
+      "sha256": "486d9e255c3241c5b83a17bb021eacbd48dd939d2ef3fed10ff3d1f0479586c1"
+    },
+    {
+      "path": "observations/control_20261112/teleop_after_trial.json",
+      "size": 228092,
+      "sha256": "4e852c1e4334f87bf2214611a580745a0b049dd8fabac800666188c67c2cc335"
+    },
+    {
+      "path": "observations/control_20261112/trial_left_0dfd4900f32247688afe82e2aaafde2b.json",
+      "size": 470866,
+      "sha256": "76fbbacd00e248e9a55f8fc6fe7fef0513d4cab27ff8828b920fa67d3fb06ff7"
+    },
+    {
+      "path": "observations/control_20261112/trial_left_2365dd29bc2f40429cfc76578384cdc1.json",
+      "size": 96326,
+      "sha256": "df0039b8088804d088dea6adb619d65ada1c913b8f2387cbf7e9c9a28e58c3cb"
+    },
+    {
+      "path": "observations/control_20261112/trial_left_3ece2dfe8e1d46b3ba06493c7473e148.json",
+      "size": 83488,
+      "sha256": "0815c597feb6144711aecce2e731abe05bf7206e722774c5e871c8908858c0c3"
+    },
+    {
+      "path": "observations/control_20261112/trial_left_51ddcb63fcf345cc9ead98af13c2bea1.json",
+      "size": 525948,
+      "sha256": "6364d8bfa95f3283a9cf5fdb83f9adeaed3227a340492c533f9069c9b772254a"
+    },
+    {
+      "path": "observations/control_20261112/trial_left_678bbcfd647646c297e31f8fbfbb6c6b.json",
+      "size": 95527,
+      "sha256": "b8b738472b2b96ec0f6e8ad5284ad3b8eee91436bb0adfcc06e565cc90b3d40a"
+    },
+    {
+      "path": "observations/control_20261112/trial_left_684bee43b41346f6954598df6d15128d.json",
+      "size": 84567,
+      "sha256": "10d946f76e5d44caa3c7213be00e4100a2df18f1be5cd6712ccac013ee184412"
+    },
+    {
+      "path": "observations/control_20261112/trial_left_8e7a51490d5742578b021df15780a9ad.json",
+      "size": 517771,
+      "sha256": "6bb3e1e44dcc87b7a401a39dc34eb59a93a1c299efdf2c1ab74d44742d039d6d"
+    },
+    {
+      "path": "observations/control_20261112/trial_left_b2ac693e1d814f12ac4807818a73a07b.json",
+      "size": 139089,
+      "sha256": "990a5dc27b97fd4c3431255e6284fc3227de856e18e6061d485db2a02043f6bd"
+    },
+    {
+      "path": "observations/control_20261112/trial_left_b40e2645b39644538049458bc33be5f2.json",
+      "size": 491893,
+      "sha256": "d129e7fe6cabbe9ccdad43072313d1365957bf94651a6f587e34efa8f8ecf930"
+    },
+    {
+      "path": "observations/control_20261112/trial_left_d624a1904eb745d5b172378bf68eeb6a.json",
+      "size": 522039,
+      "sha256": "f4ed9d77b04433fa6e8ee3d84caebb88289057cb7c65b6e45622e483f0c91641"
+    },
+    {
+      "path": "observations/control_20261112/trial_left_e6f571a0862442f3966891ea23946196.json",
+      "size": 149972,
+      "sha256": "7edf107e3da2f3b1ccdf80f63561dbe8e2a236a90497e40ca111e558120a3db8"
+    },
+    {
+      "path": "observations/control_20261112/trial_right_79626aa21a4a41a09dca67a32890c919.json",
+      "size": 462651,
+      "sha256": "3f140c635285794294e317fbf94cb7180b93eda47e62392c61ea9a82ac2db058"
+    },
+    {
+      "path": "observations/control_20261112/watchdog.json",
+      "size": 99410,
+      "sha256": "be86d2c0d2b76a86bd9ab6f772c9f62d19d991b47717878e079c4b63b0dc2d92"
+    },
+    {
+      "path": "observations/extension_20261112/acceptance.json",
+      "size": 17183,
+      "sha256": "856c194dc26d4f269c6a237efda77b5ef02f58342b5f4ae7dabff1ffd4251460"
+    },
+    {
+      "path": "observations/extension_20261112/arm_cancel.json",
+      "size": 99223,
+      "sha256": "526452735d8f3bf09e027d4d4688302bcde14fb200bddef7db252e7fac4153d0"
+    },
+    {
+      "path": "observations/extension_20261112/arm_watchdog.json",
+      "size": 123189,
+      "sha256": "bfe015b2022dc06fa7ec632548ef0af7f9fbcb51b2b712bbc973a354d1c3cc18"
+    },
+    {
+      "path": "observations/extension_20261112/bundle_verification.log",
+      "size": 1466,
+      "sha256": "44939abe501a01a222eba141cbacb66ac1c152ec9b29c284f3ceea85e2c97041"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/head_left.h264",
+      "size": 5812895,
+      "sha256": "7572b49c5f6edab2c0324df030b935e57f59d8b099b60cf9b10bdc3457e10206"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/head_left.jpg",
+      "size": 103527,
+      "sha256": "f3de91b9790882edc181110bf4bf0a5924945bc1f56ae63e711e7d9742af2a33"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/head_left_decoder.log",
+      "size": 3096,
+      "sha256": "e8a45cf879259fd0be556fa50d8456282ac6db1aec43cbf78c9dc50f3fb4bb30"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/head_right.h264",
+      "size": 5985391,
+      "sha256": "be34807cce9f05e61a09cf95f0dbb1b984e34cfb04e23e7a495a74cfd2489147"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/head_right.jpg",
+      "size": 104982,
+      "sha256": "80ca850137291ae404d3b344b4c4d2cabddfed7c68e0eb183539ebfb302b4996"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/head_right_decoder.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/manifest.json",
+      "size": 126420,
+      "sha256": "89621deef3416c559a7a823c00f745dcba448514c537b6ce540bb9356a5e3c91"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/reader_stderr.log",
+      "size": 298,
+      "sha256": "11912b162328ab074e99f3e8020fc13c19af82b0f9c99c5bee949cc8403e1507"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/wrist_left.h264",
+      "size": 5949875,
+      "sha256": "e681d399cf3abe5a7391032f01419c25a9c6bae8d98752f7c442651a6a08f10b"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/wrist_left.jpg",
+      "size": 69914,
+      "sha256": "006cfb84bf5176a193f68b067d9ff6da90cd3234d9fb5f4130292ae607243d3b"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/wrist_left_decoder.log",
+      "size": 3440,
+      "sha256": "b298434f7b5bd4c0c111647c913b069da5ce60a50408253f30efab6ec5cb0bdc"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/wrist_right.h264",
+      "size": 6001299,
+      "sha256": "e9c46c88993b34dab603113f435d80589411a7ec36fcd707a0a527f2da8e563d"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/wrist_right.jpg",
+      "size": 132240,
+      "sha256": "55eaae2c09805d56f83f6220754ebaeda43585501512092213671566ef0ad9aa"
+    },
+    {
+      "path": "observations/extension_20261112/cameras_initial/wrist_right_decoder.log",
+      "size": 2236,
+      "sha256": "a0d2385cead443e13b2c05e65ae8e955174a8fb09656ce68eb2b19531737d3bf"
+    },
+    {
+      "path": "observations/extension_20261112/deployed_camera_sha256.txt",
+      "size": 512,
+      "sha256": "f49e49118d9642b401a8fa503b946a8e030223c15cc00de074b535e649f21a32"
+    },
+    {
+      "path": "observations/extension_20261112/deployed_sha256.txt",
+      "size": 897,
+      "sha256": "d8e74a66250a6e898f2c46d8b46199aeaba48654f3a3f98d3fea9221a6948906"
+    },
+    {
+      "path": "observations/extension_20261112/documentation_check.json",
+      "size": 225,
+      "sha256": "281c2484828e3fee3928c8807c5bb99f387e5995a95dc3713fb47086bc099641"
+    },
+    {
+      "path": "observations/extension_20261112/evidence_annotations.json",
+      "size": 971,
+      "sha256": "a06208abc61e8415f3aa6e6af270983e6d1996dbc4aeff32ad4bb56a5f6830af"
+    },
+    {
+      "path": "observations/extension_20261112/final_camera_status.json",
+      "size": 810,
+      "sha256": "4ecd14775e8dbee8f24117e23f4abcf14627f66a2821cf6d7fbcff794c3da4c4"
+    },
+    {
+      "path": "observations/extension_20261112/final_link_check.json",
+      "size": 30734,
+      "sha256": "fa167d9edf820b8d021223734617e6b3c2e60b533240c9980526b42959bb858b"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_2e7b347d81514c7b85c3d08b4680d586/before.jpg",
+      "size": 123128,
+      "sha256": "70ea4f036152e6ac764a822d7c256da0a43662da98cd9d42090c775a8eae8860"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_2e7b347d81514c7b85c3d08b4680d586/report.json",
+      "size": 43660,
+      "sha256": "c9a8e62db6977d4dad5a9c89c642b08be7a88c25a2e468ab9b7fdaad10ec978f"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_547feade0c8c4435aa4e3566f86ad35b/before.jpg",
+      "size": 71013,
+      "sha256": "beeaf40c3711a305dab393e5649b2fa5946159cf1b6e4bfbac3adb3547acee02"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_547feade0c8c4435aa4e3566f86ad35b/report.json",
+      "size": 56035,
+      "sha256": "4e7cb18ad714a24992f25169ad3a85613104089640480d3165a5463a1fed2f22"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_547feade0c8c4435aa4e3566f86ad35b/return_open.jpg",
+      "size": 71110,
+      "sha256": "bd7eb3de4b55ed734916857586c51e13aa553e8676da0c353c22e3656a052a4e"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_547feade0c8c4435aa4e3566f86ad35b/small_close.jpg",
+      "size": 71032,
+      "sha256": "843853fa38256dbd812c65f3ba3d8c80d9d5e4924454650d3715a200e41d7a33"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_7ee6e979f8a3417b999c2d067b58b38f/before.jpg",
+      "size": 135329,
+      "sha256": "f29a73636fe8bf1fe1ae1aa2572cab3eac22f47f1d2cedb8d152d91ac253416f"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_7ee6e979f8a3417b999c2d067b58b38f/report.json",
+      "size": 55984,
+      "sha256": "26b1ef2ddca6a20db3506fcfbcb5bcd9fcf2682243ac3d5b10367c2923e0036b"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_7ee6e979f8a3417b999c2d067b58b38f/return_open.jpg",
+      "size": 135233,
+      "sha256": "4da1e9a36e644a9688cd509303f6e93242e36fbc1ea73da959d04ace22d0992e"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_7ee6e979f8a3417b999c2d067b58b38f/small_close.jpg",
+      "size": 135076,
+      "sha256": "c0c038cd3a655dc1ba868889b6a19c5fdbe27bb567f15bc14fdb390be797486d"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_cancel.json",
+      "size": 72135,
+      "sha256": "e57962ca309f6526435c31caaabb62f1d153f3fe1a23bb70ef39491cabf098b3"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_final_zero_targets.json",
+      "size": 17989,
+      "sha256": "9a9920c20c14ed254596fd37d6b654fb2654001e62a9ef69cdeb4010c93e705a"
+    },
+    {
+      "path": "observations/extension_20261112/gripper_watchdog.json",
+      "size": 123190,
+      "sha256": "764ffa10522d2044e5004573e25647d44ad019850baec99eda511e57d653605a"
+    },
+    {
+      "path": "observations/extension_20261112/network_recovery_camera_status.json",
+      "size": 812,
+      "sha256": "c78fc8d831bf3303e55ba79b3807652d32b256fe52e5b210720c3325bc9b4de1"
+    },
+    {
+      "path": "observations/extension_20261112/network_recovery_link.json",
+      "size": 30760,
+      "sha256": "a62c2cc87d120b6cbd27130ca33a5efdd07c22c01985694d396bbf41f331e81c"
+    },
+    {
+      "path": "observations/extension_20261112/official_dm_decode_feedback.txt",
+      "size": 3029,
+      "sha256": "48136bd24dc42d18af2e08fbe4ac1534b87e02490f28d68b7c2e3b05e849675c"
+    },
+    {
+      "path": "observations/extension_20261112/official_dm_enable.txt",
+      "size": 6488,
+      "sha256": "b04173ac867127b505ae5c7990b9e1ec7c918ea0c2814f613e39ee7b0cc58fad"
+    },
+    {
+      "path": "observations/extension_20261112/official_dm_publish_fields.txt",
+      "size": 2173,
+      "sha256": "3ed358862655e550d68289e5b3c314d98216416771b790e90bee10db018b689b"
+    },
+    {
+      "path": "observations/extension_20261112/official_gripper_enable_once.json",
+      "size": 157972,
+      "sha256": "8c1ad5ff944906f27097f00f044e481ad04c215241eaea4227eec82c25881976"
+    },
+    {
+      "path": "observations/extension_20261112/official_gripper_graph.txt",
+      "size": 2798,
+      "sha256": "6435f6ddff2f2600329391e4effccc390f19840de2291f6be923cfeb21ddf048"
+    },
+    {
+      "path": "observations/extension_20261112/official_tool_inspection.json",
+      "size": 7529,
+      "sha256": "34d4665e9033e97fc0893c00bf8e36591f796ec15c32274580998f7c31cf751c"
+    },
+    {
+      "path": "observations/extension_20261112/post_verification_connection.json",
+      "size": 760,
+      "sha256": "435bb735d0e4f2369ec9dc38358309596e28290024de65c3ba2b9b8f408feb45"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_261922074849/color.jpg",
+      "size": 222187,
+      "sha256": "2749b0b6b8afefb22e12be4c5509d2665f0376bb1b96bdc081914e701276c368"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_261922074849/color.rgb",
+      "size": 2764800,
+      "sha256": "75cb56fd050ca0aece2403a0bd22cf310b7071a24870bb19e8e0fc0991eeba92"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_261922074849/depth_aligned.z16",
+      "size": 1843200,
+      "sha256": "34e8685d6cfd624cd88f0de912a6ee11419fc45a160dfdfa7625bff2db17fabf"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_261922074849/depth_aligned_m.npy",
+      "size": 3686528,
+      "sha256": "17190c024b7c2aef21f33e256bb0c4fe4f68d1a6f1a6b30e86025fe5493a5308"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_261922074849/depth_preview.jpg",
+      "size": 91431,
+      "sha256": "561add1dea69122ab35aab450f855e06a4d207fb1575aa0293d7946dfce7c1fd"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_261922074849/depth_raw.z16",
+      "size": 814080,
+      "sha256": "9d67a1566c88b45bf24e9f72629b2e368c98716f70ed9753bfce72c34a4f7ff2"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_261922074849/metadata.json",
+      "size": 2028,
+      "sha256": "a21e853e92f5571b973407f8ad971124e9beb2a6aedbb78ea08e300d71edb188"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_262622300609/color.jpg",
+      "size": 238084,
+      "sha256": "d6ef35c198c27986c519c32a4f7da7937088b0ad21df37d41a18c5778e90d693"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_262622300609/color.rgb",
+      "size": 2764800,
+      "sha256": "3c9a2b1fefad5e2e1a8239517606ebea2abb2309df3496557cefebecde633d43"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_262622300609/depth_aligned.z16",
+      "size": 1843200,
+      "sha256": "67f6f516aba01f831bfe1d353c59f4aaa8dec7ce853e90c3aec77dcc0855dcf6"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_262622300609/depth_aligned_m.npy",
+      "size": 3686528,
+      "sha256": "104fb7c34c52b8c6a19fb5da370e8f1df1c6cff11334d590b129add0d4f9b09c"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_262622300609/depth_preview.jpg",
+      "size": 97206,
+      "sha256": "582af212f7eff754086007eb40dc1bbb16015611c9eb02816736287edb25314b"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_262622300609/depth_raw.z16",
+      "size": 814080,
+      "sha256": "ac9775aff68513f18f503f587b7f487fa6eb4e82b9c5f277f80546fa65131bb0"
+    },
+    {
+      "path": "observations/extension_20261112/realsense_262622300609/metadata.json",
+      "size": 2187,
+      "sha256": "ba32b123752bcf05bce0249eec823d14e718f8e7610748d892c7faa79e2c531f"
+    },
+    {
+      "path": "observations/extension_20261112/right_return_hold.json",
+      "size": 5823,
+      "sha256": "0cd0cdd9947ef37e3d2d9aef18a95eb48d4907bd9b8ce6af742fb9f5e6889f6c"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_arm_hold.json",
+      "size": 30947,
+      "sha256": "7447af88543b53883d0c0280a7dd18d7e3ecd403afa717fc5b504d983dcd7549"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_pytest.log",
+      "size": 180,
+      "sha256": "9791c6e75f8638455f6d29e12eaffe68198273aaf2f3123d3df3bccba05a0ba7"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/261922074849/color.jpg",
+      "size": 224713,
+      "sha256": "b10e7afcb36a72b6bb017aa8a7dc0892951b3edef3b43af73ac7be3e3377dd3d"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/261922074849/color.rgb",
+      "size": 2764800,
+      "sha256": "d0d5bbe7ba61588fc5a9002254e72bbd896b5c52f73f92c1fbe7016c43ab8de1"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/261922074849/depth_aligned.z16",
+      "size": 1843200,
+      "sha256": "546da7edfabe70e7e7db45bdc83dfb65b76828d15165e021e2d9c5371cd38848"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/261922074849/depth_aligned_m.npy",
+      "size": 3686528,
+      "sha256": "cbef8cea809238e765ec87e441e738309273cb74e56fd54a0ab018796cda3c6c"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/261922074849/depth_preview.jpg",
+      "size": 88564,
+      "sha256": "782966379517653df8a927aae795b3d51b60a1b5cd036d78dc9bf08eab2dd90f"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/261922074849/depth_raw.z16",
+      "size": 814080,
+      "sha256": "94275a7c64d9cc397008d1b88643dff982eccfdd004b18e0bd52fbe4727886a1"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/261922074849/metadata.json",
+      "size": 3491,
+      "sha256": "eabb1a02da08f74f4dc8bce74ac17c8d314c15385b00d7af756f1a614987bc4c"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/262622300609/color.jpg",
+      "size": 244346,
+      "sha256": "d9ccc9e71a17998ef879869b1bf1db84ec00cad2e413ba539b383c70bbce5797"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/262622300609/color.rgb",
+      "size": 2764800,
+      "sha256": "b14fb26f6c3c51e6f2e476a586987f9a7bb0cf0c31c6a6284140f2dd4cf7448c"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/262622300609/depth_aligned.z16",
+      "size": 1843200,
+      "sha256": "6aab28c4ea41d8c7a14ed4da82a05518b5c248866d6e00324a74d2003279e655"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/262622300609/depth_aligned_m.npy",
+      "size": 3686528,
+      "sha256": "36ec99bbe5ff9d1bcd6fca71dd82bb92efd62d1525da0c58fad346204c74aadb"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/262622300609/depth_preview.jpg",
+      "size": 104965,
+      "sha256": "895b87e3f7fe800bb0cfaf22b706bb2c7be130b08efc3ebcb9dc13fdae75a9c5"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/262622300609/depth_raw.z16",
+      "size": 814080,
+      "sha256": "9800cc1c98480f072a15bb0e42e002f0f97f09069a36995f9b1bc8645c15046b"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/262622300609/metadata.json",
+      "size": 3685,
+      "sha256": "a9546dbb128640115bb2ab71afb173b1f9c425282adfee17b07bcb020215f175"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/head_left/frame.jpg",
+      "size": 102199,
+      "sha256": "22a2bfa2cee978dc7b164f40d697dba80500c37d8fa393508b2a3ecd6c566ddd"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/head_left/metadata.json",
+      "size": 1275,
+      "sha256": "59e67827026ff3d763e09fee975f6255b3ffbf26a759ba5a763fb6f47853b796"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/head_left/source.h264",
+      "size": 850694,
+      "sha256": "ab387b2f092ef3a46a7f542a07f538592db08382cc75662608d3cd1180803f00"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/head_right/frame.jpg",
+      "size": 102496,
+      "sha256": "5d07f027a35f3010e67320796d5934044245919dcd766e6141af0eefeb93ad8b"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/head_right/metadata.json",
+      "size": 1281,
+      "sha256": "9278b39249988fba528f29963b4fb39aa2cccbb9b33a5c4e553ee875f448823f"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/head_right/source.h264",
+      "size": 585117,
+      "sha256": "c6333ab48f402a540ebb2e4e79283f0cec52ddac79da76b215586e1d51295a62"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/report.json",
+      "size": 24884,
+      "sha256": "c1dd927cc36e190e920f60b874d06bc74ded4bc463c8a3695dc28fc79c664054"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/wrist_left/frame.jpg",
+      "size": 71643,
+      "sha256": "ce5a0bd52ef4b129e91811dd779aa7db38488391be753d731436dfb78315f741"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/wrist_left/metadata.json",
+      "size": 1283,
+      "sha256": "9c9ecfc29b4206ea3fb501c975916af2f0fd22d45cfbb28d247343437c08783d"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/wrist_left/source.h264",
+      "size": 514204,
+      "sha256": "7b63b996cd9fef19c86b005e7bc168ff1725600beaa78e5cc1b19cbea123ea21"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/wrist_right/frame.jpg",
+      "size": 134108,
+      "sha256": "e12bbe9d5dc9f645f34216df2f81e953a9722524d0c3489697742033f9982e4a"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/wrist_right/metadata.json",
+      "size": 1287,
+      "sha256": "0a966c4d687e2689b880a8cdb9b16354d355c1154bf34088acf774239e56e80a"
+    },
+    {
+      "path": "observations/extension_20261112/rpent_vision/wrist_right/source.h264",
+      "size": 375001,
+      "sha256": "080c972d6f1be6dc8dc93f4927a7b82ed12ab71b53fca56569809a562b00bcab"
+    },
+    {
+      "path": "observations/extension_20261112/ruff.log",
+      "size": 45,
+      "sha256": "4bd8248f4985e327cd636d5b563aa46d1d34db2021498c8d8b37613b35f181d1"
+    },
+    {
+      "path": "observations/extension_20261112/shared_backend.log",
+      "size": 7027,
+      "sha256": "2bab4e0fc760d337fb0a930822d0f99685183d5aecfd279ab4001b423530d227"
+    },
+    {
+      "path": "observations/extension_20261112/shared_backend_configured.log",
+      "size": 1398,
+      "sha256": "b456208a1f76a2d845633690dff99f5aa69f5d7e53d873b55f32dadca7471768"
+    },
+    {
+      "path": "observations/extension_20261112/shared_cli.log",
+      "size": 740,
+      "sha256": "36348b925abd4ae70106b53383ee6f6ee0cd87f2b84f234ef75c4f1a61b7d4d6"
+    },
+    {
+      "path": "observations/extension_20261112/shared_direct.log",
+      "size": 5249,
+      "sha256": "fea1d04a71f19e7ef62d07fbbf778f91473eef2ae6e43b06bd082f3d8613d2b3"
+    },
+    {
+      "path": "observations/extension_20261112/shared_direct_configured.log",
+      "size": 2418,
+      "sha256": "9cf45a6bb45a65d3f6abeba18d7d1cde1f7311c86b5b44a1792cddfb0aca589d"
+    },
+    {
+      "path": "observations/extension_20261112/shared_runtime.log",
+      "size": 2398,
+      "sha256": "f08a09eb4017060a366f11a53589f5df2dbd2aa2d74caad2b9301926da827a4c"
+    },
+    {
+      "path": "observations/extension_20261112/unittest.log",
+      "size": 2465,
+      "sha256": "280db37e80d9c7da5abecdcdbc85a8e3c26037c16029d8a31071c991b59c0515"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/four_views_undistorted.jpg",
+      "size": 222708,
+      "sha256": "c212af28606483904cc2b9d3eb88b3db7bf2dc7004b04fed77870400b02ad3e3"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/head_left_rectified.png",
+      "size": 683032,
+      "sha256": "05d4b3099f37b0224ed156d06a0c6f4fce12e20540abb0e6ab377502c8227ca0"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/head_left_source.png",
+      "size": 916391,
+      "sha256": "aaebc4badb8584980422f35cac01831ae65caedd9fd8315868347062d69d1ce6"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/head_left_undistorted.jpg",
+      "size": 164574,
+      "sha256": "072cd3c636cd41c35652f0243b7f517a71cd58ed0c5d7981e0ec7af44d27d69b"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/head_right_rectified.png",
+      "size": 690305,
+      "sha256": "ff7a9b64a463c3ef0573b221cf44a082e9843a92d6e88859c932c957b51a233f"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/head_right_source.png",
+      "size": 907783,
+      "sha256": "4e3d807fa34b13243ccedaccf47f4c22f5065a6b5e63114ad60a2ec11d338b03"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/head_right_undistorted.jpg",
+      "size": 164172,
+      "sha256": "07f576193c5631de9bf6ca74f8aab44dfcaa862f09f2325be46c3375fab4f708"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/report.json",
+      "size": 14180,
+      "sha256": "c28f0242cbb1e8dd9eb8a47e14d3bf024b3a292ebdfe42dc414838336fd69b4a"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/robot_state_and_tf.json",
+      "size": 22010,
+      "sha256": "8f8b213dd692d8db390700b64acc823958542d187ee62e5664e16ea012fe005c"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/stereo_rectified_preview.jpg",
+      "size": 378748,
+      "sha256": "35a66b4661f9d1c4977ef5c032b1f94a50c5ff8d7c36a4a2efd4e2f39ff170fa"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/wrist_left_undistorted.jpg",
+      "size": 142051,
+      "sha256": "b56dfe92774261f7536f0bc10dc3b4a768e7d4b1850fea7b6eaa5cb74c6cc874"
+    },
+    {
+      "path": "observations/gmsl_calibration_check_20261112/wrist_right_undistorted.jpg",
+      "size": 193318,
+      "sha256": "ffd4baff7b060ae8ea938321a8bf1ae0920fdd0901bc838d229fec93b6458055"
+    },
+    {
+      "path": "observations/live_agent_gripper_20261112/after.jpg",
+      "size": 63872,
+      "sha256": "1a7bb8a3b369e0a7249912af5c6af4d747a4a4a72018e5d1f63ba6b4c9a0b3b5"
+    },
+    {
+      "path": "observations/live_agent_gripper_20261112/before.jpg",
+      "size": 59994,
+      "sha256": "f95ea602a35b479482e34c8ed19730377c549b7ae1dba8b90336ffdeb8aa725e"
+    },
+    {
+      "path": "observations/live_agent_gripper_20261112/before_after.jpg",
+      "size": 133935,
+      "sha256": "5faa2b359492264aecebf705a4410fb9571e3e9e819bcb7d95064159b5240f62"
+    },
+    {
+      "path": "observations/live_agent_gripper_20261112/final_state.json",
+      "size": 7297,
+      "sha256": "93bd294d6024b6efa2f971a9a7758c4f8aef80396ec4722ad283d2a464a2c29d"
+    },
+    {
+      "path": "observations/live_agent_gripper_20261112/post_stop_observations.json",
+      "size": 51290,
+      "sha256": "e4db9b926daa23270bd61ba358416ed804beacc14f97b33feee72cc25ccc1cc2"
+    },
+    {
+      "path": "observations/live_agent_gripper_20261112/report.json",
+      "size": 17016,
+      "sha256": "77d7b0aa1229af5cd3ebea65309f2fbdb178e1e5c7c6ddcca4e1cf7ce1033b1b"
+    },
+    {
+      "path": "observations/manipulation_20261112/before_deployment.json",
+      "size": 4450,
+      "sha256": "d0a44f40064ca5118e04c6a37dfd4bec8fed10299e277d3ccebb0acb701c9ebb"
+    },
+    {
+      "path": "observations/manipulation_20261112/collision_fixture.json",
+      "size": 12141,
+      "sha256": "3172bd03905ae4dbe43fff6be774e204d6b3859ffa8ce1392314163da6a96d8f"
+    },
+    {
+      "path": "observations/manipulation_20261112/collision_rejection.json",
+      "size": 13202,
+      "sha256": "61ae4d468245ec0898a7bc796b3ed9e67d748f7888d2453bfe4de22a04dc3202"
+    },
+    {
+      "path": "observations/manipulation_20261112/control_ready.json",
+      "size": 33042,
+      "sha256": "5ecd5c805b25a8736415aef89ca0b3a8fe4e9447e7b2e95aa475d49896462afa"
+    },
+    {
+      "path": "observations/manipulation_20261112/final_state.json",
+      "size": 4707,
+      "sha256": "e3b9aa22177efc2edda3475047fd25cc6c3bbdf17d5cda9dae96a6eb2a8e5b35"
+    },
+    {
+      "path": "observations/manipulation_20261112/gripper_reassessment.json",
+      "size": 1685,
+      "sha256": "65f834f87e0c6b4265635a538cebedfc0009930e74c9da330e517c305d2f0078"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/261922074849/color.jpg",
+      "size": 250811,
+      "sha256": "430ecd4ed6a6ef0140b742d28709b2086c9bfa84dac32e83793f9c103d1c4e27"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/261922074849/color.rgb",
+      "size": 2764800,
+      "sha256": "2e2f8b3ec16232ce87abea8a0ee4de064f13da92c3e910a56c924e7b2be6b262"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/261922074849/depth_aligned.z16",
+      "size": 1843200,
+      "sha256": "91773293cd8992d29eb2da34ff05473c1ed6a533c81e216e40d323d314cf5c47"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/261922074849/depth_aligned_m.npy",
+      "size": 3686528,
+      "sha256": "21462bc8749eb7f7ee9d0e8afc95a853f2d95f48ac47741851032b0469049652"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/261922074849/depth_preview.jpg",
+      "size": 97439,
+      "sha256": "4766d8d7470017284a2a829f180da32eb60427bb8db2b1cf3879fe4ffdf4103a"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/261922074849/depth_raw.z16",
+      "size": 814080,
+      "sha256": "e99e2a34327ac74abd0f1250870c5fc2b9adaa6d752d0ed03c5670076e7be6a6"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/261922074849/metadata.json",
+      "size": 3500,
+      "sha256": "a0f6316c0a7c154cd57d1816edb624fabf0d458f31140efc1eb3f5e76be1be44"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/262622300609/color.jpg",
+      "size": 251180,
+      "sha256": "f58bb6700042b49e252b0f3ee3fa9ff7592cd877f63585d5584d66f3c17d47e9"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/262622300609/color.rgb",
+      "size": 2764800,
+      "sha256": "57db6802a056873906ce98d238296b3801768cf075699ed06b230255d1f6f7e9"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/262622300609/depth_aligned.z16",
+      "size": 1843200,
+      "sha256": "cea02436218693d669d5ff5afa124d91edcd48707eded890eb4b0b0d112cbea2"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/262622300609/depth_aligned_m.npy",
+      "size": 3686528,
+      "sha256": "bb52492609491ba89653cd1cb5a71631a98801ef467f230bb6a719e96db8e7a3"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/262622300609/depth_preview.jpg",
+      "size": 144148,
+      "sha256": "db5172b3be2ffe15bd8ef421e2261f9855cced34a7b38863ac749f6c5e02346d"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/262622300609/depth_raw.z16",
+      "size": 814080,
+      "sha256": "757b1abee29299972a2283da14560f42cd9f781f77e80b79da40a3138cd618bb"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/262622300609/metadata.json",
+      "size": 3692,
+      "sha256": "c04f5e553b506713420597b7eadab1b655389ebf3f49fa99a73d8b563b9046a3"
+    },
+    {
+      "path": "observations/manipulation_20261112/live_tools/report.json",
+      "size": 29903,
+      "sha256": "54f256ad2bbda4449f3a7aa3e44e06b2976c4dbe564758b76be34e6c70a963e9"
+    },
+    {
+      "path": "observations/manipulation_20261112/validation.json",
+      "size": 1811,
+      "sha256": "f923948ba60aed8e6427a0f14d84efea2b4832ac5dd6fc8db76bc4f880a5a7df"
+    },
+    {
+      "path": "observations/official_gap_audit_20261112/host_inventory.json",
+      "size": 49495,
+      "sha256": "744647c2f36e501e50c0aae768498d824204a16c4d7cd478c9e5b5d11e172b1e"
+    },
+    {
+      "path": "observations/official_gap_audit_20261112/report.json",
+      "size": 1576,
+      "sha256": "ffcd574a801ea0059e09b8db1fdb0d48c2e2fd9bd01d959577456cdb6e3ccf1d"
+    },
+    {
+      "path": "observations/recovery_20261112/acceptance.json",
+      "size": 4454,
+      "sha256": "297c4974c387831e424d9794823a643c4d90799b7d2557b26db9a97fc5c07e15"
+    },
+    {
+      "path": "observations/recovery_20261112/before_restart.json",
+      "size": 10333,
+      "sha256": "a1ee8ae43b518fc142cdbee8f8bf811938589842bd3b79f3d3e6e79cfa0e3bb7"
+    },
+    {
+      "path": "observations/recovery_20261112/bridge_start.log",
+      "size": 1208,
+      "sha256": "a96ced13ddab27d8d0f9a47ad2379dbdb2f94f4788bd7f9d345ba08106c74244"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/head_left_47e9daf99c6c4f71a31cd407f9ee6a5c/frame.jpg",
+      "size": 105386,
+      "sha256": "35226e19cef468d018f0d3e783aa249091213a75030e5ff58ff74f0ea021d30f"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/head_left_47e9daf99c6c4f71a31cd407f9ee6a5c/metadata.json",
+      "size": 1208,
+      "sha256": "a4d4f0dae7a2f9b221a51c3b9430669f197bac814ce8d472bc3a663bb8ac82aa"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/head_left_47e9daf99c6c4f71a31cd407f9ee6a5c/source.h264",
+      "size": 643787,
+      "sha256": "76a57691e7e5ea76253e5edf640726d283e60c981caeaf8c05ffcfd2897f0bc6"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/head_right_c17dab116cbe4493b1c520464c0e4186/frame.jpg",
+      "size": 104467,
+      "sha256": "85cfc29f71acf09f3631039b2aff3bb8b8875b0fe88948862abc436331f376be"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/head_right_c17dab116cbe4493b1c520464c0e4186/metadata.json",
+      "size": 1213,
+      "sha256": "4cd2f57730d17b5bdfe194765f7405e92162e7c227a4b1713ccdd296a479a6e0"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/head_right_c17dab116cbe4493b1c520464c0e4186/source.h264",
+      "size": 369922,
+      "sha256": "1fd9bd67bc97696ead8a42ed26ea99696603702b34909e59163cabe8334acedc"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/report.json",
+      "size": 5339,
+      "sha256": "c24b3fb9b114d6748e01d26b2941dad63830e9b48b2c644351adefc10b59154b"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/wrist_left_b623705699f8468e8575672fa41dd5c0/frame.jpg",
+      "size": 60751,
+      "sha256": "c4fc9a21a7f357f8a6e0a4985009b9506c9267e60092dbc60d4ba0be2e59ae57"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/wrist_left_b623705699f8468e8575672fa41dd5c0/metadata.json",
+      "size": 1215,
+      "sha256": "fce10fb2317a374b83d5e3af17b1dc3ff8a397516333ad6d2c685c8e02c59adb"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/wrist_left_b623705699f8468e8575672fa41dd5c0/source.h264",
+      "size": 225057,
+      "sha256": "217d7c9703acf7f64d18856ef845d41924ea837e44c19d50daa9c57e9239e948"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/wrist_right_d380621a648343e4b821ae4d729af15a/frame.jpg",
+      "size": 134168,
+      "sha256": "22152236fab8d5d1f7dee0554052895f846a6c2135f957d20a3b2671b8d41136"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/wrist_right_d380621a648343e4b821ae4d729af15a/metadata.json",
+      "size": 1223,
+      "sha256": "56409e04cb6b960edfc182c1b698d0824b789776d31995b92ebbb6d38b755cad"
+    },
+    {
+      "path": "observations/recovery_20261112/cameras/wrist_right_d380621a648343e4b821ae4d729af15a/source.h264",
+      "size": 949063,
+      "sha256": "17fb17badb48348eb133e9c3bb7f3ee58e9e5675fbd2668b30ae87f23429c35e"
+    },
+    {
+      "path": "observations/recovery_20261112/deployed_sha256.txt",
+      "size": 897,
+      "sha256": "d8e74a66250a6e898f2c46d8b46199aeaba48654f3a3f98d3fea9221a6948906"
+    },
+    {
+      "path": "observations/recovery_20261112/final_link_check.json",
+      "size": 30778,
+      "sha256": "bbc2e75bebc9c40c4b3f012b64ff833c0ae330c9ea4656c18fc41fe17909752a"
+    },
+    {
+      "path": "observations/recovery_20261112/official_driver.log",
+      "size": 1173,
+      "sha256": "cc75a32298a231201c6c1b307d164396cabcdf53b475090bc84b6d86f006f746"
+    },
+    {
+      "path": "observations/recovery_20261112/official_mode3_once.json",
+      "size": 106427,
+      "sha256": "e9c0214207ad35b08536fe9bd284a1843d2359bbb398eb2a4c7b546ff5d35e81"
+    },
+    {
+      "path": "observations/recovery_20261112/official_ready_once.json",
+      "size": 44390,
+      "sha256": "1a1ef6833738481c5ed5cc745ecc7037de869d56b96b9586a2c3a2b32cafafb9"
+    },
+    {
+      "path": "observations/recovery_20261112/pre_enable_link.json",
+      "size": 30561,
+      "sha256": "a6116f24422d82088adba7efabd6d5328c5f7fc872e80fa4268682948d5f3e75"
+    },
+    {
+      "path": "observations/recovery_20261112/rpent_hold.json",
+      "size": 30954,
+      "sha256": "08d331a030a396898265ee8f2705d3451f829fbe56b6d9b9d708d21609d65205"
+    },
+    {
+      "path": "observations/recovery_20261112/watchdog.json",
+      "size": 123094,
+      "sha256": "5b625464cfef004f91ffd56dd9900bfc8f03d081e7112c180d729b9de9be4556"
+    },
+    {
+      "path": "reference/control/home_model.py",
+      "size": 7425,
+      "sha256": "5c561342b587788077ae246854fb0d472316ac85473a28b3e353f7452d7adbf4"
+    },
+    {
+      "path": "reference/control/robot_jog_gui.py",
+      "size": 9746,
+      "sha256": "9f3945f4309626b1dc067278361d6fc7133708d1a7a99a6d223696994defa8da"
+    },
+    {
+      "path": "reference/gripper_support/SHA256SUMS_support",
+      "size": 299,
+      "sha256": "1998fff1c6069e547e5a48777aba669313856d4f3ec55f0a4fef99111f7e1b26"
+    },
+    {
+      "path": "reference/gripper_support/dm_gripper_reverse.py",
+      "size": 8495,
+      "sha256": "f3334a02bee596cae2bd3ee6ed40c0ba4a727ffc1af277676d2dc801bc38841a"
+    },
+    {
+      "path": "reference/gripper_support/i2rt_dm_protocol_reference.py",
+      "size": 12645,
+      "sha256": "071b93b71d6d3d2545ab229fdf85cf56b790192fafb13cc9099cf730136c3020"
+    },
+    {
+      "path": "reference/gripper_support/protocol_reference.json",
+      "size": 665,
+      "sha256": "137c22bfadb044a3bcb2d8344186c219f91be030dfc87402492821a6c01ec144"
+    },
+    {
+      "path": "reference/gripper_support/客服操作说明_DM夹爪反向.md",
+      "size": 3660,
+      "sha256": "efedabf60254e4fb973bd5f5dffd7ac5ad42f3e606f3c33c2e12d961a8ce41fa"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/__init__.py",
+      "size": 36,
+      "sha256": "212f2a44940c14342d8258b6847616fd8af9401c4a8cc2d0b433a1b836f14c3d"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/backend.py",
+      "size": 48778,
+      "sha256": "d63a0d4fdfacc0dd003451a95aff90179bfeccc2622a321f48fc9463cabf776e"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_installer.py",
+      "size": 5937,
+      "sha256": "fb193df8a5b69d28932cf773e4c50c7b28f65a6a9c0d1192a8c54a05c9b4fe8d"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_legacy.py",
+      "size": 10270,
+      "sha256": "b65a528f7c86d05f6d8881f9c5f036260c81216cea4d6e7dcf9afe6efe725031"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_manager.py",
+      "size": 31411,
+      "sha256": "4da7940feb69ca4fe7c4d09d5a54933c9ce8261fbd199816ca2ee1a8adce70e4"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_migrations.py",
+      "size": 5340,
+      "sha256": "78e821340f16cc2c4fea904f9afd8897d75eac95a611e872d14d8d1f4579bdad"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_models.py",
+      "size": 11659,
+      "sha256": "11c2f246acccc900727e6e815d6cdb716befb3debfe3733b42cc3b2f9d25ac96"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_renderer.py",
+      "size": 6953,
+      "sha256": "9d282f07dda98ca7bc357753170581fce3b057f37f175da37db879daee5675ec"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_routes.py",
+      "size": 10261,
+      "sha256": "f464c7d9ce661444a65dcb8590a987ada97064890cdbc56ee1640c3a671ca9ad"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_schema.py",
+      "size": 14951,
+      "sha256": "c5763c0568253f533a73b16a8e84f36237b108e0e6d4ebf924c2a93e7c9ad4d4"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/config_validation.py",
+      "size": 20046,
+      "sha256": "07cf38a361372c31784fe962e6559e15a4980ddc947e385d740f41d5bbf1fdae"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/host_control.py",
+      "size": 5803,
+      "sha256": "a86b301b51a903695231698c2e2dcaca8837bd3380584599cffb5fe4c8369aee"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/module_config_provider.py",
+      "size": 5121,
+      "sha256": "1123fc44b96ed10366c1d7d9295704d5ad5da678f39ae7f58f048c15200c5c92"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/module_config_routes.py",
+      "size": 3350,
+      "sha256": "e8350f6b3d71d6a9222483cf824f9f8cbe239f75ea42c4f58a095e83ecc04a3c"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/module_lifecycle.py",
+      "size": 25180,
+      "sha256": "55aae0e13c70d8f6471e7f63df3761c24792f6d2d76c30826b464c596fc7d307"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/ros_names.py",
+      "size": 1565,
+      "sha256": "65a4d64e6b7e270c755268701dd5da9cf8c382893f2b7c956ba4bb3757b77e82"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/ros_state.py",
+      "size": 52516,
+      "sha256": "be4ba07eba78943bdb2e3d0d3d9746fcab0cd74e3173a00207d4b501ac0079de"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/service_manager.py",
+      "size": 29188,
+      "sha256": "8af2952f09104e982326f71b164ebcf0aa3666ed3927f6e3de473ea282a7de34"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/teleop_guard.py",
+      "size": 1248,
+      "sha256": "4dffd69b313c9155aa6562de7596a754484bd0fd1f5889f8cbdc659b0b034945"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/tool_context.py",
+      "size": 2035,
+      "sha256": "84c549c8a4e48cdaba931c8c8eb6cf8cc342bc547d3d423683350397410a50fb"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/python/apex_backend/topic_bridge.py",
+      "size": 12611,
+      "sha256": "f8b3afa9fdd4098b7e95dc811058d890b27d3feb91c930a4fec5fa5b5170cece"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/config/cyclonedds.xml",
+      "size": 1837,
+      "sha256": "0852feebb555834983a06dca9bb1e0e959f45f66dabe6bb5b6f00ad97bada409"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docker/compose.gento.humble.yaml",
+      "size": 7133,
+      "sha256": "0c79924eb293e3f7ded83964a3b7b9cd6d74f508a7ae3ea8d5e535815df725d8"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/APEX_CONFIG_FRONTEND_HANDOFF.md",
+      "size": 19908,
+      "sha256": "f90346d64ce2b8cf75f18df57872ad8f6aecd93d269fe2f67f09b85a275ab864"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/APEX_CONFIG_FRONTEND_OPEN_QUESTIONS_RESPONSE.md",
+      "size": 19467,
+      "sha256": "982a9e48d5f30bbd7556abc2970b95bb9698234bc507dbc84210f89a4cadd6e1"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/APEX_CONFIG_INTEGRATION.md",
+      "size": 297634,
+      "sha256": "aa1ac19878cc7ed18dd0f15541f38a57ecd184a60a7510b6d59302fb9baf1bc4"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/APEX_MODULE_CONFIG_FRONTEND_API.md",
+      "size": 36744,
+      "sha256": "4986e0f0e65473e1dc8c7b2b44ef6bb1d7a7ffc0aabe25099dbdae487b8e2581"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/API.md",
+      "size": 58592,
+      "sha256": "83b1cc5f1799415874f7dd7c29f133bca1ae1b34d81b408fc5d9db1ca8202714"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/MODULE_CONTROL_FRONTEND_API.md",
+      "size": 8546,
+      "sha256": "11409fffba2b1911be7d166c321bf8ffa8bebba6241eb13f04eb400be5a6b0a0"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260910_config_safety_mvp.md",
+      "size": 9897,
+      "sha256": "56807201d123496daf5703fc56b1b27bdb7b0f5a7e62bcd20c29700640ea9dbc"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260910_unsecured_config_writes_switch.md",
+      "size": 3549,
+      "sha256": "b07ebb06b5dfcb7893b894c31c28350b9869258212c425ff57144b9f795acb41"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_cors_and_pro_robot_ip_defaults.md",
+      "size": 2159,
+      "sha256": "152c85c9758c1da522e38dd3f09d772a8c16c019e833dd3bd5c3480c8f46e2a2"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_docker_module_runtime.md",
+      "size": 7765,
+      "sha256": "b0ed36e7287a18706e9efe880435a911bb50122a4e086832fd47512b8c52be3b"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_dynamic_backend_bag_mount.md",
+      "size": 3742,
+      "sha256": "4338c9058b85dd063be08cd21e63da1da9412dc3d91aa2e4d4078d0946884d8f"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_runtime_paths_security_camera_slots.md",
+      "size": 4104,
+      "sha256": "a7a840c0fa4f678ed53e309e1d9729d190572c1b3e0c4dc995cc903f20f9dc82"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260911_tj_config_bag_storage_root.md",
+      "size": 2559,
+      "sha256": "cfe93abd2d8822cf61c2d2844a2d7e06160ba7010f81066b1c568e836a923fe5"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260914_beta_runtime_revision_dds.md",
+      "size": 6923,
+      "sha256": "30aa30f0f355a859eafb6e878e4c1db50c4d66b3edaebc8fef2b39ef231adb21"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260915_pro_recording_topic_whitelist.md",
+      "size": 6883,
+      "sha256": "76d6ba86828f41ba1dae25bd82e0235c3ea9ff5e0c81a87a6423d534bc32b56f"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260920_backend_connect_stand_geometry.md",
+      "size": 4456,
+      "sha256": "035d22053e0afd8b9330525bdda7329df7904d58d8ec8f15b805167a07c67c95"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260920_module_status_stopped_health.md",
+      "size": 6694,
+      "sha256": "67f03d99c9eb53d82fb67bc93c9ebf033878c79d5f6b8a66576365b87122240d"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20260920_user_stand_derived_geometry.md",
+      "size": 8151,
+      "sha256": "3be57ceefc129ffa381d486ff47b71aea6dd3632f8a716135269f37d2d5820c0"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261009_camera_service_ownership.md",
+      "size": 8718,
+      "sha256": "4d0f03bb5944f547e3338a7301f0d7dce4f06c1132ed54656501e041b95034d0"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261009_unified_module_executor.md",
+      "size": 9758,
+      "sha256": "2dad1ddcf8ce667b1879de2246c11aef4fe7ad433622aacc4f8a7bac39565369"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261010_backend_boot_readiness.md",
+      "size": 7676,
+      "sha256": "8bff037bffeff167ab464725f46bf5d483d45cfa5f23cb2290b256bac787c384"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261010_common_runtime_identity.md",
+      "size": 7450,
+      "sha256": "585f4edc85fa3fbafb48944195b233435799f6bc2c30d0320470b1284980288b"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261012_tool_package_runtime.md",
+      "size": 4957,
+      "sha256": "a45ebabfee8a3a04042786dbd620670076b885ec977d1077c0a590a1258a50ee"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261013_recording_default_acl_other_closed.md",
+      "size": 6584,
+      "sha256": "094588edbc73fe68aa551d905e8f4b0abb817805e666a706d5c70e5606500f54"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261013_recording_setgid_runtime_group.md",
+      "size": 6329,
+      "sha256": "65514497eddd6ab5074c6db5aca71adccc0fa53c777142d33c3833e3ac6029a8"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261013_recording_start_failure_propagation.md",
+      "size": 5263,
+      "sha256": "f7c22670a184f2945420e28f884da86b62033c25dca11afceec0b101642d1dd0"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_config_apply_storage_preflight.md",
+      "size": 7054,
+      "sha256": "db8a0b83abd47eab14285f8bf235f9a782319bda53e0aac6dc5978a5caae5959"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_dnsmasq_graceful_stop.md",
+      "size": 5984,
+      "sha256": "5a688ee1a78a3b20bd1e2d3d5e0ed6c80f47b9a0341e6f9c78ae74d8eef48dfa"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_module_lifecycle_lock_scope.md",
+      "size": 7748,
+      "sha256": "5d89bb2d546df199e6d2c58fd4c6a298cf6dcd37234562c99c109476dbfe59e1"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_module_log_output_lifecycle.md",
+      "size": 7422,
+      "sha256": "e5d3180fbc7a9c1eb8705a9cfb54032063725a087264b64d2922d9e9515a4d16"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261014_module_log_precreate.md",
+      "size": 5391,
+      "sha256": "42589edd493c2174e93fcc545b453796964ee1090ef57c1800fc6479ac8fdaa1"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261015_gento_native_camera_core_adapter.md",
+      "size": 4396,
+      "sha256": "40740dcc9279ee8124a3eb0ae84cc5256a71d39cc433f0bf8ecc3f0f1266061a"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261016_gento_model_names.md",
+      "size": 2140,
+      "sha256": "a676c2e3044499a53a8b205015ea967be8cb0e140a571f17a3e2a2ab74d8815c"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261017_core_owned_sdk_runtime.md",
+      "size": 8272,
+      "sha256": "8fcae8d3d5aeee41ac042deeb45fc1148df55114faab0db728661aaf60fbcfba"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261030_independent_camera_configuration.md",
+      "size": 3015,
+      "sha256": "204b9c83365a31f4c625aa3f03b143473e0c360c1e5971fb6d43d107fc988eb5"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261031_independent_tool_configuration.md",
+      "size": 2241,
+      "sha256": "07885a899d753fa4fcd4682106ce2fd41b80c15ab0c411894f42dba86945f683"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/api_updates/API_UPDATE_20261105_core_recording_storage_context.md",
+      "size": 4438,
+      "sha256": "93cdc098a2a31c02f8563193d7faacc5d09eda438a502a6c880f2af63dd8ba03"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/module_manifests/camera.docker_compose.yaml",
+      "size": 151,
+      "sha256": "6c8fcd040e6ed2480c109db2956895a276407eb004cd54fb892ebe774e3ba4bf"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/docs/module_manifests/camera.systemd.yaml",
+      "size": 82,
+      "sha256": "24ed6087527065e7ea8856986e00e39ece1c87323321f48d677c4490d24c07c5"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/launch/robot_service.launch.py",
+      "size": 6499,
+      "sha256": "95e247845406400b08a10fb77fda1f156dd2d81164fd32050149fb3b6acbd5e6"
+    },
+    {
+      "path": "reference/robot_install/apex_backend/share/apex_backend/package.xml",
+      "size": 1408,
+      "sha256": "2266d664688c25b39d012c5b721b00f2f0ef5e8d161a1e00db47dd7e0658c385"
+    },
+    {
+      "path": "reference/robot_install/apex_can_bridge/share/apex_can_bridge/README.md",
+      "size": 14680,
+      "sha256": "1fa6b1e2783094cce3a50b5887ac8384253dbe287703952ec203e372c6aa9bbb"
+    },
+    {
+      "path": "reference/robot_install/apex_can_bridge/share/apex_can_bridge/config/can_bridge.yaml",
+      "size": 842,
+      "sha256": "f15ca6b28dbcd69a80a4b7637d1822ef271666e0bd339e82fef03120d1a214b3"
+    },
+    {
+      "path": "reference/robot_install/apex_can_bridge/share/apex_can_bridge/launch/can_bridge.launch.py",
+      "size": 602,
+      "sha256": "6103a1dad9c38a71de8d405f35f7855443afd719bb1ea37359e65b54bfda4877"
+    },
+    {
+      "path": "reference/robot_install/apex_can_bridge/share/apex_can_bridge/package.xml",
+      "size": 598,
+      "sha256": "ed4c3d296e1a2530f342ef98ede38f530fc2d5e010897e476cd152d490f19761"
+    },
+    {
+      "path": "reference/robot_install/apex_tool/share/apex_tool/README.md",
+      "size": 4355,
+      "sha256": "31c4a486c5ddae17ad57782a2db481966d2560191f790803c3d6bec01bdefdb9"
+    },
+    {
+      "path": "reference/robot_install/apex_tool/share/apex_tool/launch/tool_dm.launch.py",
+      "size": 849,
+      "sha256": "31305a93ea21550d7d287f59254e0279160da45930327bb2ce91715850c41152"
+    },
+    {
+      "path": "reference/robot_install/apex_tool/share/apex_tool/package.xml",
+      "size": 1213,
+      "sha256": "51f616215fdade2fcd4bae375821ac3f3ee0bad08a7f6f1c3338d282aa505898"
+    },
+    {
+      "path": "reference/robot_install/can_msgs/share/can_msgs/msg/Frame.idl",
+      "size": 454,
+      "sha256": "2183177ab2c5cc6104dd6baf58ce4594e38a22692442da06109ace44349b6194"
+    },
+    {
+      "path": "reference/robot_install/can_msgs/share/can_msgs/msg/Frame.msg",
+      "size": 100,
+      "sha256": "c8c31a36aa0bb9250d16fd0fde040eec902fdbe1baf24f5e8012554cee36a835"
+    },
+    {
+      "path": "reference/robot_install/can_msgs/share/can_msgs/package.xml",
+      "size": 1090,
+      "sha256": "ae3ef2f05ae4554db15a5ca11187a305bf03f5271d9cfb9916bf0cbbe4257f48"
+    },
+    {
+      "path": "reference/robot_install/dm_gripper_py/include/dm_gripper_py/command_mapping.hpp",
+      "size": 503,
+      "sha256": "b0e96fede1e0600069b918fd3fb03e3aec044d5c7a8dd6214a31d3c8471578b4"
+    },
+    {
+      "path": "reference/robot_install/dm_gripper_py/include/dm_gripper_py/dm_driver.h",
+      "size": 1381,
+      "sha256": "c1696b90470744bcbc0ee1d5983675662142ad17c9f05a1d767f5321ae97138b"
+    },
+    {
+      "path": "reference/robot_install/dm_gripper_py/share/dm_gripper_py/launch/dm_gripper.launch.py",
+      "size": 1073,
+      "sha256": "1a00698c8f966bb586c3f795c9af6f093fb1662caecb7db1265a896c2d8381a8"
+    },
+    {
+      "path": "reference/robot_install/dm_gripper_py/share/dm_gripper_py/package.xml",
+      "size": 534,
+      "sha256": "85797257e8f72f4aaddc869cc72a00fc9c2acd9688b683be3703a3be641ea79f"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/s56.yaml",
+      "size": 617,
+      "sha256": "d5cc887ac2e5ab70f662adddcce8875c306ff113418c5f9e5e4c5dbb88d8896d"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/sh5.yaml",
+      "size": 753,
+      "sha256": "736b14441f5e0097841762d2637223acf4d32881c7ee71f11b348e183739aba6"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/camera_profiles/shw5g.yaml",
+      "size": 633,
+      "sha256": "6f23ee08d483d21cda40186ab68128eb14dc1f251ce2fa965307d7fb9951c68f"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/quad_quickview.yaml",
+      "size": 2934,
+      "sha256": "82d05b50a69e9e7022ea0c2b4303867b0fce4638f3c4c66c9bfa0e62283e2f17"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/config/rgbd_cameras.yaml",
+      "size": 811,
+      "sha256": "b09606a9b877698b4addac00c36e3843ef56ad2026520ac22fd61e31de481829"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/docs/API.md",
+      "size": 6397,
+      "sha256": "f34c9b1a02707d2b94d84ffefbb95e03180a1771cecf315f6ca2110e786a7d51"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/docs/CAMERA_CONFIG_DECOUPLING_20261031.md",
+      "size": 10689,
+      "sha256": "ed40d3cdd0d6bf0e0af2c9c4eb76ee9e51f9f298e4def23816ca26bcdf60355e"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/docs/CAMERA_CORE_HANDOFF_20261102.md",
+      "size": 19751,
+      "sha256": "91e47ab857e3bcaf22e47f55b4e5e5daa389df31b2a43267c85ddab5eaa05d79"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/docs/thor_rgbd_stable_devices.md",
+      "size": 7757,
+      "sha256": "8ce2f4f317edede1549a6c6a15303901de20d63f1e932c91f52a1fc2a976ea61"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/launch/quad_csi_quickview.launch.py",
+      "size": 58275,
+      "sha256": "824adf988ecea2994b959069833d444bf29fb8c4c36cf69ea26b5016e46eaef8"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/launch/rgbd_cameras.launch.py",
+      "size": 7574,
+      "sha256": "ebfd34ca4df212b1bd23a5e41199313c84209a1e0b40199bee2fd0fb491e54f7"
+    },
+    {
+      "path": "reference/robot_install/gmsl_quadcam/share/gmsl_quadcam/package.xml",
+      "size": 1238,
+      "sha256": "27f331678070c2f95e858bb12b13d50bf9392dec13c3947a6b32a8c8489602ca"
+    },
+    {
+      "path": "reference/robot_install/librealsense2/include/h/rs_context.h",
+      "size": 9604,
+      "sha256": "5c8f9f3f0b7d4e0d1b0aa7f7c2d8a5e49844e234e7074a1c1b078a599509431b"
+    },
+    {
+      "path": "reference/robot_install/librealsense2/include/h/rs_device.h",
+      "size": 41862,
+      "sha256": "94574aa47427fa3628f51825b538e00f854535e00e618a718ff5af17f94a5306"
+    },
+    {
+      "path": "reference/robot_install/librealsense2/include/h/rs_sensor.h",
+      "size": 38742,
+      "sha256": "191b32b7c44df09dc23d82327963f3329cb5303c12c68055261bbd8822cc029d"
+    },
+    {
+      "path": "reference/robot_install/librealsense2/include/h/rs_types.h",
+      "size": 18451,
+      "sha256": "bb9f0b1d8fa2cbb598687a080dba34d936e6f08866e1eebd513cf139fc043952"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/Collimarker.idl",
+      "size": 330,
+      "sha256": "b763457d8f75b5387942b1d7a12cb3471414efb79b68a1513a092a3eb9076717"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/Collimarker.msg",
+      "size": 33,
+      "sha256": "464503307f2712784c7c454c63a83dd6ebcce2b43f1e6144b154df94f4ad71b4"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/IKRequest.idl",
+      "size": 1021,
+      "sha256": "729d3d38ce2b81a7a379224751fd5579abc10a0370e11d230c96cb9cdbefc0f5"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/IKRequest.msg",
+      "size": 460,
+      "sha256": "44b9178a17dbdf225e20f1375efd289eafc0323958a4ad299643528ffe094e2f"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/IKResult.idl",
+      "size": 459,
+      "sha256": "8346c9569c641bb84f9911a5a566b584313b4db9118c60dc3332ac06504bfb2d"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/IKResult.msg",
+      "size": 80,
+      "sha256": "27202f0cf5ac77e8654d3c023c581206f09a00a12684547bf7c9e433463009b4"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointTemperatures.idl",
+      "size": 506,
+      "sha256": "4f677394b2e9723919a46fcb35657ef803b05594494909195d0d545b058d5376"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointTemperatures.msg",
+      "size": 126,
+      "sha256": "1785720d09ace24e8d832ef82c66b9b7bb4367b402043d5cfddad1a79f3f49b3"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/Jointcmd.idl",
+      "size": 362,
+      "sha256": "4d70b33bd8f4fc873efdb1d6297f298b2cf88ed85ad64aef43c7ae69b2cd2054"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/Jointcmd.msg",
+      "size": 44,
+      "sha256": "fdadab2f130c79ec16aca8f312d03c58c1c26c99d4a1346d20b1a998540a87c2"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdArm.idl",
+      "size": 368,
+      "sha256": "537c807dbfc29325dc31ceb8a2516c144e1db2caa6abdcac1f13bc02a27ec200"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdArm.msg",
+      "size": 44,
+      "sha256": "fdadab2f130c79ec16aca8f312d03c58c1c26c99d4a1346d20b1a998540a87c2"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdBody.idl",
+      "size": 370,
+      "sha256": "a1f7a9fe4d626905aeef0edd37bcff799e73ee51f5b1e6755bde58cb15e2fe23"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdBody.msg",
+      "size": 46,
+      "sha256": "fc9e7f6505569483db29e86cb9840e69536556f351f4544a369d37126ba8070e"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdHead.idl",
+      "size": 370,
+      "sha256": "f08350210845683f565e48b258529e84e7836b24376c3ab95ed99e6997904ac3"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdHead.msg",
+      "size": 46,
+      "sha256": "914e4caea2b2905d573db957c646df67db3d44a6525fe4b712839ded91e82bbe"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdLift.idl",
+      "size": 370,
+      "sha256": "7b29fbc868c257b1eab411955ab06e2c72e273f91d394111344022dcba4a8bee"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/JointcmdLift.msg",
+      "size": 46,
+      "sha256": "d34810e405ae102b186e7f8741dd65e4d235c10fc0bd21eebbe8eb5f787f2a4f"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/Jointfeedback.idl",
+      "size": 808,
+      "sha256": "e5b330ac15223a8a813954e7280282de0df5c4968ea4793191b7154d4971f7ff"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/Jointfeedback.msg",
+      "size": 312,
+      "sha256": "2a6a6a3bc64f918dcbba2b2517a145cf554304e10685feaeddd3f6cffd70e3f1"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/RobotFault.idl",
+      "size": 419,
+      "sha256": "0cd93cf1d61635258ffd6cc0f7f2724cf0e6c5bf3b6032786237821a41b6f366"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/RobotFault.msg",
+      "size": 127,
+      "sha256": "a75d0b41dd4f0ad839fd873cc42f1fed2b600cb17967fc5c30941fe6c52200fc"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/RobotInfo.idl",
+      "size": 401,
+      "sha256": "6094bf31d9ce4de3feb3a9717371e1c70cbc36b7fa3c27d101db522c9d31d54f"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/RobotInfo.msg",
+      "size": 101,
+      "sha256": "f92616e84275bbeb8caf403378e1fd14973d12c3c080013665d6125e53e163a9"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/VrBody.idl",
+      "size": 824,
+      "sha256": "5d9d92ce7354a35b2ad27c917d523355407230ecf92e6ef92cbacb7b449758d8"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/VrBody.msg",
+      "size": 352,
+      "sha256": "4ef7727adf6410f6f2f45f654bebe1039737642a3a78c7e4fb989b86bdbfd753"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/VrController.idl",
+      "size": 876,
+      "sha256": "d467670e0f0db4b6212521e3bead684186c959cccf4cc50800b024c6bab03e6b"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/msg/VrController.msg",
+      "size": 264,
+      "sha256": "830e500cfb09804cb0c6d7738cc0f6160f4f924452fb27c6c8cc0e22244914e4"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/package.xml",
+      "size": 798,
+      "sha256": "919ebe75b26ec82f71596962c1550f1f93be67a2dc4aa764620145c91562fce5"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GentoReplay.idl",
+      "size": 394,
+      "sha256": "bc4647342ef8b5aeded770b7c71312c648367666bc50c5517e21868e81646521"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GentoReplay.srv",
+      "size": 78,
+      "sha256": "f8786e7efa49ecc692ecea478a59cf28f7c778c39106d32d8b4d79f6d1a39db9"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GentoReplay_Request.msg",
+      "size": 23,
+      "sha256": "1142c9a433a02431c249fe60c2cced83f83d69dd434554abfbaaead9497a84ba"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GentoReplay_Response.msg",
+      "size": 46,
+      "sha256": "43d1b797a921f2858de218622aa06c2c9f64b94577f4b3c2b419a0bce751cfe7"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults.idl",
+      "size": 510,
+      "sha256": "c6f87a8b8e81a902d8be562f4f42e83a80158aff117de32b3176bc294c33cd51"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults.srv",
+      "size": 81,
+      "sha256": "52cc6fa3c463397975f1938866d07e9502fd627ba352c4847a510115891885a7"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults_Request.msg",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/GetRobotFaults_Response.msg",
+      "size": 78,
+      "sha256": "86f333cb964a071c2e7863184322c16ef12061b3dadf23a06fce104d159d38e3"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Int.idl",
+      "size": 350,
+      "sha256": "8c1e3864dd153e3e2e59eb7e28b9c7a369af0bb946b4b0c9f15f2ff387bcabae"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Int.srv",
+      "size": 65,
+      "sha256": "ca0a5004b96a3183cd4ba365fefa5eea40dff0eaf4fe3912635af3578b5c2d57"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Int_Request.msg",
+      "size": 11,
+      "sha256": "12be18e5ee5606b19a9c2a8c3e05ad193c10dff60878ea4c421e98e8987be660"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Int_Response.msg",
+      "size": 46,
+      "sha256": "43d1b797a921f2858de218622aa06c2c9f64b94577f4b3c2b419a0bce751cfe7"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/JsonCommand.idl",
+      "size": 385,
+      "sha256": "39bb0dc401a192f1bfbe66fae5a6cf546eab569821e2db08e1197d1ed2b3b5c6"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/JsonCommand.srv",
+      "size": 71,
+      "sha256": "06298d56cc3f60d25cbc28b6a4c6aaa19ea61b390a372aac1c81d9a91b309dc3"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/JsonCommand_Request.msg",
+      "size": 20,
+      "sha256": "97ce4eb51a11c76944a36a6f7224d064a0b1b7df4500e43e2dfa94b451f26cff"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/JsonCommand_Response.msg",
+      "size": 48,
+      "sha256": "957c4ad7c1ad7ac67c973cdf4e73b49370dc30384dd608c91a89dac4a086f1d8"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode.idl",
+      "size": 418,
+      "sha256": "807fb1072b63386f05e2d55a20a93ae0093033a69f6e498cfa90061fb1880a0a"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode.srv",
+      "size": 55,
+      "sha256": "93678e5c14f072ec3794bd2a50a88d7fef420fa8377883105b942f98dd50a947"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode_Request.msg",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MotorErrCode_Response.msg",
+      "size": 48,
+      "sha256": "d2108478b9889c7d0648ac74254aeb9ce333d957c142865b2cf8c0fe9a9d9f43"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MoveJ.idl",
+      "size": 356,
+      "sha256": "f379639f6cd95496bde34a82f840ad60e054fc0bf2cc9e8bfe865aceec838b4e"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MoveJ.srv",
+      "size": 45,
+      "sha256": "db9f798f2db96d7d18dfc245218a2171bd3ba4d1fe47d620808c5090b431e68b"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MoveJ_Request.msg",
+      "size": 25,
+      "sha256": "92cb7e0f9f5f3a66981f5e6daf49f369144b54be5561f44673716acbe1a00f9b"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/MoveJ_Response.msg",
+      "size": 14,
+      "sha256": "7cbdbb4008a7ffae3e9de91d3f76c149468f7184c38af6a719008cfd65cb4340"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Velratio.idl",
+      "size": 382,
+      "sha256": "39504c24f945f6e048282efe70446a29d71f981c3ef2d245c5d66db038361e58"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Velratio.srv",
+      "size": 75,
+      "sha256": "ee8d34966a50bbf425edb1250359c50ae10aa737aecc6df959eb9bf4eb37a123"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Velratio_Request.msg",
+      "size": 20,
+      "sha256": "6b07d48757fb27932e4f521cfa631c437e54cd19114624cca7a1fdc93b0c1086"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/Velratio_Response.msg",
+      "size": 46,
+      "sha256": "43d1b797a921f2858de218622aa06c2c9f64b94577f4b3c2b419a0bce751cfe7"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/VideoCapture.idl",
+      "size": 384,
+      "sha256": "21424a2c63fda64ce57e867aa92ccac1ffbb366088027659454983e73f972ba6"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/VideoCapture.srv",
+      "size": 69,
+      "sha256": "928a2de533b2309b6d533fbfabef6de7570122d141039ffca406203aae83738c"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/VideoCapture_Request.msg",
+      "size": 32,
+      "sha256": "90ba3971b4adb8fb6b15949bd88afd0e9089c7428b419834638d3cb5cd8be0db"
+    },
+    {
+      "path": "reference/robot_install/marvin_msgs/share/marvin_msgs/srv/VideoCapture_Response.msg",
+      "size": 29,
+      "sha256": "569e72c53e47be4c4b3345de04468a67d44a8b3533a4d40b243b3a6e85911e58"
+    },
+    {
+      "path": "reference/robot_install/marvin_qp_controller/include/marvin_qp_controller/qp_controller_core.hpp",
+      "size": 11234,
+      "sha256": "0a2785460d7113af59e552188efbcff89e5acce4f036b99b499ae211b82f70e7"
+    },
+    {
+      "path": "reference/robot_install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/collision_pairs.json",
+      "size": 200,
+      "sha256": "b02fb9e62086ec920bfcc445c7f887628913cd385722a1f7b932c66b7045a727"
+    },
+    {
+      "path": "reference/robot_install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/ik_tasks.yaml",
+      "size": 3520,
+      "sha256": "61988922be6511a3607837cf6257e38ab6a2c9a71b61bf81df597ca95c190242"
+    },
+    {
+      "path": "reference/robot_install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/robot_param.yaml",
+      "size": 1340,
+      "sha256": "df60a448b24f31752026e5a57320e3d69c24450d65164b35fcfb78eee01c644f"
+    },
+    {
+      "path": "reference/robot_install/marvin_qp_controller/share/marvin_qp_controller/config/luna_v3_680/velocity_limits.json",
+      "size": 1033,
+      "sha256": "af597f7b46772e41d9a2cba612ab03e361241d1e192ac9d83ca21522b3827303"
+    },
+    {
+      "path": "reference/robot_install/marvin_qp_controller/share/marvin_qp_controller/package.xml",
+      "size": 1531,
+      "sha256": "d1def5bbad694718c62ea6459b8eff0362046f8d10531a23b7a7235e0178c0f9"
+    },
+    {
+      "path": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/config/marvin_robot.srdf",
+      "size": 8585,
+      "sha256": "b6d11b7f92c5420804d57a37153ec6b07d4dab061c4bef0efd1efe3b63c5a1ad"
+    },
+    {
+      "path": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/config/robot_param_luna_v3_680.yaml",
+      "size": 1486,
+      "sha256": "187d500e139dccb46d42b9080e3f798ebc2fbd6599c05531e4cfa4f7aff6537a"
+    },
+    {
+      "path": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/launch/bringup_control_gento_luna_v3_680.launch.py",
+      "size": 2503,
+      "sha256": "f7ccdbe4777c8ba1f2faf9c860500c31e7c0fe60c9b256d0069ae6f352e7e05a"
+    },
+    {
+      "path": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/package.xml",
+      "size": 1107,
+      "sha256": "3ec8be0234bd5fe563ba47deeb4b8d9c969a2932290e2537b9f77b71a4975d23"
+    },
+    {
+      "path": "reference/robot_install/marvin_teleop/share/marvin_teleop/config/luna_v3_680/robot_param.yaml",
+      "size": 1270,
+      "sha256": "e1d22c176aeccb393e8320db0d141ec242f6b2995ca33f6674e4db7c2825c70b"
+    },
+    {
+      "path": "reference/robot_install/marvin_teleop/share/marvin_teleop/launch/teleop_luna_v3_680.launch.py",
+      "size": 9831,
+      "sha256": "e1c14cf004af0984b11ba99ff0524f26724557987e34cc868b68e8914778049e"
+    },
+    {
+      "path": "reference/robot_install/marvin_teleop/share/marvin_teleop/package.xml",
+      "size": 1631,
+      "sha256": "000fe31812f7c582009412a188e8a79335a5e5b08cb6fbcecf16b70168e58c3b"
+    },
+    {
+      "path": "reference/robot_runtime/camera/README",
+      "size": 1092,
+      "sha256": "11064a215e2ee0f27277c11aa338dae55f9a94de23e99e033b27fd014c9460b5"
+    },
+    {
+      "path": "reference/robot_runtime/camera/application-manifest.json",
+      "size": 466,
+      "sha256": "3194f31bad4ae776973114732223f95abefa787d834047a376a5ccb154e698a3"
+    },
+    {
+      "path": "reference/robot_runtime/camera/camera-manifest-n1100.json",
+      "size": 953,
+      "sha256": "43c5ee967d343e7ddba1d29c1c6abdd82854887de19ad5890c6afa01af937d0e"
+    },
+    {
+      "path": "reference/robot_runtime/camera/camera-select-executor",
+      "size": 2215,
+      "sha256": "3e0d4f9c7978b56e7c542c5dba3c6ade8f432329c0955d6585c962e139d4f256"
+    },
+    {
+      "path": "reference/robot_runtime/camera/camera.host.yaml",
+      "size": 238,
+      "sha256": "a20412629d48f7e751cdf11dfc925c477160d8b490155950a9c99fb4715bfd66"
+    },
+    {
+      "path": "reference/robot_runtime/camera/rosbag2-backport.json",
+      "size": 371,
+      "sha256": "7df0c44ee484c2e39d36c2191613c1da0e147e2c9e1206d99a622f44dd4d78dd"
+    },
+    {
+      "path": "reference/robot_runtime/camera/s56_shw5g_camera_run.sh",
+      "size": 2938,
+      "sha256": "25a5be3b71d96a27b8626ce3940a255c989b83b18b53308c306f106148fbecd1"
+    },
+    {
+      "path": "reference/robot_runtime/camera/selected_module.yaml",
+      "size": 277,
+      "sha256": "3723f9c64f8986f2fdbdf70a8dd04f5c809641354970e2be05b8760235e3db9b"
+    },
+    {
+      "path": "reference/robot_runtime/release-manifest.json",
+      "size": 795,
+      "sha256": "0dbb98d21fe4336cee4ef561fad0b51483ea0130f6c7bc5e2398bbf5b0d41687"
+    },
+    {
+      "path": "reference/robot_runtime/sdk/lib/libGentoSDK.so",
+      "size": 675728,
+      "sha256": "3a60f8f80f69a9168817e5cba1dacd27d4437f973c2dceee0b875b1577aad256"
+    },
+    {
+      "path": "reference/robot_runtime/sdk/sdk-manifest.json",
+      "size": 246,
+      "sha256": "8e014587cdea90219edec51fb160ea8a0f5561728c2f0aa465ab561b4c79561f"
+    },
+    {
+      "path": "reference/robot_runtime/tool/COMMON_RUNTIME.md",
+      "size": 7152,
+      "sha256": "6dfc58c423c0ec45e088496f98e2134a9ed6fa32cf160c37f008e928c2735843"
+    },
+    {
+      "path": "reference/robot_runtime/tool/TOOL_CAPABILITIES_NAMESPACE.md",
+      "size": 7192,
+      "sha256": "463d26aa0650d5f552870871b63a2c493f944df1ca2df42b5cb60ceb6242769a"
+    },
+    {
+      "path": "reference/robot_runtime/tool/TOOL_CONFIG_DECOUPLING.md",
+      "size": 8280,
+      "sha256": "6edb99992a42d900de851964b67e2aa9192f3c001f561e1bd60a63a37a41fd0a"
+    },
+    {
+      "path": "reference/robot_runtime/tool/bin/dm_motor_test",
+      "size": 831120,
+      "sha256": "d8fdde2a0f273a5ad2ca63a90e396ea6df426590da941d1f3f54249c2d0bab79"
+    },
+    {
+      "path": "reference/robot_runtime/tool/tool-manifest.json",
+      "size": 742,
+      "sha256": "973bf3a4b20f0febca6bb9f628e5a507cfb4b979fb58640ff8b4e65fe0856e1c"
+    },
+    {
+      "path": "rpent_robot/__init__.py",
+      "size": 753,
+      "sha256": "1cdefb5ce4d297928b3ea38bb03342ded85c133141a85318b0dc064eb9cee11e"
+    },
+    {
+      "path": "rpent_robot/robot_spec.py",
+      "size": 7919,
+      "sha256": "84634176d318f9457bb1aa77513c952499c18b6e7eb66ac92e50ea8e204690fe"
+    },
+    {
+      "path": "rpent_robot/toolkit.py",
+      "size": 17234,
+      "sha256": "87e941c924eb12182241312e1d36108567e83b18c40405d678bce244555e965a"
+    },
+    {
+      "path": "scripts/agent_serve.sh",
+      "size": 452,
+      "sha256": "63cfdd33c8e4d7e9b02d76bb08ccb58477ad45d6c7a94c2570bf863f5bfb2d43"
+    },
+    {
+      "path": "scripts/bundle_manifest.py",
+      "size": 2143,
+      "sha256": "e4769524cd48afffcef58e7ea719479125b1f7afaf9fb14b7432bf78b618cc0e"
+    },
+    {
+      "path": "scripts/capture_camera_readonly.py",
+      "size": 6652,
+      "sha256": "2cb650da588857df146cad9b5e5c2343dcf00a8003cfd40308241f8eb761c150"
+    },
+    {
+      "path": "scripts/capture_realsense.py",
+      "size": 6373,
+      "sha256": "e57a5cf0c03a9b6125ddaefba5681d6845c6a0286ebcd24380851b4d180c2cae"
+    },
+    {
+      "path": "scripts/check_control_link.py",
+      "size": 4789,
+      "sha256": "cbe8d2f01814d6c3f000e20ead1f018cbc3607fbe1b5ca4ac05547d8be572f1a"
+    },
+    {
+      "path": "scripts/check_manipulation_link.py",
+      "size": 5819,
+      "sha256": "ec8ed736ea9ffbccf9b6e09b54be82d240ea47a9aa76134cd1860d8d42e49c9f"
+    },
+    {
+      "path": "scripts/check_rpent_link.py",
+      "size": 3919,
+      "sha256": "d1c785b91b1984614015cb1b792b1e2b76dcc662110bc144b5e87c778773f94d"
+    },
+    {
+      "path": "scripts/check_vision_link.py",
+      "size": 4307,
+      "sha256": "9242c7a8dafc6c62758a7c90a31d47995feb8f4dd16cc19ff902f7fa8ece995e"
+    },
+    {
+      "path": "scripts/check_watchdog.py",
+      "size": 3427,
+      "sha256": "1b181c6070a54fb49685822a345ab77c2600bdb989a365f12ca02401c1e83e68"
+    },
+    {
+      "path": "scripts/connect.sh",
+      "size": 1849,
+      "sha256": "d49cf97f1c4bf7e48d4ba7045640784e36247eccc060577e7a322c4e40333963"
+    },
+    {
+      "path": "scripts/export_gmsl_calibration.py",
+      "size": 8771,
+      "sha256": "316807ee31b638aab14381be54b748d602d9d8920ab57a7997dda7e1ee6e0a13"
+    },
+    {
+      "path": "scripts/export_realsense_factory.py",
+      "size": 8596,
+      "sha256": "195fb152ecf3406b014ca5ba79564e8689af21cbbdd795dd0f27dda16aa8f614"
+    },
+    {
+      "path": "scripts/import_robot_files.py",
+      "size": 5251,
+      "sha256": "3ac279837e8fc909d7b9631881c0597b1c039394f0119eb71b55122b52440569"
+    },
+    {
+      "path": "scripts/inspect_ros_control.py",
+      "size": 1795,
+      "sha256": "9dcca15f208089e65a4a77b818c314680d7ea9a654fc896ffc72335d83eb58a5"
+    },
+    {
+      "path": "scripts/read_argus_eeprom.cpp",
+      "size": 1656,
+      "sha256": "e5b85a8c85b96bb84a301a83960508e26138fb2f0101158bedb013989dfede33"
+    },
+    {
+      "path": "scripts/robot_bridge.sh",
+      "size": 2192,
+      "sha256": "6721dba9f20264430e4e40f381d1a7dd56ad0dba3399ab922c9012dcc4125523"
+    },
+    {
+      "path": "scripts/robot_vision.sh",
+      "size": 1799,
+      "sha256": "bc301794f77036d99e426bb3156edbd5cc505f8441b7f7052b0ef9d54ae9cc52"
+    },
+    {
+      "path": "scripts/rpent.sh",
+      "size": 356,
+      "sha256": "60ad3c7bea3aa2cd4079a53f682dc35a79ce4c5e8fc93f8be20eea1418eb922e"
+    },
+    {
+      "path": "scripts/run_gripper_trial.py",
+      "size": 3601,
+      "sha256": "8482e47ea1e5d3957778172e6ffca5e1ef39a4652b7be86e88f825871ab5f852"
+    },
+    {
+      "path": "scripts/run_joint_trial.py",
+      "size": 5455,
+      "sha256": "8585cb4b52da4e0d02f18da8e4382f930001a31190af815a8ef45a95f4314a4c"
+    },
+    {
+      "path": "scripts/run_tool_pose_trial.py",
+      "size": 6947,
+      "sha256": "0c96340f9adb7b4bcc358f6c2974f5a53379e7e2eb3ccae0878b47d6007b30b2"
+    },
+    {
+      "path": "scripts/stage_bridge.py",
+      "size": 1836,
+      "sha256": "f49542aa7a91ec00ee841f64acbaf6256b83fb344192e1c879820bcc3c92b768"
+    },
+    {
+      "path": "scripts/validate_gmsl_images.py",
+      "size": 9971,
+      "sha256": "0ca5c01b1201ecc22fc97ee54b358b79dd515e6d181236e06c6059249691cef7"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size": 6449,
+      "sha256": "344e490b4ae70c2799921b461b7ad0e3f63ac6d9e4e4c1dbe174347ce66b9f97"
+    },
+    {
+      "path": "scripts/verify_camera_materials.py",
+      "size": 5976,
+      "sha256": "16a64f09c9aee9cb71fdd5832aa6fc2a5992f9aa4d4ea8a0a78ec3298dd70103"
+    },
+    {
+      "path": "scripts/verify_gmsl_materials.py",
+      "size": 3050,
+      "sha256": "4035b0ab98a3692348c410e9d734896404bbd94168c532367d3abfbf31012a56"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/.editorconfig",
+      "size": 187,
+      "sha256": "e1104c52a2ad56baeee62ab28d32a6b9b0d32f0c62b9a3b2c5547fd40bcadcd3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/.gitattributes",
+      "size": 551,
+      "sha256": "9976eba2b0039cf335088b3f2773753c1a815732794054f3639eac52446e269b"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/.gitignore",
+      "size": 171,
+      "sha256": "978ec1abdc03d8b770c415ba02b2f8beefcadde85dbe41aede4940c49bd10d3c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/build_linux.sh",
+      "size": 2605,
+      "sha256": "0dba1c4a7b76885215446c6ef51d06fc7b537d0644fee968fa8dd53ce1bba2be"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/build_windows.bat",
+      "size": 2801,
+      "sha256": "4de1af12876e24cb7bb626affc5405247ab06b99bd9909b89c9ccd1bb4bd904d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_AccessParameter.cpp",
+      "size": 3587,
+      "sha256": "9c59acb645340d18fb1d337cb6658c59e9febc9bf6134811d72b99c3bf9d50d6"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_Brake.cpp",
+      "size": 3236,
+      "sha256": "5dab1c795c05a5fb50cf54c55b3d4fd49293d24ba80eb2e9c56889fc79f2df6b"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_DragCartX.cpp",
+      "size": 4341,
+      "sha256": "59cf6d5aba9f8e1ec5935ecb50a1f752919cef417ff116fecc37c6d222e4487b"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_DragJoint.cpp",
+      "size": 4257,
+      "sha256": "96ebb6d72f56e61474decfa08920bc43709383f28e6f0e31292b24dcd0f970e0"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_DragJoint2ImpCart.cpp",
+      "size": 5608,
+      "sha256": "34788b80c5890a98be0265de4001b303488ce06518ec77ff4be5c3b9d9f1b303"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_Drag_Interference.cpp",
+      "size": 10119,
+      "sha256": "24e3e9be4ca9fb0192047194d15f2c93eb1bf61ee387f394e63bcd6bf715445d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_Emergency.cpp",
+      "size": 6861,
+      "sha256": "a497ce9e69d0367ef8f56b51d399b7a313a19e28f9597135ce3449caf4954a82"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_FileTransfer.cpp",
+      "size": 2763,
+      "sha256": "e0bbe9af93148e23cfa99c5102ead8602b61e3d08163c35fc6955336b60f1f53"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_ImpJoint.cpp",
+      "size": 5842,
+      "sha256": "730ad403725bc9576bdff7652983158a221bbaf96835bf6e4957f3b76e474fda"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_LinkSystem.cpp",
+      "size": 3483,
+      "sha256": "9e394bee02e965891df0f3db8d8f2e7829283f5bd250f7801b2f4fecc2c3e987"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_MIT.cpp",
+      "size": 8160,
+      "sha256": "56f11d22d53c2e998da53bb2ad879dd667e3350cc04a86afe839333a04aff3d7"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_MultiThread.cpp",
+      "size": 11380,
+      "sha256": "15e081d2b1f886ec5fe964bacf565230d846fa0344b31fb4bef90d3d341f858b"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_OTAAutoDeploy.cpp",
+      "size": 3116,
+      "sha256": "676a3b7dc9b52468c3efdce9ed72a3b11d1f36d5b573a2a3158ae361819e74e7"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_PD.cpp",
+      "size": 111206,
+      "sha256": "57d4bf1a0ae6475f2f0d3d94a4fc11241fc773b0e42ba7c4f02b79d9583b0393"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_Position.cpp",
+      "size": 5291,
+      "sha256": "55145c5f5f9adb769fa09645e257646595ee12b5cae15042a3d9f10ebe58886d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_ResetEncoder.cpp",
+      "size": 7339,
+      "sha256": "ec02a8a221e3c79077669e5e0815c7a6f0e5ad485a297bd8507e90f81dda19b3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_ResetError.cpp",
+      "size": 5400,
+      "sha256": "b0ecb06486a36cc3525c2ab02a04db15f5b6f2d4a9c64e46ab4bb5651dfb987d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_ResetSensor.cpp",
+      "size": 6165,
+      "sha256": "0c8c8d5ed9447af78b66b7102fe401cf946e77beb853175c06ee4b9cf58ba2c0"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_SampleData.cpp",
+      "size": 4569,
+      "sha256": "eccaaf2017176d963bd6577c4775cacab98fa6e3aa578eb82c02d68d5f67a99e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_Terminal.cpp",
+      "size": 7592,
+      "sha256": "3775bbef6ca3be9ae19b8483b256e1d90f652476381d027fc1b7858efc942347"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_basic_Traj.cpp",
+      "size": 3410,
+      "sha256": "4467673e777e60810f3815dd179d2de9e6957ec29728511b065ca2eeee14f512"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_kine_DualArm_BasicKinematics.cpp",
+      "size": 15653,
+      "sha256": "ff9927ea846548b970d9ae3fcaffc0163b2a1b994636bc51da9e07411e543222"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_kine_DualArm_MoveJ.cpp",
+      "size": 17315,
+      "sha256": "2ec27f2d612af6b22c686c8eadd107512bec975b0f5a5deb53fffaae06bbbf30"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_kine_DualArm_SynchronousMoveL.cpp",
+      "size": 18892,
+      "sha256": "5702b4d7aee1ac21b4e5e68269361969b5c757f09caf0e6cdd632cef69de6220"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_kine_LunaBody_BasicKinematics.cpp",
+      "size": 9018,
+      "sha256": "8a5c8811802f22e4f4dac8ea4895f23a638247f4630a5477341b1f39ffa9d767"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_kine_SingleArm_MoveL.cpp",
+      "size": 16042,
+      "sha256": "e691b233dbd68135b082d362d5db9423eb8014d78a70c2054b8780e942c7d9d3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_kine_SingleArm_MoveL_KeepJ.cpp",
+      "size": 14548,
+      "sha256": "9f7b8ed6f0297a6eea951f885e4a41a57bd3ad48822dd21b7d59905e7f8492e5"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_kine_SingleArm_MultiSegmentMoveL.cpp",
+      "size": 19750,
+      "sha256": "77f9d14a05aad049d88d6b1f57a64538a005b9e0d4b82bc9bb8577dd41417bb0"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE/example_kine_SkyeBody_BasicKinematics.cpp",
+      "size": 20677,
+      "sha256": "cde6e3cdad029a4512f22d5715698cafcecbe7b9489a735024e8a301dafb1bcc"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE_USE_DLL_SO/build_linux_so.sh",
+      "size": 3168,
+      "sha256": "69e98266895e95fa4c65de02765a4e21fc8eb4fc898b7a0b87334dfffbd21853"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE_USE_DLL_SO/build_windows_dll.bat",
+      "size": 3107,
+      "sha256": "d6b60c044403a4e32e10743c60c62c39f6c864db1685e8ad41dd098af6e33147"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE_USE_DLL_SO/libGentoSDK.dll",
+      "size": 751797,
+      "sha256": "204d1caea183d17ee02c4d059d6a3ad8a1aec48e640844ca2a1c61a21c8a380a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE_USE_DLL_SO/libGentoSDK.so",
+      "size": 737600,
+      "sha256": "706b5d4fafdcc32b528da2fceb7716b07f071107a92c45e91bfff4ee3a0412c6"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_EXAMPLE_USE_DLL_SO/test_link.cpp",
+      "size": 844,
+      "sha256": "ab04ce4b72a8b1f638af86dca1adf003812297d7f3d505b7700b0db6a9b5a0de"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_f_x_common_8h.html",
+      "size": 63963,
+      "sha256": "19eaa83a49566f6c4802167bed3a571e705fcdaa5a9980bccd2c7d4451152e91"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_f_x_common_8h.js",
+      "size": 18351,
+      "sha256": "9bc42cd2271c1905da8a844c487620f698ef7bf762738f02c2a193a572a25069"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_f_x_common_8h_source.html",
+      "size": 196603,
+      "sha256": "d13096dcc61ac61129584adf5763d3c151ae78252ec2144f059b60766feae644"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_f_x_error_code_8h.html",
+      "size": 20859,
+      "sha256": "b77fd0f5d933b570a663404ae59691710c5593e7e1147a1a05cc8bb13beae086"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_f_x_error_code_8h.js",
+      "size": 11960,
+      "sha256": "2a1655ada142725729ddd2302ac4dc2341c86ee1e7813654366634312ed99866"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_f_x_error_code_8h_source.html",
+      "size": 76981,
+      "sha256": "72771ee5a1acfd39ee3ecd2a26c436dedffa7501936046fe0a849ca785266ba9"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_f_x_interf_8h_source.html",
+      "size": 12692,
+      "sha256": "0e092a26b59f6f0d28b56cb00ba100daeaa7f5a128f06a673d977013ac9467c3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_f_x_tool_dyn_ident_8h_source.html",
+      "size": 11903,
+      "sha256": "ff5f4da3d5b5dbc722d1075bf11550b2f70cead7b24a2cf4b1a618564608fac1"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_formulas.tex",
+      "size": 892,
+      "sha256": "984a11cfc46150afde5e77184475629f73720166c2daef77c8080812a1ed8c97"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_formulas_dark.tex",
+      "size": 924,
+      "sha256": "a0672e1e763c342018cd2af5ff4e3115da27ecd06566a1abd4e84d12983af92c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_l0_kine_motion_8h_source.html",
+      "size": 36889,
+      "sha256": "3d244ab43a3d77ce14b663ab8031974d68e171cf301e24794eb09c95c1675eab"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_l1_robot_8h.html",
+      "size": 376261,
+      "sha256": "a3cf345e6e3bf3d0d55ce0296ba9009b4c624913188cbec256d20733a957b7b9"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_l1_robot_8h.js",
+      "size": 13752,
+      "sha256": "200af1c0dc41f23e04bbe09a657d30c1de2467c8e3c60b280277693158ca5631"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/_l1_robot_8h_source.html",
+      "size": 182332,
+      "sha256": "82e781ed4865885259439fc76f7117bf3df0a6f2d9da22452c45784fc5f38aa1"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/annotated.html",
+      "size": 14073,
+      "sha256": "82667144361559d4cf19449ddf0004c689acc19206000a5734dce313896037e9"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/annotated_dup.js",
+      "size": 1918,
+      "sha256": "67a8d8a703d4d92e5b2c2dcb69f35e53876296f1b6218dfe42214f4ab6e3ac3e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/classes.html",
+      "size": 8648,
+      "sha256": "993a40d240d82aa0c0e41d924887345b044b9cbdc2f7f638186c991f2aea6b72"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/clipboard.js",
+      "size": 2999,
+      "sha256": "9cb033550ae5eee1b9bb88ec53c6fa4a1f15f978c5bdc5b07622c54c2ade002d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/codefolding.js",
+      "size": 5923,
+      "sha256": "688e50f03911a579b5e0644b37d405f0155ecf42f470a17b46f493a981b1a536"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/cookie.js",
+      "size": 1874,
+      "sha256": "6f9da35eed772d69c37ff64eea68cf217e46afce266db7ca3b131a388f4c95fe"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/dir_7cfbf57c6dabd1d5a49e629857988d59.html",
+      "size": 7772,
+      "sha256": "4fed41ef77d4ab0213d13b07e62b20d566ac5d9fcfcf0b704bacaf2ae4ad138b"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/dir_7cfbf57c6dabd1d5a49e629857988d59.js",
+      "size": 437,
+      "sha256": "bfcc86d2e094eb6af3d14daa0158b143d347cc7d9404e4c77dab4456cb21b22a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/doxygen.css",
+      "size": 55569,
+      "sha256": "0fe048e9a1d69b720530a7ae510d96347de6a751ae9ead1f9d72bd1e1328998c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/doxygen.svg",
+      "size": 15461,
+      "sha256": "2c92e9d85d456640d5f2bbdf717112a216230e4b5be7450983c6182afbaf1fc9"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/doxygen_crawl.html",
+      "size": 39016,
+      "sha256": "21e0ca8fca26c7978f1c1aba22bffa4f6f6aef09668bb82fb1827b037d58495d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/files.html",
+      "size": 7478,
+      "sha256": "dd4bbbbc69d022190735a63863af4373c5c808779c067777258f7fce0c68fd92"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/files_dup.js",
+      "size": 120,
+      "sha256": "7c6b643ba20520d2de7b14591fa7b1b68b33d0d735acba4b9e4ba5ca6b9c4529"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/functions.html",
+      "size": 12661,
+      "sha256": "872bffd951065c22a330dc5c2aeb172fb4a9986e60c52e82165bb8c528ba4f71"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/functions_vars.html",
+      "size": 12674,
+      "sha256": "522ac6a09f8f07e6801cc7b9d60ebd0fb8521606bfaabbeecd9e320116d77c4a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals.html",
+      "size": 8622,
+      "sha256": "e3f7e974e7bdbb517a31c66eb586895564574f7fbe47efa31b93de5144973343"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_b.html",
+      "size": 6119,
+      "sha256": "512ea0b912a0b99975a2aada16c520c30d32d0bf76cd930e0ae22dde1f35c990"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_defs.html",
+      "size": 7389,
+      "sha256": "5906a6e6640a301859deaf22460a470e6dd84212119fa396c3f463a4155020f9"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_dup.js",
+      "size": 352,
+      "sha256": "d51e33ded5fd2e57373ada9de40f525f2b437910d2c9b6dfacd9ea8724c6a9fc"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_e.html",
+      "size": 10261,
+      "sha256": "7ae50c9a5490b7242aacf0f2d4b09d530133220e4a37323f62cb361c957d3644"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_enum.html",
+      "size": 8206,
+      "sha256": "324f315ba6a1ea47ab7ac22b8210e5e2e13e481769ab52b573e6b99945b3f2c7"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_eval.html",
+      "size": 36934,
+      "sha256": "e8d529a32a913c229134f653b9f7919d25c2bd2a47c1a5516dc1b1830ff1a4bb"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_f.html",
+      "size": 49212,
+      "sha256": "82ada601c4fda8b283f6b272e43a92f7911f4b5c84fbc5ed98f59a9ef6f8aa89"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_func.html",
+      "size": 24119,
+      "sha256": "f3ffcced3c5e4b82fdb71682d77fa2ffebcafdf536f2a637b7e11a5fb873bdca"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_h.html",
+      "size": 6119,
+      "sha256": "67ea79f9d69e58d80d70b815660d38c7db1bbe25c35e2cef468a0d98ee9a00ec"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_l.html",
+      "size": 6119,
+      "sha256": "ea490a40cd90c398b7c3ceae272912dcfda228729e107cce52038ffb12eba510"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_m.html",
+      "size": 6119,
+      "sha256": "94b05ed9a3bd63ef6216cabb66f94892f08bc1094c138ae35d9d32136a084d6d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_t.html",
+      "size": 6114,
+      "sha256": "41ac927a773f64e6613b2fc566db6534f2741b1dee43c710cb379b6561b332dd"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_type.html",
+      "size": 5362,
+      "sha256": "6f836152bceb55b0ec87a1859b2e232e3cad75626e97c15c64a61faf2de450fb"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/globals_u.html",
+      "size": 9995,
+      "sha256": "b7967008d6bbfbd6e013ca2d01fcb99d27453a503061bf4d83dbf9ed72b2107e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__force__torque__definitions.html",
+      "size": 12163,
+      "sha256": "eb7be241c0196a9983759e95a8faf57c40a8695b575b32f0f8d3e8da281ae38c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__force__torque__definitions.js",
+      "size": 1768,
+      "sha256": "b0ab5dcf7c8b2db8ad03958a409ee425f4c34774aadc98ea3a590a74a99dfa8c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__function__return__codes.html",
+      "size": 30001,
+      "sha256": "5bc54178f1f3169d9b9a4749fe3a42484d58709bea8adb4e3ab5fa4fb18e95fd"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__function__return__codes.js",
+      "size": 8512,
+      "sha256": "517d00153b1ad5524186f4cb8deab5fd8eff87ed21217a997303891aaa00a560"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__log__levels.html",
+      "size": 12210,
+      "sha256": "9c53d15dbd328596a771b2dc60aa7060ab976938eeda27c2a5106f6281e125f5"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__log__levels.js",
+      "size": 533,
+      "sha256": "cc107f0d7cd5189bcb97ebabaa8dcaa7db54bfbacf760c8c880be56973a0b01e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__object__types.html",
+      "size": 15719,
+      "sha256": "eefc864d9f3ff01e22711bbbcc1d0f2b93a624d5f85b6c49cdcbc21c80c6afa5"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__object__types.js",
+      "size": 1544,
+      "sha256": "bdbd3bf89b2c5fda68463369ac40f342b214a8780e752ef55bcfe2358769475c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__sdk__version.html",
+      "size": 10471,
+      "sha256": "6bf5efcc7bd6c305503126169d956ead5f3ea2ce581361615b59c289f1bce21d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__sdk__version.js",
+      "size": 445,
+      "sha256": "14c379f4afeae4292276afaccb00b53fdf5f8a9cd361cbbf257ab5c687c751dc"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__state__machines.html",
+      "size": 22834,
+      "sha256": "051d0231ac730d303d0ced64783cdf2ee10659ff1ace4c60e898b336c568a108"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__state__machines.js",
+      "size": 4939,
+      "sha256": "616e7970c6540462d6cabf9f4f911b44b348825bed8947c6c8be1f7c604ee9d6"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__system__errors.html",
+      "size": 16923,
+      "sha256": "037f6e7427d3106aeff1f0079418e2b552418a1914672412f2e7ede70474c0e6"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/group__fx__system__errors.js",
+      "size": 3499,
+      "sha256": "2f8140c582792e147ce720b79054b4848ec799adc413ede5fdc18b79b62e787c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/index.html",
+      "size": 5200,
+      "sha256": "5cbf72bf98cb74d9e086b4768505672ddad65339699dc4b8db23c32e45d8d3f3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/menu.js",
+      "size": 20694,
+      "sha256": "31875c27c512f480f7989b09c51e395deaf0ce0de70cf19200450fe415a6f91e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/menudata.js",
+      "size": 2778,
+      "sha256": "507f182bc3b79ee15b6bba9a91b8f71bf37a7680fc44ceb9301385bdf181dd12"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/navtree.css",
+      "size": 5658,
+      "sha256": "d7450c5f71c37411cf07d4fbd6d406582d2c84ddf4cbbcd26d20ad783c9ca793"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/navtree.js",
+      "size": 42821,
+      "sha256": "bcf2da0bf99a604f62b39278f688e0f712d6e0ac334f6f73615cee100a106071"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/navtreedata.js",
+      "size": 2476,
+      "sha256": "bced592de9665de3ae6027d2fe3c3dabc83ff5062b8f860b8ab20190385aae3a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/navtreeindex0.js",
+      "size": 18896,
+      "sha256": "2adb5d225b95849dd0ef5b839078573f8797b75d5fe13163274ccf7f8514741c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/navtreeindex1.js",
+      "size": 19355,
+      "sha256": "16c5864e52fa19b03661f10a6676dbfc9192331fa7b7a5048a3f68b2dafa18f8"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_0.js",
+      "size": 3256,
+      "sha256": "3173677af0db527399d9ef70cb643ad6ef836fbfbb8ed17291d422c3a7aa99f8"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_1.js",
+      "size": 568,
+      "sha256": "5b4c98eb075f343442ce5ea1b8f5accb2d4eb7839f4aeb269191169b65010d7f"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_2.js",
+      "size": 189,
+      "sha256": "a963c82c7a0bf9a684a62a479681f2c7d9d43c6717f8c5bf8ab559f6cab919ff"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_3.js",
+      "size": 261,
+      "sha256": "585d1ef2eb86a2d277890a863f026318853e6bcd7339a53fe492ddda630e646c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_4.js",
+      "size": 4359,
+      "sha256": "ff61ce43f3faac598cb9a16ff33d7d907e9ace6d3b4ccc55475b56f6eeb1fe5c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_5.js",
+      "size": 46476,
+      "sha256": "6cf8841fcffb5efee65be9b025d9b844483c61384c995e1a2b4e344bac2578c0"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_6.js",
+      "size": 568,
+      "sha256": "ef06470d7e988927bbfe5f9776a7d5c661284ece146bb2fd9968a374d3b13df8"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_7.js",
+      "size": 793,
+      "sha256": "92f8fb45eb5cedb5182b187a08dd72bb8d7c9f9e6cca31bc065e17a793e997b5"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_8.js",
+      "size": 7824,
+      "sha256": "078c6c7918cf45a38aeb838167531e3095f487529b3101d79140793a2fd77ea4"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_9.js",
+      "size": 168,
+      "sha256": "10aa29e5c9e6b6dc8767ebd1f9a68518f2ca282b66b1d5657d8a947ae6c20265"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_a.js",
+      "size": 284,
+      "sha256": "44f935081bd63419bda0ea33d2b2fdb2a5a1c9670d7fb5165caae336ffd1849e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_b.js",
+      "size": 544,
+      "sha256": "9cb76195f4def944cad1806c407063b697c6fbf24e1447ddf44f2a6e037b767f"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_c.js",
+      "size": 337,
+      "sha256": "0ffc77b6460568a9333c926330f141e22b0c37e5f049cb2ce00d4517cef7958c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_d.js",
+      "size": 4463,
+      "sha256": "f095005a1d2498d95af60896623629f610e1c1833fbb0cf9a5a15c77efb57e59"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/all_e.js",
+      "size": 97,
+      "sha256": "c1798bdf01ce7f1adfd8505339087ad4756508dacdf6dba7c3b68f4322b438ce"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/classes_0.js",
+      "size": 422,
+      "sha256": "3ac8a88311426921696b224645373c405e2b054c2e39f2ff6f9ad1e571ae86e6"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/classes_1.js",
+      "size": 446,
+      "sha256": "41f88325b2dba2a4ee080c003edc5018255a0882a077f9a078bbcc3d4d898ab1"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/classes_2.js",
+      "size": 152,
+      "sha256": "61d6fb5c7fd36d8227678be41b7c92a3dd121590de42feef6450645cfb2979a4"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/classes_3.js",
+      "size": 446,
+      "sha256": "932e774c8d0acdff37ada13d2e55803627e4d5ab3bf93bb3a7297d1d85c5b766"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/classes_4.js",
+      "size": 446,
+      "sha256": "e898ec7c8aa4ceec9e6741bb9aaa3068078fa92bc28a346b05b058a92f5ceb12"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/classes_5.js",
+      "size": 85,
+      "sha256": "78def0d49e3b41f4fd95e8c029cce67e89036894f7dca557e4d3b4b95b988a86"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/classes_6.js",
+      "size": 166,
+      "sha256": "539cb19e66c28ebf7755af93033b9db178c4512cbf1a3f6b4dbec9a4913374a3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/classes_7.js",
+      "size": 162,
+      "sha256": "435a65d711d12bbd744578b0020d8171548f2be1580929a1a6a60c8ff486ed00"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/enums_0.js",
+      "size": 140,
+      "sha256": "a114c949cd3d7fc3e994a10b40226574393a7ffe5f75cdf5a45ad712d75340eb"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/enums_1.js",
+      "size": 142,
+      "sha256": "ddc8b34db290ee0d1856ab8ebc68f90ff8415a92e440f271a07aa4ee21228a17"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/enums_2.js",
+      "size": 1843,
+      "sha256": "be057c0c3a21def2adf9e2ad8aeab85360e1a1b33f40333ff4415b2688c989cc"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/enums_3.js",
+      "size": 142,
+      "sha256": "00f947496fd6647fe3702d6c34bd7c33e27d78fd222d2c4a3c5d7ec3382262dc"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/enums_4.js",
+      "size": 142,
+      "sha256": "b072ff79813e70f3d741d81f11b7ef9a3a9b67cc0aca0d689dd8736a0e37a790"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/enums_5.js",
+      "size": 145,
+      "sha256": "60772d2e99c98341f7828ac9f979d44253ab935c53922ea6d8f838cdf75bc6d1"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/enumvalues_0.js",
+      "size": 2602,
+      "sha256": "f01d76b006ace0190a7a8bad90ae7f0be282d2bdca2dcd23971ff10faf20e6a2"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/enumvalues_1.js",
+      "size": 4266,
+      "sha256": "13682f893dc3fba15cb9ec5e046dc78c1c5becfd8e83ce2ec1be3144ee0c4e75"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/enumvalues_2.js",
+      "size": 21382,
+      "sha256": "5f5da183f5fa2a8cd58f8fcd323a4e4900374862b4b73260ef2b628b9e9a74e9"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/enumvalues_3.js",
+      "size": 4463,
+      "sha256": "f095005a1d2498d95af60896623629f610e1c1833fbb0cf9a5a15c77efb57e59"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/files_0.js",
+      "size": 168,
+      "sha256": "6cad7b54b462c6d96d271db152d90d3b74740bd9c43d6eecb7586f5c5417d9b0"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/files_1.js",
+      "size": 85,
+      "sha256": "1622862481ecd2e357a08f114e77047701e45b032fdb372108222c2f6392f523"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/functions_0.js",
+      "size": 20410,
+      "sha256": "1123375a9851c66632496815fb01d2f2841be0f859c407a0d07bdea256df6c5c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/groups_0.js",
+      "size": 144,
+      "sha256": "c1ff8e64e6889beab53d88ec13b725fb09e141117836d2d5f189ad7e6247ac28"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/groups_1.js",
+      "size": 189,
+      "sha256": "a963c82c7a0bf9a684a62a479681f2c7d9d43c6717f8c5bf8ab559f6cab919ff"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/groups_2.js",
+      "size": 129,
+      "sha256": "c22d6f6c527cbc2bb9858a89be30acaf43c98c46b87f5acf3546a66947cb806d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/groups_3.js",
+      "size": 112,
+      "sha256": "d869d07007f8245d5bf7ca74a013e52db65d4ca16715d6e659e1ef5161972b65"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/groups_4.js",
+      "size": 475,
+      "sha256": "323d5cb6bef480edae31b158e9e5c3608dc843ceeace12553df1f48ca0de8ba4"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/groups_5.js",
+      "size": 180,
+      "sha256": "d607406ba32d17b08a5c26275a9a5f94db38c40660503a280b7257254ddd6f04"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/groups_6.js",
+      "size": 101,
+      "sha256": "abc13b02b8a82221438ebf88e494b26112d733d4ee3462aa8f285bd5d177bcf3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/groups_7.js",
+      "size": 103,
+      "sha256": "6bfbcb6ae92dcdaadc66f01c6e550d3df2c6e8e796c3ac2bbe413b55a9000efd"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/groups_8.js",
+      "size": 138,
+      "sha256": "1cac805fa24e00fcbaeef883aab9717b36857535ff100fc569ece642be5c5555"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/groups_9.js",
+      "size": 402,
+      "sha256": "f36e46003ad29a4a43348daeb0eb243c713695aef527edb6201abdedffe8889f"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/groups_a.js",
+      "size": 212,
+      "sha256": "36a5d870210835ec53e34d999cb6623053400034412312395441ab7ca611a5c3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/groups_b.js",
+      "size": 97,
+      "sha256": "c1798bdf01ce7f1adfd8505339087ad4756508dacdf6dba7c3b68f4322b438ce"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/search.css",
+      "size": 7071,
+      "sha256": "26734eec6762a0c4cc2b2a694a35bdbb91e2762929c46c6a05088291e6b9beae"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/search.js",
+      "size": 23995,
+      "sha256": "9a1451e22257a8d75b1d8eba8f312e7a2c843e32eaf3be13522762180f313f02"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/searchdata.js",
+      "size": 520,
+      "sha256": "ec5b04349a6be0e03cdf6d8f0179c934d30625fa6d722c4242c4453f9998b5c7"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/typedefs_0.js",
+      "size": 140,
+      "sha256": "af56f63ef55d503d61473fab82b745fb709a63e3ba7b907ce568918f932190e4"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/search/variables_0.js",
+      "size": 7614,
+      "sha256": "72a6f9bf7091ae0dc15a638b03e1ac39517879a6e1b18be5a383987610d5f5c7"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___g_e_t-members.html",
+      "size": 7409,
+      "sha256": "6ae5a2176be2296962e7724a87b012440a1944b8949f9c66afd9c3e1ac3fabfd"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___g_e_t.html",
+      "size": 9655,
+      "sha256": "6b3b9b8c61b8ae1ef62bd388f08d58fbbe98da3f502231cbe385f430b84a2a2c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___g_e_t.js",
+      "size": 739,
+      "sha256": "7dd791e1deae3183e819233bb5378182e1cb81a132ec5d1863e7904393e67dea"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___i_n-members.html",
+      "size": 7869,
+      "sha256": "1b997aca39296010227a8be0c4768ce1b095c04ee799d712986f780f8b3a5a76"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___i_n.html",
+      "size": 10494,
+      "sha256": "7e224a6836de620b44d03f734b61cee5399ffca3b8e4df5fb9d7e3a7d3ec778d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___i_n.js",
+      "size": 925,
+      "sha256": "a7d0170ef9699354702f485f10a535bf1d34ec6352410ab1a53204d08eb88f9e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___o_u_t-members.html",
+      "size": 7429,
+      "sha256": "591e563649981fdf5db391a98464317e0a365b28840adafa0ec771c8cb7b41d8"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___o_u_t.html",
+      "size": 9824,
+      "sha256": "dfdeebcebcb58bbaf2b3c564ebb84fc235bddde1c21d7be441bc4b1a2ff03c2b"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___o_u_t.js",
+      "size": 861,
+      "sha256": "d0d527f7db0bad164b5f6fc870a3d2cef7791ef370fa4dcbf9b48ddbd2e89457"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___r_t-members.html",
+      "size": 6104,
+      "sha256": "d4c914f2dafae4b1ee97201284dffe26265340b4a978878a83635596cb0160a5"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___r_t.html",
+      "size": 7228,
+      "sha256": "2f6cb5ee76fbd1c992f88a110fd5d16fede90ab4db35f0a91a9d6b0958adee73"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___s_e_t-members.html",
+      "size": 8652,
+      "sha256": "351f4464c6887edeb32556e468f9a1196c5489ff7c9ba421458b0740b1ac78a9"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___s_e_t.html",
+      "size": 11921,
+      "sha256": "ac29d572d436a48b94b4aab83bd6b5215cbaac8fc03de68ca5d056cea7edab3a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___s_e_t.js",
+      "size": 1306,
+      "sha256": "cbf75d4aafb6a5b7234505dd4cf2b5958de7e7d501d47a0f92b130880e294378"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___s_g-members.html",
+      "size": 5851,
+      "sha256": "f983dfef840845fe3a1cd79cf2e53238b8fa03aa099dc303ebe66263bb6a1589"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_a_r_m___s_g.html",
+      "size": 6939,
+      "sha256": "f3c93cce96cc12c7cd81ef6cd4582dd6ed91eca6e8a78ad3a79d515986433af6"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___g_e_t-members.html",
+      "size": 7242,
+      "sha256": "0e70d557a37aa69f49c0ffc40c84eb0db02ee397158bb7cc9b799f5dd63801c0"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___g_e_t.html",
+      "size": 8422,
+      "sha256": "37f5faa2bee9746ce56ed234c3c980c6d8c34e5fe45c1bc8411d5bb198c44602"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___g_e_t.js",
+      "size": 347,
+      "sha256": "1bd9ef51dd11557535a082280ed1fb63ea3aea2843e54b0ee784ad30c0abb660"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___i_n-members.html",
+      "size": 6669,
+      "sha256": "a08a18efc1c572154ad64f68aa6b399c54d8e5bf0dc3820594a2ad0d883c6195"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___i_n.html",
+      "size": 7476,
+      "sha256": "fcd05e9c94f71476f0473203759c55f7a46d0c4fdb2b8a5ebe55dfc7c8697a64"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___i_n.js",
+      "size": 131,
+      "sha256": "d83c3e503494aa64a9b04ec3f37a3571b8fb43eaefe962264afe3c4222aba403"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___o_u_t-members.html",
+      "size": 6458,
+      "sha256": "a507167dcf52596950af2d6eb39cb854d79d125d1f121156e4f56aef91b0582c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___o_u_t.html",
+      "size": 7243,
+      "sha256": "5d214e570033df67f303d7b6c0021389f3c05c4ffa99ee227f68c42cc1a7dee1"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___o_u_t.js",
+      "size": 142,
+      "sha256": "0e2f3d37cfb9be337557d4fe7bdbbb2346565b4f7d757cc891304b4f5de33235"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___r_t-members.html",
+      "size": 6131,
+      "sha256": "b22ee73a9621c4a66af7a82ff7272f9999ec06e69a938d8ecdafa4e0afe57cc1"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___r_t.html",
+      "size": 6875,
+      "sha256": "15a547361be05e3879b4215ec2d6ee6565f0565e7b62888ca0c4ab1a1fd527a8"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___s_e_t-members.html",
+      "size": 6994,
+      "sha256": "a8309dae27bfd17f0fd08c2525c4159ea85c781552a903081f3899022801abc5"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___s_e_t.html",
+      "size": 7631,
+      "sha256": "b07d0d414ffa09a17ca22b6586a69fe15ba211c2644e77eaff8992b57830969d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___s_g-members.html",
+      "size": 5871,
+      "sha256": "86a5ab8e1bc588fb7a2a124618a3d5a44613ad74f9a03c456ece023d7179eb8c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_b_o_d_y___s_g.html",
+      "size": 6551,
+      "sha256": "ecb20b0fac84693b695310561cdc6c93a57789badc2c93f25f4a6b76ef0f1c22"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_d_d_s_s-members.html",
+      "size": 6521,
+      "sha256": "c1e26b93d34150407b32908a735a3654b64b102b1b10b3051e851363e2f89bf9"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_d_d_s_s.html",
+      "size": 7610,
+      "sha256": "202d45671e9bd6346a855f9873acdae1d6db82cb3d98f5e7c2f711c686b4b36b"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_d_e_v_i_c_e___r_t-members.html",
+      "size": 6442,
+      "sha256": "a9da68ac2550ccfb3466c442e269cf9c98eaa3720c68bfd03c55c85aaa8e2541"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_d_e_v_i_c_e___r_t.html",
+      "size": 7666,
+      "sha256": "9280c23cdee1d15ed6a5c1f900186c87247c8ef2e19e9e34ce64bbe37eac588f"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_d_e_v_i_c_e___r_t.js",
+      "size": 353,
+      "sha256": "c2ae885d32633d4cca1638210c40cf0f019f20946a71ea1fc8b39765d7eea0cb"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___g_e_t-members.html",
+      "size": 6439,
+      "sha256": "0d6cc09c4910ddbfbffccbcd11ad07b3a4985443f634065ca4f0ff947f03d4f4"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___g_e_t.html",
+      "size": 7212,
+      "sha256": "4d5d71350789b6baf670ca651e52d4f5e00d0ec4c7a7bc2e3913263312d32382"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___g_e_t.js",
+      "size": 136,
+      "sha256": "763cec8c2d1294865a95c47e19e88656521df8909d2f0fc6c039b5d7661dbf55"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___i_n-members.html",
+      "size": 5885,
+      "sha256": "9f369bf5feaf8c57ddddac527946796f0c911f69c2d9eb9bba1c65e4c43b7cd2"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___i_n.html",
+      "size": 6463,
+      "sha256": "5bd819d11fb16c3ddd4bdc75da6733a323a96734f0d4827ee99cc2a5faf64388"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___o_u_t-members.html",
+      "size": 5635,
+      "sha256": "cc2f80830969d64b6be135ac1e5ed07527ae2e3d83e177bef79cd3f219af86d4"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___o_u_t.html",
+      "size": 6189,
+      "sha256": "08c4784be067ae3f2fafc9403c85bf813584be8d2a422864fccfc1269b4b3245"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___r_t-members.html",
+      "size": 6131,
+      "sha256": "cc9e4e8f8b89e5d95a53b616f40acc74366b7e77aceb0c6f9508bab6ce88b480"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___r_t.html",
+      "size": 6875,
+      "sha256": "2af9116eb6fb6768279ccbbeb2652ecf252f44165c5c4ea619a44d48cf7251eb"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___s_e_t-members.html",
+      "size": 6455,
+      "sha256": "df79494ff7a3d746f11b29729ff8e03a94b4cf05b44e3ea98027b5dd65f44426"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___s_e_t.html",
+      "size": 7055,
+      "sha256": "19c565b5d345e3989b87949ba1f0326fc5a3b7ca92c1caa216fc53272961393c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___s_g-members.html",
+      "size": 5871,
+      "sha256": "39c2816813c3a4cff5c4f183d42b795b2acaf1f8d7188e3966881411ad9ac00c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_h_e_a_d___s_g.html",
+      "size": 6551,
+      "sha256": "95fc1033fba05ecb4b94934ee74f438effa9d7a7df7890d65f5616e3ad7a52bd"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_l_i_f_t___g_e_t-members.html",
+      "size": 6174,
+      "sha256": "a9d1fc4f86a9cd03e89346c3fc89ad8556204b76ecd9ebf4f7dd35d3795daf24"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_l_i_f_t___g_e_t.html",
+      "size": 6759,
+      "sha256": "f626c350c0797e680b8ecfb1110783c8eda36883e7bc266b746bd6d586f2fae6"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_l_i_f_t___i_n-members.html",
+      "size": 5885,
+      "sha256": "f341969d66259e7c490f887e2bb5402d5429d1be6b3a598c94f6f2d7b16ed972"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_l_i_f_t___i_n.html",
+      "size": 6463,
+      "sha256": "c62ce4728e43d84e6a27b85077b536f27948709dfc157e395ec69fff55e5922b"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_l_i_f_t___o_u_t-members.html",
+      "size": 5635,
+      "sha256": "13e5eede9da75a77ca5c0519a36bb75d60cc9d2db934e11adcdc097c9e9540da"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_l_i_f_t___o_u_t.html",
+      "size": 6189,
+      "sha256": "f5e6aa3ce37de42b8ebbe19bde2d4b1570c7a5f46386f1f6adbf02314278aa19"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_l_i_f_t___r_t-members.html",
+      "size": 6131,
+      "sha256": "b559329869dbc88a5aee629dbf880bd750fc16fb0b5135596c3b07ce65f6d137"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_l_i_f_t___r_t.html",
+      "size": 6875,
+      "sha256": "225a7322f1b89bd6d0875568108691623a72db50345b193c41aa0b23d5e82bad"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_l_i_f_t___s_e_t-members.html",
+      "size": 6455,
+      "sha256": "d79aacaf2d7fb1cf55263472cb686d1c07a9b55f908464dcf85db5e924178c8a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_l_i_f_t___s_e_t.html",
+      "size": 7055,
+      "sha256": "6638aebdbebc3157e6523816cffaedafc7d97427ce19c08e1447b5cbb05a39ee"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_l_i_f_t___s_g-members.html",
+      "size": 5871,
+      "sha256": "745ef7b1ca1e3194e328568b8a64ce4a83d8f83f33901a0863aa66d0363df6f8"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_l_i_f_t___s_g.html",
+      "size": 6551,
+      "sha256": "9b193ff054644b351ebc30097fb2309b228fd2494e58d3a11804abb3590879f3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_o_p___s_e_t-members.html",
+      "size": 6800,
+      "sha256": "b00f7b50777e924856220e049f4e85f29d14c45b3adb8668ad035f892ca797b9"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_o_p___s_e_t.html",
+      "size": 8819,
+      "sha256": "30d024b453ecaa4c602497365af473bbdc177b6727da6b025b69b3e08ad7c032"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_o_p___s_e_t.js",
+      "size": 565,
+      "sha256": "7d81541890e4aad9f38312ae824008b9df86fb463c2813f278461d575a4de229"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_r_o_b_o_t___r_t-members.html",
+      "size": 7198,
+      "sha256": "945d6e6bd9d8c4ff942b8a170cce754933e5bc9bbc5f80142de98baa1cce7400"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_r_o_b_o_t___r_t.html",
+      "size": 8517,
+      "sha256": "c14f0f90de4fc74350bd5f72e1e3fd40f0bbb3e15bc9e8490b69a44b14710310"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_r_o_b_o_t___s_g-members.html",
+      "size": 6935,
+      "sha256": "7ea233b8e19f90ba592d8f0a953e5940ae16e514661dd9a5b204fdb3e19185e4"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_r_o_b_o_t___s_g.html",
+      "size": 8175,
+      "sha256": "a70ce944561764b9dc5b1647e4ea9beb09052d1fc89bc416fb77d5c97335f525"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_s_y_s_t_e_m___r_t-members.html",
+      "size": 6758,
+      "sha256": "f72a1317d9df8d8399e51ac2f14aeb18bbb7dfad8835d1c49c1403f3f4be7c1a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_s_y_s_t_e_m___r_t.html",
+      "size": 7359,
+      "sha256": "bd679f2bece08486e1696db7849d233cefd8283e794bddcba41e461803e85497"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_state_ctr-members.html",
+      "size": 6066,
+      "sha256": "3778cbbc37def46dd217770516e1b8885e17d204ad4589937ceed51e1d134e62"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_state_ctr.html",
+      "size": 7521,
+      "sha256": "027bfc5bba271838b600a66e0f3355633284b185a4931a45b2708b03eaac9ba2"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/struct_state_ctr.js",
+      "size": 286,
+      "sha256": "35b5b4c84a33e8281f27b22beecec50344e4427c7e20df03d9e156cc48eab862"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/tabs.css",
+      "size": 11741,
+      "sha256": "352cf22a6789628afb1496ff0b9b4576b5d616352e108230f45fba47f22138c0"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/topics.html",
+      "size": 6933,
+      "sha256": "6aa09c3c86a545191273ff23b96a4cdb683e766bfd147daa462aa63c1c129a7d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_HTML/topics.js",
+      "size": 704,
+      "sha256": "c130efe717031ee3ebff8ba602f958e01ecde0633c4fb406aedc7efb6136c138"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Common/FXCmplOpt.h",
+      "size": 1109,
+      "sha256": "cbebfab2388680806a400556f04f8e8ca589545c0fcd3fb07e9c86a736568e82"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Common/FXCommon.h",
+      "size": 20338,
+      "sha256": "fe542536255cd265a9cefa280c9baa6fe5aafe49aabe653022a1d661fba4b5f3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Common/FXErrorCode.h",
+      "size": 7642,
+      "sha256": "07aa565f42fbaf48935eb5697b642a82d8007d49bd5dc0369e7e0fc16deb99f7"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Common/FXType.h",
+      "size": 569,
+      "sha256": "07d7aa9f62ec803cf1579fa5433b709d83882698160f9487d2eeae7f99030962"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/GentoLuna-Standard/CalInputDef.Joints",
+      "size": 227,
+      "sha256": "237e6f508ebe6d6dcdd828f053b4a1ec0a8ae5f18a9c722dc7f2ac6ba73ff2f3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/GentoLuna-Standard/CalLinkDef.Links",
+      "size": 555,
+      "sha256": "73706a5ab4e2c1822b717ec0d6be4fc046d1603d8daecb36632142893f355cce"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/GentoLuna-Standard/ConvexDef.Convex",
+      "size": 1817,
+      "sha256": "8178cce5b507e02e4faa5804acf42a4abc937910eb20b49f04f642f95abe82cb"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/GentoLuna-Standard/CordDef.Cord",
+      "size": 2804,
+      "sha256": "6587065be2bcc2b1edb3ffc6b97595368037befd6d3548c89f57e406c8764296"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/GentoLuna-Standard/InterfDef.Interf",
+      "size": 1036,
+      "sha256": "33e0928e978132e144c47a5d9c9567278980702e1edb8e87e31686812333027c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/MarvinPro-M6S-CCS-696-V4.0/CalInputDef.Joints",
+      "size": 147,
+      "sha256": "f13762c96f346ade7665e15b03759964bcf089c03eba28b56d95265c02061c81"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/MarvinPro-M6S-CCS-696-V4.0/CalLinkDef.Links",
+      "size": 378,
+      "sha256": "c35678b940cc097b96fea603546c29bc16005f74c3f1e5f87c6af5b76e9b6357"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/MarvinPro-M6S-CCS-696-V4.0/ConvexDef.Convex",
+      "size": 1051,
+      "sha256": "d9ecfeb152279e681bf26294d79af2642dd0ef46a420b5c2bdf53f4d3e273e4d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/MarvinPro-M6S-CCS-696-V4.0/CordDef.Cord",
+      "size": 1852,
+      "sha256": "2570c3e7f84b207b52d5407f3c30d7403e726612b4f3c94cd0a50f5a4a37fb9e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/MarvinPro-M6S-CCS-696-V4.0/InterfDef.Interf",
+      "size": 496,
+      "sha256": "b6c37114872f72118f4a7d4b2f8b322a762e61b953901d605018a954ddeefaec"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/MarvinPro-M6S-Lite-CCS-615-B/CalInputDef.Joints",
+      "size": 147,
+      "sha256": "f13762c96f346ade7665e15b03759964bcf089c03eba28b56d95265c02061c81"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/MarvinPro-M6S-Lite-CCS-615-B/CalLinkDef.Links",
+      "size": 380,
+      "sha256": "001c006998c9198fe2df50551cdf3c90c4427f03012897655e87ea5ace3cfd76"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/MarvinPro-M6S-Lite-CCS-615-B/ConvexDef.Convex",
+      "size": 1051,
+      "sha256": "68176cf65bba6fee165aa4d56d38988226e76c3a15ae5c5ea7d623a6f90f69ba"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/MarvinPro-M6S-Lite-CCS-615-B/CordDef.Cord",
+      "size": 1879,
+      "sha256": "15769b20aa6a3bb28a8a52cf08b97572cb45c0d5c94fbc81375a3e88ce4b8c13"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/InterferenceCfg/MarvinPro-M6S-Lite-CCS-615-B/InterfDef.Interf",
+      "size": 497,
+      "sha256": "981c9f9c7e58660de604715a61f4093b0be3208fa79f4a87692dfe0a2908fa59"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/ToolDynIdentData/CfgFile/LoadIdenCfg.txt",
+      "size": 101,
+      "sha256": "b5a7c69032a8d05e803ce128a7b4b75263aa7d72ab845a2474760cd7ab8fcf61"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/ToolDynIdentData/IdenTraj/LoadIdenTraj_Marvin_Left.fmv",
+      "size": 976573,
+      "sha256": "e809e2664b35a5f460ade061b70594161dfcd562012f0090a2b332481274d358"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/ToolDynIdentData/IdenTraj/LoadIdenTraj_Marvin_Right.fmv",
+      "size": 984048,
+      "sha256": "822d54b837170a01688e003e5e3cada45bb8b1200cb2b54dce0864446890e7c4"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/ToolDynIdentData/LoadData.csv",
+      "size": 1458172,
+      "sha256": "e4124554f79d4e9683d595aa0dfa74006e636b77938ab0419e183b1d738ff790"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/ToolDynIdentData/NoLoadData.csv",
+      "size": 1504022,
+      "sha256": "312747ec3cb0f45ff2b9c413043bf96fe89c90bbc1bc3fa50c7882d850ff245a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXConfig/URDF/.gitkeep",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXUtility/FXCfg/.gitkeep",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXUtility/FXCfg/CfgBase.cpp",
+      "size": 7859,
+      "sha256": "74d44ee4406938d0fc7b9cb60d1712876fcc77a0144052cff71d226e30de9e63"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXUtility/FXCfg/CfgBase.h",
+      "size": 923,
+      "sha256": "52e0533952c686ab64de3245ca4462e8b386d96630cf3e97d40a32e64f03cd80"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXUtility/FXMath/FXMath.cpp",
+      "size": 17731,
+      "sha256": "198be227533ac6df271238efefd4d5424fc259726665a6914486801556c736ef"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXUtility/FXMath/FXMath.h",
+      "size": 1254,
+      "sha256": "94508dd6f6b41251da1be94814ab73d3b2c8c6fd1ae86826648d43a774734d88"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXUtility/FXMath/FXMatrix.cpp",
+      "size": 78902,
+      "sha256": "81ecc3069641520013f0abdca37e1cbe6f3b03efceaace1fa950cb75d3926732"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXUtility/FXMath/FXMatrix.h",
+      "size": 10046,
+      "sha256": "8ad2a9e8be6f90cd6faa4309a777ea32f6c3be33b48006b7be5014d75f5d72a2"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FXUtility/FXMath/FxMathType.h",
+      "size": 1111,
+      "sha256": "fb01ad4bb12a86c4e01fe30ac2a0c3b86782d8ab04cb6a3a4fe32f3df7b7a3da"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FileClient/FXFileClient.cpp",
+      "size": 820,
+      "sha256": "2ef1278c08225b9dad2d3252ad8e55dfa6df5a0bb753984ee6ccae9573d15f1d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FileClient/FXFileClient.h",
+      "size": 2151,
+      "sha256": "0934d9afb9a47e886108a40369775f1a1112f5d2dddf653e3e25406063584eea"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FileClient/FileOP.cpp",
+      "size": 8525,
+      "sha256": "817ad9803a9c91d05f2017567229a5cd4b9262867cd5cfb7b3424920882aa5aa"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FileClient/FileOP.h",
+      "size": 4687,
+      "sha256": "c2c95c96efeacc7205ab21b0a93c3bb3550f2a61d0a8c115ce2ddc98aa8f9a22"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FileClient/Parser.cpp",
+      "size": 5936,
+      "sha256": "186178752186f0242e087175ec946685562fc9603be60fa4cb5c8657c8569900"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FileClient/Parser.h",
+      "size": 2336,
+      "sha256": "6dc629fb86c701436c45ba917cb0eaa3f7e070648e904377b6b485f7c22aa872"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FileClient/TCPAgent.cpp",
+      "size": 4743,
+      "sha256": "9889aa89759006334e7efd74b53d326e9da62d9ee43b3f819da09dc5a653d1b0"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FileClient/TCPAgent.h",
+      "size": 2964,
+      "sha256": "a18202dd2aa841fa7995bad5dadecb3205888738c03631ffe1f6831b95d5fb51"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FileClient/TCPFileClient.cpp",
+      "size": 2087,
+      "sha256": "6288c1a2f7f7d9807641e25a8e68e245d70937323471192796fe8771b06e019b"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FileClient/TCPFileClient.h",
+      "size": 1538,
+      "sha256": "5d2e5cb1b140d8ff3175a5e2fcc0f52b34f12931acf7c0eacfe701d540330046"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/FileClient/netdef.h",
+      "size": 326,
+      "sha256": "dc9b7fbe17cbe0fa7f398bc8aed1ec0476eb0de02a7fe9c39e0a63059ca8dd3b"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Interf/FXInterf.cpp",
+      "size": 3308,
+      "sha256": "166cf72fa77dbcdc93a1198ac54ed3d132b3117712e3fc1f3629b7be2a7e5263"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Interf/FXInterf.h",
+      "size": 7243,
+      "sha256": "f90559ff0aa5338b46752e8d754a9350e3244b67bc895d217cb5643f84f363d3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Interf/ICBase.cpp",
+      "size": 21272,
+      "sha256": "8a68ca38633d00324c533ab5af045239538bec6b8cf21685aecfe3eb0f09e367"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Interf/ICBase.h",
+      "size": 2880,
+      "sha256": "d150ca8acada9d394a1a9a8d88098146037c6fe5e9d559fb6f56777df48cdea4"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/ArmKinematics/FXArmKinematics.cpp",
+      "size": 4356,
+      "sha256": "9114c40699c7292b25a3874414fe79f5a377b7e5d8f32ada1d8db8cf5ff8c203"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/ArmKinematics/FXArmKinematics.h",
+      "size": 5046,
+      "sha256": "81939ca55de36b6fd6c6e317c61371bb150818d77dcb85237635692a84101616"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/ArmKinematics/FXKinematics.cpp",
+      "size": 96826,
+      "sha256": "147188e78526eb48ea9f6db4685d1af6d1da9ce5eec9fc6ff25cfc9f42ada189"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/ArmKinematics/FXKinematics.h",
+      "size": 5875,
+      "sha256": "7fdae47e6ba666774930eb0fb548b6fdc24d61986065838eb3ae07658b889173"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/KineCommon/FXDG.cpp",
+      "size": 3143,
+      "sha256": "a2397310cc4a87dd6226287f6b369f4e9104d583d2498392b915a06ba07d6e9f"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/KineCommon/FXDG.h",
+      "size": 442,
+      "sha256": "da82e2ae3e3b06802ebb03a879d964e1f9a728e96e4db118c806c3a9ff52d301"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/KineCommon/FXEnviroment.cpp",
+      "size": 3919,
+      "sha256": "f5ae95851523712b09a4399dd3f6e618e41ec59d3323f05684a07b3aae150fe0"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/KineCommon/FXEnviroment.h",
+      "size": 996,
+      "sha256": "ce44bce3b726d9ea7b416da06ef713afd29426684997177b2c2d69b6b0ee33fe"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/KineCommon/FXLog.cpp",
+      "size": 1882,
+      "sha256": "5fa08776ab0d2894dc6edec9acdf21f59581566af80e2e9ec84f1cc85a20a48c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/KineCommon/FXLog.h",
+      "size": 1019,
+      "sha256": "394f7cad1220154a1567e93af6c5ce0b2c0987d2ffa3f9e753e1357731a3c9e7"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/KineCommon/PointSet.cpp",
+      "size": 35121,
+      "sha256": "10b92f2ecc2b6e11a16ffeb62a402477872ec97f8caf0b120f12142fdb6d147a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/KineCommon/PointSet.h",
+      "size": 3210,
+      "sha256": "637ab509a0202e4e718b8fb0c2fee91aed91496501ad601f5c8f8fac31dfd034"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/L0KineMotion.cpp",
+      "size": 24233,
+      "sha256": "df555acc350146c18b29015afa82e8cbf8ae51bde281809acc6d58eeb6aba6ce"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/L0KineMotion.h",
+      "size": 22879,
+      "sha256": "a60c3ace961180f3ebd4c4f427ef27b4d8137338abfa0b4d38e89bee685a6168"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/LunaBodyKinematics/FXLunaBodyKinematics.cpp",
+      "size": 13615,
+      "sha256": "8b268025aec98c1a8006466994cb307de9d54b3a1905f0449754378ef46c26fa"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/LunaBodyKinematics/FXLunaBodyKinematics.h",
+      "size": 1273,
+      "sha256": "0ca2a09b51963b1fd8b8202db686df8b1848342d1252e0a90fe5d2196839eb4b"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/MotionPlanner/FXAxisPln.cpp",
+      "size": 61755,
+      "sha256": "8f0a55172c5f206e397488d6ef3114759a51f6c977607d1bb07976ef615f04ba"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/MotionPlanner/FXAxisPln.h",
+      "size": 4380,
+      "sha256": "34a74c33929a8bb4422fd043e7ff8cfa28963ba62215bfe66e2f18baeeff27b7"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/MotionPlanner/FXMotionPlanner.cpp",
+      "size": 12313,
+      "sha256": "7541e5fba2219e70c9541ead01b66abeda9806a8256a32404d39631a96f2abd2"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/MotionPlanner/FXMotionPlanner.h",
+      "size": 9456,
+      "sha256": "03c04696dfde5ed99adc22f9baefc60a5325c8db51b04ff90bcc700ee8e11d10"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/MotionPlanner/FXO3Polynorm.cpp",
+      "size": 3050,
+      "sha256": "9e4ce5012c82d52492ec9564691376e7b2f6e0f1e8bfd4e2ab554d2a042d980d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/MotionPlanner/FXO3Polynorm.h",
+      "size": 1027,
+      "sha256": "72a74d2b97a86e9d5d2b9b72e0d58400a9730b9116b9275de5fe7a979e22a65a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/SkyeBodyKinematics/FXSkyeBodyKinematics.cpp",
+      "size": 8746,
+      "sha256": "9a86848544362d3376b246f4ef92dc9b906a17ee7264a1cf462009b32f41a9f3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/Kinematics/SkyeBodyKinematics/FXSkyeBodyKinematics.h",
+      "size": 5158,
+      "sha256": "dac2f1d237d54026bd49f54a35aa269c95a6eca04786c927bb75e9f59e555c35"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/L0Control/L0Robot.cpp",
+      "size": 34232,
+      "sha256": "9098eb6fa178275eb08ebda154e1792b7588893f26b2c140e6ed55392ebcd022"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/L0Control/L0Robot.h",
+      "size": 69286,
+      "sha256": "ea10d56dd14455f84e7488323da567f39eab7283ac9f93b5a74ced780d539878"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/L0Control/RobotCtrl.cpp",
+      "size": 99409,
+      "sha256": "196912f556db4ebbc9c58c72262169717576b6dff13214465db784e4ae210e02"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/L0Control/RobotCtrl.h",
+      "size": 21808,
+      "sha256": "f29cdc520ae45ee8090d93a52be6c7a023e7da8b676b59e63d87b7ffb3f80ca6"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/L0Control/UdpCommon.h",
+      "size": 15154,
+      "sha256": "f963b76cc962b46b27f77a7f19b2d1f611f34e6fd7af73f4e4e489ab9fe9aab4"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/L0Control/Utility.cpp",
+      "size": 11812,
+      "sha256": "f8c9384f9d31328b1506e4e7e4c13c9555924d8201f3a4976d9ff25ab44afe12"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/L0Control/Utility.h",
+      "size": 2017,
+      "sha256": "211fd96cffba911ae58337b1e3795cf5b711f65a4953cd6bf14e711e90d3786e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/L1Robot/L1Robot.cpp",
+      "size": 306653,
+      "sha256": "71b6f320e37840fa9fa237e03f774a27f90240fc2c03864a34f4d79d0e501d41"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/L1Robot/L1Robot.h",
+      "size": 82106,
+      "sha256": "2d059ffb9e3961de6a3dfba558983d26d1263cc5d3f66f3ca411729b29b3d1f1"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/L1Robot/SampleOffsetTable.h",
+      "size": 14267,
+      "sha256": "a583027d239ef37da048ebcc5f7d9c1f245f3bc11d3fc6763f6d76ab313072d7"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/ToolDynaIdent/DynaIdent.cpp",
+      "size": 28936,
+      "sha256": "88493bb52c24fc498b258f009e4f0c9f181d78bffca71ce47c55dd0c680a2304"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/ToolDynaIdent/DynaIdent.h",
+      "size": 978,
+      "sha256": "0c3b8feaa0148db760b00997ce4eec4377adcbfbd52612fa5acfb27c3fa0817d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/ToolDynaIdent/FXToolDynIdent.cpp",
+      "size": 15560,
+      "sha256": "2450da7f46feab0c19dd15c68f79478897b4b9cd4d4957f0e47d1061cb22de6f"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/C_SDK/ToolDynaIdent/FXToolDynIdent.h",
+      "size": 2291,
+      "sha256": "d76f4f7982b58c647510b31e9ef34b4cd42a734d0e5763a68a5ec5d6f7f1a339"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/FXPlatform",
+      "size": 26638544,
+      "sha256": "19221f6c7f112d56d0269c79f1ba0a3d344d0ad2b04f3936996a7e49d6a98ae1"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/FXPlatform.exe",
+      "size": 40540524,
+      "sha256": "2ca62e7b66416747af5e913249297caa4543b0ceb93ad6f34abe7f623c7cfbb4"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/FX_PLATFORM/UI.py",
+      "size": 427333,
+      "sha256": "6e98446fed47008ad78e910a8677ad3096865ac10eb194085f0f884a5428621c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/FX_PLATFORM/setup.py",
+      "size": 3639,
+      "sha256": "8bcbf339f653b7ef037174e6cb54a8f6bea08455ef399b86fe721358469aa8af"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/FX_PLATFORM/src/logo.ico",
+      "size": 340,
+      "sha256": "373bd79b72a50a04b410af370fd187f5bbe472340e29b4346f49209f9ea42ca9"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/FX_PLATFORM/src/logo.png",
+      "size": 10451,
+      "sha256": "facb787dab73afda42792f5e34bc742dfbf0449862d6539ef891d7bc06cb143a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_AccessParameter.py",
+      "size": 3005,
+      "sha256": "fc44a3f664f80efe0052fe61a411505e93630fc2f3e58cb0dba8ec8539fc2e6e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_Brake.py",
+      "size": 2760,
+      "sha256": "763f4bb721208650d6212eb9750b528cf4250d6d4334244696b568939d67910e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_CollectRealtimeData.py",
+      "size": 7078,
+      "sha256": "398ce207bd7b419bdfa4715e4d6a0caf64cefbd2374a013ece972be385d6a2d9"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_DragCartX.py",
+      "size": 5027,
+      "sha256": "46b7284ae798f389dbcc14ff1362fe4ae216fc56228927807cb203e5f61ab5b1"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_DragJoint.py",
+      "size": 3471,
+      "sha256": "4b7fe8d512d916fead907ac136bf6ec7522161909fecaa05b5d0e3e2b867ebdf"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_Drag_Interference.py",
+      "size": 5777,
+      "sha256": "1bb7c46fb49c501ce6ddc9f76f9a38b5e367e64b007b931b25ab60348e67c46d"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_Emergency.py",
+      "size": 4443,
+      "sha256": "11cba406e51e9e10a93857e3847bd6a3d05f164987fc887ea5e208efabaf5d96"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_ImpCart.py",
+      "size": 4914,
+      "sha256": "ea63ce683551165d1ea0997e9a53e77134d19120206930d0c9bc6d1652902a76"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_ImpJoint.py",
+      "size": 4794,
+      "sha256": "8d270953fcd76deeb872e803f2778a13bbac04cc5bdff6dee7a57e285565547a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_LinkRobot.py",
+      "size": 1538,
+      "sha256": "254135741ed750d5b08b9cedf57638f9e5abaa24588c9556ba393f724a7facbe"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_PD.py",
+      "size": 7531,
+      "sha256": "55b5709aaf52a337c880cbeac7fd73c3e574bb6651380fddbf93bcf5f6d298e3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_Position.py",
+      "size": 4437,
+      "sha256": "844e1b614e58fabacbadb29e81fec915dc569b058ef23e2ea5101482277ba885"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_ResetEncoder.py",
+      "size": 5434,
+      "sha256": "06bbd06b149d093f5bbc405a4d389c0bf1b79f46f81e0f54cbf1365c85b79be3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_ResetError.py",
+      "size": 3357,
+      "sha256": "b7239f14cd37b875476d28ea045cb50956755a84511126b2e3a6990068d89d5f"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_ResetSensor.py",
+      "size": 5906,
+      "sha256": "ec9583b848bd5ce48bfdf93bc2ab9e56e284ff208ec678719580aa9add827d6a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_basic_SampleData.py",
+      "size": 3280,
+      "sha256": "4a10c6a796c240a37edea1bee5f9cd96b35a8555e993b6126b47a8acbec37662"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_kine_BasicKinematics_withGentoSkyeBody.py",
+      "size": 11224,
+      "sha256": "0571fb573ff0ed3167e0261164ba759ea094261cd72aa8ccb1e772fa1c321f3a"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_kine_LunaBody_BasicKinematics.py",
+      "size": 4477,
+      "sha256": "56d26d051c7e611539d77155c7930e420d29ad08ea65cec248adc6657ca39f87"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_kine_arms_BasicKinematics.py",
+      "size": 5403,
+      "sha256": "63aefa948c0efadc9b3d9520b07c3f733fa1208767836447ef2d4c43bc6a5199"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_kine_arms_MoveJ.py",
+      "size": 8967,
+      "sha256": "c85adb9b0a714220de6defe9d558d5849637ffe8aeccbe9b54bdda29138fcb80"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_kine_arms_MoveL.py",
+      "size": 9316,
+      "sha256": "6951b2faf19874ab26736fc88eb00ff8d4cd42e3d0e0931e8d49bc6f5ef90092"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_kine_arms_MoveL_KeepJ.py",
+      "size": 9142,
+      "sha256": "08ad694bc4c06e4d5cf5fa5fdea802971da5d9333282aaf170375204586ae398"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_kine_arms_MultiSegment_MoveL.py",
+      "size": 11170,
+      "sha256": "07cad2287c692d4d44cfc26b98efeb0bfa901e9b1c885cabe4a568858539bd2f"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_EXAMPLE/example_kine_arms_SynchronousMoveL.py",
+      "size": 10154,
+      "sha256": "dc2a833452d73d5d589902d9f6b36eacaeb87f2a7462ea85299021fe1af854f8"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_SDK/GentoRobot.py",
+      "size": 188629,
+      "sha256": "ab487714384589a13ed5bff9c5281091d186d9d7cfc0dd9978540c9929513dbf"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_SDK/libGentoSDKPY.dll",
+      "size": 3562475,
+      "sha256": "c2f4cca1942a037fa5abb9f88d6b3c5b929e3d7ae61f0a85f913dfc834148781"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/PYTHON_SDK/libGentoSDKPY.so",
+      "size": 2852824,
+      "sha256": "ba3d0e782e5f094fee3b90e93eddaef647e38ec451ec81b2d98dbab1af8fc178"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/README.md",
+      "size": 46363,
+      "sha256": "10077d81a186e7099826da7a192972a13b05fd78de15d3fc3e2979cfe0d22351"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/SHA256SUMS",
+      "size": 36250,
+      "sha256": "30164b899ecd54ccb776aa5bb416aa0785a2d54b2c24d10277adfcfbc8e51575"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/SOURCE.json",
+      "size": 94080,
+      "sha256": "146e3826c894d6301a9d81e842fdffd8bb1c948061238bb6210124b5fac83fe1"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/dist_aarch64/libGentoSDK.so",
+      "size": 674712,
+      "sha256": "12f0b8f5ea0d25b075b9101330e5f2f6c12286571f3f4b2ef064cf4071385491"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/dist_aarch64/libGentoSDKPY.so",
+      "size": 2814192,
+      "sha256": "b8276002dfccf599368e7f09a23ad1e9115b13c2095e68491dada40d976ad28e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/linux_auto_compile.sh",
+      "size": 2728,
+      "sha256": "92910c10f8fab3838f91173a19aba4e1e39a654571e29a118a888d6b5f57897c"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/linux_cross_compile_arm.sh",
+      "size": 5031,
+      "sha256": "8feb3b9b764d28616d9f6701d000733b34d417354e1172f309b98be07db70b0e"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1/win_auto_compile.bat",
+      "size": 2829,
+      "sha256": "ef7c5429f070c322829a687607da84f94d66cb1fbf33d93beaafab17b437b0f3"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1.tar.gz",
+      "size": 71349202,
+      "sha256": "60b48d75a69d64cfc3ba34558bf49746d03e48ba5aa0ba96e5b68efeded047f6"
+    },
+    {
+      "path": "sdk/Gento-SDK-4.7.1.tar.gz.sha256",
+      "size": 89,
+      "sha256": "3e6b5b281573888c92354045f7ba02c01f6b646a3061861c94b1f32c83230ad4"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/Readme.md",
+      "size": 71928,
+      "sha256": "0c0129b91c87a33d85d016667c1835d48990f14ab2a9aae6e7a4eb63545309b1"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/Readme_cn.md",
+      "size": 64802,
+      "sha256": "3e340a2b3740311549917ceab7315b7ba0b14829cba44d2b6e31c6d6995b8745"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/include/SG_CameraControl.h",
+      "size": 24219,
+      "sha256": "35380475d5ba93ef225b8cf5391d30d9bad198387f739c37307a5c07e3e6950d"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/include/SG_CameraTypes.h",
+      "size": 16603,
+      "sha256": "87ea33a5426910ecc76fd9da7374378b6c7ee1d3796741d38c5649ba3b2ea44b"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/lib/libsgmix.a",
+      "size": 1922642,
+      "sha256": "ae8a09d41562bdeea7be0993d9affa8324dcaff50670f4f9c758cfde0d24f18b"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/sample/basic/sipl_read_calibration.cpp",
+      "size": 2628,
+      "sha256": "274f7fa1774362b06a2ec7bcfd55c0ebcc432466d64fa3930c27254224477169"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/sample/camera_data_tool.cpp",
+      "size": 41282,
+      "sha256": "df254b262c6cdf092778523354fb9991ec7f6a7dc2160b21e9c941d38f0484d9"
+    },
+    {
+      "path": "tests/fake_gento_cli.py",
+      "size": 2509,
+      "sha256": "52227a56c34fb530c7c9694336e4e2b408d4d34b48d3fe4e5c43c92feff918d6"
+    },
+    {
+      "path": "tests/rpent/test_gento_lifecycle.py",
+      "size": 11910,
+      "sha256": "b2fc09ebd60c39785109410bdf0feb0473ce27e36c819688ae4e5c1f6372640c"
+    },
+    {
+      "path": "tests/test_camera.py",
+      "size": 2710,
+      "sha256": "ada875c2407e393cedf605d0be4cc919e9527035186a052fb43b9b531990fba1"
+    },
+    {
+      "path": "tests/test_cartesian.py",
+      "size": 6140,
+      "sha256": "7b0a0056112578a28c024363cf1d70375e9a7e5424e39e18428bcd9f3ebf3e58"
+    },
+    {
+      "path": "tests/test_control_chain.py",
+      "size": 11771,
+      "sha256": "62e0e2837106248c6916a739ac745cb0028bcede9e9eb003142224bfa6463519"
+    },
+    {
+      "path": "tests/test_gmsl_calibration.py",
+      "size": 2353,
+      "sha256": "07a9e0f88dc8a3a6aa5a4413bf689cada69faee291c056c5cf52e18a2ead318d"
+    },
+    {
+      "path": "tests/test_gripper.py",
+      "size": 6970,
+      "sha256": "0d76feb7cf1142f5f5299f438497810d25cd26f50d93106892e89e0f7769fdbe"
+    },
+    {
+      "path": "tests/test_manipulation.py",
+      "size": 5404,
+      "sha256": "42b84ec92da9343b3330fcf3407f4cd25ffb978dde20e2488968acc3b7b95068"
+    },
+    {
+      "path": "tests/test_realsense.py",
+      "size": 3805,
+      "sha256": "3c0b9a97f671c8ca91a053b173c8e71bb71f17d875938310fe3c861ce1e2f8ac"
+    }
+  ]
+}

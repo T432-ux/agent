@@ -1,0 +1,491 @@
+{
+  "source_urdf": "assets/marvin_description/urdf/Gento_Luna_v3_680/Gento_Luna_v3_680.urdf",
+  "group_order_source": "reference/robot_install/marvin_ros_control/share/marvin_ros_control/config/robot_param_luna_v3_680.yaml",
+  "base_frame": "base_link",
+  "length_unit": "meter",
+  "angle_unit": "radian",
+  "groups": {
+    "left_arm": [
+      "Arm_L1_Joint",
+      "Arm_L2_Joint",
+      "Arm_L3_Joint",
+      "Arm_L4_Joint",
+      "Arm_L5_Joint",
+      "Arm_L6_Joint",
+      "Arm_L7_Joint"
+    ],
+    "right_arm": [
+      "Arm_R1_Joint",
+      "Arm_R2_Joint",
+      "Arm_R3_Joint",
+      "Arm_R4_Joint",
+      "Arm_R5_Joint",
+      "Arm_R6_Joint",
+      "Arm_R7_Joint"
+    ],
+    "body": [
+      "Leg_J1_Joint",
+      "Leg_J2_Joint",
+      "Leg_J3_Joint",
+      "Leg_J4_Joint",
+      "Leg_J5_Joint",
+      "Leg_J6_Joint"
+    ],
+    "head": [
+      "Head_J1_joint",
+      "Head_J2_Joint"
+    ]
+  },
+  "sdk_objects": {
+    "left_arm": 0,
+    "right_arm": 1,
+    "head": 2,
+    "body": 3
+  },
+  "sdk_arm_position_command_unit": "degree",
+  "end_effector_links": {
+    "left": "left_tool",
+    "right": "right_tool"
+  },
+  "urdf_tool_fixed_joints": [
+    {
+      "joint": "left_tool_fixed",
+      "parent": "flange_L",
+      "child": "left_tool",
+      "origin": {
+        "xyz": "0 0 0.05",
+        "rpy": "3.14159265359 -1.57079632679 0"
+      }
+    },
+    {
+      "joint": "right_tool_fixed",
+      "parent": "flange_R",
+      "child": "right_tool",
+      "origin": {
+        "xyz": "0 0 0.05",
+        "rpy": "3.14159265359 -1.57079632679 0"
+      }
+    }
+  ],
+  "physical_tcp_verified": false,
+  "joints": [
+    {
+      "name": "Leg_J1_Joint",
+      "type": "revolute",
+      "parent_link": "base_link",
+      "child_link": "Leg_J1_Link",
+      "origin": {
+        "xyz": "0.107 0 0.16",
+        "rpy": "1.57080000079 -6.7492678113e-12 1.57080000079"
+      },
+      "axis": {
+        "xyz": "-7.94896759535e-10 7.94896676268e-10 1"
+      },
+      "limit": {
+        "lower": "-0.191986218",
+        "upper": "0.191986218",
+        "effort": "217",
+        "velocity": "3.560471674"
+      }
+    },
+    {
+      "name": "Leg_J2_Joint",
+      "type": "revolute",
+      "parent_link": "Leg_J1_Link",
+      "child_link": "Leg_J2_Link",
+      "origin": {
+        "xyz": "1.1131172749e-12 0.165 -1.31157959493e-10",
+        "rpy": "-3.14158530718 0 -3.14158530718"
+      },
+      "axis": {
+        "xyz": "0.999999999966 7.34644393359e-06 3.67394603011e-06"
+      },
+      "limit": {
+        "lower": "-1.570796327",
+        "upper": "1.570796327",
+        "effort": "217",
+        "velocity": "3.560471674"
+      }
+    },
+    {
+      "name": "Leg_J3_Joint",
+      "type": "revolute",
+      "parent_link": "Leg_J2_Link",
+      "child_link": "Leg_J3_Link",
+      "origin": {
+        "xyz": "-2.20392508382e-06 0.299999999984 -2.20368459089e-06",
+        "rpy": "0 0 0"
+      },
+      "axis": {
+        "xyz": "0.999999999966 7.34644393359e-06 3.67394603011e-06"
+      },
+      "limit": {
+        "lower": "-2.443460953",
+        "upper": "1.047197551",
+        "effort": "217",
+        "velocity": "3.560471674"
+      }
+    },
+    {
+      "name": "Leg_J4_Joint",
+      "type": "revolute",
+      "parent_link": "Leg_J3_Link",
+      "child_link": "Leg_J4_Link",
+      "origin": {
+        "xyz": "-2.20392508382e-06 0.299999999984 -2.20368459089e-06",
+        "rpy": "-1.57080000079 6.7492678113e-12 1.57080000079"
+      },
+      "axis": {
+        "xyz": "3.67244393363e-06 5.39698448969e-11 -0.999999999993"
+      },
+      "limit": {
+        "lower": "-1.919862177",
+        "upper": "0.959931",
+        "effort": "108",
+        "velocity": "3.560471674"
+      }
+    },
+    {
+      "name": "Leg_J5_Joint",
+      "type": "revolute",
+      "parent_link": "Leg_J4_Link",
+      "child_link": "Leg_J5_Link",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "3.14159265359 1.57079265408 3.14159265359"
+      },
+      "axis": {
+        "xyz": "-3.67320511839e-06 0.999999999966 -7.34562204178e-06"
+      },
+      "limit": {
+        "lower": "-0.523598776",
+        "upper": "0.523598776",
+        "effort": "108",
+        "velocity": "5.235987756"
+      }
+    },
+    {
+      "name": "Leg_J6_Joint",
+      "type": "revolute",
+      "parent_link": "Leg_J5_Link",
+      "child_link": "Leg_J6_Link",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "0 0 -1.57079999951"
+      },
+      "axis": {
+        "xyz": "-7.34555459379e-06 -1.10183886351e-05 0.999999999912"
+      },
+      "limit": {
+        "lower": "-2.967059728",
+        "upper": "2.967059728",
+        "effort": "108",
+        "velocity": "5.235987756"
+      }
+    },
+    {
+      "name": "Arm_R1_Joint",
+      "type": "revolute",
+      "parent_link": "Base_R",
+      "child_link": "Arm_R1_Link",
+      "origin": {
+        "xyz": "0 0 0.1586",
+        "rpy": "-3.14158898115 -3.67276658952e-06 7.3455680849e-06"
+      },
+      "axis": {
+        "xyz": "3.67276658975e-06 -3.67244393368e-06 -0.999999999987"
+      },
+      "limit": {
+        "lower": "-3.0194",
+        "upper": "3.0194",
+        "effort": "42",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_R2_Joint",
+      "type": "revolute",
+      "parent_link": "Arm_R1_Link",
+      "child_link": "Arm_R2_Link",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "1.57079999951 0 0"
+      },
+      "axis": {
+        "xyz": "-7.34558157544e-06 -3.67197842876e-06 -0.999999999966"
+      },
+      "limit": {
+        "lower": "-1.9199",
+        "upper": "1.9199",
+        "effort": "42",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_R3_Joint",
+      "type": "revolute",
+      "parent_link": "Arm_R2_Link",
+      "child_link": "Arm_R3_Link",
+      "origin": {
+        "xyz": "1.20833133098e-06 -0.328999999996 1.2080720273e-06",
+        "rpy": "-1.57079999951 0 0"
+      },
+      "axis": {
+        "xyz": "3.67276658975e-06 -3.67244393368e-06 -0.999999999987"
+      },
+      "limit": {
+        "lower": "-3.0194",
+        "upper": "3.0194",
+        "effort": "22",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_R4_Joint",
+      "type": "revolute",
+      "parent_link": "Arm_R3_Link",
+      "child_link": "Arm_R4_Link",
+      "origin": {
+        "xyz": "0.0179999999994 1.32220468352e-07 6.61093130239e-08",
+        "rpy": "-1.57079999951 0 -3.14158530718"
+      },
+      "axis": {
+        "xyz": "-7.34723884218e-06 3.6719514471e-06 -0.999999999966"
+      },
+      "limit": {
+        "lower": "-2.5307",
+        "upper": "0.7854",
+        "effort": "22",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_R5_Joint",
+      "type": "revolute",
+      "parent_link": "Arm_R4_Link",
+      "child_link": "Arm_R5_Link",
+      "origin": {
+        "xyz": "0.017999030389 0.264000066107 8.37152249744e-07",
+        "rpy": "-1.57079999951 0 -3.14158530718"
+      },
+      "axis": {
+        "xyz": "-1.10200808058e-05 -3.67241693971e-06 -0.999999999933"
+      },
+      "limit": {
+        "lower": "-3.0194",
+        "upper": "3.0194",
+        "effort": "6.2",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_R6_Joint",
+      "type": "revolute",
+      "parent_link": "Arm_R5_Link",
+      "child_link": "Arm_R6_Link",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "-1.57079448981 -1.57079265279 -3.14159081657"
+      },
+      "axis": {
+        "xyz": "-3.67259911533e-06 -1.46943629958e-05 -0.999999999885"
+      },
+      "limit": {
+        "lower": "-1.0472",
+        "upper": "1.0472",
+        "effort": "6.2",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_R7_Joint",
+      "type": "revolute",
+      "parent_link": "Arm_R6_Link",
+      "child_link": "Arm_R7_Link",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "-1.57079448992 -1.57079265279 -3.14159081647"
+      },
+      "axis": {
+        "xyz": "1.46945181714e-05 2.57143965496e-05 0.999999999561"
+      },
+      "limit": {
+        "lower": "-1.5708",
+        "upper": "1.5708",
+        "effort": "6.2",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_L1_Joint",
+      "type": "revolute",
+      "parent_link": "Base_L",
+      "child_link": "Arm_L1_Link",
+      "origin": {
+        "xyz": "0 0 0.1586",
+        "rpy": "-3.14157428931 3.67282055325e-06 -7.34554110293e-06"
+      },
+      "axis": {
+        "xyz": "-3.67282055321e-06 -1.8364279379e-05 -0.999999999825"
+      },
+      "limit": {
+        "lower": "-3.0194",
+        "upper": "3.0194",
+        "effort": "42",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_L2_Joint",
+      "type": "revolute",
+      "parent_link": "Arm_L1_Link",
+      "child_link": "Arm_L2_Link",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "1.57079999951 0 0"
+      },
+      "axis": {
+        "xyz": "7.34555459379e-06 -1.83638138741e-05 -0.999999999804"
+      },
+      "limit": {
+        "lower": "-1.9199",
+        "upper": "1.9199",
+        "effort": "42",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_L3_Joint",
+      "type": "revolute",
+      "parent_link": "Arm_L2_Link",
+      "child_link": "Arm_L3_Link",
+      "origin": {
+        "xyz": "-1.208349085e-06 -0.328999999942 6.04168588891e-06",
+        "rpy": "-1.57079999951 0 0"
+      },
+      "axis": {
+        "xyz": "-3.67282055321e-06 -1.8364279379e-05 -0.999999999825"
+      },
+      "limit": {
+        "lower": "-3.0194",
+        "upper": "3.0194",
+        "effort": "22",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_L4_Joint",
+      "type": "revolute",
+      "parent_link": "Arm_L3_Link",
+      "child_link": "Arm_L4_Link",
+      "origin": {
+        "xyz": "0.0179999999994 -1.32220953963e-07 -6.61083418008e-08",
+        "rpy": "-1.57079999951 0 -3.14158530718"
+      },
+      "axis": {
+        "xyz": "-2.2038375009e-05 1.83638408537e-05 -0.999999999589"
+      },
+      "limit": {
+        "lower": "-2.5307",
+        "upper": "0.7854",
+        "effort": "22",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_L5_Joint",
+      "type": "revolute",
+      "parent_link": "Arm_L4_Link",
+      "child_link": "Arm_L5_Link",
+      "origin": {
+        "xyz": "0.0180009696344 0.263999933849 4.45134065319e-06",
+        "rpy": "-1.57079999951 0 -3.14158530718"
+      },
+      "axis": {
+        "xyz": "-1.83657758769e-05 -1.83640904932e-05 -0.999999999663"
+      },
+      "limit": {
+        "lower": "-3.0194",
+        "upper": "3.0194",
+        "effort": "6.2",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_L6_Joint",
+      "type": "revolute",
+      "parent_link": "Arm_L5_Link",
+      "child_link": "Arm_L6_Link",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "-1.57079448987 -1.57079265279 -3.14159081651"
+      },
+      "axis": {
+        "xyz": "-1.83646774045e-05 -2.93853102658e-05 -0.9999999994"
+      },
+      "limit": {
+        "lower": "-1.0472",
+        "upper": "1.0472",
+        "effort": "6.2",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Arm_L7_Joint",
+      "type": "revolute",
+      "parent_link": "Arm_L6_Link",
+      "child_link": "Arm_L7_Link",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "-1.57079448986 -1.57079265279 -3.14159081653"
+      },
+      "axis": {
+        "xyz": "2.93859511369e-05 3.30596059353e-05 0.999999999022"
+      },
+      "limit": {
+        "lower": "-1.5708",
+        "upper": "1.5708",
+        "effort": "5.5",
+        "velocity": "3.1416"
+      }
+    },
+    {
+      "name": "Head_J1_joint",
+      "type": "revolute",
+      "parent_link": "Leg_J6_Link",
+      "child_link": "Head_J1_Link",
+      "origin": {
+        "xyz": "-4.68352560895e-06 -7.02532459373e-06 0.637599999944",
+        "rpy": "0 0 -1.57079999951"
+      },
+      "axis": {
+        "xyz": "1.10184156132e-05 -7.34551412636e-06 0.999999999912"
+      },
+      "limit": {
+        "lower": "-1.570796327",
+        "upper": "1.570796327",
+        "effort": "18",
+        "velocity": "3.665191429"
+      }
+    },
+    {
+      "name": "Head_J2_Joint",
+      "type": "revolute",
+      "parent_link": "Head_J1_Link",
+      "child_link": "Head_J2_Link",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "0 0 0"
+      },
+      "axis": {
+        "xyz": "-0.999999999865 -7.34553317273e-06 1.46915667595e-05"
+      },
+      "limit": {
+        "lower": "-0.523599",
+        "upper": "0.523599",
+        "effort": "18",
+        "velocity": "3.665191429"
+      }
+    }
+  ]
+}

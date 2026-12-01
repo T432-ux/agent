@@ -1,0 +1,50 @@
+/**:
+  ros__parameters:
+    robot_type: Gento_Luna_v2
+    robot_ip: 6.6.7.190
+    pd_cmd_cycle_time_ms: 2
+    publish_cmd_pos_debug: false
+    check_cmd_timestamp: true
+    left_joints:
+      - Arm_L1_Joint
+      - Arm_L2_Joint
+      - Arm_L3_Joint
+      - Arm_L4_Joint
+      - Arm_L5_Joint
+      - Arm_L6_Joint
+      - Arm_L7_Joint
+    right_joints:
+      - Arm_R1_Joint
+      - Arm_R2_Joint
+      - Arm_R3_Joint
+      - Arm_R4_Joint
+      - Arm_R5_Joint
+      - Arm_R6_Joint
+      - Arm_R7_Joint
+    head_joints:
+      - Head_J1_joint
+      - Head_J2_Joint
+    body_joints:
+      - Leg_J1_Joint
+      - Leg_J2_Joint
+      - Leg_J3_Joint
+      - Leg_J4_Joint
+      - Leg_J5_Joint
+      - Leg_J6_Joint
+    left_pd:
+      k: [2.4, 2.4, 1.8, 1.8, 1.5, 1.5, 1.5]
+      d: [0.18, 0.18, 0.18, 0.18, 0.18, 0.18, 0.18]
+    right_pd:
+      k: [2.4, 2.4, 1.8, 1.8, 1.5, 1.5, 1.5]
+      d: [0.18, 0.18, 0.18, 0.18, 0.18, 0.18, 0.18]
+    body_pd:
+      k: [50.0, 50.0, 50.0, 30.0, 30.0, 20.0]
+      d: [5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+    left_tool: [0.73403243, 0.00948, 0.43569, 50.65469, 0.00264171, 0.00000450, 0.00000041, 0.00295455, 0.00001032, 0.00068539]
+    right_tool: [0.73403243, 0.00948, 0.43569, 50.65469, 0.00264171, 0.00000450, 0.00000041, 0.00295455, 0.00001032, 0.00068539]
+    speed_ratio: 100
+    accel_ratio: 100
+    mode1_targets: [1, 1, 1, 0] #arm head body lift
+    mode3_targets: [2, 1, 2, 0]
+    arm_supported_control_modes: [1, 2]
+    body_supported_control_modes: [1, 2]

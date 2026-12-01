@@ -1,0 +1,33 @@
+/**:
+  ros__parameters:
+    control_frequency_hz: 500.0
+    body_joint_num: 6
+    mink_scene_file: Gento_Luna_v3_680/scene_teleop_luna_v3_680.xml
+    ik_tasks_file: luna_v3_680/ik_tasks.yaml
+    collision_pairs_file: luna_v3_680/collision_pairs.json
+    velocity_limits_file: luna_v3_680/velocity_limits.json
+    go_home_joint_speed: 0.3
+    go_home_min_duration: 1.0
+    require_go_home_on_startup: true
+    # moving local origin subtracted from all IK targets:
+    # "pelvis" = pelvis ground projection (xy), "foot_midpoint" = feet midpoint,
+    # "none" = disable the offset entirely (keypoints are never shifted)
+    support_frame_source: pelvis
+    support_frame_filter_alpha: 0.2
+    support_frame_use_yaw: true
+    base_closure_enabled: true
+    base_local_odom_topic: /info/base_local_odom
+    base_closure_error_topic: info/base_closure_error
+    base_odom_filter_alpha: 0.35
+    base_odom_timeout: 0.3
+    base_odom_extrapolation_limit: 0.01
+    base_closure_fade_time: 0.5
+    base_closure_max_radius: 0.25
+    base_closure_max_yaw: 1.5708  # 90°
+    base_odom_jump_translation: 0.5
+    base_odom_jump_yaw: 0.785398
+    base_closure_body_energy_scale: 0.25
+    # Keep control-loop diagnostics observable without running visualization at
+    # the 500 Hz command rate.
+    visual_debug_rate_hz: 20.0
+    publish_zmp_debug: false

@@ -1,0 +1,10 @@
+# 与本机已验证的 G1 环境保持数值/消息兼容。
+# 厂商 SDK、通信库、消息包和 Ruckig 从 vendor/python 加载。
+numpy==1.26.4
+scipy==1.11.4
+protobuf==4.25.8
+Pillow==12.1.1
+opencv-python-headless==4.10.0.84
+# 为后续 Responses API 接入准备；安装不调用 API。
+openai==3.37.0
+tomli==2.5.0

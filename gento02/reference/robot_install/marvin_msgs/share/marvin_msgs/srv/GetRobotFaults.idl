@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from marvin_msgs/srv/GetRobotFaults.srv
+// generated code does not contain a copyright notice
+
+#include "marvin_msgs/msg/RobotFault.idl"
+
+module marvin_msgs {
+  module srv {
+    struct GetRobotFaults_Request {
+      uint8 structure_needs_at_least_one_member;
+    };
+    struct GetRobotFaults_Response {
+      boolean success;
+
+      int64 error_code;
+
+      string message;
+
+      sequence<marvin_msgs::msg::RobotFault> faults;
+    };
+  };
+};

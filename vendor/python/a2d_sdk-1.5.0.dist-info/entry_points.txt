@@ -1,0 +1,6 @@
+[console_scripts]
+map_builder = a2d_sdk.tools.map_builder:main
+multi-end-robot-replay = a2d_sdk.tools.multi_end_robot_replay:main
+robot-controller = a2d_sdk.tools.robot_controller:main
+robot-replay = a2d_sdk.tools.robot_replay:main
+robot-service = a2d_sdk.tools.robot_service:main

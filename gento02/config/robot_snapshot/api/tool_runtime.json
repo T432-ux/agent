@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "data": {
+    "applied_revision": 3,
+    "loaded_revision": 3,
+    "runtime_state": "running",
+    "tool_type": "dm",
+    "transport": "bridge",
+    "context_version": 1,
+    "capabilities": {
+      "teleop": {
+        "requires_glove": false
+      }
+    },
+    "feedback_verified": false
+  }
+}

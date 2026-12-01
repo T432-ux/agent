@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-28",
+  "validation_scope": "offline_control_path_with_simulated_native_io",
+  "rpent_base_revision": "a744bd5f128ebef3cb8c6736cf7cd98adff681f1",
+  "rpent_branch": "gpt-g1-integration-20261027",
+  "changes": "Working-tree changes; no commit, deployment or hardware actuation performed.",
+  "hardware": {
+    "connections": 0,
+    "commands_sent": 0,
+    "physical_task_success_tested": false
+  },
+  "tests": [
+    {
+      "cwd": "/home/lzf/workspace",
+      "command": "PYTHONPATH=src:vendor/python:tests OPENBLAS_NUM_THREADS=1 PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python .venv/bin/python -B -m unittest discover -s tests -v",
+      "passed": 100,
+      "seconds": 47.475
+    },
+    {
+      "cwd": "/home/lzf/workspace/integrations/RPent",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /home/lzf/workspace/.venv-rpent/bin/python -B -m pytest tests/unit_tests/robots/g1 tests/unit_tests/rpent/robots tests/unit_tests/rpent/tools tests/unit_tests/rpent/cli --ignore=tests/unit_tests/rpent/robots/components/test_pi05_vla_server_contracts.py -q",
+      "passed": 295,
+      "seconds": 10.97
+    }
+  ],
+  "unavailable_checks": [
+    {
+      "path": "integrations/RPent/tests/unit_tests/rpent/robots/components/test_pi05_vla_server_contracts.py",
+      "reason": "Collection requires torch, which is not installed in the RPent environment. Unrelated VLA tests excluded; no dependency added."
+    }
+  ],
+  "checks": {
+    "ruff_check_preview": "passed",
+    "ruff_format_check": "passed",
+    "git_diff_check": "passed",
+    "agent_serve_help": "passed",
+    "rpent_g1_help": "passed",
+    "local_documentation_links": "passed"
+  },
+  "coverage": [
+    "explicit g1-control startup without commands",
+    "readonly command rejection",
+    "real JSONL subprocess and RPent typed-tool routing with fake native IO",
+    "URDF link7 relative endpoint motion without camera/TCP bundle",
+    "joint limits and stale Cartesian reference rejection",
+    "gripper settling and optional target interval",
+    "explicit STOP/SERVO feedback and fault rejection",
+    "source-attributed agent assessment without detector-success promotion",
+    "memory scope and owned-process cleanup"
+  ],
+  "source_sha256": {
+    "src/gpt_g1/agent_cli.py": "1290c65f33412822f0d5e66a79cd04c9b76b18399739ccb8b7ff29a9fb1850a7",
+    "src/gpt_g1/agent_client.py": "80bda6d42ab8fe416fde85cc0aeffa280051d1067dfd1a822fe9be90b61cc521",
+    "src/gpt_g1/agent_runtime.py": "f7503aa480efdb9c745bb51d4e514fe8723fd882eccc18dc717445df6fd756b5",
+    "src/gpt_g1/agent_tool.py": "4657cb6c8c7989e22017b7485b87ec10200bede3c96f9fb6429a1be2a09d497c",
+    "src/gpt_g1/agent_memory.py": "5b18dec7d2b26bda8518510a9185e4ab7c5acdae50fa134bc0a7aa49709090bc",
+    "src/gpt_g1/g1_skill.py": "2aa52b6b71f62ddf3eec0c01781c2bc9301a9fa0bb4107a764b8c9c00159021f",
+    "src/gpt_g1/g1_backend.py": "a45266d136651c384337bac2b68d0e8325aea40e861a2c2d2f5e6165c8a60457",
+    "src/gpt_g1/g1_transport.py": "b9e532e7a58e0b9d015ea2abb0a81b4e4005558721dffb23162cb204f2ab0994",
+    "tests/test_g1_direct_control.py": "9e1ccf7a5c7115f7b53c62513a43edfc79def7b2a1c2949f64695add893dfa3d",
+    "integrations/RPent/robots/g1/robot_spec.py": "da6febf357b43e086317fe3faf162387adf0b37dbb7e974c74c161aab87ceb2c",
+    "integrations/RPent/robots/g1/toolkit.py": "40ce8a7aea2e43d4c365c412fabc3b4829e9cf73cdd8c45d9e75f0eed26a02a8",
+    "integrations/RPent/tests/unit_tests/robots/g1/test_executor_lifecycle.py": "0a3fbf0387e3b3988e0f3d9e16c99d0d96150f960adfaf46241acb4029d44892",
+    "docs/G1_DIRECT_CONTROL.md": "8c09e7dff6ac3a467704f0943d9535a1c66adade3abf677b285b6aa23e589d96",
+    "integrations/RPent/robots/g1/README.md": "3c824db835cb2598a77e91504f4059a858979e16b8a185efe75fe65887f259bf"
+  }
+}

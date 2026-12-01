@@ -1,0 +1,52 @@
+/**:
+  ros__parameters:
+    use_incremental_hand_targets: true
+    neck_mode_default: true
+    left_joints:
+      - Arm_L1_Joint
+      - Arm_L2_Joint
+      - Arm_L3_Joint
+      - Arm_L4_Joint
+      - Arm_L5_Joint
+      - Arm_L6_Joint
+      - Arm_L7_Joint
+    right_joints:
+      - Arm_R1_Joint
+      - Arm_R2_Joint
+      - Arm_R3_Joint
+      - Arm_R4_Joint
+      - Arm_R5_Joint
+      - Arm_R6_Joint
+      - Arm_R7_Joint
+    body_joint_num: 6
+    head_joint_num: 2
+    eef_name_left: left_tool
+    eef_name_right: right_tool
+    mjcf_file: Gento_Luna_v3_680/Gento_Luna_v3_680.xml
+    robot_height: 1.7
+    tcp_hook_thres: 0.35
+    support_frame_enabled: true
+    support_frame_filter_alpha: 0.2
+    support_frame_use_z: false
+
+    body_retarget_mode: per_segment
+    # Initial per-segment scale from measured joint spacing; calibrate with live UDP.
+    human_scale_table:
+      head: 1.0
+      pelvis: 1.0
+      left_hip: 1.1
+      right_hip: 1.1
+      left_knee: 1.2
+      right_knee: 1.2
+      left_foot: 1.1
+      right_foot: 1.1
+      left_shoulder: 1.0
+      right_shoulder: 1.0
+      left_elbow: 1.4898  # 1.2 * 329/265
+      right_elbow: 1.4898
+      left_hand: 1.2672  # 1.2 * 264/250
+      right_hand: 1.2672
+
+/VR_reader:
+  ros__parameters:
+    enable_tcp: true

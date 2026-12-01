@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "data": {
+    "applied_revision": 4,
+    "runtime_state": "stopped",
+    "loaded_revision": 4,
+    "recording_storage": {
+      "root": "/home/user/BAG_STORAGE",
+      "ready": true,
+      "code": "ready",
+      "reason": "",
+      "device": 66305,
+      "inode": 40919438
+    },
+    "signaling": {
+      "scheme": "ws",
+      "port": 8554,
+      "path": ""
+    },
+    "streams": [
+      {
+        "id": "mosaic-10",
+        "label": "Camera 10",
+        "room_id": "10",
+        "width": 1920,
+        "height": 1488
+      },
+      {
+        "id": "mosaic-11",
+        "label": "Camera 11",
+        "room_id": "11",
+        "width": 1920,
+        "height": 1488
+      },
+      {
+        "id": "mosaic-12",
+        "label": "Camera 12",
+        "room_id": "12",
+        "width": 1920,
+        "height": 1488
+      }
+    ]
+  }
+}

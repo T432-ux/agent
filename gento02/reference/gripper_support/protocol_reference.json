@@ -1,0 +1,12 @@
+{
+  "repository": "i2rt-robotics/i2rt",
+  "commit": "61b1ebda80d0b3839843bb06fadf42b6b83bd3c4",
+  "source_url": "https://raw.githubusercontent.com/i2rt-robotics/i2rt/61b1ebda80d0b3839843bb06fadf42b6b83bd3c4/i2rt/motor_drivers/utils.py",
+  "sha256": "071b93b71d6d3d2545ab229fdf85cf56b790192fafb13cc9099cf730136c3020",
+  "scope": "Third-party robot manufacturer DM protocol cross-check; not Gento manufacturer documentation",
+  "primary_gento_evidence": [
+    "observations/extension_20261112/official_dm_decode_feedback.txt",
+    "observations/extension_20261112/official_dm_enable.txt",
+    "observations/extension_20261112/official_gripper_enable_once.json"
+  ]
+}

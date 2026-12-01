@@ -1,0 +1,64 @@
+{
+  "date": "2026-10-27",
+  "scope": "offline_mock_only",
+  "unittest": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:vendor/python PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python .venv/bin/python -B -m unittest discover -s tests -v",
+    "tests_run": 58,
+    "passed": 58,
+    "duration_s": 25.982,
+    "exit_code": 0,
+    "completion_output": "docs/reference/g1_agent_unittest_completion_20261027.txt",
+    "note": "Completion output is the last captured stdout/stderr chunk, not the whole verbose test log."
+  },
+  "example_report": "runs/agent_offline_20261027/exec_76c004359e1b4b209dd16123eff2e862/report.json",
+  "timing": {
+    "validation_scope": "simulation_only",
+    "stage_transition_gaps": {
+      "count": 6,
+      "max_s": 0.033492429996840656,
+      "p95_s": 0.033492429996840656,
+      "median_s": 0.033373377518728375
+    },
+    "command_gaps_including_local_verification": {
+      "count": 8,
+      "max_s": 0.233318121987395,
+      "p95_s": 0.233318121987395,
+      "median_s": 0.16715108801145107
+    },
+    "executor_wall_s": 1.9135890579782426,
+    "mock_virtual_duration_s": 46.133333333379056,
+    "interpretation": "Local mock scheduling measurements, not hardware task speed or measured LLM inference time",
+    "planning_wall_s": 0.03288837301079184
+  },
+  "historical_annotation": "docs/examples/bread_demonstration_20261026.json",
+  "historical_source_hashes_match": true,
+  "memory_candidates": [
+    {
+      "memory_id": "candidate_0ac4a1291c8547bc68e66817",
+      "scope": "hardware_observation_only"
+    },
+    {
+      "memory_id": "candidate_80de72d0418f5ea52b8df3d4",
+      "scope": "simulation_only"
+    }
+  ],
+  "robot_connections": 0,
+  "hardware_commands": 0,
+  "model_requests": 0,
+  "hardware_execution_ready": false,
+  "source_sha256": {
+    "src/gpt_g1/agent_backend.py": "857d11beecb00d15e27d3bfea34d2dece494711a50f6acea3a858cab26b4a265",
+    "src/gpt_g1/agent_cli.py": "033c920ddd6260ab8d8faa1f07a896721226194a21b444150b5996ad5b7c23ec",
+    "src/gpt_g1/agent_contracts.py": "3f03b188b0635a0cc61522347fcebf5711f3e9282749083de614f8d17678bb9b",
+    "src/gpt_g1/agent_memory.py": "626f8d2de280ca5e9ac5d5a31b63eeab29b6e002bcac3040f68969fa2a97c104",
+    "src/gpt_g1/agent_policy.py": "3d92a85214cd0ac42106765148c56538db1552ce3f7f9b0ec477cc96ae0ead10",
+    "src/gpt_g1/agent_runtime.py": "4b6d9204093fcbc310a075546b4b2ef46070c4261cecd84a36c31b09c762f08e",
+    "src/gpt_g1/agent_skill.py": "0d7c8bc0827d536698b77c27d6642e76ad01ff227205f78239eb889ed7fd01d3",
+    "src/gpt_g1/agent_tool.py": "8f3b4206a0af95edb66be83fce92d40a08037118c1f59ce845d2994ca12c153e",
+    "src/gpt_g1/agent_trajectory.py": "1f950bdc1d30822cbae3b66f9b9cd9150659eee4b8cecd0021d66dc1040df7f0",
+    "src/gpt_g1/__main__.py": "1cfb2d299cc944666e2620358ef5425073d63833c3efefce1d94b78e48d43533",
+    "tests/test_agent_memory_and_cli.py": "6debcc5ac5d0ca75b704c3d93902d02464ae0dd5e20024f52a5409c3c2bb9601",
+    "tests/test_agent_runtime.py": "477c43d91dbc334a561870bf1f7d937b7b34b357a50f464eb031415e4b7b1723",
+    "tests/test_agent_trajectory.py": "db12e9a3e6ead40651bc573c5ec9478261ab5b39a7648051baf186d10bdd308c"
+  }
+}

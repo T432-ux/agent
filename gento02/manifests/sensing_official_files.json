@@ -1,0 +1,50 @@
+{
+  "retrieved_at_utc": "2026-11-12T05:44:39.937414+00:00",
+  "repository": "SENSING-Technology/sgMIX",
+  "commit": "81dc1d6284a26f85fdda3a6664b02bfb296ed6ed",
+  "scope": "official SDK reference; not installed or initialized on robot",
+  "files": [
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/include/SG_CameraTypes.h",
+      "source": "https://github.com/SENSING-Technology/sgMIX/blob/81dc1d6284a26f85fdda3a6664b02bfb296ed6ed/include/SG_CameraTypes.h",
+      "size": 16603,
+      "sha256": "87ea33a5426910ecc76fd9da7374378b6c7ee1d3796741d38c5649ba3b2ea44b"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/include/SG_CameraControl.h",
+      "source": "https://github.com/SENSING-Technology/sgMIX/blob/81dc1d6284a26f85fdda3a6664b02bfb296ed6ed/include/SG_CameraControl.h",
+      "size": 24219,
+      "sha256": "35380475d5ba93ef225b8cf5391d30d9bad198387f739c37307a5c07e3e6950d"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/Readme.md",
+      "source": "https://github.com/SENSING-Technology/sgMIX/blob/81dc1d6284a26f85fdda3a6664b02bfb296ed6ed/Readme.md",
+      "size": 71928,
+      "sha256": "0c0129b91c87a33d85d016667c1835d48990f14ab2a9aae6e7a4eb63545309b1"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/Readme_cn.md",
+      "source": "https://github.com/SENSING-Technology/sgMIX/blob/81dc1d6284a26f85fdda3a6664b02bfb296ed6ed/Readme_cn.md",
+      "size": 64802,
+      "sha256": "3e340a2b3740311549917ceab7315b7ba0b14829cba44d2b6e31c6d6995b8745"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/sample/camera_data_tool.cpp",
+      "source": "https://github.com/SENSING-Technology/sgMIX/blob/81dc1d6284a26f85fdda3a6664b02bfb296ed6ed/sample/camera_data_tool.cpp",
+      "size": 41282,
+      "sha256": "df254b262c6cdf092778523354fb9991ec7f6a7dc2160b21e9c941d38f0484d9"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/sample/basic/sipl_read_calibration.cpp",
+      "source": "https://github.com/SENSING-Technology/sgMIX/blob/81dc1d6284a26f85fdda3a6664b02bfb296ed6ed/sample/basic/sipl_read_calibration.cpp",
+      "size": 2628,
+      "sha256": "274f7fa1774362b06a2ec7bcfd55c0ebcc432466d64fa3930c27254224477169"
+    },
+    {
+      "path": "sdk/sensing-sgMIX-2.0.0/lib/libsgmix.a",
+      "source": "https://media.githubusercontent.com/media/SENSING-Technology/sgMIX/81dc1d6284a26f85fdda3a6664b02bfb296ed6ed/lib/libsgmix.a",
+      "size": 1922642,
+      "sha256": "ae8a09d41562bdeea7be0993d9affa8324dcaff50670f4f9c758cfde0d24f18b"
+    }
+  ]
+}

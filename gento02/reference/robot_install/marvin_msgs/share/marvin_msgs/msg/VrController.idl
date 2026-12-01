@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from marvin_msgs/msg/VrController.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "std_msgs/msg/Header.idl"
+
+module marvin_msgs {
+  module msg {
+    struct VrController {
+      std_msgs::msg::Header header;
+
+      geometry_msgs::msg::Pose left_hand_pose;
+
+      geometry_msgs::msg::Pose right_hand_pose;
+
+      @verbatim (language="comment", text=
+        "trigger,joy_x,joy_y")
+      sequence<float> left_con_axes;
+
+      @verbatim (language="comment", text=
+        "sqz,A,B")
+      sequence<int32> left_con_buttons;
+
+      @verbatim (language="comment", text=
+        "trigger,joy_x,joy_y")
+      sequence<float> right_con_axes;
+
+      @verbatim (language="comment", text=
+        "sqz,A,B")
+      sequence<int32> right_con_buttons;
+    };
+  };
+};

@@ -1,0 +1,139 @@
+{
+  "schema": "g1_rgbd_factory_reuse_v1",
+  "status": "factory_reuse_pending_physical_accuracy_acceptance",
+  "stream_contract_verified": true,
+  "usable_for_motion": false,
+  "new_calibration_performed": false,
+  "device_binding": {
+    "camera": "hand_left",
+    "sensor_serial": "230322276320",
+    "urdf_sha256": "bcbe5d2f65e5be306ea1ce41ed4fc7cc77bb292376a54bdc8239f59eca76c529"
+  },
+  "camera_geometry": {
+    "width": 848,
+    "height": 480,
+    "matrix": [
+      [
+        436.03973388671875,
+        0.0,
+        424.5249328613281
+      ],
+      [
+        0.0,
+        435.7342224121094,
+        236.48814392089844
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortion": [
+      -0.048943035304546356,
+      0.06017671898007393,
+      0.0014844046672806144,
+      0.0017269604140892625,
+      -0.021058492362499237
+    ],
+    "distortion_model": "inverse_brown_conrady",
+    "base_from_camera": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "depth_scale_m": 9.999999747378752e-05,
+    "depth_value_frame": "depth_optical",
+    "color_from_depth": [
+      [
+        0.999992847442627,
+        -0.0018260669894516468,
+        0.003316329326480627,
+        -4.047828770126216e-05
+      ],
+      [
+        0.0018328491132706404,
+        0.9999962449073792,
+        -0.0020431934390217066,
+        2.6947072910843417e-05
+      ],
+      [
+        -0.0033125856425613165,
+        0.0020492570474743843,
+        0.9999924302101135,
+        0.00017160293646156788
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_id": "g1_hand_left_230322276320_factory_reuse_20261105",
+    "validated_for_device": false,
+    "rgb_depth_registered": true
+  },
+  "mount_link": "arm_left_link7",
+  "link_from_camera": [
+    [
+      0.9999869711669342,
+      0.0014660843124174978,
+      -0.004889590286506276,
+      -0.00824422450223291
+    ],
+    [
+      0.0008589234424978637,
+      0.8958865317094945,
+      0.44428210019316877,
+      -0.08157994203783893
+    ],
+    [
+      0.005031873100639645,
+      -0.44428051149957254,
+      0.8958736000992424,
+      0.02918755887055077
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "mount_resolution_status": "factory_eyeinhand_reference_candidate_link7_with_visual_projection_sanity_check",
+  "verification": {
+    "depth_scale": "device.depth_sensor.get_depth_scale; /home/lzf/workspace/runs/g1_rgbd_geometry_20261105/publisher_contract.json",
+    "rgb_depth_registration": "inspected publisher aligns depth to color grid; see publisher_contract.json",
+    "camera_to_robot": "factory calibration reused; metric accuracy acceptance remains pending"
+  },
+  "physical_accuracy": {
+    "measured_current_error_m": null,
+    "accepted_for_1_5mm_alignment": false
+  },
+  "source_extrinsic": {
+    "device_path": "/data/calib/hand_left_d405/extrinsic_params.json",
+    "sha256": "0bcdf49ba1573d420c96a10d28e9be3c3e0fc13c1b102a5d7ed9f5d67fa2f6dc"
+  }
+}

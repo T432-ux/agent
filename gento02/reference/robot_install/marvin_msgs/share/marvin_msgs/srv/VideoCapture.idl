@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from marvin_msgs/srv/VideoCapture.srv
+// generated code does not contain a copyright notice
+
+
+module marvin_msgs {
+  module srv {
+    struct VideoCapture_Request {
+      boolean start_stop;
+
+      string save_dir;
+    };
+    struct VideoCapture_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

@@ -1,0 +1,86 @@
+{
+  "schema_version": "g1-demonstration-v1",
+  "episode_id": "bread_20261026_human_assisted",
+  "skill_id": "pick_and_place.left.v1",
+  "validation_scope": "hardware_observation_only",
+  "outcome": "completed",
+  "identity": {
+    "robot_model": "AGIBOT_G1",
+    "tool_model": "OmniPicker_observed",
+    "urdf_sha256": "bcbe5d2f65e5be306ea1ce41ed4fc7cc77bb292376a54bdc8239f59eca76c529",
+    "camera_calibration": "historical_candidates_not_physically_verified",
+    "tcp_calibration": "installed_TCP_not_verified",
+    "coordinate_frame": "base_link",
+    "applicability": "Historical human-assisted task evidence; not autonomous skill validation"
+  },
+  "source_evidence": [
+    {
+      "path": "runs/left_bread_to_green_box_20261026_152718/task_result.json",
+      "sha256": "cc6d4a10e74757d69b97836da44b67431f71581f09a41511903fe32135d46887",
+      "evidence_kind": "historical_execution_summary"
+    },
+    {
+      "path": "docs/reference/g1_action_timing_20261027.json",
+      "sha256": "0e1c1da38792f68e27164fab1f6381b3f31264534f3b004e16af81bf83fcc04e",
+      "evidence_kind": "audited_executor_timestamps"
+    }
+  ],
+  "human_interventions": [
+    {
+      "description": "用户明确要求左臂先向左移开，再下降，最后复位。",
+      "source": "task_result.json:execution_notes[3]",
+      "scope": "当次姿态和场景；不能变成全局撤离方向规则"
+    }
+  ],
+  "stage_annotations": [
+    {
+      "stage": "grasp_verification",
+      "evidence": "unknown_in_final_summary",
+      "note": "最终任务完成不等于此前每次闭爪都确认抓住；这里不补造自动抓持检测结果。"
+    },
+    {
+      "stage": "placement",
+      "evidence": "visual_review_reported_in_original_session",
+      "source": "task_result.json:placement",
+      "note": "记录报告面包留在盒内；释放前物体承托未被独立自动检测。"
+    },
+    {
+      "stage": "withdrawal",
+      "evidence": "human_corrected_motion_and_feedback",
+      "source": "task_result.json:steps[user_left100,user_left_clear,user_down80]"
+    },
+    {
+      "stage": "restore",
+      "evidence": "joint_feedback_comparison_to_captured_initial_state",
+      "source": "task_result.json:restore",
+      "maximum_arm_error_degrees_reported": 0.04399324844405213
+    }
+  ],
+  "failure_cases": [
+    {
+      "condition": "arm_target_not_reached_near_box",
+      "source": "task_result.json:execution_notes[0]",
+      "observation": "左肩到位检查超时；停止后控制器报告 waist_pitch_link/arm_left_link3 碰撞对。",
+      "regression_requirement": "到位超时后不能直接发下一段；整臂和工具路径需独立检查。"
+    },
+    {
+      "condition": "robot_continued_converging_after_stop",
+      "source": "task_result.json:execution_notes[1]",
+      "regression_requirement": "恢复必须绑定最新实测起点，不能沿用停止前计划。"
+    },
+    {
+      "condition": "gripper_feedback_quantization_near_settling_threshold",
+      "source": "task_result.json:execution_notes[4]",
+      "observation": "中间目标反馈在58.92与59.57间波动，超过当时0.6稳定阈值而超时。",
+      "regression_requirement": "收集噪声和响应分布后评价稳定判据；不能仅凭一次失败全局放宽阈值。"
+    }
+  ],
+  "timing": {
+    "complete_executor_intervals": 51,
+    "known_executor_interval_sum_s": 244.536784,
+    "first_to_last_executor_span_s": 7290.194164,
+    "adjacent_gap_median_s": 104.4033095,
+    "adjacent_gap_p90_s": 254.50703280000005,
+    "interpretation": "执行区间含初始化、反馈等待和清理；执行器以外时间不能全部归因于模型推理。"
+  }
+}

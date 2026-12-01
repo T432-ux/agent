@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: a2d_sdk
+Version: 1.5.0
+Summary: GDK
+Author: Agibot
+Requires-Python: >=3.10
