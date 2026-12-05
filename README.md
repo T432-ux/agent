@@ -9,11 +9,90 @@
 
 ## 天机 Gento Luna v3 680
 
-天机的机器人后端、桥接程序和机型配置位于 `gento02/`。在 `gento-readonly` 下，Agent 可读取关节与夹爪反馈、四路 GMSL 图像，以及 D435、D455 的 RGB-D 帧。在 `gento-control` 下，Agent 还可通过机器人侧 ROS 接口驱动双臂和夹爪。手臂既支持关节指令，也支持在 `base_link` 坐标系下对模型工具帧做小幅平移或旋转。[天机工程说明](gento02/README.md) · [控制链路与接口](gento02/docs/INTEGRATION.md)
+天机 Agent 可以通过自然语言任务读取机器人状态和相机画面，控制左臂或右臂的七个关节，按基座坐标移动模型工具帧，以及驱动两侧 DM 夹爪。例如，执行“把右手工具帧抬高 3 mm”时，模型只需指定右臂和位移。执行器读取当前七个关节角，求出可行的关节目标，分步发给机器人，再根据关节反馈判断是否到位。项目已在实机上验证这类基础动作，视觉引导的完整物体抓放仍待验收。
 
-项目记录了双腕各 0.01 rad 的实机往返、双侧夹爪小幅收拢，以及取消和断连停止测试。RGB-D 像素可反投影为相机坐标系中的表面点。要据此引导机械臂抓取，还需确定相机到机器人的安装外参、标定指尖位置，并验证物体跟踪。完整视觉抓放仍待实机验收。[几何与抓放验证记录](gento02/docs/MANIPULATION.md)
+### 工程组件与执行链路
 
-2026-10-29 整理的规格书、操作手册、模型与诊断记录可按用途查阅，完整资料包保存在本地工程中。[天机项目资料索引](gento02/reference/tianji-2026-10-29/README.md)
+| 组件 | 仓库位置 | 职责 |
+| --- | --- | --- |
+| RPent 入口与共享执行器 | `gento02/rpent_robot/`、`src/gpt_g1/` | 向模型提供天机工具，通过 JSONL 提交任务、查询状态和导出执行记录 |
+| 天机后端与机器人侧桥接 | `gento02/gento_agent/`、`gento02/native/` | 读取关节、图像与夹爪反馈，检查动作，向官方 ROS 接口发布目标 |
+| 机型与几何模型 | `gento02/config/joint_mapping.json`、`gento02/assets/marvin_description/` | 定义关节顺序、限位和左右工具帧，提供正逆运动学与碰撞检查使用的 URDF 和网格 |
+| 设备配置与标定 | `gento02/config/robot_snapshot/`、`gento02/config/calibration/` | 保存实机生效的控制与夹爪配置、GMSL 设备标定和 RealSense 内参 |
+| 厂家 SDK 与参考实现 | `gento02/sdk/`、`gento02/reference/` | 保存 Gento SDK 4.7.1、官方消息与驱动资料，供核对版本、接口和单位 |
+
+模型通过 RPent 选择工具，共享执行器将调用交给 `GentoBackend`。工作站经 SSH 转发连接机器人侧桥接，桥接通过官方 ROS 用户输入接口把目标交给原有驱动。关节反馈、控制源、到位结果和停止状态再沿这条链路返回给 Agent。关节轨迹由本地执行器插值，模型无需逐个发送控制周期的指令。[接口与单位约定](gento02/docs/INTEGRATION.md)
+
+### 状态、图像与空间定位
+
+- **关节与工具位姿。** `observe_scene` 返回 22 个实体关节的状态（双臂各 7 个、机身 6 个、头部 2 个），以及控制器状态、控制源和夹爪反馈。`get_arm_pose` 返回指定手臂的七个实测关节角，并用正运动学计算 `left_tool` 或 `right_tool` 在基座 `base_link` 中的位姿。
+- **头部与腕部图像。** `get_camera_frame` 分别读取 `head_left`、`head_right`、`wrist_left`、`wrist_right` 四路 GMSL 图像。工具解码 H.264 帧并返回对应的源时间戳，拒绝返回时已超过 2 秒的帧。实机四路均读到 1280 × 720 图像。头部双目的内参、左右目之间的变换和两只腕部相机的内参来自设备 EEPROM。[相机参数与左右目映射](gento02/docs/CAMERA_CALIBRATION.md)
+- **RGB-D 与三维点。** `get_rgbd_frame` 按序列号选择 D435 或 D455，用 librealsense 把深度配准到该设备的彩色图。`localize_rgbd_pixel` 再用同次采集的内参和深度，把指定像素反投影为相机光学坐标系内的可见表面点。两台 RealSense 的安装位置和相机到机器人连杆的外参仍待确认，因此目前只能报告相机坐标，不能把这个点直接交给手臂执行抓取。[几何与定位实现](gento02/docs/MANIPULATION.md)
+
+### 双臂与夹爪如何执行动作
+
+| RPent 工具 | 输入 | 执行与结果判定 |
+| --- | --- | --- |
+| `move_arm_joints` | 选择一侧手臂，给出七个绝对关节角（rad）和时长 | 检查关节限位、步长和速度，用五次插值生成轨迹。结束时核对控制器回显，要求最大实测误差在 0.002 rad 内，并低速稳定至少 0.25 s |
+| `plan_arm_pose` | `base_link` 中的目标工具位置与四元数 | 只读求解局部逆运动学，在采样路径上检查模型网格碰撞，返回预览 |
+| `move_arm` | 相对当前工具帧的平移（m）和可选旋转增量（rad），均在 `base_link` 中表达 | 用 Pinocchio 求解关节目标，检查模型碰撞并以独立正运动学复核。沿关节空间插值执行，结束时用实测关节角复算工具帧，位置和姿态容差分别为 3 mm、0.01 rad |
+| `set_gripper` | 一侧夹爪的归一化目标 `u` 和完成条件 | 当前驱动映射为电机目标 `1.6 × (1 − u)` rad。默认 `settled` 检查反馈是否稳定，显式 `target` 还要求电机角误差在 0.05 rad 内。`assess_gripper_state` 可复查位置、速度与扭矩 |
+
+单次关节动作每关节最多变化 0.05 rad，单序列相对起点最多偏移 0.15 rad。工具帧单次平移上限为 3 cm，旋转增量范数上限为 0.15 rad；还须在当前姿态下求出满足关节约束的解。执行时机器人侧只接受一个活动任务，其余关节组保持接管时的目标。手臂任务取消或约 1 秒未收到心跳时，桥接停止推进轨迹、保持最后目标并释放控制源。执行记录中的 `stop_confirmed` 表示是否取得停稳反馈。[动作约束与停止行为](gento02/docs/CONTROL.md)
+
+### 从只读观测到实机控制
+
+以下命令从 Linux 工作站的仓库根目录开始。共享执行器使用根目录的 `.venv`，RPent 使用 `.venv-rpent`。读取 GMSL 图像还需要工作站上的 `ffmpeg` 和 `ffprobe`。从主分支检出代码时，需要让 RPent 的 `robots.gento` 指向本项目的适配包。已有完整工作区可直接使用原链接与环境。[工作区恢复说明](WORKSPACE-UPLOAD.md)
+
+```bash
+# 从主分支检出时，补上 RPent 的机型入口
+test -e integrations/RPent/robots/gento || \
+  ln -s ../../../gento02/rpent_robot integrations/RPent/robots/gento
+
+cd gento02
+bash scripts/connect.sh tunnel
+```
+
+首次部署或机器人重启后，在隧道建立后依次运行下面三条命令。它们部署本项目的桥接程序、启动控制桥接和只读图像订阅器。已运行这些服务的设备可直接进入状态检查。电机使能、清除故障和回零均由现场操作独立完成。
+
+```bash
+bash scripts/connect.sh stage
+bash scripts/connect.sh start
+bash scripts/connect.sh vision-start
+```
+
+```bash
+# 检查实际关节反馈、命令计数和 motion_ready
+bash scripts/connect.sh status
+
+# 只读 Agent 任务。使用当前进程已配置的 OPENAI_API_KEY 和 OPENAI_BASE_URL，
+# 并将 --model 设为该服务提供的模型。下面是项目验收时使用的模型名。
+bash scripts/rpent.sh --planner api --model openai:gt-6-as-a --gento-backend gento-readonly \
+  --gento-instruction '读取左臂关节角和 head_left 图像，报告观测，以 agent_observation 结束。'
+```
+
+需要模型执行动作时使用 `--gento-backend gento-control`。例如，原位保持任务先由 `get_arm_pose` 获取左臂当前七个关节角，再由 `move_arm_joints` 原样下发并检查实测结果。接管手臂前要求两臂均处于关节阻抗模式、反馈有效且静止。以下命令可复核同一条工具链，第二条会向真机发送保持指令。两项检查均无需调用模型服务。
+
+```bash
+../.venv-rpent/bin/python -B scripts/check_rpent_link.py
+../.venv-rpent/bin/python -B scripts/check_rpent_link.py --execute-hold
+```
+
+程序也可通过 `bash scripts/agent_serve.sh` 启动默认只读的 JSONL 服务。例如，在服务的标准输入写入一行 `{"id":"pose-1","tool":"get_arm_pose","arguments":{"side":"left"}}` 即可查询左臂。控制模式通过 `GENTO_BACKEND=gento-control` 选择，动作按 `prepare_skill`、`start_skill`、`get_task_status` 的顺序提交和跟踪。RPent 默认把运行记录写入 `gento02/runs/rpent/`，JSONL 服务写入 `gento02/runs/agent/`。
+
+### 实机验证结果与待完成事项
+
+以下为项目 2026-11-12 在 Gento Luna v3 680 上的验收记录。工具帧误差均由实测关节角和 URDF 正运动学算得，指尖在物理空间中的精度还需外部测量。[实机测试记录](gento02/docs/CONTROL.md)
+
+| 实机测试 | 记录结果 |
+| --- | --- |
+| 左右腕关节往返 | 两侧分别增加 0.01 rad 后返回，最大返回误差左侧约 0.00119 rad、右侧约 0.00171 rad。主动取消、心跳中断停止和 RPent 原位保持均通过 |
+| 工具帧位姿增量 | 右臂上移 3 mm 后返回，模型工具帧返回位置误差约 0.96 mm。左臂腕部旋转后执行反向增量，返回误差约 1.10 mm、0.00207 rad。另一次左臂近伸直姿态下的竖直 3 mm 目标逆解未收敛，执行器拒绝发令 |
+| 真实模型驱动夹爪 | 左夹爪依次执行归一化目标 0.95（稳定反馈）和 1.0（严格到位），实测电机角分别约 0.0467 rad、0.0410 rad，均满足各自完成条件。另一次连续闭爪试跑在第 13 段超时，误差约 0.0643 rad，超过 0.05 rad 容差，保留失败结果 |
+
+**完整抓放仍待实机验收。** 从“读到物体表面点”走到“抓起并放稳”，还缺经过验证的相机安装外参、指尖工具中心点（TCP）、夹爪开度与接触标定，以及对物体的持续跟踪。现有碰撞预览覆盖机器人模型中的网格，手指与周围物体仍需建模。要确认一次抓放成功，还要观测物体随夹爪移动，并在释放后稳定留在目标区域。[抓放验证范围](gento02/docs/MANIPULATION.md)
+
+2026-10-29 的本地资料快照包含 Luna 规格书、上位机与遥操作手册、头部相机外参计算资料、动力学模型、位置阻抗与离线正运动学检查。持有资料包时可打开解压目录的 `天机/index.html` 离线浏览。[天机项目资料索引](gento02/reference/tianji-2026-10-29/README.md)
 
 ## 智元 G1
 
