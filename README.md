@@ -1,8 +1,23 @@
-# GPT-6 控制智元 G1
+# GPT-6 机器人 Agent 控制：智元 G1 与天机 Gento Luna
 
-本目录是后续开发的工作区。目标是让 GPT 理解任务和视觉信息，调用本地机器人能力，由 G1 的控制器执行动作并回传状态。
+本项目用 GPT 和 RPent 在智元 G1、天机 Gento Luna v3 680 上执行机器人任务。Agent 根据任务、图像和状态反馈选择工具，两个平台复用本地 Agent 工具接口，各自的后端负责把工具调用转换为机器人命令并返回执行结果。
 
-当前已接入长生命周期 G1 通信与图像缓存、反馈驱动连续技能、定位/FK/IK/碰撞检查、独立结果检测、RPent 适配和经验评估。公开入口提供 `mock` 与 `g1-readonly`；2026-10-27 的集成验收仅连接真机读取状态和图像。
+| 平台 | 运行入口（相对仓库根目录） | 后端 | 使用说明 |
+| --- | --- | --- | --- |
+| 智元 G1 | [scripts/g1.sh](scripts/g1.sh) | `mock`、`g1-readonly`、`g1-control` | [G1 分步实机控制](docs/G1_DIRECT_CONTROL.md) |
+| 天机 Gento Luna v3 680 | [gento02/scripts/rpent.sh](gento02/scripts/rpent.sh) | `gento-readonly`、`gento-control` | [天机接入与启动](gento02/docs/CONTROL.md) |
+
+## 天机 Gento Luna v3 680
+
+天机的机器人后端、桥接程序和机型配置位于 `gento02/`。在 `gento-readonly` 下，Agent 可读取关节与夹爪反馈、四路 GMSL 图像，以及 D435、D455 的 RGB-D 帧。在 `gento-control` 下，Agent 还可通过机器人侧 ROS 接口驱动双臂和夹爪。手臂既支持关节指令，也支持在 `base_link` 坐标系下对模型工具帧做小幅平移或旋转。[天机工程说明](gento02/README.md) · [控制链路与接口](gento02/docs/INTEGRATION.md)
+
+项目记录了双腕各 0.01 rad 的实机往返、双侧夹爪小幅收拢，以及取消和断连停止测试。RGB-D 像素可反投影为相机坐标系中的表面点。要据此引导机械臂抓取，还需确定相机到机器人的安装外参、标定指尖位置，并验证物体跟踪。完整视觉抓放仍待实机验收。[几何与抓放验证记录](gento02/docs/MANIPULATION.md)
+
+2026-10-29 整理的规格书、操作手册、模型与诊断记录可按用途查阅，完整资料包保存在本地工程中。[天机项目资料索引](gento02/reference/tianji-2026-10-29/README.md)
+
+## 智元 G1
+
+G1 后端通过 `a2d_sdk` 和 `cosine_bus` 通信，已接入图像缓存、反馈驱动连续技能、定位/FK/IK/碰撞检查、独立结果检测、RPent 适配和经验评估。2026-10-27 的集成验收在真机上读取了状态和图像。
 
 2026-10-28 按用户决定取消新增的现场标定流程，继续复用 `config/robot.json` 指向的 `assets/g1/head_intrinsic_ours.json`、`assets/g1/head_extrinsic_ours.json`。两文件与 zhailinbo 源工程逐字节一致，本次实验未覆盖参数。摆臂采集、棋盘格求解及其 CLI 入口已从活动代码撤下，代码归档和说明见 [标定流程撤回记录](runs/bread_pick_place_20261028/cancelled_calibration_code/README.md)。常驻执行、连续 Skill、RGB-D 配对和结果检测保留；更换 Agent 框架不要求重新标定。
 
@@ -12,7 +27,7 @@
 
 2026-10-26 的右夹爪测试只发布右末端目标，实际反馈从 `120` 降到约 `44.9`，最终返回 `120`，画面确认闭合。张开和闭合分两次执行，期间的复核超时、预检修正及全部结果保留在验收记录中。这是本地固定动作测试，尚不是 GPT API 自主控制。
 
-## 需要的文件及当前位置
+### G1 组件与文件位置
 
 | 组件 | 当前文件 | 用途 |
 | --- | --- | --- |
@@ -31,7 +46,7 @@
 
 `vendor/python` 是现有实机环境的部署快照，保留 SDK 与通信库原有文件；不是重新下载的厂商安装包。其元数据也一并保留。安装脚本、缓存、历史录像、原策略入口和其他机器人的模型没有导入。
 
-## 使用
+### G1 使用方法
 
 以下命令从本目录运行。无需切换到 `zhailinbo` 账号，也无需启动旧工程。
 
@@ -76,7 +91,7 @@ bash scripts/g1.sh cameras --seconds 5
 
 首次安装需要网络下载 CPython 和普通 Python 包；厂商库直接使用本地快照。`requirements.lock.txt` 固定普通依赖版本，厂商库版本与文件由 `vendor/manifest.json` 固定。`.tools/bootstrap` 仅用于安装工具，机器人程序使用 `.venv/bin/python`。
 
-## GPT 与本地执行链路
+### GPT 与 G1 本地执行链路
 
 ```text
 用户任务
@@ -103,14 +118,14 @@ GPT 发起任务级或有限动作调用；高频伺服与轨迹执行留在机�
 - [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra)
 - [Function calling](https://developers.openai.com/api/docs/guides/function-calling)
 
-## 需要继续补齐的内容
+### G1 待验证事项
 
 - **任务与运动验收**：核心代码和离线闭环已实现；真实轨迹跟踪、停止时延、跨客户端控制权及抓放检测准确率仍需单独物理验收。
 - **视觉 mesh**：当前 URDF 引用的 23 个 STL/DAE 没有在导入来源中找到。URDF 本身包含 59 处基础碰撞几何，但不能据此宣称整机/场景碰撞检查已就绪。SDK 读状态不依赖这些视觉 mesh。
 - **相机与末端参数**：按当前配置复用原工程的 `_ours` 头部相机内外参；其他历史版本仅保留作来源对照。参数复用不代表新增了物理精度验证。当前末端为 OmniPicker，工具变换、夹爪命令量纲与实际抓取位置仍按各自已有证据使用。
 - **消息时钟与诊断字段**：先前读取时关节消息日期为 2026-03-12，本机为 2026-10-26；SDK 报告未找到有效 PTP 设备。另有 `neck_error=4294967295` 待解释。持续收到反馈不能代替这些问题的核对。
 
-## 重新导入依赖
+### 重新导入 G1 依赖
 
 日常运行只使用本目录。仅当需要从指定旧安装重建 vendor 快照时，才运行下面的导入工具；它拒绝覆盖内容不同的本地文件。
 

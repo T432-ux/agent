@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .runtime/
 runs/
+
+# 完整天机资料包仅在本地保存
+/reference/tianji-2026-10-29/天机/
+/reference/tianji-2026-10-29/*.zip

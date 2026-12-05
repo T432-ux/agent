@@ -29,6 +29,7 @@ gento02/
 
 主要入口：
 
+- [天机项目资料索引（2026-10-29）](reference/tianji-2026-10-29/README.md)：按用途查找本地资料包中的规格书、操作手册、模型和诊断记录。
 - [控制链路启动与使用](docs/CONTROL.md)、[基础关节验收](observations/control_20261112/acceptance.json)、[相机/夹爪/RGB-D 验收](observations/extension_20261112/acceptance.json)
 
 - [位姿增量与真实 Agent 夹爪验收](observations/basic_control_20261112/acceptance.json)
