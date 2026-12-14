@@ -276,7 +276,8 @@ def stats(rows):
                 n=len(values),
                 p50=round(statistics.median(values), 3),
                 p95=values[math.ceil(0.95 * len(values)) - 1],
-                per_pass=round(sum(values) / result["passed"], 3)
+                # Sum timings consistently across Python versions at millisecond rounding boundaries.
+                per_pass=round(math.fsum(values) / result["passed"], 3)
                 if len(values) == len(rows) and result["passed"]
                 else None,
             )

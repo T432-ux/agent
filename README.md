@@ -7,6 +7,8 @@
 | 智元 G1 | [scripts/g1.sh](scripts/g1.sh) | `mock`、`g1-readonly`、`g1-control` | [G1 分步实机控制](docs/G1_DIRECT_CONTROL.md) |
 | 天机 Gento Luna v3 680 | [gento02/scripts/rpent.sh](gento02/scripts/rpent.sh) | `gento-readonly`、`gento-control` | [天机接入与启动](gento02/docs/CONTROL.md) |
 
+> **在 RTX 5090 上继续 Agent-RUA**　当前处于第三阶段，重点是用通用能力完成新组合并根据反馈恢复。先读 [接手说明与第三、四阶段路线](docs/agent-rua/HANDOFF_5090.md)，可在仓库根目录运行 `python -B -S scripts/verify_rua_handoff.py` 重放历史证据。未来任务可从 [Codex 入口](AGENTS.md) 和 [完整研发对话](docs/agent-rua/CONVERSATION.md) 接续。
+
 ## 天机 Gento Luna v3 680
 
 天机 Agent 可以通过自然语言任务读取机器人状态和相机画面，控制左臂或右臂的七个关节，按基座坐标移动模型工具帧，以及驱动两侧 DM 夹爪。例如，执行“把右手工具帧抬高 3 mm”时，模型只需指定右臂和位移。执行器读取当前七个关节角，求出可行的关节目标，分步发给机器人，再根据关节反馈判断是否到位。项目已在实机上验证这类基础动作，视觉引导的完整物体抓放仍待验收。
