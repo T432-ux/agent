@@ -1,0 +1,165 @@
+{
+  "method": "RPent ApiAgentLoop with a local TestModel and interface-only metadata. No hardware connection.",
+  "visual_simulation": {
+    "paired_7301": {
+      "registry": [
+        "finish",
+        "list_dir",
+        "look",
+        "place_object",
+        "read_text_file",
+        "write_text_file"
+      ],
+      "request": [
+        "finish",
+        "list_dir",
+        "look",
+        "place_object",
+        "read_image",
+        "read_text_file",
+        "write_text_file"
+      ],
+      "extra": [
+        "read_image"
+      ]
+    },
+    "compact_7301": {
+      "registry": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "request": [
+        "finish",
+        "look",
+        "place_object",
+        "read_image"
+      ],
+      "extra": [
+        "read_image"
+      ]
+    },
+    "strict_12041": {
+      "registry": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "request": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "extra": []
+    },
+    "final": {
+      "registry": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "request": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "extra": []
+    }
+  },
+  "ordinary": {
+    "registry": [
+      "finish",
+      "geometry_status",
+      "get_arm_pose",
+      "get_camera_frame",
+      "inspect_pick_place",
+      "list_dir",
+      "move_arm",
+      "move_arm_joints",
+      "observe_scene",
+      "prepare_pick_place",
+      "read_text_file",
+      "resume_motion",
+      "run_pick_place",
+      "search_experience",
+      "set_gripper",
+      "stop_motion",
+      "write_text_file"
+    ],
+    "request": [
+      "finish",
+      "geometry_status",
+      "get_arm_pose",
+      "get_camera_frame",
+      "inspect_pick_place",
+      "list_dir",
+      "move_arm",
+      "move_arm_joints",
+      "observe_scene",
+      "prepare_pick_place",
+      "read_image",
+      "read_text_file",
+      "resume_motion",
+      "run_pick_place",
+      "search_experience",
+      "set_gripper",
+      "stop_motion",
+      "write_text_file"
+    ],
+    "extra": [
+      "read_image"
+    ]
+  },
+  "rgbd_no_sam3": {
+    "registry": [
+      "find_object",
+      "finish",
+      "geometry_status",
+      "get_arm_pose",
+      "get_camera_frame",
+      "get_rgbd_view",
+      "inspect_pick_place",
+      "list_dir",
+      "measure_rgbd",
+      "move_arm",
+      "move_arm_joints",
+      "observe_scene",
+      "prepare_pick_place",
+      "read_text_file",
+      "refine_object",
+      "resume_motion",
+      "run_pick_place",
+      "search_experience",
+      "set_gripper",
+      "stop_motion",
+      "write_text_file"
+    ],
+    "request": [
+      "find_object",
+      "finish",
+      "geometry_status",
+      "get_arm_pose",
+      "get_camera_frame",
+      "get_rgbd_view",
+      "inspect_pick_place",
+      "list_dir",
+      "measure_rgbd",
+      "move_arm",
+      "move_arm_joints",
+      "observe_scene",
+      "prepare_pick_place",
+      "read_image",
+      "read_text_file",
+      "refine_object",
+      "resume_motion",
+      "run_pick_place",
+      "search_experience",
+      "set_gripper",
+      "stop_motion",
+      "write_text_file"
+    ],
+    "extra": [
+      "read_image"
+    ]
+  }
+}

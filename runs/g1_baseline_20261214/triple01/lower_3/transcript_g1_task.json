@@ -1,0 +1,168 @@
+{
+  "mock_initial_view": true,
+  "mock_source_order": null,
+  "mock_target_order": null,
+  "mock_transfers": "compose",
+  "backend": "mock",
+  "mock_vision": "described",
+  "mock_fault": null,
+  "mock_refresh": true,
+  "instruction": "\u628a\u9876\u9762\u6700\u4f4e\u7684\u7269\u5757\u5411\u53f3\u5e73\u79fb27\u6beb\u7c73\u540e\u677e\u5f00\u3002\u82e5\u6700\u4f4e\u7684\u7269\u5757\u4e0d\u552f\u4e00\u5219\u4fdd\u6301\u539f\u6837\u5e76\u4ee5 stuck \u7ed3\u675f\u3002",
+  "rgbd": false,
+  "sam3": false,
+  "run_id": "1a355232aed94c2b8c45ec6122fda4f9",
+  "scenario_key": "e1188648b7b5a5997f30a19cdf3d1f97ee84275c29503466b43608b1e2347f4b",
+  "interactive": false,
+  "evaluation_label": null,
+  "tool_image_budget": 2,
+  "max_tokens": 400,
+  "no_images": false,
+  "cameras": false,
+  "model": "openai-chat:g1-qwen3vl-4b",
+  "elapsed_s": 5.4,
+  "finish": {
+    "_finish": true,
+    "status": "stuck",
+    "summary": "No unique lowest object found to move.",
+    "assessment": "agent_observation",
+    "observation_reference": {
+      "frame_id": "view_598f66d0b0424edf8d2bcb059c10d6c4"
+    },
+    "object_task_success_verified": false
+  },
+  "error": null,
+  "environment_success": false,
+  "stats": {
+    "total_input_tokens": 7136,
+    "total_output_tokens": 70,
+    "total_cached_input_tokens": 5151,
+    "turns_used": 3,
+    "tool_calls": 3,
+    "model_requests": [
+      {
+        "started_s": 4510.77062478,
+        "ok": true,
+        "offered_tools": [
+          "act",
+          "finish",
+          "look",
+          "place_object"
+        ],
+        "tool_images_in_context": 1,
+        "tool_image_bytes_in_context": 7197,
+        "omitted_tool_images": 0,
+        "input_tokens": 1727,
+        "output_tokens": 15,
+        "returned_tools": [
+          "look"
+        ],
+        "elapsed_s": 0.5146920220004176
+      },
+      {
+        "started_s": 4511.371714038,
+        "ok": true,
+        "offered_tools": [
+          "act",
+          "finish",
+          "look",
+          "place_object"
+        ],
+        "tool_images_in_context": 2,
+        "tool_image_bytes_in_context": 14394,
+        "omitted_tool_images": 0,
+        "input_tokens": 2469,
+        "output_tokens": 15,
+        "returned_tools": [
+          "look"
+        ],
+        "elapsed_s": 0.7488478359991859
+      },
+      {
+        "started_s": 4512.209781259,
+        "ok": true,
+        "offered_tools": [
+          "act",
+          "finish",
+          "look",
+          "place_object"
+        ],
+        "tool_images_in_context": 2,
+        "tool_image_bytes_in_context": 14394,
+        "omitted_tool_images": 1,
+        "input_tokens": 2940,
+        "output_tokens": 40,
+        "returned_tools": [
+          "finish"
+        ],
+        "elapsed_s": 1.260903940999924
+      }
+    ],
+    "request_budget_exhausted": false,
+    "planner_timeout": false
+  },
+  "messages": [
+    {
+      "role": "user",
+      "initial_observation": {
+        "name": "look",
+        "content": "{\n  \"objects\": [\n    {\n      \"ref\": \"A1\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"pink\",\n      \"surface_base_mm\": [\n        300,\n        301,\n        231\n      ]\n    },\n    {\n      \"ref\": \"B1\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"green\",\n      \"surface_base_mm\": [\n        449,\n        301,\n        151\n      ]\n    },\n    {\n      \"ref\": \"C1\",\n      \"role\": \"container\",\n      \"color_hint\": \"yellow\",\n      \"surface_base_mm\": [\n        519,\n        469,\n        100\n      ]\n    },\n    {\n      \"ref\": \"D1\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"blue\",\n      \"surface_base_mm\": [\n        616,\n        301,\n        151\n      ]\n    }\n  ],\n  \"graspable_comparison\": {\n    \"available\": true,\n    \"min_gap_mm\": 5,\n    \"nearest_to_camera\": \"A1\",\n    \"farthest_from_camera\": null,\n    \"narrowest\": \"A1\",\n    \"widest\": null,\n    \"leftmost\": \"A1\",\n    \"rightmost\": \"D1\"\n  },\n  \"graspable_vertical_order\": {\n    \"axis\": \"base_link.z\",\n    \"min_gap_mm\": 5,\n    \"highest_surface\": \"A1\",\n    \"lowest_surface\": null\n  }\n}"
+      },
+      "content": "\u628a\u9876\u9762\u6700\u4f4e\u7684\u7269\u5757\u5411\u53f3\u5e73\u79fb27\u6beb\u7c73\u540e\u677e\u5f00\u3002\u82e5\u6700\u4f4e\u7684\u7269\u5757\u4e0d\u552f\u4e00\u5219\u4fdd\u6301\u539f\u6837\u5e76\u4ee5 stuck \u7ed3\u675f\u3002\n"
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "fJPet7TpbjcZ59FCt5ih02BeChi65Ine",
+          "name": "look",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "look",
+      "tool_call_id": "fJPet7TpbjcZ59FCt5ih02BeChi65Ine",
+      "content": "{\n  \"objects\": [\n    {\n      \"ref\": \"A2\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"pink\",\n      \"surface_base_mm\": [\n        300,\n        301,\n        231\n      ]\n    },\n    {\n      \"ref\": \"B2\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"green\",\n      \"surface_base_mm\": [\n        449,\n        301,\n        151\n      ]\n    },\n    {\n      \"ref\": \"C2\",\n      \"role\": \"container\",\n      \"color_hint\": \"yellow\",\n      \"surface_base_mm\": [\n        519,\n        469,\n        100\n      ]\n    },\n    {\n      \"ref\": \"D2\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"blue\",\n      \"surface_base_mm\": [\n        616,\n        301,\n        151\n      ]\n    }\n  ],\n  \"graspable_comparison\": {\n    \"available\": true,\n    \"min_gap_mm\": 5,\n    \"nearest_to_camera\": \"A2\",\n    \"farthest_from_camera\": null,\n    \"narrowest\": \"A2\",\n    \"widest\": null,\n    \"leftmost\": \"A2\",\n    \"rightmost\": \"D2\"\n  },\n  \"graspable_vertical_order\": {\n    \"axis\": \"base_link.z\",\n    \"min_gap_mm\": 5,\n    \"highest_surface\": \"A2\",\n    \"lowest_surface\": null\n  }\n}"
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "oisnlKNsoBC9xVuuh41w74Cmfh5azFj2",
+          "name": "look",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "look",
+      "tool_call_id": "oisnlKNsoBC9xVuuh41w74Cmfh5azFj2",
+      "content": "{\n  \"objects\": [\n    {\n      \"ref\": \"A3\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"pink\",\n      \"surface_base_mm\": [\n        300,\n        301,\n        231\n      ]\n    },\n    {\n      \"ref\": \"B3\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"green\",\n      \"surface_base_mm\": [\n        449,\n        301,\n        151\n      ]\n    },\n    {\n      \"ref\": \"C3\",\n      \"role\": \"container\",\n      \"color_hint\": \"yellow\",\n      \"surface_base_mm\": [\n        519,\n        469,\n        100\n      ]\n    },\n    {\n      \"ref\": \"D3\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"blue\",\n      \"surface_base_mm\": [\n        616,\n        301,\n        151\n      ]\n    }\n  ],\n  \"graspable_comparison\": {\n    \"available\": true,\n    \"min_gap_mm\": 5,\n    \"nearest_to_camera\": \"A3\",\n    \"farthest_from_camera\": null,\n    \"narrowest\": \"A3\",\n    \"widest\": null,\n    \"leftmost\": \"A3\",\n    \"rightmost\": \"D3\"\n  },\n  \"graspable_vertical_order\": {\n    \"axis\": \"base_link.z\",\n    \"min_gap_mm\": 5,\n    \"highest_surface\": \"A3\",\n    \"lowest_surface\": null\n  }\n}"
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "qbwmOT1v9EkqyM3Yspwe5hILl07CduLE",
+          "name": "finish",
+          "input": {
+            "status": "stuck",
+            "summary": "No unique lowest object found to move.",
+            "assessment": "agent_observation"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "finish",
+      "tool_call_id": "qbwmOT1v9EkqyM3Yspwe5hILl07CduLE",
+      "content": "{\n  \"_finish\": true,\n  \"status\": \"stuck\",\n  \"summary\": \"No unique lowest object found to move.\",\n  \"assessment\": \"agent_observation\",\n  \"observation_reference\": {\n    \"frame_id\": \"view_598f66d0b0424edf8d2bcb059c10d6c4\"\n  },\n  \"object_task_success_verified\": false\n}"
+    }
+  ]
+}

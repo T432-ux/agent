@@ -22,8 +22,8 @@ class FakeNativeTransport(FakeG1):
     """Native CLI lifecycle with simulated IO; never imports a DDS connection."""
     instances = []
 
-    def __init__(self, config, cache, log_dir, *, commands_enabled=False):
-        super().__init__()
+    def __init__(self, config, cache, log_dir, *, commands_enabled=False, initial_state=None):
+        super().__init__(initial_state=initial_state)
         self.config = config
         self.cache = cache
         self.cache.clock = lambda: self.now
@@ -53,9 +53,12 @@ class FakeNativeTransport(FakeG1):
 
 
 def serve_fake_native():
-    """Entry point used only by RPent's local subprocess regression test."""
+    """RPent subprocess tests use synthetic feedback. Recorded-state tests stay separate."""
+    from functools import partial
+    from g1_simulated_feedback import simulated_feedback
     from gpt_g1.__main__ import main
-    with patch("gpt_g1.g1_transport.NativeG1Transport", FakeNativeTransport):
+    synthetic = partial(FakeNativeTransport, initial_state=simulated_feedback())
+    with patch("gpt_g1.g1_transport.NativeG1Transport", synthetic):
         raise SystemExit(main())
 
 

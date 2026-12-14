@@ -1,0 +1,386 @@
+{
+  "schema_version": "g1-metrics-v1",
+  "run_id": "9751007b2f384ee4ac1a01938fbeef59",
+  "scenario_key": "7a92742d860dafc5fcd8e9193619d01302fbfaaf1a00a504c5622303958a2386",
+  "evaluation_label": null,
+  "tool_image_budget": 2,
+  "max_tokens": 400,
+  "no_images": false,
+  "cameras": false,
+  "interactive": false,
+  "validation_scope": "simulation_only",
+  "max_turns": 9,
+  "timeout_s": 60,
+  "backend": "mock",
+  "mock_vision": "described",
+  "mock_initial_view": true,
+  "mock_refresh": true,
+  "mock_transfers": "compose",
+  "declared_relations": null,
+  "concluded_transfers": 1,
+  "mock_source_order": null,
+  "mock_target_order": null,
+  "mock_fault": null,
+  "rgbd": false,
+  "sam3": false,
+  "planner": "api",
+  "model": "openai-chat:g1-qwen3vl-4b",
+  "reasoning_effort": "none",
+  "planner_error": false,
+  "request_budget_exhausted": false,
+  "planner_timeout": false,
+  "finish_status": "success",
+  "assessment": "executor",
+  "object_task_success_verified": true,
+  "wall_ms": 7105.239,
+  "instrumented_union_ms": 4658.462,
+  "unattributed_ms": 2446.777,
+  "outside_span_window_ms": 2364.518,
+  "between_tools": {
+    "count": 3,
+    "p50_ms": 1090.708,
+    "p95_ms": 1197.515,
+    "sum_ms": 3356.497
+  },
+  "api_cycles": [
+    {
+      "turn": 1,
+      "model_ms": 997.52,
+      "model_ok": true,
+      "error_type": null,
+      "offered_tools": [
+        "act",
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "returned_tools": [
+        "act"
+      ],
+      "tool_images_in_context": 1,
+      "tool_image_bytes_in_context": 7509,
+      "omitted_tool_images": 0,
+      "input_tokens": 1729,
+      "output_tokens": 40,
+      "tools": [
+        "act"
+      ],
+      "tool_union_ms": 25.675,
+      "cycle_ms": 1025.703
+    },
+    {
+      "turn": 2,
+      "model_ms": 1191.928,
+      "model_ok": true,
+      "error_type": null,
+      "offered_tools": [
+        "act",
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "returned_tools": [
+        "act"
+      ],
+      "tool_images_in_context": 1,
+      "tool_image_bytes_in_context": 7509,
+      "omitted_tool_images": 0,
+      "input_tokens": 1858,
+      "output_tokens": 55,
+      "tools": [
+        "act"
+      ],
+      "tool_union_ms": 994.862,
+      "cycle_ms": 2189.321
+    },
+    {
+      "turn": 3,
+      "model_ms": 1084.791,
+      "model_ok": true,
+      "error_type": null,
+      "offered_tools": [
+        "act",
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "returned_tools": [
+        "finish"
+      ],
+      "tool_images_in_context": 1,
+      "tool_image_bytes_in_context": 7509,
+      "omitted_tool_images": 0,
+      "input_tokens": 2025,
+      "output_tokens": 52,
+      "tools": [
+        "finish"
+      ],
+      "tool_union_ms": 21.094,
+      "cycle_ms": 1108.242
+    }
+  ],
+  "toolkit_to_first_request_ms": 2375.831,
+  "first_request_to_pick_call_ms": null,
+  "first_request_to_action_ms": 1000.028,
+  "toolkit_to_first_pick_call_ms": null,
+  "usage": {
+    "turns_used": 3,
+    "tool_calls": 3,
+    "total_input_tokens": 5612,
+    "total_output_tokens": 147,
+    "total_cached_input_tokens": 5286,
+    "total_reasoning_output_tokens": null,
+    "total_cache_creation_input_tokens": null,
+    "total_cache_read_input_tokens": null
+  },
+  "model_requests": {
+    "count": 3,
+    "p50_ms": 1084.791,
+    "p95_ms": 1191.928,
+    "sum_ms": 3274.238,
+    "failed": 0
+  },
+  "tool_call_responses": {
+    "count": 3,
+    "p50_ms": 1084.791,
+    "p95_ms": 1191.928,
+    "sum_ms": 3274.238
+  },
+  "tool_trace_available": true,
+  "tools": {
+    "act": {
+      "count": 2,
+      "p50_ms": 510.268,
+      "p95_ms": 994.862,
+      "sum_ms": 1020.537,
+      "failed": 1,
+      "text_bytes": 452,
+      "image_bytes": 0
+    },
+    "finish": {
+      "count": 1,
+      "p50_ms": 21.094,
+      "p95_ms": 21.094,
+      "sum_ms": 21.094,
+      "failed": 0,
+      "text_bytes": 317,
+      "image_bytes": 0
+    },
+    "look": {
+      "count": 1,
+      "p50_ms": 342.593,
+      "p95_ms": 342.593,
+      "sum_ms": 342.593,
+      "failed": 0,
+      "text_bytes": 1048,
+      "image_bytes": 7509
+    }
+  },
+  "tool_samples": [
+    {
+      "name": "look",
+      "ms": 342.593,
+      "ok": true,
+      "text_bytes": 1048,
+      "image_bytes": 7509
+    },
+    {
+      "name": "act",
+      "ms": 25.675,
+      "ok": false,
+      "text_bytes": 251,
+      "image_bytes": 0
+    },
+    {
+      "name": "act",
+      "ms": 994.862,
+      "ok": true,
+      "text_bytes": 201,
+      "image_bytes": 0
+    },
+    {
+      "name": "finish",
+      "ms": 21.094,
+      "ok": true,
+      "text_bytes": 317,
+      "image_bytes": 0
+    }
+  ],
+  "tool_union_ms": 1384.224,
+  "tool_text_bytes": 1817,
+  "tool_image_bytes": 7509,
+  "tool_error_codes": {
+    "incomplete_path": 1
+  },
+  "planning_rpc": {
+    "count": 1,
+    "p50_ms": 39.652,
+    "p95_ms": 39.652,
+    "sum_ms": 39.652
+  },
+  "attached_view": {
+    "count": 0,
+    "p50_ms": null,
+    "p95_ms": null,
+    "sum_ms": 0,
+    "failed": 0
+  },
+  "pick_place": {
+    "calls": 0,
+    "executions": 0,
+    "unconfirmed": 0,
+    "goals": [],
+    "failed_executor_ms": 0
+  },
+  "observation_age": {
+    "count": 0,
+    "p50_ms": null,
+    "p95_ms": null,
+    "sum_ms": 0
+  },
+  "stale_queries": 0,
+  "search_statuses": {},
+  "region_failures": 0,
+  "executions": [
+    {
+      "execution_id": "exec_0636189893cc46c4a27ad811ef1c614c",
+      "kind": "motion",
+      "scope": "simulation_only",
+      "object_id": "t_35ec",
+      "target_id": null,
+      "outcome": "completed",
+      "task_verified": true,
+      "object_task_success": true,
+      "executor_ms": 789.17,
+      "relation": null,
+      "placement": null,
+      "motion": {
+        "moves_mm": [
+          [
+            0,
+            35,
+            0
+          ],
+          [
+            -65,
+            0,
+            0
+          ]
+        ],
+        "positions_m": [
+          [
+            0.68,
+            0.165,
+            0.126
+          ],
+          [
+            0.68,
+            0.2,
+            0.126
+          ],
+          [
+            0.615,
+            0.2,
+            0.126
+          ]
+        ],
+        "verified_steps": [
+          true,
+          true
+        ],
+        "final": {
+          "start_m": [
+            0.68,
+            0.165,
+            0.126
+          ],
+          "expected_m": [
+            0.615,
+            0.2,
+            0.126
+          ],
+          "measured_m": [
+            0.615,
+            0.2,
+            0.126
+          ],
+          "error_m": 0.0,
+          "unchanged_others": true,
+          "held": false,
+          "alignments": [
+            {
+              "step": 2,
+              "axis": "x",
+              "landmark_id": "n_2f49",
+              "target_m": 0.615,
+              "error_m": 0.0,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        "alignments": [
+          {
+            "step": 2,
+            "axis": "x",
+            "landmark_id": "n_2f49"
+          }
+        ],
+        "alignment_checks": [
+          [],
+          [
+            {
+              "step": 2,
+              "axis": "x",
+              "landmark_id": "n_2f49",
+              "target_m": 0.615,
+              "error_m": 0.0,
+              "verified": true
+            }
+          ]
+        ]
+      },
+      "error_code": null,
+      "command_count": 9,
+      "queue_ms": 14.779,
+      "first_command_ms": 53.439,
+      "completed_stages": [
+        {
+          "name": "approach",
+          "ms": 126.327
+        },
+        {
+          "name": "close_and_verify",
+          "ms": 63.573
+        },
+        {
+          "name": "follow_path",
+          "ms": 148.263
+        },
+        {
+          "name": "check_support",
+          "ms": 27.484
+        },
+        {
+          "name": "release",
+          "ms": 74.724
+        },
+        {
+          "name": "withdraw_and_verify",
+          "ms": 92.91
+        },
+        {
+          "name": "return_to_start",
+          "ms": 139.514
+        }
+      ],
+      "interrupted_stage": null,
+      "verification_pending": 0
+    }
+  ],
+  "motion": {
+    "calls": 2,
+    "executions": 1,
+    "verified": 1
+  }
+}

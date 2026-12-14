@@ -18,7 +18,7 @@ import uuid
 from dataclasses import replace
 
 from .agent_backend import MockBackend
-from .agent_contracts import AgentError, SCHEMA_VERSION, SkillRequest, TERMINAL, identifier, number
+from .agent_contracts import AgentError, MotionRequest, SCHEMA_VERSION, SkillRequest, TERMINAL, identifier, number
 from . import agent_skill
 
 
@@ -100,10 +100,12 @@ class AgentRuntime:
         if self._closing or self._closed:
             raise AgentError("runtime_closed", "Runtime is shutting down")
 
-    def observe_scene(self) -> dict:
+    def observe_scene(self, *, expected_binding: str | None = None) -> dict:
         with self._cv:
             self._accepting()
             world = self.backend.observe()
+            if expected_binding is not None and world.binding() != expected_binding:
+                raise AgentError("stale_scene", "Scene changed before registering the observation")
             self._observations[world.observation_id] = world
             while len(self._observations) > 64:
                 del self._observations[next(iter(self._observations))]
@@ -112,6 +114,15 @@ class AgentRuntime:
 
     def prepare_skill(self, payload: dict) -> dict:
         request = self._engine.parse_request(payload) if self._native else SkillRequest.from_dict(payload)
+        return self._prepare(request)
+
+    def prepare_motion(self, request: MotionRequest) -> dict:
+        if (self._native or not isinstance(self.backend, MockBackend) or self.backend.vision != "described"
+                or not isinstance(request, MotionRequest)):
+            raise AgentError("unsupported_backend", "Relative paths require a described tabletop simulation")
+        return self._prepare(request)
+
+    def _prepare(self, request) -> dict:
         with self._cv:
             self._accepting()
             world = self._observations.get(request.observation_id)

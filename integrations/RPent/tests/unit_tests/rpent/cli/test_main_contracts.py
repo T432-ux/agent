@@ -743,6 +743,7 @@ def test_full_cli_exploration_finalizes_memory_without_starting_gpu_runtime(
 
 
 @pytest.mark.parametrize("planner_name", ["codex", "flash"])
+@pytest.mark.parametrize("environment_solved", [False, True])
 @pytest.mark.parametrize(
     "planner_error", [None, "RuntimeError: Grasp not held; replay stopped"]
 )
@@ -750,6 +751,7 @@ def test_full_cli_calls_robot_result_finalizer_without_robot_special_case(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
     planner_name: str,
+    environment_solved: bool,
     planner_error: str | None,
 ) -> None:
     cli = _cli_module()
@@ -758,6 +760,12 @@ def test_full_cli_calls_robot_result_finalizer_without_robot_special_case(
     from rpent.robots import PromptBundle, RobotSpec, RunConfig
 
     captured: list[RunFinalizationContext] = []
+    log_messages: list[str] = []
+    monkeypatch.setattr(
+        cli.logger,
+        "info",
+        lambda message, *args, **kwargs: log_messages.append(message),
+    )
 
     class FakeDaemon:
         stopped = False
@@ -770,7 +778,7 @@ def test_full_cli_calls_robot_result_finalizer_without_robot_special_case(
         closed = False
 
         def solved(self) -> bool:
-            return False
+            return environment_solved
 
         def close(self) -> None:
             self.closed = True
@@ -865,7 +873,10 @@ def test_full_cli_calls_robot_result_finalizer_without_robot_special_case(
     assert len(captured) == 1
     context = captured[0]
     assert context.robot_name == "testrobot"
-    assert context.environment_success is False
+    assert context.environment_success is environment_solved
+    assert (
+        "The environment reported success. No recipe was written." in log_messages
+    ) is environment_solved
     assert context.agent_error == planner_error
     assert context.planner == planner_name
     assert context.model == "gpt-5.5"
@@ -876,7 +887,7 @@ def test_full_cli_calls_robot_result_finalizer_without_robot_special_case(
     assert json.loads((tmp_path / "result.json").read_text(encoding="utf-8")) == {
         "robot": "testrobot",
         "task": {"task_name": "OpenDrawer", "seed": 1},
-        "success": False,
+        "success": environment_solved,
         "planner_claim": {"status": "success", "summary": "planner claim"},
     }
     assert robot_toolkit.closed is True

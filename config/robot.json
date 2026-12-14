@@ -40,15 +40,15 @@
   },
   "rgbd_stream_geometry": {
     "head": {
-      "profile": "/home/lzf/workspace/assets/g1/calibration_20261105_factory_reuse/head.json",
+      "profile": "assets/g1/calibration_20261105_factory_reuse/head.json",
       "sha256": "6cc746346b46d387e9e22582c68e5b777ff78223f07baa0da2c769a7c1efb629"
     },
     "hand_left": {
-      "profile": "/home/lzf/workspace/assets/g1/calibration_20261105_factory_reuse/hand_left.json",
+      "profile": "assets/g1/calibration_20261105_factory_reuse/hand_left.json",
       "sha256": "84c380eb5d58f1cea12377d956d8adc394784dd6c151a02a816b9095e4f87cbe"
     },
     "hand_right": {
-      "profile": "/home/lzf/workspace/assets/g1/calibration_20261105_factory_reuse/hand_right.json",
+      "profile": "assets/g1/calibration_20261105_factory_reuse/hand_right.json",
       "sha256": "c8c4d0fe264c665fb8671afa7e97fe81198505d697d1d19653990d7f33dfd522"
     }
   }

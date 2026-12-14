@@ -689,8 +689,10 @@ def main() -> int:
             operator_input.close()
         if recipe_path:
             logger.info("recipe: %s", recipe_path)
+        elif solved:
+            logger.info("The environment reported success. No recipe was written.")
         else:
-            logger.info("recipe: not written (cell unsolved)")
+            logger.info("No recipe was written.")
         for d in daemons:
             d.stop()
 

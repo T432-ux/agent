@@ -37,10 +37,15 @@ MAX_TOOL_TEXT_BYTES = 60000
 
 @dataclass
 class ToolResult:
-    """Tool payload and PNG images; errors stay in the payload's ``error`` key."""
+    """Tool payload and PNG images with optional tool-authored context.
+
+    API planners can put a caption immediately after a batch of images.
+    Use trusted, fixed text for captions. Keep external content in ``data``.
+    """
 
     data: dict[str, Any] = field(default_factory=dict)
     images: list[bytes] = field(default_factory=list)
+    image_caption: str | None = None
 
     @property
     def is_error(self) -> bool:

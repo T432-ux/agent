@@ -11,9 +11,9 @@ import time
 import uuid
 
 from .agent_backend import FAULTS, MockBackend
-from .agent_contracts import AgentError, TERMINAL, fields
+from .agent_contracts import AgentError, METRIC_MOCK_VIEWS, MOCK_VIEWS, SURFACE_ORDERS, TERMINAL, fields
 from .agent_memory import MemoryStore, timing_summary, write_json
-from .agent_policy import bread_demo_intent, resolve_intent
+from .agent_policy import demo_intent, resolve_intent
 from .agent_runtime import AgentRuntime
 from .agent_tool import AgentTools
 
@@ -23,15 +23,20 @@ def add_commands(commands):
                               ("agent-serve", "Run the persistent JSONL tool service")):
         command = commands.add_parser(name, help=description)
         command.add_argument("--data-dir", type=Path)
+        command.add_argument("--mock-scene", type=Path, help="Synthetic g1-mock-scene-v1 JSON (mock only)")
         command.add_argument("--fault", choices=FAULTS, default="none")
         command.add_argument("--action-delay", type=float, default=0, metavar="SECONDS",
                              help="Artificial mock wall delay per action; never a robot speed setting")
         if name == "agent-demo":
-            command.add_argument("--intent", type=Path, help="Resolved semantic task JSON; defaults to the bread fixture")
+            command.add_argument("--intent", type=Path, help="Pick/place JSON; omitted roles require exactly one candidate")
         else:
             command.add_argument("--backend", choices=("mock", "g1-readonly", "g1-control", "gento-readonly", "gento-control"), default="mock",
                                  help="g1-control enables native commands; startup does not move or reset the robot")
             command.add_argument("--no-cameras", action="store_true")
+            command.add_argument("--mock-vision", choices=MOCK_VIEWS,
+                                 help="Render a registered, colored mock scene in a synthetic overhead view")
+            command.add_argument("--mock-source-order", choices=SURFACE_ORDERS)
+            command.add_argument("--mock-target-order", choices=SURFACE_ORDERS)
             command.add_argument("--rgbd", action="store_true", help="Subscribe to the three depth topics as well as RGB; no device configuration changes")
             command.add_argument('--depth-cameras', nargs='+', choices=('head', 'hand_left', 'hand_right'),
                                  help='Select depth subscriptions with --rgbd; all RGB streams remain available')
@@ -43,6 +48,10 @@ def add_commands(commands):
     evaluate = commands.add_parser("agent-evaluate", help="Evaluate terminal episodes within matching validation scopes")
     evaluate.add_argument("--episodes", nargs="+", type=Path, required=True)
     evaluate.add_argument("--output", type=Path, required=True)
+    reports = commands.add_parser("agent-evaluate-runs", help="Compare RPent G1 decision and execution metrics offline")
+    reports.add_argument("--reports", type=Path, nargs="+", required=True)
+    reports.add_argument("--goal-file", type=Path, help="Offline task annotations keyed by scenario_key")
+    reports.add_argument("--output", type=Path, required=True)
 
 
 def _unwrap(result):
@@ -55,7 +64,7 @@ def run_demo(runtime: AgentRuntime, intent: dict | None = None) -> dict:
     tools = AgentTools(runtime)
     observation = _unwrap(tools.dispatch("observe_scene", {}))
     started = time.monotonic()
-    request = resolve_intent(intent if intent is not None else bread_demo_intent(), observation)
+    request = resolve_intent(intent if intent is not None else demo_intent(), observation)
     plan = _unwrap(tools.dispatch("prepare_skill", request))
     planning_wall_s = time.monotonic() - started
     task = _unwrap(tools.dispatch("start_skill", {"plan_id": plan["plan_id"], "request_id": "demo_" + uuid.uuid4().hex}))
@@ -79,7 +88,8 @@ def run_demo(runtime: AgentRuntime, intent: dict | None = None) -> dict:
     report = {"schema_version": "g1-demo-report-v1", "validation_scope": "simulation_only",
               "hardware_execution_ready": False, "robot_connections": 0, "hardware_commands": 0,
               "policy": "deterministic_fixture_intent", "model_requests": 0,
-              "execution_id": execution_id, "status": task["status"],
+              "execution_id": execution_id, "status": task["status"], "object_id": request["object_id"],
+              "target_id": request["target_id"], "relation": request.get("relation", "inside"),
               "task_verified": task["task_verified"], "error": task["error"],
               "synthetic_action_count": task["command_count"],
               "completed_stages": [e["data"]["stage"] for e in episode["events"] if e["kind"] == "stage_completed"],
@@ -145,6 +155,12 @@ def serve(runtime: AgentRuntime) -> int:
 
 def run(args, root: Path) -> int:
     try:
+        if args.command == "agent-evaluate-runs":
+            from .agent_evaluation import evaluate_runs
+            report = evaluate_runs(args.reports, goal_file=args.goal_file)
+            write_json(args.output, report)
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+            return 0
         if args.command == "agent-evaluate":
             from .agent_memory import evaluate_episodes
             report = evaluate_episodes([json.loads(p.read_text()) for p in args.episodes])
@@ -157,9 +173,28 @@ def run(args, root: Path) -> int:
             return 0
         directory = args.data_dir or root / "runs" / ("agent_mock_" + datetime.now().strftime("%Y%m%d_%H%M%S") + "_" + uuid.uuid4().hex[:6])
         with ExitStack() as stack:
-            backend = MockBackend(fault=args.fault, action_delay_s=args.action_delay)
             native_mode = getattr(args, "backend", "mock")
-            if native_mode in {"g1-readonly", "g1-control"}:
+            vision = getattr(args, "mock_vision", None)
+            if native_mode != "mock" and (args.fault != "none" or args.action_delay != 0):
+                raise AgentError("invalid_backend", "Fault injection and action delay require the mock backend")
+            if args.fault == "swap_once" and not vision:
+                raise AgentError("invalid_mock_fault", "swap_once requires a visual mock scene")
+            orders = (getattr(args, "mock_source_order", None), getattr(args, "mock_target_order", None))
+            if any(orders) and vision not in METRIC_MOCK_VIEWS:
+                raise AgentError("invalid_camera_options", "Spatial tie breakers require a metric mock view")
+            if vision and (native_mode != "mock" or args.no_cameras or args.rgbd or args.depth_cameras
+                           or args.geometry or args.perception or not args.mock_scene):
+                raise AgentError("invalid_camera_options", "Mock vision requires only a mock scene and mock backend")
+            scene_path = getattr(args, "mock_scene", None)
+            if scene_path is not None and native_mode != "mock":
+                raise AgentError("invalid_backend", "--mock-scene cannot be used with native backends")
+            scene = json.loads(scene_path.read_text(encoding="utf8")) if scene_path is not None else None
+            if scene_path is not None and scene is None:
+                raise AgentError("invalid_scene", "Expected a non-null scene")
+            if native_mode == "mock":
+                backend = MockBackend(fault=args.fault, action_delay_s=args.action_delay, scene=scene, vision=vision,
+                                      source_order=orders[0], target_order=orders[1])
+            elif native_mode in {"g1-readonly", "g1-control"}:
                 from .g1_backend import G1Backend
                 from .g1_feedback import FeedbackCache
                 from .g1_kinematics import G1Kinematics

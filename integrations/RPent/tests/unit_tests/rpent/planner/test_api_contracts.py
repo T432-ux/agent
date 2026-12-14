@@ -166,6 +166,13 @@ def test_finish_returns_transcript_for_rpent_without_step_files(tmp_path, monkey
     assert result.finish_result == {"_finish": True, **FINISH_ARGS}
     assert toolkit.calls == [("finish", FINISH_ARGS)]
     assert result.stats["turns_used"] == 1
+    assert not result.stats["request_budget_exhausted"]
+    assert not result.stats["planner_timeout"]
+    (request,) = result.stats["model_requests"]
+    assert request["ok"] and request["elapsed_s"] >= 0
+    assert request["offered_tools"] == ["finish", "observe", "read_image"]
+    assert request["returned_tools"] == ["finish"]
+    assert request["output_tokens"] == result.stats["total_output_tokens"]
     assert [m["role"] for m in result.messages] == ["user", "assistant", "tool"]
     assert result.messages[0] == {"role": "user", "content": "Do the task."}
     call = result.messages[1]["content"][0]
@@ -179,6 +186,105 @@ def test_finish_returns_transcript_for_rpent_without_step_files(tmp_path, monkey
     assert "finish" not in [
         t.name for t in model.last_model_request_parameters.function_tools
     ]
+
+
+def test_restricted_menu_excludes_artifact_reader_from_model_requests(tmp_path):
+    events = Events()
+    toolkit = RobotToolkit(events)
+    toolkit.allow_image_lookup = False
+    model = TestModel(call_tools=["observe"], custom_output_args=FINISH_ARGS)
+    result, _, _ = solve(tmp_path, model, toolkit=toolkit, events=events)
+    assert result.error is None
+    parameters = model.last_model_request_parameters
+    assert [t.name for t in parameters.function_tools] == ["observe"]
+    assert [t.name for t in parameters.output_tools] == ["finish"]
+    assert [row["offered_tools"] for row in result.stats["model_requests"]] == [
+        ["finish", "observe"],
+        ["finish", "observe"],
+    ]
+
+
+def test_initial_read_shares_the_first_request_and_preserves_the_user_task(tmp_path):
+    events = Events()
+    toolkit = RobotToolkit(events)
+    toolkit.initial_observation_tool = "observe"
+    toolkit.tool_image_budget = 1
+    histories = []
+
+    async def stream(messages, info):
+        histories.append(copy.deepcopy(messages))
+        yield tool("observe") if len(histories) == 1 else finish()
+
+    result, _, _ = solve(
+        tmp_path, FunctionModel(stream_function=stream), toolkit=toolkit, events=events
+    )
+    assert result.error is None
+    assert [name for name, _ in toolkit.calls] == ["observe", "observe", "finish"]
+    assert result.stats["tool_calls"] == result.stats["turns_used"] == 2
+    assert result.messages[0]["content"] == "Do the task."
+    assert result.messages[0]["initial_observation"]["name"] == "observe"
+    first = user_texts(histories[0])[0]
+    assert first[0].data == b"image"
+    assert "position" in first[1] and first[2] == "Do the task."
+    assert "omitted" in user_texts(histories[1])[0][0]
+    a, b = result.stats["model_requests"]
+    assert a["tool_images_in_context"] == b["tool_images_in_context"] == 1
+    assert a["omitted_tool_images"] == 0 and b["omitted_tool_images"] == 1
+
+
+@pytest.mark.parametrize("no_images", [False, True])
+def test_initial_observation_caption_follows_the_task_only_with_an_image(
+    tmp_path, no_images
+):
+    events = Events()
+    toolkit = RobotToolkit(events)
+    toolkit.register(
+        "observe",
+        lambda: ToolResult(
+            data={"position": 2}, images=[b"image"], image_caption="Check the view."
+        ),
+    )
+    toolkit.initial_observation_tool = "observe"
+    histories = []
+
+    async def stream(messages, info):
+        histories.append(copy.deepcopy(messages))
+        yield finish()
+
+    result, _, _ = solve(
+        tmp_path,
+        FunctionModel(stream_function=stream),
+        toolkit=toolkit,
+        events=events,
+        no_images=no_images,
+    )
+    assert result.error is None
+    first = user_texts(histories[0])[0]
+    assert first[-1] == ("Do the task." if no_images else "Check the view.")
+    assert ("Check the view." in first) == (not no_images)
+    assert result.messages[0]["content"] == "Do the task."
+
+
+@pytest.mark.parametrize("name", ["missing", "finish", "act", "needs_position"])
+def test_initial_observation_cannot_run_actions_or_fill_required_parameters(
+    tmp_path, name
+):
+    events = Events()
+    toolkit = RobotToolkit(events)
+
+    @declare_tool
+    def act() -> ToolResult:
+        return ToolResult()
+
+    @declare_tool(readonly=True)
+    def needs_position(position: int) -> ToolResult:
+        return ToolResult(data={"position": position})
+
+    toolkit.add_tools([act, needs_position])
+    toolkit.initial_observation_tool = name
+    result, _, _ = solve(tmp_path, TestModel(), toolkit=toolkit, events=events)
+    assert "Initial observation needs a read-only tool" in result.error
+    assert not toolkit.calls and not result.stats["model_requests"]
 
 
 def test_refused_finish_retries_without_claiming_success(tmp_path):
@@ -228,6 +334,7 @@ def test_persistent_finish_refusal_stops_at_request_budget(tmp_path):
     assert result.finish_result is None
     assert result.error is None
     assert result.stats["turns_used"] == 3
+    assert result.stats["request_budget_exhausted"]
     assert len(toolkit.calls) == 3
 
 
@@ -312,6 +419,127 @@ def test_multimodal_tool_results_and_dashboard_events(tmp_path, no_images):
     assert "Ready." in serialized
     assert "aW1hZ2U=" not in serialized
     assert any(m.get("name") == "observe" for m in result.messages)
+
+
+@pytest.mark.parametrize(
+    "budget, retained", [(None, [1, 2, 3, 4]), (1, [4]), (2, [1, 4]), (3, [1, 3, 4])]
+)
+def test_tool_image_budget_keeps_text_and_the_latest_image(tmp_path, budget, retained):
+    events = Events()
+    toolkit = RobotToolkit(events)
+    toolkit.tool_image_budget = budget
+    seen = []
+
+    def observe():
+        number = len(seen)
+        return ToolResult(data={"view": number}, images=[bytes([number])])
+
+    toolkit.register("observe", observe)
+
+    async def stream(messages, info):
+        returns = [
+            part
+            for message in messages
+            for part in message.parts
+            if isinstance(part, ToolReturnPart) and part.tool_name == "observe"
+        ]
+        seen.append(returns)
+        yield tool("observe") if len(returns) < 4 else finish()
+
+    result, _, _ = solve(
+        tmp_path, FunctionModel(stream_function=stream), toolkit, events
+    )
+    assert result.error is None
+    assert [json.loads(part.content[0])["view"] for part in seen[-1]] == [1, 2, 3, 4]
+    latest = [
+        item.data[0]
+        for part in seen[-1]
+        for item in part.content
+        if isinstance(item, BinaryContent)
+    ]
+    assert latest == retained
+    assert seen[1][0].content[1].data == bytes([1])
+    request = result.stats["model_requests"][-1]
+    assert request["omitted_tool_images"] == 4 - len(retained)
+    assert (
+        request["tool_images_in_context"]
+        == request["tool_image_bytes_in_context"]
+        == len(retained)
+    )
+
+
+@pytest.mark.parametrize("no_images", [True, False])
+def test_caption_follows_images_and_respects_the_same_history_budget(
+    tmp_path, no_images
+):
+    events = Events()
+    toolkit = RobotToolkit(events)
+    toolkit.tool_image_budget = 1
+    histories = []
+
+    def observe():
+        frame = len(histories)
+        return ToolResult(
+            data={"view": frame}, images=[bytes([frame])], image_caption=f"View {frame}"
+        )
+
+    toolkit.register("observe", observe)
+
+    async def stream(messages, info):
+        histories.append(copy.deepcopy(messages))
+        yield tool("observe") if len(histories) < 3 else finish()
+
+    result, _, _ = solve(
+        tmp_path,
+        FunctionModel(stream_function=stream),
+        toolkit,
+        events,
+        no_images=no_images,
+    )
+    assert result.error is None
+    assert user_texts(histories[-1])[0] == "Do the task."
+    attachments = user_texts(histories[-1])[1:]
+    final = result.stats["model_requests"][-1]
+    if no_images:
+        assert not attachments
+        assert not final["tool_images_in_context"]
+        return
+    assert [items[-1] for items in attachments] == ["View 1", "View 2"]
+    assert "omitted" in attachments[0][0]
+    assert attachments[1][0].data == bytes([2])
+    assert user_texts(histories[1])[1][0].data == bytes([1])
+    assert final["omitted_tool_images"] == final["tool_images_in_context"] == 1
+
+
+def test_history_budget_never_omits_actual_user_images():
+    from rpent.planner.api_loop import _tool_image_context, _ToolImage
+
+    upload = BinaryContent(data=b"upload", media_type="image/png")
+    original = ModelRequest(
+        parts=[
+            UserPromptPart(content=[upload]),
+            UserPromptPart(
+                content=[_ToolImage(data=b"first", media_type="image/png"), "A"]
+            ),
+            ToolReturnPart(
+                tool_name="observe",
+                content=[BinaryContent(data=b"last", media_type="image/png")],
+            ),
+        ]
+    )
+    from pydantic_ai.models import ModelRequestContext, ModelRequestParameters
+
+    context = ModelRequestContext(
+        model=TestModel(),
+        messages=[original],
+        model_settings=None,
+        model_request_parameters=ModelRequestParameters(),
+    )
+    limited, stats = _tool_image_context(context, 1)
+    assert stats["omitted_tool_images"] == 1
+    assert limited.messages[0].parts[0].content[0] is upload
+    assert "omitted" in limited.messages[0].parts[1].content[0]
+    assert original.parts[1].content[0].data == b"first"
 
 
 @pytest.fixture
@@ -527,6 +755,7 @@ def test_other_model_failures_remain_errors(tmp_path, error):
 
     result, _, _ = solve(tmp_path, FunctionModel(stream_function=stream), max_turns=1)
     assert result.error == f"{type(error).__name__}: {error}"
+    assert result.stats["model_requests"][0]["ok"] is False
     assert result.finish_result is None
 
 
@@ -848,6 +1077,7 @@ def test_timeout_drains_physical_work_and_records_partial_history(tmp_path):
         tmp_path, FunctionModel(stream_function=stream), toolkit, events, timeout_s=0.15
     )
     assert "timed out" in result.error
+    assert result.stats["planner_timeout"]
     assert stopped.is_set()
     assert result.messages[0] == {"role": "user", "content": "Do the task."}
     assert result.messages[1]["content"][0]["name"] == "move"

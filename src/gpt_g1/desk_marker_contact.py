@@ -8,7 +8,7 @@ import cv2
 import numpy as np
 
 from .g1_perception import CameraGeometry, deproject_depth_pixels
-from .desk_marker_rgbd import fit_current_table
+from .g1_surface import fit_current_table
 
 
 def checked_arrays(packet, profile):

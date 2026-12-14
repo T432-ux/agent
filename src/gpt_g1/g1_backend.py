@@ -83,7 +83,7 @@ class G1Backend:
             with self.geometry._lock:
                 for group, kind in (("objects", "object"), ("targets", "container")):
                     for entity_id, row in self.geometry.data[group].items():
-                        entities.append({"entity_id": entity_id, "kind": kind, **copy.deepcopy(row)})
+                        entities.append({**copy.deepcopy(row), "entity_id": entity_id, "kind": kind})
         return G1Observation("obs_" + uuid.uuid4().hex, time.monotonic(), self.cache.snapshot(),
                              dict(self.identity), self.execution_scope, tuple(entities))
 
@@ -143,17 +143,10 @@ class G1Backend:
                              pairing_policies=getattr(self.transport, 'rgbd_pairing_policies', {}),
                              stream_geometry=getattr(self.transport, 'rgbd_stream_geometry', {}))
 
-    def save_rgbd_frame(self, camera, directory, *, include_preview=True):
-        """Save native RGB/Z16 with an explicit temporal pairing contract."""
-        if type(include_preview) is not bool:
-            raise AgentError('invalid_argument', 'include_preview must be boolean')
+    def _rgbd_pair(self, camera):
         if camera not in ("head", "hand_left", "hand_right"):
             raise AgentError("invalid_camera", "Choose head, hand_left or hand_right")
-        from .g1_rgbd import matched_rgbd, pairing_evidence, frame_stream_geometry
-        from .g1_perception_worker import decode_frame
-        from .agent_memory import write_json
-        import numpy as np
-        from PIL import Image
+        from .g1_rgbd import matched_rgbd, frame_stream_geometry
         history = getattr(self.transport, "camera_frame_history", lambda: {})()
         now = self.cache.clock()
         policy = getattr(self.transport, 'rgbd_pairing_policies', {}).get(camera)
@@ -164,6 +157,18 @@ class G1Backend:
         stream_geometry = frame_stream_geometry(getattr(self.transport, 'rgbd_stream_geometry', {}), camera, rgb, depth)
         if depth.get("color_format") != "RS2_FORMAT_Z16":
             raise AgentError("unsupported_depth", "Expected the deployed Z16 depth format")
+        return rgb, depth, stream_geometry, policy
+
+    def save_rgbd_frame(self, camera, directory, *, include_preview=True):
+        """Save native RGB/Z16 with an explicit temporal pairing contract."""
+        if type(include_preview) is not bool:
+            raise AgentError('invalid_argument', 'include_preview must be boolean')
+        from .g1_rgbd import pairing_evidence
+        from .g1_perception_worker import decode_frame
+        from .agent_memory import write_json
+        import numpy as np
+        from PIL import Image
+        rgb, depth, stream_geometry, policy = self._rgbd_pair(camera)
         color_array = decode_frame(rgb) if include_preview or rgb['encoding'] not in ('JPEG', 'PNG') else None
         depth_array = decode_frame(depth, depth_dtype="<u2")
         directory = Path(directory)
@@ -187,7 +192,7 @@ class G1Backend:
                   "depth_artifact": str(depth_path.resolve()),
                   "rgb": {k: v for k, v in rgb.items() if k != "payload"},
                   "depth": {k: v for k, v in depth.items() if k != "payload"},
-                  "captured_monotonic_s": min(row["received_monotonic_s"] for row in pair),
+                  "captured_monotonic_s": min(row["received_monotonic_s"] for row in (rgb, depth)),
                   "source_pair_verified": True,
                   "pairing": pairing_evidence(rgb, depth, policy),
                   "receipt_gap_s": depth["received_monotonic_s"]-rgb["received_monotonic_s"],

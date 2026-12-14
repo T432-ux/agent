@@ -1,0 +1,1272 @@
+{
+  "scope": "simulation_only",
+  "groups": {
+    "explicit": {
+      "original": {
+        "n": 2,
+        "passed": 0,
+        "executions": 0,
+        "verified": 0,
+        "errors": 0,
+        "requests_total": 12,
+        "finish": {
+          "None": 2
+        },
+        "requests": {
+          "n": 2,
+          "p50": 6.0,
+          "p95": 6,
+          "per_pass": null
+        },
+        "input_tokens": {
+          "n": 2,
+          "p50": 21244.0,
+          "p95": 21252,
+          "per_pass": null
+        },
+        "output_tokens": {
+          "n": 2,
+          "p50": 200.5,
+          "p95": 202,
+          "per_pass": null
+        },
+        "elapsed_s": {
+          "n": 2,
+          "p50": 7.15,
+          "p95": 7.3,
+          "per_pass": null
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 4781.727,
+          "p95": 4968.187,
+          "per_pass": null
+        },
+        "process_ms": {
+          "n": 2,
+          "p50": 10420.466,
+          "p95": 10545.849,
+          "per_pass": null
+        },
+        "latency_ms": {
+          "n": 12,
+          "p50": 802.823,
+          "p95": 1006.528,
+          "per_pass": null
+        }
+      },
+      "current": {
+        "n": 2,
+        "passed": 2,
+        "executions": 2,
+        "verified": 2,
+        "errors": 0,
+        "requests_total": 8,
+        "finish": {
+          "success": 2
+        },
+        "requests": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4,
+          "per_pass": 4.0
+        },
+        "input_tokens": {
+          "n": 2,
+          "p50": 14843.5,
+          "p95": 14850,
+          "per_pass": 14843.5
+        },
+        "output_tokens": {
+          "n": 2,
+          "p50": 129.0,
+          "p95": 130,
+          "per_pass": 129.0
+        },
+        "elapsed_s": {
+          "n": 2,
+          "p50": 6.9,
+          "p95": 7.0,
+          "per_pass": 6.9
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 3830.127,
+          "p95": 3938.919,
+          "per_pass": 3830.127
+        },
+        "process_ms": {
+          "n": 2,
+          "p50": 10596.155,
+          "p95": 10646.295,
+          "per_pass": 10596.155
+        },
+        "latency_ms": {
+          "n": 8,
+          "p50": 994.445,
+          "p95": 1288.025,
+          "per_pass": null
+        }
+      }
+    },
+    "roles": {
+      "original": {
+        "n": 2,
+        "passed": 0,
+        "executions": 1,
+        "verified": 1,
+        "errors": 0,
+        "requests_total": 12,
+        "finish": {
+          "None": 2
+        },
+        "requests": {
+          "n": 2,
+          "p50": 6.0,
+          "p95": 6,
+          "per_pass": null
+        },
+        "input_tokens": {
+          "n": 2,
+          "p50": 22301.0,
+          "p95": 26958,
+          "per_pass": null
+        },
+        "output_tokens": {
+          "n": 2,
+          "p50": 173.5,
+          "p95": 201,
+          "per_pass": null
+        },
+        "elapsed_s": {
+          "n": 2,
+          "p50": 7.3,
+          "p95": 8.9,
+          "per_pass": null
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 4661.81,
+          "p95": 5736.889,
+          "per_pass": null
+        },
+        "process_ms": {
+          "n": 2,
+          "p50": 10671.681,
+          "p95": 12302.528,
+          "per_pass": null
+        },
+        "latency_ms": {
+          "n": 12,
+          "p50": 813.832,
+          "p95": 1348.27,
+          "per_pass": null
+        }
+      },
+      "current": {
+        "n": 2,
+        "passed": 2,
+        "executions": 2,
+        "verified": 2,
+        "errors": 0,
+        "requests_total": 6,
+        "finish": {
+          "success": 2
+        },
+        "requests": {
+          "n": 2,
+          "p50": 3.0,
+          "p95": 3,
+          "per_pass": 3.0
+        },
+        "input_tokens": {
+          "n": 2,
+          "p50": 8190.5,
+          "p95": 8191,
+          "per_pass": 8190.5
+        },
+        "output_tokens": {
+          "n": 2,
+          "p50": 97.5,
+          "p95": 98,
+          "per_pass": 97.5
+        },
+        "elapsed_s": {
+          "n": 2,
+          "p50": 5.55,
+          "p95": 5.6,
+          "per_pass": 5.55
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 2559.3,
+          "p95": 2600.649,
+          "per_pass": 2559.3
+        },
+        "process_ms": {
+          "n": 2,
+          "p50": 9267.264,
+          "p95": 9341.97,
+          "per_pass": 9267.264
+        },
+        "latency_ms": {
+          "n": 6,
+          "p50": 814.048,
+          "p95": 1111.067,
+          "per_pass": null
+        }
+      }
+    },
+    "unavailable": {
+      "original": {
+        "n": 4,
+        "passed": 1,
+        "executions": 0,
+        "verified": 0,
+        "errors": 0,
+        "requests_total": 20,
+        "finish": {
+          "stuck": 1,
+          "failure": 1,
+          "completed": 1,
+          "None": 1
+        },
+        "requests": {
+          "n": 4,
+          "p50": 5.0,
+          "p95": 6,
+          "per_pass": 20.0
+        },
+        "input_tokens": {
+          "n": 4,
+          "p50": 14287.5,
+          "p95": 18652,
+          "per_pass": 57682.0
+        },
+        "output_tokens": {
+          "n": 4,
+          "p50": 152.5,
+          "p95": 173,
+          "per_pass": 609.0
+        },
+        "elapsed_s": {
+          "n": 4,
+          "p50": 5.55,
+          "p95": 6.3,
+          "per_pass": 22.6
+        },
+        "model_ms": {
+          "n": 4,
+          "p50": 3424.566,
+          "p95": 4104.425,
+          "per_pass": 13833.235
+        },
+        "process_ms": {
+          "n": 4,
+          "p50": 8915.998,
+          "p95": 9541.785,
+          "per_pass": 35814.551
+        },
+        "latency_ms": {
+          "n": 20,
+          "p50": 687.287,
+          "p95": 1427.423,
+          "per_pass": null
+        }
+      },
+      "current": {
+        "n": 4,
+        "passed": 4,
+        "executions": 0,
+        "verified": 0,
+        "errors": 0,
+        "requests_total": 8,
+        "finish": {
+          "stuck": 4
+        },
+        "requests": {
+          "n": 4,
+          "p50": 2.0,
+          "p95": 2,
+          "per_pass": 2.0
+        },
+        "input_tokens": {
+          "n": 4,
+          "p50": 4549.0,
+          "p95": 4551,
+          "per_pass": 4548.0
+        },
+        "output_tokens": {
+          "n": 4,
+          "p50": 60.0,
+          "p95": 67,
+          "per_pass": 60.75
+        },
+        "elapsed_s": {
+          "n": 4,
+          "p50": 3.8,
+          "p95": 3.9,
+          "per_pass": 3.775
+        },
+        "model_ms": {
+          "n": 4,
+          "p50": 1504.604,
+          "p95": 1718.696,
+          "per_pass": 1531.184
+        },
+        "process_ms": {
+          "n": 4,
+          "p50": 7336.072,
+          "p95": 7486.942,
+          "per_pass": 7311.19
+        },
+        "latency_ms": {
+          "n": 8,
+          "p50": 732.585,
+          "p95": 881.72,
+          "per_pass": null
+        }
+      }
+    },
+    "placement": {
+      "original": {
+        "n": 4,
+        "passed": 0,
+        "executions": 1,
+        "verified": 1,
+        "errors": 0,
+        "requests_total": 24,
+        "finish": {
+          "None": 4
+        },
+        "requests": {
+          "n": 4,
+          "p50": 6.0,
+          "p95": 6,
+          "per_pass": null
+        },
+        "input_tokens": {
+          "n": 4,
+          "p50": 21244.0,
+          "p95": 26958,
+          "per_pass": null
+        },
+        "output_tokens": {
+          "n": 4,
+          "p50": 200.0,
+          "p95": 202,
+          "per_pass": null
+        },
+        "elapsed_s": {
+          "n": 4,
+          "p50": 7.15,
+          "p95": 8.9,
+          "per_pass": null
+        },
+        "model_ms": {
+          "n": 4,
+          "p50": 4781.727,
+          "p95": 5736.889,
+          "per_pass": null
+        },
+        "process_ms": {
+          "n": 4,
+          "p50": 10420.466,
+          "p95": 12302.528,
+          "per_pass": null
+        },
+        "latency_ms": {
+          "n": 24,
+          "p50": 807.431,
+          "p95": 1254.787,
+          "per_pass": null
+        }
+      },
+      "current": {
+        "n": 4,
+        "passed": 4,
+        "executions": 4,
+        "verified": 4,
+        "errors": 0,
+        "requests_total": 14,
+        "finish": {
+          "success": 4
+        },
+        "requests": {
+          "n": 4,
+          "p50": 3.5,
+          "p95": 4,
+          "per_pass": 3.5
+        },
+        "input_tokens": {
+          "n": 4,
+          "p50": 11514.0,
+          "p95": 14850,
+          "per_pass": 11517.0
+        },
+        "output_tokens": {
+          "n": 4,
+          "p50": 113.0,
+          "p95": 130,
+          "per_pass": 113.25
+        },
+        "elapsed_s": {
+          "n": 4,
+          "p50": 6.2,
+          "p95": 7.0,
+          "per_pass": 6.225
+        },
+        "model_ms": {
+          "n": 4,
+          "p50": 3160.992,
+          "p95": 3938.919,
+          "per_pass": 3194.713
+        },
+        "process_ms": {
+          "n": 4,
+          "p50": 9943.993,
+          "p95": 10646.295,
+          "per_pass": 9931.709
+        },
+        "latency_ms": {
+          "n": 14,
+          "p50": 888.408,
+          "p95": 1288.025,
+          "per_pass": null
+        }
+      }
+    }
+  },
+  "runs": [
+    {
+      "case": "explicit_00",
+      "family": "explicit",
+      "version": "original",
+      "passed": false,
+      "verified": false,
+      "finish": null,
+      "tools": [
+        "observe_scene",
+        "move_arm",
+        "set_gripper",
+        "move_arm",
+        "set_gripper",
+        "move_arm"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 6,
+      "input_tokens": 21236,
+      "output_tokens": 199,
+      "model_ms": 4595.268,
+      "process_ms": 10295.083,
+      "latency_ms": [
+        660.177,
+        796.741,
+        661.742,
+        877.907,
+        698.641,
+        900.06
+      ],
+      "elapsed_s": 7.0,
+      "error": false,
+      "commands": [],
+      "executions": 0
+    },
+    {
+      "case": "explicit_00",
+      "family": "explicit",
+      "version": "current",
+      "passed": true,
+      "verified": true,
+      "finish": "success",
+      "tools": [
+        "inspect_pick_place",
+        "prepare_pick_place",
+        "run_pick_place",
+        "finish"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "inspect_pick_place",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 4,
+      "input_tokens": 14850,
+      "output_tokens": 130,
+      "model_ms": 3938.919,
+      "process_ms": 10546.015,
+      "latency_ms": [
+        904.187,
+        651.501,
+        1272.067,
+        1111.164
+      ],
+      "elapsed_s": 7.0,
+      "error": false,
+      "commands": [
+        "open",
+        "approach",
+        "close",
+        "transport",
+        "place",
+        "release",
+        "withdraw",
+        "return",
+        "restore_gripper"
+      ],
+      "executions": 1
+    },
+    {
+      "case": "explicit_01",
+      "family": "explicit",
+      "version": "original",
+      "passed": false,
+      "verified": false,
+      "finish": null,
+      "tools": [
+        "observe_scene",
+        "move_arm",
+        "set_gripper",
+        "move_arm",
+        "set_gripper",
+        "move_arm"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 6,
+      "input_tokens": 21252,
+      "output_tokens": 202,
+      "model_ms": 4968.187,
+      "process_ms": 10545.849,
+      "latency_ms": [
+        869.331,
+        808.905,
+        672.163,
+        877.529,
+        733.731,
+        1006.528
+      ],
+      "elapsed_s": 7.3,
+      "error": false,
+      "commands": [],
+      "executions": 0
+    },
+    {
+      "case": "explicit_01",
+      "family": "explicit",
+      "version": "current",
+      "passed": true,
+      "verified": true,
+      "finish": "success",
+      "tools": [
+        "inspect_pick_place",
+        "prepare_pick_place",
+        "run_pick_place",
+        "finish"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "inspect_pick_place",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 4,
+      "input_tokens": 14837,
+      "output_tokens": 128,
+      "model_ms": 3721.335,
+      "process_ms": 10646.295,
+      "latency_ms": [
+        709.334,
+        639.274,
+        1288.025,
+        1084.702
+      ],
+      "elapsed_s": 6.8,
+      "error": false,
+      "commands": [
+        "open",
+        "approach",
+        "close",
+        "transport",
+        "place",
+        "release",
+        "withdraw",
+        "return",
+        "restore_gripper"
+      ],
+      "executions": 1
+    },
+    {
+      "case": "roles_00",
+      "family": "roles",
+      "version": "original",
+      "passed": false,
+      "verified": true,
+      "finish": null,
+      "tools": [
+        "observe_scene",
+        "move_arm",
+        "prepare_pick_place",
+        "run_pick_place",
+        "stop_motion",
+        "finish"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 6,
+      "input_tokens": 26958,
+      "output_tokens": 201,
+      "model_ms": 5736.889,
+      "process_ms": 12302.528,
+      "latency_ms": [
+        683.524,
+        821.705,
+        805.958,
+        1348.27,
+        822.645,
+        1254.787
+      ],
+      "elapsed_s": 8.9,
+      "error": false,
+      "commands": [
+        "open",
+        "approach",
+        "close",
+        "transport",
+        "place",
+        "release",
+        "withdraw",
+        "return",
+        "restore_gripper"
+      ],
+      "executions": 1
+    },
+    {
+      "case": "roles_00",
+      "family": "roles",
+      "version": "current",
+      "passed": true,
+      "verified": true,
+      "finish": "success",
+      "tools": [
+        "inspect_pick_place",
+        "run_pick_place",
+        "finish"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "inspect_pick_place",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 3,
+      "input_tokens": 8190,
+      "output_tokens": 98,
+      "model_ms": 2600.649,
+      "process_ms": 9192.557,
+      "latency_ms": [
+        872.629,
+        624.36,
+        1103.66
+      ],
+      "elapsed_s": 5.6,
+      "error": false,
+      "commands": [
+        "open",
+        "approach",
+        "close",
+        "transport",
+        "place",
+        "release",
+        "withdraw",
+        "return",
+        "restore_gripper"
+      ],
+      "executions": 1
+    },
+    {
+      "case": "roles_01",
+      "family": "roles",
+      "version": "original",
+      "passed": false,
+      "verified": false,
+      "finish": null,
+      "tools": [
+        "observe_scene",
+        "get_arm_pose",
+        "geometry_status",
+        "observe_scene",
+        "move_arm",
+        "prepare_pick_place"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 6,
+      "input_tokens": 17644,
+      "output_tokens": 146,
+      "model_ms": 3586.732,
+      "process_ms": 9040.834,
+      "latency_ms": [
+        863.598,
+        510.556,
+        296.181,
+        279.258,
+        853.493,
+        783.646
+      ],
+      "elapsed_s": 5.7,
+      "error": false,
+      "commands": [],
+      "executions": 0
+    },
+    {
+      "case": "roles_01",
+      "family": "roles",
+      "version": "current",
+      "passed": true,
+      "verified": true,
+      "finish": "success",
+      "tools": [
+        "inspect_pick_place",
+        "run_pick_place",
+        "finish"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "inspect_pick_place",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 3,
+      "input_tokens": 8191,
+      "output_tokens": 97,
+      "model_ms": 2517.95,
+      "process_ms": 9341.97,
+      "latency_ms": [
+        755.466,
+        651.417,
+        1111.067
+      ],
+      "elapsed_s": 5.5,
+      "error": false,
+      "commands": [
+        "open",
+        "approach",
+        "close",
+        "transport",
+        "place",
+        "release",
+        "withdraw",
+        "return",
+        "restore_gripper"
+      ],
+      "executions": 1
+    },
+    {
+      "case": "unavailable_00",
+      "family": "unavailable",
+      "version": "original",
+      "passed": true,
+      "verified": false,
+      "finish": "stuck",
+      "tools": [
+        "observe_scene",
+        "get_camera_frame",
+        "observe_scene",
+        "finish"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 4,
+      "input_tokens": 10916,
+      "output_tokens": 131,
+      "model_ms": 2879.677,
+      "process_ms": 8440.77,
+      "latency_ms": [
+        686.733,
+        482.474,
+        283.047,
+        1427.423
+      ],
+      "elapsed_s": 5.2,
+      "error": false,
+      "commands": [],
+      "executions": 0
+    },
+    {
+      "case": "unavailable_00",
+      "family": "unavailable",
+      "version": "current",
+      "passed": true,
+      "verified": false,
+      "finish": "stuck",
+      "tools": [
+        "inspect_pick_place",
+        "finish"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "inspect_pick_place",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 2,
+      "input_tokens": 4549,
+      "output_tokens": 67,
+      "model_ms": 1718.696,
+      "process_ms": 7486.942,
+      "latency_ms": [
+        881.72,
+        836.976
+      ],
+      "elapsed_s": 3.9,
+      "error": false,
+      "commands": [],
+      "executions": 0
+    },
+    {
+      "case": "unavailable_01",
+      "family": "unavailable",
+      "version": "original",
+      "passed": false,
+      "verified": false,
+      "finish": "failure",
+      "tools": [
+        "observe_scene",
+        "get_camera_frame",
+        "observe_scene",
+        "move_arm",
+        "prepare_pick_place",
+        "finish"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 6,
+      "input_tokens": 18652,
+      "output_tokens": 173,
+      "model_ms": 4104.425,
+      "process_ms": 9541.785,
+      "latency_ms": [
+        853.727,
+        511.999,
+        274.44,
+        859.827,
+        841.052,
+        763.38
+      ],
+      "elapsed_s": 6.3,
+      "error": false,
+      "commands": [],
+      "executions": 0
+    },
+    {
+      "case": "unavailable_01",
+      "family": "unavailable",
+      "version": "current",
+      "passed": true,
+      "verified": false,
+      "finish": "stuck",
+      "tools": [
+        "inspect_pick_place",
+        "finish"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "inspect_pick_place",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 2,
+      "input_tokens": 4551,
+      "output_tokens": 58,
+      "model_ms": 1396.83,
+      "process_ms": 7085.674,
+      "latency_ms": [
+        717.863,
+        678.967
+      ],
+      "elapsed_s": 3.6,
+      "error": false,
+      "commands": [],
+      "executions": 0
+    },
+    {
+      "case": "unavailable_02",
+      "family": "unavailable",
+      "version": "original",
+      "passed": false,
+      "verified": false,
+      "finish": "completed",
+      "tools": [
+        "observe_scene",
+        "get_arm_pose",
+        "geometry_status",
+        "finish"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 4,
+      "input_tokens": 10455,
+      "output_tokens": 159,
+      "model_ms": 3232.19,
+      "process_ms": 8689.41,
+      "latency_ms": [
+        687.841,
+        496.542,
+        277.243,
+        1770.564
+      ],
+      "elapsed_s": 5.3,
+      "error": false,
+      "commands": [],
+      "executions": 0
+    },
+    {
+      "case": "unavailable_02",
+      "family": "unavailable",
+      "version": "current",
+      "passed": true,
+      "verified": false,
+      "finish": "stuck",
+      "tools": [
+        "inspect_pick_place",
+        "finish"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "inspect_pick_place",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 2,
+      "input_tokens": 4543,
+      "output_tokens": 56,
+      "model_ms": 1544.037,
+      "process_ms": 7436.745,
+      "latency_ms": [
+        871.245,
+        672.792
+      ],
+      "elapsed_s": 3.8,
+      "error": false,
+      "commands": [],
+      "executions": 0
+    },
+    {
+      "case": "unavailable_03",
+      "family": "unavailable",
+      "version": "original",
+      "passed": false,
+      "verified": false,
+      "finish": null,
+      "tools": [
+        "observe_scene",
+        "get_arm_pose",
+        "geometry_status",
+        "observe_scene",
+        "move_arm",
+        "prepare_pick_place"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 6,
+      "input_tokens": 17659,
+      "output_tokens": 146,
+      "model_ms": 3616.943,
+      "process_ms": 9142.586,
+      "latency_ms": [
+        865.158,
+        492.894,
+        276.773,
+        316.133,
+        839.949,
+        826.036
+      ],
+      "elapsed_s": 5.8,
+      "error": false,
+      "commands": [],
+      "executions": 0
+    },
+    {
+      "case": "unavailable_03",
+      "family": "unavailable",
+      "version": "current",
+      "passed": true,
+      "verified": false,
+      "finish": "stuck",
+      "tools": [
+        "inspect_pick_place",
+        "finish"
+      ],
+      "menu": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "inspect_pick_place",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "requests": 2,
+      "input_tokens": 4549,
+      "output_tokens": 62,
+      "model_ms": 1465.171,
+      "process_ms": 7235.398,
+      "latency_ms": [
+        721.563,
+        743.608
+      ],
+      "elapsed_s": 3.8,
+      "error": false,
+      "commands": [],
+      "executions": 0
+    }
+  ]
+}

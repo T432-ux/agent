@@ -98,7 +98,21 @@ bash scripts/rpent.sh --planner api --model openai:gt-6-as-a --gento-backend gen
 
 G1 后端通过 `a2d_sdk` 和 `cosine_bus` 通信，已接入图像缓存、反馈驱动连续技能、定位/FK/IK/碰撞检查、独立结果检测、RPent 适配和经验评估。2026-10-27 的集成验收在真机上读取了状态和图像。
 
-2026-10-28 按用户决定取消新增的现场标定流程，继续复用 `config/robot.json` 指向的 `assets/g1/head_intrinsic_ours.json`、`assets/g1/head_extrinsic_ours.json`。两文件与 zhailinbo 源工程逐字节一致，本次实验未覆盖参数。摆臂采集、棋盘格求解及其 CLI 入口已从活动代码撤下，代码归档和说明见 [标定流程撤回记录](runs/bread_pick_place_20261028/cancelled_calibration_code/README.md)。常驻执行、连续 Skill、RGB-D 配对和结果检测保留；更换 Agent 框架不要求重新标定。
+### Agent-RUA 组合操作与离线评估
+
+Agent 现在可以按可抓物和容器角色复用抓放技能，用 `get_rgbd_view`、`find_object`、`measure_rgbd`、`refine_object` 查询同帧三维信息，用 `agent-evaluate-runs` 比较决策延迟、工具开销和执行结果。见 [Fast-RUA 对照、调用示例和离线验收](docs/FAST_RUA.md)。
+
+第二阶段在合成 RGB-D 桌面上接入了本地视觉语言模型。用 `look` 选择当前画面中的角色，`place_object` 支持放入、放在左侧或右侧，连续任务会逐步检查物体、方向和其他物体是否被移动。见 [中文任务示例](docs/FAST_RUA.md#模拟桌面上的多步任务) 和 [实测结果、误选与失败恢复](runs/g1_visual_agent_20261213/RESULTS.md)。这些成绩只覆盖模拟执行。
+
+要测试没有单独写过脚本的路径，可以用 [组合动作示例](docs/FAST_RUA.md#组合相对运动和搬放)。`stepwise` 让模型自行判断任务做了几步，`compose` 还允许它用一次 `act` 请求组合平移、抬升、对齐和返回。执行器逐段核对物体位置。这个扩展仅用于模拟，原生 G1 沿用原执行路径。[原版同机对照与当前边界](runs/g1_baseline_20261214/RESULTS.md)区分了完成动作、符合指令和主动停下。
+
+本机离线报告可以查看 [46 条组合回归](runs/g1_baseline_20261214/latest.html)和 [8 条三物体深度首测](runs/g1_baseline_20261214/triple.html)。后者固定彩色图和标注，轮换各物体深度，并检验最高或最低处并列时能否按要求停下。两组都是自建模拟场景。
+
+在 Linux 项目根目录运行 `PYTHONPATH=src python -m gpt_g1 agent-demo --mock-scene docs/examples/generic_scene.json` 可验证换物体后的模拟抓放。默认模拟场景保存在 [config/mock_scene.json](config/mock_scene.json)。视觉候选仅供观察，真机任务仍需显式注册的对象、目标和执行条件。
+
+### G1 集成记录
+
+2026-10-28 按用户决定取消新增的现场标定流程，继续复用 `config/robot.json` 指向的 `assets/g1/head_intrinsic_ours.json`、`assets/g1/head_extrinsic_ours.json`。两文件与 zhailinbo 源工程逐字节一致，本次实验未覆盖参数。摆臂采集、棋盘格求解及其 CLI 入口已从活动代码撤下。原标定撤回记录位于 `runs/bread_pick_place_20261028/cancelled_calibration_code/README.md`，本地副本未包含该历史记录。常驻执行、连续 Skill、RGB-D 配对和结果检测保留。更换 Agent 框架不要求重新标定。
 
 完整实现、命令、测试和物理测量缺项见 [G1_AGENT_INTEGRATION_20261027.md](docs/G1_AGENT_INTEGRATION_20261027.md)。本地技能可一次运行全部阶段，正常阶段无需模型续发；物理标定、真实轨迹跟踪和抓放成功率仍未完成真机验收。首版 58 项测试记录保留在 [离线框架历史说明](docs/G1_AGENT_OFFLINE_RUNTIME.md)，当前验收以新文档为准。
 

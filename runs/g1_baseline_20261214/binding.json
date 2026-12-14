@@ -1,0 +1,311 @@
+{
+  "scope": "policy_binding_only",
+  "seed": 42,
+  "model_requests": 0,
+  "executions": 0,
+  "original_archive": {
+    "zip_name": "agent-main.zip",
+    "revision": "b8fb571a3ead58e1d0ffb33e8b1760b4c161924e",
+    "zip_sha256": "d541e788fab2fb4bb9caf3bd7a1ae2f0e282823811b56b3507125f632dd79d90",
+    "checked_files": 2027,
+    "unexpected_files": 0
+  },
+  "identical_default_geometry_and_state": {
+    "robot_revision": 0,
+    "scene_revision": 0,
+    "identity": {
+      "robot_model": "mock_cartesian_robot.v1",
+      "tool_model": "mock_parallel_gripper.v1",
+      "camera_calibration": "synthetic_camera.v1",
+      "tcp_calibration": "synthetic_tcp.v1",
+      "coordinate_frame": "base_link",
+      "validation_scope": "simulation_only"
+    },
+    "tcp_position_m": [
+      0.25,
+      0.3,
+      0.4
+    ],
+    "gripper_open": false,
+    "held_object_id": null,
+    "entities": [
+      {
+        "entity_id": "bread",
+        "kind": "graspable",
+        "position_m": [
+          0.42,
+          0.22,
+          0.12
+        ],
+        "size_m": [
+          0.09,
+          0.05,
+          0.04
+        ]
+      },
+      {
+        "entity_id": "green_box",
+        "kind": "container",
+        "position_m": [
+          0.48,
+          0.4,
+          0.13
+        ],
+        "size_m": [
+          0.2,
+          0.16,
+          0.12
+        ]
+      }
+    ]
+  },
+  "added_text_labels": {
+    "bread": [
+      "面包"
+    ],
+    "green_box": [
+      "绿色盒子",
+      "绿盒",
+      "绿盒子"
+    ]
+  },
+  "original": {
+    "original_ids_default": {
+      "bound_correctly": 20
+    },
+    "original_ids_explicit": {
+      "bound_correctly": 20
+    },
+    "renamed_default": {
+      "ambiguous_intent": 20
+    },
+    "renamed_explicit": {
+      "bound_correctly": 20
+    },
+    "two_objects_default": {
+      "ambiguous_intent": 20
+    },
+    "two_targets_default": {
+      "ambiguous_intent": 20
+    },
+    "missing_target_default": {
+      "ambiguous_intent": 20
+    }
+  },
+  "current": {
+    "original_ids_default": {
+      "bound_correctly": 20
+    },
+    "original_ids_explicit": {
+      "bound_correctly": 20
+    },
+    "renamed_default": {
+      "bound_correctly": 20
+    },
+    "renamed_explicit": {
+      "bound_correctly": 20
+    },
+    "two_objects_default": {
+      "ambiguous_intent": 20
+    },
+    "two_targets_default": {
+      "ambiguous_intent": 20
+    },
+    "missing_target_default": {
+      "ambiguous_intent": 20
+    }
+  },
+  "source_roots": [
+    "src/gpt_g1/",
+    "scripts/",
+    "tests/",
+    "integrations/RPent/"
+  ],
+  "modified_python": {
+    "integrations/RPent/robots/g1/metrics.py": {
+      "before": null,
+      "after": "570c2048bd07df9e09ec97c644ac8bec821835b1705e433d70c9040dd147d481"
+    },
+    "integrations/RPent/robots/g1/robot_spec.py": {
+      "before": "da6febf357b43e086317fe3faf162387adf0b37dbb7e974c74c161aab87ceb2c",
+      "after": "c986f2b42ce2931dd5f3acaec00b70ecac460abaf70a4f62210ec7b5d9fb0e83"
+    },
+    "integrations/RPent/robots/g1/toolkit.py": {
+      "before": "40ce8a7aea2e43d4c365c412fabc3b4829e9cf73cdd8c45d9e75f0eed26a02a8",
+      "after": "988e01954175bc497815e2d7bdc0438c37a7906cf922785d65b30ff791c5f40a"
+    },
+    "integrations/RPent/rpent/cli/main.py": {
+      "before": "60eea332825cc87bb929fe084ee5cbd035cf72c157881c50c5487f9e75d176ca",
+      "after": "9886325dfc43a220fa20988ef58989d8f469a38a1a1e3e46d6458e5454b856e5"
+    },
+    "integrations/RPent/rpent/planner/api_loop.py": {
+      "before": "942f29926e4b5d689f3ace7bc8b9bade4bd6949e90ec732adc32381cb926cab9",
+      "after": "780821b6501e30798d4d5d7f2d8db0f5cf9bc9e8be7a31eb753bb83db50e7cd3"
+    },
+    "integrations/RPent/rpent/tools/base.py": {
+      "before": "11cd74c26267839a7586aeb6aee678f2390665a9baa28092aa521c3b5ec5d25e",
+      "after": "72fd4f9d86d74da5b6e116b12777026ec4e98c607a884c5c07e980fbca2ab0f7"
+    },
+    "integrations/RPent/rpent/tools/toolkit.py": {
+      "before": "e4571dfe45b9f61e1a3d67d0e7bd1d70c653b2d97f29946863ede3fcab3db5cd",
+      "after": "feeb80f646dd065c26eb4d4ab3bf416e1f7413e58629e6df3d6b3e275d99c223"
+    },
+    "integrations/RPent/tests/unit_tests/robots/g1/test_executor_lifecycle.py": {
+      "before": "0a3fbf0387e3b3988e0f3d9e16c99d0d96150f960adfaf46241acb4029d44892",
+      "after": "979f9cb59deb29aa9c672ef57e33e97804b2d5d465edc9982da364d4541fb6b6"
+    },
+    "integrations/RPent/tests/unit_tests/rpent/cli/test_main_contracts.py": {
+      "before": "83a45fae75f2ad7ce50d9293f6ba2e71160ac4578847e27ebcd1d1599819847b",
+      "after": "2a5fe21b776bea95b4cbd63d8e7baa2c73c14522541472b3da79d8e5b2b797c7"
+    },
+    "integrations/RPent/tests/unit_tests/rpent/planner/test_api_contracts.py": {
+      "before": "0fb89431a8a94afd506c8a34438d064b9bd1ef9f8bd1054c58cefe1911b70078",
+      "after": "01499d559ff9edcf0394dfb7ebecc1125204e51971390dcae656540d8e1b436c"
+    },
+    "scripts/benchmark_agent_decisions.py": {
+      "before": null,
+      "after": "b12a6c73217f01042662b613902417722508e3d1540564d5002456ce28f0f97e"
+    },
+    "scripts/benchmark_object_harness.py": {
+      "before": null,
+      "after": "e2d2477f70cee08a7994e82e23aaaa00ea2be706c0d93773716de49206ee9660"
+    },
+    "scripts/benchmark_rgbd_tools.py": {
+      "before": null,
+      "after": "9199199880a35a2054b97778c1f2963bed91b684f6d83e333cd269398ad47597"
+    },
+    "scripts/benchmark_role_binding.py": {
+      "before": null,
+      "after": "444843ddc3f66ce96f2e0f2efb706614dbc6701cd1b8138586ae62cc79b10838"
+    },
+    "scripts/benchmark_visual_agent.py": {
+      "before": null,
+      "after": "c11c783c76f5dbf3dccbea3ea24d67ed276862b247fa4fce7fb7b43cf8ce6958"
+    },
+    "scripts/render_harness_report.py": {
+      "before": null,
+      "after": "08c0f8f2dc2d9aef6f92d335af6fe3e9a66f76a3ff88169a3d51660f68f4dc3c"
+    },
+    "src/gpt_g1/agent_backend.py": {
+      "before": "857d11beecb00d15e27d3bfea34d2dece494711a50f6acea3a858cab26b4a265",
+      "after": "d5161dc555cdc2587bf894e6ab4bfaa9b4e64d850056d31475c3ebcbef894634"
+    },
+    "src/gpt_g1/agent_cli.py": {
+      "before": "14abc40dd389b4ed5231d2dde3430dcce175c86a11eb30d69d0770b96717abb7",
+      "after": "6a0573b2da4dba5e611aab00a26bb4fb8a96ac4c7b7a5952fb977cfb6b0e06a7"
+    },
+    "src/gpt_g1/agent_client.py": {
+      "before": "132acfab78205f18d39b4a93e98505490d603ed6b44722706011787ba823e76f",
+      "after": "2c971f63d2da89efac469deffe222b9e2f3d53e4bb5ab4b1096b1a9562342835"
+    },
+    "src/gpt_g1/agent_contracts.py": {
+      "before": "3f03b188b0635a0cc61522347fcebf5711f3e9282749083de614f8d17678bb9b",
+      "after": "3a9a2f96e2c747ce20cb39b5f4b3233b3f087f0d73f12fb305ad5407159d9f4b"
+    },
+    "src/gpt_g1/agent_evaluation.py": {
+      "before": null,
+      "after": "f7e3e7e139d38d1deb683cd3d526c3221c6da866444305d917d2716748112186"
+    },
+    "src/gpt_g1/agent_memory.py": {
+      "before": "5b18dec7d2b26bda8518510a9185e4ab7c5acdae50fa134bc0a7aa49709090bc",
+      "after": "8569be19fc0f87e48d2466df6756b7a32bffa1f0d17cc123f749a2d2cc58016c"
+    },
+    "src/gpt_g1/agent_motion.py": {
+      "before": null,
+      "after": "150e30867f74bb5a9231157635bc95bb60348b00d63753fc3db90ec7aaaa44a8"
+    },
+    "src/gpt_g1/agent_placement.py": {
+      "before": null,
+      "after": "9df312448a5f812a05307f930468484f37311ce7a92556ba16b902d87315be98"
+    },
+    "src/gpt_g1/agent_policy.py": {
+      "before": "3d92a85214cd0ac42106765148c56538db1552ce3f7f9b0ec477cc96ae0ead10",
+      "after": "fe858f109895bf0624c8275d5d1526526dc0421de89784b2229809a0e96649b5"
+    },
+    "src/gpt_g1/agent_runtime.py": {
+      "before": "7c7b6c68d88e16a09fcf354d5d1e1430ac17fef11044180e2e3cc58a5f37bdba",
+      "after": "ab4b0522c6974eca81eeb5158f1a5f69db4d47627aa6427962f3a227c1bda4f7"
+    },
+    "src/gpt_g1/agent_skill.py": {
+      "before": "0d7c8bc0827d536698b77c27d6642e76ad01ff227205f78239eb889ed7fd01d3",
+      "after": "97d8ff6fb976ba70a8d692f77a812a237294184133ff4cc392e29597aae88a12"
+    },
+    "src/gpt_g1/agent_tool.py": {
+      "before": "50ff3103e34f287b3099b342f29aea52df2e384d724fbb70595059fea973add6",
+      "after": "a50ce043939311a9097537cf3d2388a1325e630a4ff768ed189ad6a2dd0b1c62"
+    },
+    "src/gpt_g1/desk_eraser.py": {
+      "before": "77d587054281d7943863d95e6f4a39ca9e48e5cc32727db1e64331fe8fc7fca7",
+      "after": "e5c267719b2204c32d0d264760eb41e783bfeebfae51338419b1f549ef423097"
+    },
+    "src/gpt_g1/desk_marker_contact.py": {
+      "before": "35aa98447a6cb98c741b3588372a364c5c2d64346565fbb4fa4926d799643af1",
+      "after": "7dc26fc48c9dd3e1279fb9695de687135d327dad08c32562ce24dc15babb914e"
+    },
+    "src/gpt_g1/desk_marker_rgbd.py": {
+      "before": "c6a735c2106ae6a8dcfb8c0c484acc9debbd87368103b72c461ba5b753f40cc8",
+      "after": "82bdcf55be8db7442ffc3b7d4812d1761119dcbe2b0b1eb7f983d0d5c9a0c8c8"
+    },
+    "src/gpt_g1/desk_marker_wrist.py": {
+      "before": "925291a4e9e82ff55212e9216cc2803019dc2679414bbabcddf04eeff83ce4d5",
+      "after": "d42912da5f104b851baff7c22c4a8ee702841f2bd68f2d18ccb4ec013ea171ba"
+    },
+    "src/gpt_g1/g1_backend.py": {
+      "before": "dcbb670acb21cd137fa0a0ad125cda90392b8d4052018f6a0183383d207f049f",
+      "after": "d959eddccf9232b7715aae79785f46199357f258650cbac24679bd8bbe70334d"
+    },
+    "src/gpt_g1/g1_measure.py": {
+      "before": null,
+      "after": "6d618e8ebd14f928cff5754b5ca4bc009dc128dd764977ef85517b22f419fced"
+    },
+    "src/gpt_g1/g1_rgbd.py": {
+      "before": "51719208f1c36ec69a32bd7c4b23758c7d8da1510927be8f4338ff32985417af",
+      "after": "b01ed5eacab42d9e8017bda48a9c3523574d3c826a5088345514a589cf564eae"
+    },
+    "src/gpt_g1/g1_surface.py": {
+      "before": null,
+      "after": "7934a9b05d99500d6cb1b8cd31f497e1b6813eb4cc4d217c465210484949f659"
+    },
+    "src/gpt_g1/mock_vision.py": {
+      "before": null,
+      "after": "79467d97c9b76ddf1ce036760f2e4e656517c124f12fa15e6595004acc5cc893"
+    },
+    "tests/g1_simulated_feedback.py": {
+      "before": null,
+      "after": "3db112a5d0d5589628495741e6c96aeec5f7d0158087d3c0419ac186f4d46714"
+    },
+    "tests/run_simulated_io.py": {
+      "before": null,
+      "after": "f3d82fb0364990278937a6510dfc23931f3f6d468916ae1a26fcd08c8749b58e"
+    },
+    "tests/test_agent_evaluation.py": {
+      "before": null,
+      "after": "01866f2d74264bc210f5dbe4eaa68662b91f409fc7d21a00442b488a5db12b76"
+    },
+    "tests/test_agent_roles.py": {
+      "before": null,
+      "after": "528b5d8bd25448a1c2042743d6effec2722ab8c9a0c5155a8a27cd148b44e804"
+    },
+    "tests/test_agent_visual.py": {
+      "before": null,
+      "after": "88e2dbc5b35728759ed7a0d49cbc5e2e54008587699aac6208909a260d691b37"
+    },
+    "tests/test_agent_visual_benchmark.py": {
+      "before": null,
+      "after": "ea052f10064cd9c58cc2ace3c5ac5725e2edbe0fc39d6b3734ebbc64b1643d19"
+    },
+    "tests/test_g1_backend.py": {
+      "before": "390cf0222754a326e8522b33a008a6f1364c68f1a2fb9c33acd1bedfe07a8f22",
+      "after": "df35e68e5e90521d20150484b8b2b9274d2835a152c3008898a02b85cda14747"
+    },
+    "tests/test_g1_direct_control.py": {
+      "before": "849f0de2616a7b9840118547e2a0ae058faf86ad81ef05f36ad26693c8178a17",
+      "after": "adebed81232b8fdec1acd8f14acd51ff24649888d37bcb03ddf128237dd4a3d0"
+    },
+    "tests/test_g1_measure.py": {
+      "before": null,
+      "after": "39b56f06e51ff836e2b2b5adb535c723288f0539ddfe93ea2a2f9af7068e6f55"
+    }
+  },
+  "native_skill_identical": true
+}

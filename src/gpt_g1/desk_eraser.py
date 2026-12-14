@@ -16,7 +16,7 @@ from .agent_trajectory import interpolate, interpolate_scurve
 from .g1_kinematics import G1Kinematics
 from .g1_pair_clearance import UpperArmTorsoClearance
 from .g1_perception import CameraGeometry, deproject_depth_pixels
-from .desk_marker_rgbd import fit_current_table
+from .g1_surface import fit_current_table, principal_axes, principal_spans
 
 ROOT = Path(__file__).resolve().parents[2]
 REFERENCE = ROOT/'data/20261106_141156_subtask_02_eraser_right_first'
@@ -76,9 +76,8 @@ def locate(snapshot, camera, *, prior=None, held=False, live=False):
         base, pc, uv = points(inner, depth, cam, transform)
         if len(base) < 80 or len(base)/max(1, inner.sum()) < .55:
             continue
-        center = np.median(base, axis=0)
-        _, _, axes = np.linalg.svd(base-center, full_matrices=False)
-        extent = np.ptp(np.percentile((base-center)@axes.T, [5, 95], axis=0), axis=0)
+        center, axes = principal_axes(base)
+        extent = principal_spans(base, center, axes)
         # A printed book outline can share the eraser color and length, but
         # lacks the solid block's transverse extent in metric depth.
         if not .018 <= extent[0] <= .075 or not .006 <= extent[1] <= .045:

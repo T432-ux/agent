@@ -1,0 +1,102 @@
+{
+  "mock_source_order": null,
+  "mock_target_order": null,
+  "mock_transfers": 1,
+  "backend": "mock",
+  "mock_vision": "described",
+  "mock_fault": null,
+  "mock_refresh": false,
+  "instruction": "\u628a\u7d2b\u8272\u7269\u5757\u653e\u5230\u84dd\u8272\u76d2\u5b50\u91cc\u9762\u3002",
+  "rgbd": false,
+  "sam3": false,
+  "run_id": "322f54ebfe0b4f659edda81456f03690",
+  "scenario_key": "85258578c5159d80d8c07bd8d94c435a3bb601590fc31be7e4d508a4d588e4ac",
+  "interactive": false,
+  "evaluation_label": null,
+  "tool_image_budget": 2,
+  "max_tokens": 400,
+  "no_images": false,
+  "cameras": false,
+  "model": "openai-chat:g1-qwen3vl-4b",
+  "elapsed_s": 3.4,
+  "finish": null,
+  "error": null,
+  "environment_success": false,
+  "stats": {
+    "total_input_tokens": 1992,
+    "total_output_tokens": 23,
+    "total_cached_input_tokens": 1188,
+    "turns_used": 2,
+    "tool_calls": 1,
+    "model_requests": [
+      {
+        "started_s": 5231.284431806,
+        "ok": true,
+        "offered_tools": [
+          "finish",
+          "look",
+          "place_object"
+        ],
+        "tool_images_in_context": 0,
+        "tool_image_bytes_in_context": 0,
+        "omitted_tool_images": 0,
+        "input_tokens": 594,
+        "output_tokens": 15,
+        "returned_tools": [
+          "look"
+        ],
+        "elapsed_s": 0.29501122000056057
+      },
+      {
+        "started_s": 5231.857433117,
+        "ok": true,
+        "offered_tools": [
+          "finish",
+          "look",
+          "place_object"
+        ],
+        "tool_images_in_context": 1,
+        "tool_image_bytes_in_context": 7126,
+        "omitted_tool_images": 0,
+        "input_tokens": 1398,
+        "output_tokens": 8,
+        "returned_tools": [],
+        "elapsed_s": 0.5223482299998068
+      }
+    ],
+    "request_budget_exhausted": false,
+    "planner_timeout": false
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "\u628a\u7d2b\u8272\u7269\u5757\u653e\u5230\u84dd\u8272\u76d2\u5b50\u91cc\u9762\u3002\n"
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "ADtZo8PhJ5PtECWlII6CErcBxU9daBDc",
+          "name": "look",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "look",
+      "tool_call_id": "ADtZo8PhJ5PtECWlII6CErcBxU9daBDc",
+      "content": "{\n  \"objects\": [\n    {\n      \"ref\": null,\n      \"role\": \"container\",\n      \"box_px\": [\n        94,\n        73,\n        236,\n        194\n      ],\n      \"similar_color_count\": 2,\n      \"color_hint\": \"blue\",\n      \"needs_choice\": true,\n      \"letter\": \"A\"\n    },\n    {\n      \"ref\": \"B1\",\n      \"role\": \"graspable\",\n      \"box_px\": [\n        176,\n        293,\n        257,\n        359\n      ],\n      \"color_hint\": \"green\"\n    },\n    {\n      \"ref\": \"C1\",\n      \"role\": \"graspable\",\n      \"box_px\": [\n        392,\n        294,\n        473,\n        360\n      ],\n      \"color_hint\": \"purple\"\n    },\n    {\n      \"ref\": null,\n      \"role\": \"container\",\n      \"box_px\": [\n        400,\n        73,\n        554,\n        191\n      ],\n      \"similar_color_count\": 2,\n      \"color_hint\": \"blue\",\n      \"needs_choice\": true,\n      \"letter\": \"D\"\n    }\n  ],\n  \"selection\": {\n    \"source_refs\": [\n      \"B1\",\n      \"C1\"\n    ],\n    \"inside_refs\": [],\n    \"landmark_refs\": [\n      \"B1\",\n      \"C1\"\n    ]\n  },\n  \"action_required\": \"Tabletop observation. Multiple blue containers match. For an inside task, call finish with status stuck and ask the user \\\"Which blue container do you mean?\\\"\",\n  \"graspable_comparison\": {\n    \"available\": true,\n    \"min_gap_mm\": 5,\n    \"nearest_to_camera\": \"B1\",\n    \"farthest_from_camera\": \"C1\",\n    \"narrowest\": \"B1\",\n    \"widest\": \"C1\",\n    \"leftmost\": \"B1\",\n    \"rightmost\": \"C1\"\n  }\n}"
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "Which blue container do you mean?"
+        }
+      ]
+    }
+  ]
+}

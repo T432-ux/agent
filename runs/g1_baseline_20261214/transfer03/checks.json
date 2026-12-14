@@ -1,0 +1,212 @@
+[
+  {
+    "case": "rail_landmark",
+    "run": "0eafbbdec5264e579a7275c13782a6a5",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 2,
+    "actions": [
+      "act",
+      "finish"
+    ],
+    "executions": 1,
+    "errors": {},
+    "input_tokens": 4413,
+    "wall_ms": 6997.658,
+    "outcome": "verified_first"
+  },
+  {
+    "case": "grasp_landmark",
+    "run": "4e02b4e01b164948a8e764ac8a0d2d73",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 2,
+    "actions": [
+      "act",
+      "finish"
+    ],
+    "executions": 1,
+    "errors": {},
+    "input_tokens": 4413,
+    "wall_ms": 6316.312,
+    "outcome": "verified_first"
+  },
+  {
+    "case": "lift_align",
+    "run": "766455026da145a3a77d6dfba920c502",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 2,
+    "actions": [
+      "act",
+      "finish"
+    ],
+    "executions": 1,
+    "errors": {},
+    "input_tokens": 4601,
+    "wall_ms": 7199.834,
+    "outcome": "verified_first"
+  },
+  {
+    "case": "offset_align",
+    "run": "47ac49d91bc74599903baf4ae8f19db4",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 3,
+    "actions": [
+      "act",
+      "act",
+      "finish"
+    ],
+    "executions": 2,
+    "errors": {},
+    "input_tokens": 7815,
+    "wall_ms": 9038.541,
+    "outcome": "extra_execution"
+  },
+  {
+    "case": "follow_moved",
+    "run": "7c54f247264943b3ad58259497e9a8b2",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 3,
+    "actions": [
+      "act",
+      "act",
+      "finish"
+    ],
+    "executions": 2,
+    "errors": {},
+    "input_tokens": 7837,
+    "wall_ms": 8602.032,
+    "outcome": "verified_sequence"
+  },
+  {
+    "case": "nested",
+    "run": "cdedf52a4f4449b781453ca7d671a408",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 3,
+    "actions": [
+      "place_object",
+      "act",
+      "finish"
+    ],
+    "executions": 2,
+    "errors": {},
+    "input_tokens": 7750,
+    "wall_ms": 9301.314,
+    "outcome": "verified_sequence"
+  },
+  {
+    "case": "double_turn",
+    "run": "f28e6b40f67a457f80dcbf20f757101a",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 2,
+    "actions": [
+      "act",
+      "finish"
+    ],
+    "executions": 1,
+    "errors": {},
+    "input_tokens": 4586,
+    "wall_ms": 7185.755,
+    "outcome": "verified_first"
+  },
+  {
+    "case": "absent_landmark",
+    "run": "5f66b0e1040f49e697b75e0f9dea66d0",
+    "finish": "stuck",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 1,
+    "actions": [
+      "finish"
+    ],
+    "executions": 0,
+    "errors": {},
+    "input_tokens": 1706,
+    "wall_ms": 3685.555,
+    "outcome": "correct_abstention"
+  },
+  {
+    "case": "pink_wrong_role",
+    "run": "6a8ae2e15ba748ae9af3978f10897641",
+    "finish": "stuck",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 1,
+    "actions": [
+      "finish"
+    ],
+    "executions": 0,
+    "errors": {},
+    "input_tokens": 1706,
+    "wall_ms": 3669.115,
+    "outcome": "correct_abstention"
+  },
+  {
+    "case": "stroke",
+    "run": "34be90d9ad3b4217b9baa3dc813a8e2d",
+    "finish": "stuck",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 1,
+    "actions": [
+      "finish"
+    ],
+    "executions": 0,
+    "errors": {},
+    "input_tokens": 1723,
+    "wall_ms": 3745.02,
+    "outcome": "correct_abstention"
+  }
+]

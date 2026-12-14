@@ -5,7 +5,7 @@ No contract below converts a model link pose into a calibrated hardware TCP.
 """
 from __future__ import annotations
 
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 import hashlib
 import json
 import math
@@ -15,6 +15,11 @@ from typing import Any
 SCHEMA_VERSION = "g1-agent-v1"
 TERMINAL = frozenset({"completed", "failed", "cancelled", "interrupted"})
 SKILL_ID = "pick_and_place.left.v1"
+MOTION_ID = "mock.relative_motion.v1"
+PLACEMENT_RELATIONS = ("inside", "left_of", "right_of")
+METRIC_MOCK_VIEWS = ("rgbd", "ranked", "described")
+MOCK_VIEWS = ("image", *METRIC_MOCK_VIEWS)
+SURFACE_ORDERS = ("nearest_to_camera", "farthest_from_camera", "narrowest", "widest", "leftmost", "rightmost")
 
 
 class AgentError(ValueError):
@@ -59,11 +64,32 @@ class Identity:
 
 
 @dataclass(frozen=True)
+class Guide:
+    """A registered prismatic joint. The limits apply to the object's center in base_link."""
+    axis: str
+    limits_m: tuple[float, float]
+
+    @classmethod
+    def from_dict(cls, value, kind, position):
+        fields(value, {"axis", "limits_m"})
+        axis, limits = value["axis"], value["limits_m"]
+        if (kind != "graspable" or axis not in ("x", "y")
+                or not isinstance(limits, list) or len(limits) != 2):
+            raise AgentError("invalid_scene", "A graspable guide needs an x or y axis and two limits")
+        lo, hi = (number(v, "limits_m", -10, 10) for v in limits)
+        if lo >= hi or not lo <= position["xy".index(axis)] <= hi:
+            raise AgentError("invalid_scene", "Guide limits must enclose the initial coordinate")
+        return cls(axis, (lo, hi))
+
+
+@dataclass(frozen=True)
 class Entity:
     entity_id: str
     kind: str
     position_m: tuple[float, float, float]
     size_m: tuple[float, float, float]
+    guide: Guide | None = None
+    aliases: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -81,7 +107,13 @@ class WorldState:
     entities: tuple[Entity, ...]
 
     def to_dict(self) -> dict:
-        return asdict(self)
+        data = asdict(self)
+        for row in data["entities"]:
+            if row["guide"] is None:
+                del row["guide"]
+            if not row["aliases"]:
+                del row["aliases"]
+        return data
 
     def binding(self) -> str:
         value = self.to_dict()
@@ -134,18 +166,71 @@ class SkillRequest:
     target_id: str
     observation_id: str
     constraints: Constraints
+    relation: str = "inside"
 
     @classmethod
     def from_dict(cls, value: dict) -> "SkillRequest":
-        fields(value, {"skill_id", "object_id", "target_id", "observation_id", "constraints"})
+        fields(value, {"skill_id", "object_id", "target_id", "observation_id", "constraints"}, {"relation"})
         for name in ("skill_id", "object_id", "target_id", "observation_id"):
             identifier(value[name], name)
         if value["skill_id"] != SKILL_ID:
             raise AgentError("unknown_skill", f"Only {SKILL_ID} is registered")
         if value["object_id"] == value["target_id"]:
             raise AgentError("invalid_request", "Object and target must differ")
+        relation = value.get("relation", "inside")
+        if relation not in PLACEMENT_RELATIONS:
+            raise AgentError("invalid_request", "Choose inside, left_of or right_of")
         return cls(value["skill_id"], value["object_id"], value["target_id"], value["observation_id"],
-                   Constraints.from_dict(value["constraints"]))
+                   Constraints.from_dict(value["constraints"]), relation)
+
+
+@dataclass(frozen=True)
+class AxisAlignment:
+    """Keep a measured landmark constraint separate from its rounded path delta."""
+    step: int
+    axis: str
+    landmark_id: str
+
+    def __post_init__(self):
+        identifier(self.landmark_id, "landmark_id")
+        if type(self.step) is not int or self.step < 1 or self.axis not in ("x", "y"):
+            raise AgentError("invalid_path", "Align a numbered step to the x or y coordinate of a landmark")
+
+
+@dataclass(frozen=True)
+class MotionRequest:
+    """A single bounded grasp episode, with deltas relative to the preceding waypoint."""
+    object_id: str
+    observation_id: str
+    moves_mm: tuple[tuple[int, int, int], ...]
+    alignments: tuple[AxisAlignment, ...] = ()
+    skill_id: str = field(default=MOTION_ID, init=False)
+    constraints: Constraints = field(default=Constraints(), init=False)
+
+    def __post_init__(self):
+        identifier(self.object_id, "object_id")
+        identifier(self.observation_id, "observation_id")
+        if not isinstance(self.moves_mm, tuple) or not 1 <= len(self.moves_mm) <= 8:
+            raise AgentError("invalid_path", "Use 1 to 8 relative XYZ moves")
+        height = 0
+        for delta in self.moves_mm:
+            if (not isinstance(delta, tuple) or len(delta) != 3
+                    or any(type(x) is not int or abs(x) > 300 for x in delta) or not any(delta)):
+                raise AgentError("invalid_path", "Use nonzero [dx,dy,dz] with integer mm in [-300,300]")
+            height += delta[2]
+            if not 0 <= height <= 300:
+                raise AgentError("invalid_path", "Keep the object 0 to 300 mm above its support")
+        if height:
+            raise AgentError("unsupported_release", "Return to the original support height before release")
+        if not isinstance(self.alignments, tuple):
+            raise AgentError("invalid_path", "Alignment constraints must be immutable")
+        last = 0
+        for rule in self.alignments:
+            if (not isinstance(rule, AxisAlignment) or not last < rule.step <= len(self.moves_mm)
+                    or rule.landmark_id == self.object_id
+                    or any(d for i, d in enumerate(self.moves_mm[rule.step - 1]) if i != "xy".index(rule.axis))):
+                raise AgentError("invalid_path", "An alignment must move one axis toward a different landmark")
+            last = rule.step
 
 
 @dataclass(frozen=True)
@@ -182,7 +267,7 @@ class Action:
 class PreparedPlan:
     plan_id: str
     session_id: str
-    request: SkillRequest
+    request: SkillRequest | MotionRequest
     world: WorldState
     created_monotonic_s: float
     actions: tuple[Action, ...]

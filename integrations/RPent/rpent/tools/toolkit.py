@@ -139,6 +139,11 @@ class Toolkit:
     :meth:`close` to release robot-side primitives / servers at the end of the run.
     """
 
+    # Planners that add an artifact reader must respect restricted tool menus.
+    allow_image_lookup: bool = True
+    # Optional zero-argument read performed before the first batch API request.
+    initial_observation_tool: str | None = None
+
     def __init__(
         self,
         *,

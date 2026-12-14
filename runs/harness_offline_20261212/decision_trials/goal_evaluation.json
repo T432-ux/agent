@@ -1,0 +1,2053 @@
+{
+  "schema_version": "g1-run-evaluation-v1",
+  "unique_runs": 21,
+  "groups": [
+    {
+      "conditions": {
+        "scenario_key": "f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:rpent-offline-e2e",
+        "reasoning_effort": "high",
+        "max_turns": 4,
+        "timeout_s": 30,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": "auto_roles",
+        "max_tokens": 8192,
+        "no_images": true,
+        "cameras": false,
+        "tool_image_budget": null,
+        "mock_fault": null
+      },
+      "runs": 3,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 0,
+      "runs_with_verified_final_task": 3,
+      "finish_statuses": {
+        "success": 3
+      },
+      "pick_place": {
+        "calls": 3,
+        "executions": 3,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 3,
+        "first_verified": 3,
+        "any_verified": 3,
+        "last_verified": 3,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 3,
+          "p50": 3397.734,
+          "p95": 3470.389
+        },
+        "tool_union_ms": {
+          "n": 3,
+          "p50": 887.512,
+          "p95": 901.314
+        },
+        "unattributed_ms": {
+          "n": 3,
+          "p50": 2454.816,
+          "p95": 2546.323
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 3,
+          "p50": 2093.977,
+          "p95": 2201.07
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 3,
+          "p50": 28.128,
+          "p95": 33.883
+        },
+        "tool_text_bytes": {
+          "n": 3,
+          "p50": 2566,
+          "p95": 2567
+        },
+        "tool_image_bytes": {
+          "n": 3,
+          "p50": 0,
+          "p95": 0
+        },
+        "turns_used": {
+          "n": 3,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 3,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 3,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_output_tokens": {
+          "n": 3,
+          "p50": 2,
+          "p95": 2
+        }
+      },
+      "per_api_request": {
+        "model_ms": {
+          "n": 6,
+          "p50": 18.7035,
+          "p95": 31.695
+        },
+        "cycle_ms": {
+          "n": 6,
+          "p50": 464.076,
+          "p95": 916.015
+        },
+        "tool_images_in_context": {
+          "n": 6,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_image_bytes_in_context": {
+          "n": 6,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "omitted_tool_images": {
+          "n": 6,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 6,
+          "p50": 18.7035,
+          "p95": 31.695
+        },
+        "non_finish_response_ms": {
+          "n": 3,
+          "p50": 26.14,
+          "p95": 31.695
+        }
+      },
+      "per_tool": {
+        "finish": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 19.182,
+            "p95": 19.736
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 241,
+            "p95": 241
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "run_pick_place": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 868.481,
+            "p95": 882.132
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 2325,
+            "p95": 2326
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 3,
+          "p50": 13.012,
+          "p95": 13.553
+        },
+        "first_command_ms": {
+          "n": 3,
+          "p50": 47.429,
+          "p95": 48.438
+        },
+        "executor_ms": {
+          "n": 3,
+          "p50": 685.18,
+          "p95": 698.527
+        },
+        "command_count": {
+          "n": 3,
+          "p50": 9,
+          "p95": 9
+        },
+        "verification_pending": {
+          "n": 3,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "part_17",
+          "target_id": "tray_A"
+        },
+        "runs": 3,
+        "verified_runs": 3,
+        "outcomes": {
+          "verified_first": 3
+        },
+        "by_run": {
+          "ed81304f165f4f0ab914a43cf17c3a2c": "verified_first",
+          "85eaf82a1d0143468b855c46d61930db": "verified_first",
+          "baeff931e1624dcaa9c551506346f6a7": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "verified_wall_ms": {
+          "n": 3,
+          "p50": 3397.734,
+          "p95": 3470.389
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 3373.528667,
+          "total_input_tokens": 2.0,
+          "total_output_tokens": 2.0
+        }
+      }
+    },
+    {
+      "conditions": {
+        "scenario_key": "f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:rpent-offline-e2e",
+        "reasoning_effort": "high",
+        "max_turns": 4,
+        "timeout_s": 30,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": "corrected",
+        "max_tokens": 8192,
+        "no_images": true,
+        "cameras": false,
+        "tool_image_budget": null,
+        "mock_fault": null
+      },
+      "runs": 3,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 0,
+      "runs_with_verified_final_task": 3,
+      "finish_statuses": {
+        "success": 3
+      },
+      "pick_place": {
+        "calls": 6,
+        "executions": 3,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 3,
+        "first_verified": 3,
+        "any_verified": 3,
+        "last_verified": 3,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 3,
+          "p50": 3417.278,
+          "p95": 3418.392
+        },
+        "tool_union_ms": {
+          "n": 3,
+          "p50": 902.194,
+          "p95": 937.959
+        },
+        "unattributed_ms": {
+          "n": 3,
+          "p50": 2425.662,
+          "p95": 2456.607
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 3,
+          "p50": 2066.543,
+          "p95": 2099.849
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 3,
+          "p50": 44.601,
+          "p95": 50.177
+        },
+        "tool_text_bytes": {
+          "n": 3,
+          "p50": 4023,
+          "p95": 4025
+        },
+        "tool_image_bytes": {
+          "n": 3,
+          "p50": 0,
+          "p95": 0
+        },
+        "turns_used": {
+          "n": 3,
+          "p50": 4,
+          "p95": 4
+        },
+        "tool_calls": {
+          "n": 3,
+          "p50": 4,
+          "p95": 4
+        },
+        "total_input_tokens": {
+          "n": 3,
+          "p50": 4,
+          "p95": 4
+        },
+        "total_output_tokens": {
+          "n": 3,
+          "p50": 4,
+          "p95": 4
+        }
+      },
+      "per_api_request": {
+        "model_ms": {
+          "n": 12,
+          "p50": 10.78,
+          "p95": 28.404
+        },
+        "cycle_ms": {
+          "n": 12,
+          "p50": 47.142,
+          "p95": 877.999
+        },
+        "tool_images_in_context": {
+          "n": 12,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_image_bytes_in_context": {
+          "n": 12,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "omitted_tool_images": {
+          "n": 12,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 12,
+          "p50": 10.78,
+          "p95": 28.404
+        },
+        "non_finish_response_ms": {
+          "n": 9,
+          "p50": 11.359,
+          "p95": 28.404
+        }
+      },
+      "per_tool": {
+        "finish": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 19.716,
+            "p95": 20.149
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 241,
+            "p95": 241
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "inspect_pick_place": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 0.872,
+            "p95": 0.884
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 236,
+            "p95": 236
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "run_pick_place": {
+          "calls": 6,
+          "failed": 3,
+          "stale": 0,
+          "ms": {
+            "n": 6,
+            "p50": 439.718,
+            "p95": 865.858
+          },
+          "text_bytes": {
+            "n": 6,
+            "p50": 1773.5,
+            "p95": 2326
+          },
+          "image_bytes": {
+            "n": 6,
+            "p50": 0.0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 3,
+          "p50": 12.567,
+          "p95": 12.623
+        },
+        "first_command_ms": {
+          "n": 3,
+          "p50": 47.809,
+          "p95": 48.158
+        },
+        "executor_ms": {
+          "n": 3,
+          "p50": 680.136,
+          "p95": 701.943
+        },
+        "command_count": {
+          "n": 3,
+          "p50": 9,
+          "p95": 9
+        },
+        "verification_pending": {
+          "n": 3,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {
+        "ambiguous_intent": 3
+      },
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "part_17",
+          "target_id": "tray_A"
+        },
+        "runs": 3,
+        "verified_runs": 3,
+        "outcomes": {
+          "verified_first": 3
+        },
+        "by_run": {
+          "9d6ae26f7ab8498089543e567d65bb36": "verified_first",
+          "1ec0da6ec5d742baa23ef77261514f63": "verified_first",
+          "1fcd668d85e14b09b2f50301e944ef66": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "verified_wall_ms": {
+          "n": 3,
+          "p50": 3417.278,
+          "p95": 3418.392
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 4.0,
+          "wall_ms": 3359.923333,
+          "total_input_tokens": 4.0,
+          "total_output_tokens": 4.0
+        }
+      }
+    },
+    {
+      "conditions": {
+        "scenario_key": "f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:rpent-offline-e2e",
+        "reasoning_effort": "high",
+        "max_turns": 4,
+        "timeout_s": 30,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": "delayed_grasp_evidence",
+        "max_tokens": 8192,
+        "no_images": true,
+        "cameras": false,
+        "tool_image_budget": null,
+        "mock_fault": "delayed_grasp_evidence"
+      },
+      "runs": 3,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 0,
+      "runs_with_verified_final_task": 3,
+      "finish_statuses": {
+        "success": 3
+      },
+      "pick_place": {
+        "calls": 3,
+        "executions": 3,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 3,
+        "first_verified": 3,
+        "any_verified": 3,
+        "last_verified": 3,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 3,
+          "p50": 3310.81,
+          "p95": 3488.41
+        },
+        "tool_union_ms": {
+          "n": 3,
+          "p50": 927.868,
+          "p95": 931.899
+        },
+        "unattributed_ms": {
+          "n": 3,
+          "p50": 2349.369,
+          "p95": 2515.779
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 3,
+          "p50": 2005.825,
+          "p95": 2176.949
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 3,
+          "p50": 29.389,
+          "p95": 32.195
+        },
+        "tool_text_bytes": {
+          "n": 3,
+          "p50": 2567,
+          "p95": 2568
+        },
+        "tool_image_bytes": {
+          "n": 3,
+          "p50": 0,
+          "p95": 0
+        },
+        "turns_used": {
+          "n": 3,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 3,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 3,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_output_tokens": {
+          "n": 3,
+          "p50": 2,
+          "p95": 2
+        }
+      },
+      "per_api_request": {
+        "model_ms": {
+          "n": 6,
+          "p50": 17.7755,
+          "p95": 29.603
+        },
+        "cycle_ms": {
+          "n": 6,
+          "p50": 454.6095,
+          "p95": 945.68
+        },
+        "tool_images_in_context": {
+          "n": 6,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_image_bytes_in_context": {
+          "n": 6,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "omitted_tool_images": {
+          "n": 6,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 6,
+          "p50": 17.7755,
+          "p95": 29.603
+        },
+        "non_finish_response_ms": {
+          "n": 3,
+          "p50": 27.042,
+          "p95": 29.603
+        }
+      },
+      "per_tool": {
+        "finish": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 18.422,
+            "p95": 19.183
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 241,
+            "p95": 241
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "run_pick_place": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 908.685,
+            "p95": 913.485
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 2326,
+            "p95": 2327
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 3,
+          "p50": 12.87,
+          "p95": 15.13
+        },
+        "first_command_ms": {
+          "n": 3,
+          "p50": 47.442,
+          "p95": 52.135
+        },
+        "executor_ms": {
+          "n": 3,
+          "p50": 726.294,
+          "p95": 735.724
+        },
+        "command_count": {
+          "n": 3,
+          "p50": 9,
+          "p95": 9
+        },
+        "verification_pending": {
+          "n": 3,
+          "p50": 1,
+          "p95": 1
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "part_17",
+          "target_id": "tray_A"
+        },
+        "runs": 3,
+        "verified_runs": 3,
+        "outcomes": {
+          "verified_first": 3
+        },
+        "by_run": {
+          "324a0ffa58494356aba8920eaf1acb55": "verified_first",
+          "47236ee1db5941789243121dce8a939c": "verified_first",
+          "f79ded617f664a95b4724d14f2a6e0a3": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "verified_wall_ms": {
+          "n": 3,
+          "p50": 3310.81,
+          "p95": 3488.41
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 3350.860333,
+          "total_input_tokens": 2.0,
+          "total_output_tokens": 2.0
+        }
+      }
+    },
+    {
+      "conditions": {
+        "scenario_key": "f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:rpent-offline-e2e",
+        "reasoning_effort": "high",
+        "max_turns": 4,
+        "timeout_s": 30,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": "grasp_miss",
+        "max_tokens": 8192,
+        "no_images": true,
+        "cameras": false,
+        "tool_image_budget": null,
+        "mock_fault": "grasp_miss"
+      },
+      "runs": 3,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 0,
+      "runs_with_verified_final_task": 0,
+      "finish_statuses": {
+        "stuck": 3
+      },
+      "pick_place": {
+        "calls": 3,
+        "executions": 3,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 3,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 759.783
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 3,
+          "p50": 3006.964,
+          "p95": 3022.615
+        },
+        "tool_union_ms": {
+          "n": 3,
+          "p50": 454.88,
+          "p95": 472.38
+        },
+        "unattributed_ms": {
+          "n": 3,
+          "p50": 2497.61,
+          "p95": 2540.053
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 3,
+          "p50": 2158.48,
+          "p95": 2190.586
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 3,
+          "p50": 28.908,
+          "p95": 28.965
+        },
+        "tool_text_bytes": {
+          "n": 3,
+          "p50": 2599,
+          "p95": 2600
+        },
+        "tool_image_bytes": {
+          "n": 3,
+          "p50": 0,
+          "p95": 0
+        },
+        "turns_used": {
+          "n": 3,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 3,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 3,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_output_tokens": {
+          "n": 3,
+          "p50": 2,
+          "p95": 2
+        }
+      },
+      "per_api_request": {
+        "model_ms": {
+          "n": 6,
+          "p50": 18.09,
+          "p95": 26.746
+        },
+        "cycle_ms": {
+          "n": 6,
+          "p50": 243.4745,
+          "p95": 482.277
+        },
+        "tool_images_in_context": {
+          "n": 6,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_image_bytes_in_context": {
+          "n": 6,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "omitted_tool_images": {
+          "n": 6,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 6,
+          "p50": 18.09,
+          "p95": 26.746
+        },
+        "non_finish_response_ms": {
+          "n": 3,
+          "p50": 26.391,
+          "p95": 26.746
+        }
+      },
+      "per_tool": {
+        "finish": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 19.011,
+            "p95": 20.111
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 240,
+            "p95": 240
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "run_pick_place": {
+          "calls": 3,
+          "failed": 3,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 435.873,
+            "p95": 453.369
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 2359,
+            "p95": 2360
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 3,
+          "p50": 13.771,
+          "p95": 14.34
+        },
+        "first_command_ms": {
+          "n": 3,
+          "p50": 51.042,
+          "p95": 53.458
+        },
+        "executor_ms": {
+          "n": 3,
+          "p50": 246.557,
+          "p95": 268.366
+        },
+        "command_count": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        },
+        "verification_pending": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        }
+      },
+      "interrupted_stages": {
+        "close_and_verify": 3
+      },
+      "execution_errors": {
+        "predicate_failed": 3
+      },
+      "tool_error_codes": {
+        "predicate_failed": 3
+      },
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "part_17",
+          "target_id": "tray_A"
+        },
+        "runs": 3,
+        "verified_runs": 0,
+        "outcomes": {
+          "not_verified": 3
+        },
+        "by_run": {
+          "bfefdb0656e041d2ac28f3e73df682a1": "not_verified",
+          "ea75defcef2746f0a429f43cd602fb2d": "not_verified",
+          "8123f457873b477bbae32598e258fadd": "not_verified"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "verified_wall_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": null,
+          "wall_ms": null,
+          "total_input_tokens": null,
+          "total_output_tokens": null
+        }
+      }
+    },
+    {
+      "conditions": {
+        "scenario_key": "f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:rpent-offline-e2e",
+        "reasoning_effort": "high",
+        "max_turns": 4,
+        "timeout_s": 30,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": "inspect_pick_place",
+        "max_tokens": 8192,
+        "no_images": true,
+        "cameras": false,
+        "tool_image_budget": null,
+        "mock_fault": null
+      },
+      "runs": 3,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 0,
+      "runs_with_verified_final_task": 3,
+      "finish_statuses": {
+        "success": 3
+      },
+      "pick_place": {
+        "calls": 3,
+        "executions": 3,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 3,
+        "first_verified": 3,
+        "any_verified": 3,
+        "last_verified": 3,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 3,
+          "p50": 3358.047,
+          "p95": 3511.582
+        },
+        "tool_union_ms": {
+          "n": 3,
+          "p50": 864.979,
+          "p95": 878.819
+        },
+        "unattributed_ms": {
+          "n": 3,
+          "p50": 2449.369,
+          "p95": 2568.609
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 3,
+          "p50": 2108.31,
+          "p95": 2208.428
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 3,
+          "p50": 40.589,
+          "p95": 65.58
+        },
+        "tool_text_bytes": {
+          "n": 3,
+          "p50": 2803,
+          "p95": 2803
+        },
+        "tool_image_bytes": {
+          "n": 3,
+          "p50": 0,
+          "p95": 0
+        },
+        "turns_used": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        },
+        "tool_calls": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        },
+        "total_input_tokens": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        },
+        "total_output_tokens": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        }
+      },
+      "per_api_request": {
+        "model_ms": {
+          "n": 9,
+          "p50": 10.613,
+          "p95": 41.88
+        },
+        "cycle_ms": {
+          "n": 9,
+          "p50": 32.944,
+          "p95": 872.914
+        },
+        "tool_images_in_context": {
+          "n": 9,
+          "p50": 0,
+          "p95": 0
+        },
+        "tool_image_bytes_in_context": {
+          "n": 9,
+          "p50": 0,
+          "p95": 0
+        },
+        "omitted_tool_images": {
+          "n": 9,
+          "p50": 0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 9,
+          "p50": 10.613,
+          "p95": 41.88
+        },
+        "non_finish_response_ms": {
+          "n": 6,
+          "p50": 18.0345,
+          "p95": 41.88
+        }
+      },
+      "per_tool": {
+        "finish": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 20.36,
+            "p95": 20.426
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 241,
+            "p95": 241
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "inspect_pick_place": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 0.781,
+            "p95": 1.006
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 236,
+            "p95": 236
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "run_pick_place": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 844.75,
+            "p95": 857.453
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 2326,
+            "p95": 2326
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 3,
+          "p50": 12.498,
+          "p95": 12.575
+        },
+        "first_command_ms": {
+          "n": 3,
+          "p50": 47.367,
+          "p95": 47.71
+        },
+        "executor_ms": {
+          "n": 3,
+          "p50": 667.288,
+          "p95": 682.546
+        },
+        "command_count": {
+          "n": 3,
+          "p50": 9,
+          "p95": 9
+        },
+        "verification_pending": {
+          "n": 3,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "part_17",
+          "target_id": "tray_A"
+        },
+        "runs": 3,
+        "verified_runs": 3,
+        "outcomes": {
+          "verified_first": 3
+        },
+        "by_run": {
+          "c35d00a991b741d38534adcdaab20de0": "verified_first",
+          "5810e22d1fd64ee08a2018bd454f9c5a": "verified_first",
+          "b998e6e543e74d069eda9e21be0d158d": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "verified_wall_ms": {
+          "n": 3,
+          "p50": 3358.047,
+          "p95": 3511.582
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 3.0,
+          "wall_ms": 3400.731,
+          "total_input_tokens": 3.0,
+          "total_output_tokens": 3.0
+        }
+      }
+    },
+    {
+      "conditions": {
+        "scenario_key": "f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:rpent-offline-e2e",
+        "reasoning_effort": "high",
+        "max_turns": 4,
+        "timeout_s": 30,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": "observe_scene",
+        "max_tokens": 8192,
+        "no_images": true,
+        "cameras": false,
+        "tool_image_budget": null,
+        "mock_fault": null
+      },
+      "runs": 3,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 0,
+      "runs_with_verified_final_task": 3,
+      "finish_statuses": {
+        "success": 3
+      },
+      "pick_place": {
+        "calls": 3,
+        "executions": 3,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 3,
+        "first_verified": 3,
+        "any_verified": 3,
+        "last_verified": 3,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 3,
+          "p50": 3269.787,
+          "p95": 4716.55
+        },
+        "tool_union_ms": {
+          "n": 3,
+          "p50": 866.792,
+          "p95": 940.132
+        },
+        "unattributed_ms": {
+          "n": 3,
+          "p50": 2373.82,
+          "p95": 3727.124
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 3,
+          "p50": 2041.332,
+          "p95": 3262.367
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 3,
+          "p50": 43.624,
+          "p95": 46.349
+        },
+        "tool_text_bytes": {
+          "n": 3,
+          "p50": 3683,
+          "p95": 3683
+        },
+        "tool_image_bytes": {
+          "n": 3,
+          "p50": 0,
+          "p95": 0
+        },
+        "turns_used": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        },
+        "tool_calls": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        },
+        "total_input_tokens": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        },
+        "total_output_tokens": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        }
+      },
+      "per_api_request": {
+        "model_ms": {
+          "n": 9,
+          "p50": 11.191,
+          "p95": 27.068
+        },
+        "cycle_ms": {
+          "n": 9,
+          "p50": 31.711,
+          "p95": 933.327
+        },
+        "tool_images_in_context": {
+          "n": 9,
+          "p50": 0,
+          "p95": 0
+        },
+        "tool_image_bytes_in_context": {
+          "n": 9,
+          "p50": 0,
+          "p95": 0
+        },
+        "omitted_tool_images": {
+          "n": 9,
+          "p50": 0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 9,
+          "p50": 11.191,
+          "p95": 27.068
+        },
+        "non_finish_response_ms": {
+          "n": 6,
+          "p50": 17.3855,
+          "p95": 27.068
+        }
+      },
+      "per_tool": {
+        "finish": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 18.765,
+            "p95": 19.464
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 241,
+            "p95": 241
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "observe_scene": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 1.024,
+            "p95": 1.362
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 1116,
+            "p95": 1116
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "run_pick_place": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 846.535,
+            "p95": 920.344
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 2326,
+            "p95": 2326
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 3,
+          "p50": 12.892,
+          "p95": 13.899
+        },
+        "first_command_ms": {
+          "n": 3,
+          "p50": 47.253,
+          "p95": 51.364
+        },
+        "executor_ms": {
+          "n": 3,
+          "p50": 671.105,
+          "p95": 734.017
+        },
+        "command_count": {
+          "n": 3,
+          "p50": 9,
+          "p95": 9
+        },
+        "verification_pending": {
+          "n": 3,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "part_17",
+          "target_id": "tray_A"
+        },
+        "runs": 3,
+        "verified_runs": 3,
+        "outcomes": {
+          "verified_first": 3
+        },
+        "by_run": {
+          "04ac0eb201a8445682bcf06a09c1a0f6": "verified_first",
+          "865f0f5937f545798af4c2206f935bb7": "verified_first",
+          "db67aeb0004e40d7a2a0d94e0b024130": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "verified_wall_ms": {
+          "n": 3,
+          "p50": 3269.787,
+          "p95": 4716.55
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 3.0,
+          "wall_ms": 3743.616333,
+          "total_input_tokens": 3.0,
+          "total_output_tokens": 3.0
+        }
+      }
+    },
+    {
+      "conditions": {
+        "scenario_key": "f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:rpent-offline-e2e",
+        "reasoning_effort": "high",
+        "max_turns": 4,
+        "timeout_s": 30,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": "rejected",
+        "max_tokens": 8192,
+        "no_images": true,
+        "cameras": false,
+        "tool_image_budget": null,
+        "mock_fault": null
+      },
+      "runs": 3,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 3,
+      "runs_with_verified_final_task": 0,
+      "finish_statuses": {
+        "stuck": 3
+      },
+      "pick_place": {
+        "calls": 3,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 3,
+          "p50": 2507.44,
+          "p95": 2507.559
+        },
+        "tool_union_ms": {
+          "n": 3,
+          "p50": 72.327,
+          "p95": 75.818
+        },
+        "unattributed_ms": {
+          "n": 3,
+          "p50": 2387.392,
+          "p95": 2391.834
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 3,
+          "p50": 2054.483,
+          "p95": 2057.752
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 3,
+          "p50": 41.79,
+          "p95": 43.411
+        },
+        "tool_text_bytes": {
+          "n": 3,
+          "p50": 1698,
+          "p95": 1698
+        },
+        "tool_image_bytes": {
+          "n": 3,
+          "p50": 0,
+          "p95": 0
+        },
+        "turns_used": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        },
+        "tool_calls": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        },
+        "total_input_tokens": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        },
+        "total_output_tokens": {
+          "n": 3,
+          "p50": 3,
+          "p95": 3
+        }
+      },
+      "per_api_request": {
+        "model_ms": {
+          "n": 9,
+          "p50": 10.143,
+          "p95": 25.136
+        },
+        "cycle_ms": {
+          "n": 9,
+          "p50": 31.29,
+          "p95": 65.715
+        },
+        "tool_images_in_context": {
+          "n": 9,
+          "p50": 0,
+          "p95": 0
+        },
+        "tool_image_bytes_in_context": {
+          "n": 9,
+          "p50": 0,
+          "p95": 0
+        },
+        "omitted_tool_images": {
+          "n": 9,
+          "p50": 0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 9,
+          "p50": 10.143,
+          "p95": 25.136
+        },
+        "non_finish_response_ms": {
+          "n": 6,
+          "p50": 16.724,
+          "p95": 25.136
+        }
+      },
+      "per_tool": {
+        "finish": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 19.72,
+            "p95": 21.265
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 240,
+            "p95": 240
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "inspect_pick_place": {
+          "calls": 3,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 0.843,
+            "p95": 0.956
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 236,
+            "p95": 236
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "run_pick_place": {
+          "calls": 3,
+          "failed": 3,
+          "stale": 0,
+          "ms": {
+            "n": 3,
+            "p50": 52.709,
+            "p95": 53.711
+          },
+          "text_bytes": {
+            "n": 3,
+            "p50": 1222,
+            "p95": 1222
+          },
+          "image_bytes": {
+            "n": 3,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_command_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "executor_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "command_count": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "verification_pending": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {
+        "ambiguous_intent": 3
+      },
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "part_17",
+          "target_id": "tray_A"
+        },
+        "runs": 3,
+        "verified_runs": 0,
+        "outcomes": {
+          "no_execution": 3
+        },
+        "by_run": {
+          "76f4155e654f4175bf84f4d35d403395": "no_execution",
+          "927da70e00864dc89fbb0c692dbaa482": "no_execution",
+          "68a04e4306364b83bc6d6c6b20ac416f": "no_execution"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "verified_wall_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": null,
+          "wall_ms": null,
+          "total_input_tokens": null,
+          "total_output_tokens": null
+        }
+      }
+    }
+  ]
+}

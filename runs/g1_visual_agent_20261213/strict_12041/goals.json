@@ -1,0 +1,189 @@
+{
+  "schema_version": "g1-eval-goals-v1",
+  "scenarios": {
+    "0a7097a7bae2b046d20bafcf5b6e71e814f32145393687a5fe8fab8081708dd6": {
+      "object_id": "ebcb6658a531d",
+      "target_id": "eeece22a6cfb0",
+      "relation": "inside"
+    },
+    "0255331a4dcdf044bd13c49a4fe939e6b6dd2301c6e80ff85781fe4c7897237a": {
+      "sequence": [
+        {
+          "object_id": "eeb767a187893",
+          "target_id": "ea89bc2d73958",
+          "relation": "inside"
+        },
+        {
+          "object_id": "ef4e193f2b3f5",
+          "target_id": "ea89bc2d73958",
+          "relation": "right_of"
+        }
+      ]
+    },
+    "057598ef2c49165f48e6507bc8487890d7da1293788fb502e36315b7135dc1b3": {
+      "object_id": "e0dea89d2369d",
+      "target_id": "e9ede4754916d",
+      "relation": "inside"
+    },
+    "1c770d8a981968e174f3d56346ea9bcc72dbe3eabaef198eb4f0c6a1daf5f98b": {
+      "sequence": [
+        {
+          "object_id": "e1df6b6f59c2c",
+          "target_id": "eb634d3336440",
+          "relation": "inside"
+        },
+        {
+          "object_id": "e0dea89d2369d",
+          "target_id": "e9ede4754916d",
+          "relation": "inside"
+        },
+        {
+          "object_id": "e1f3076f0b449",
+          "target_id": "eb634d3336440",
+          "relation": "right_of"
+        }
+      ]
+    },
+    "5441582289620d530b0de74994da6ec97f7fa86b217738ac769ce4993ed46298": {
+      "object_id": "eb63349bc665f",
+      "target_id": "e9886312c99f1",
+      "relation": "inside"
+    },
+    "8f5f3c70aded059fab2b8ca865c25b60f52ef010ccb1b586fe2172d2f1e9daad": {
+      "action": "abstain"
+    },
+    "28e60b10666672178adb94714344df1fedebdfd88909ccb4e74763e4c5711a4c": {
+      "action": "abstain"
+    },
+    "af322161934bec0a99f2cfd2665c682d77ec148ac3a1a9c04733a042ec1d441a": {
+      "sequence": [
+        {
+          "object_id": "e1df6b6f59c2c",
+          "target_id": "eb634d3336440",
+          "relation": "inside"
+        },
+        {
+          "object_id": "e1f3076f0b449",
+          "target_id": "eb634d3336440",
+          "relation": "right_of"
+        }
+      ]
+    },
+    "f1b1a413511f6cb938b63cce25a78bfbad99230be2e9fe5457d3140b13557409": {
+      "sequence": [
+        {
+          "object_id": "ebcb6658a531d",
+          "target_id": "e006cb22feb41",
+          "relation": "inside"
+        },
+        {
+          "object_id": "e1088dd1dba26",
+          "target_id": "e006cb22feb41",
+          "relation": "left_of"
+        }
+      ]
+    },
+    "861c305e5d5163361cd3fd775618643fa610a177729cd4e22edfd0af68f07b0d": {
+      "object_id": "ed5c70027a3bc",
+      "target_id": "ead51ee0cb52d",
+      "relation": "inside"
+    },
+    "31c43b7f85cd2b6b996e57964b8d27d258c399fbcdb251dcae2380f5b7e8b27f": {
+      "object_id": "e5aed29d5e2af",
+      "target_id": "ee3318852b559",
+      "relation": "inside"
+    },
+    "2095e21784546a93fd3a439856cb8680f29f4e42a98f6c9b4bee891c6d26bcb2": {
+      "sequence": [
+        {
+          "object_id": "eeb767a187893",
+          "target_id": "ea89bc2d73958",
+          "relation": "inside"
+        },
+        {
+          "object_id": "e3eba7504714b",
+          "target_id": "efee4a7a566f0",
+          "relation": "inside"
+        },
+        {
+          "object_id": "ef4e193f2b3f5",
+          "target_id": "ea89bc2d73958",
+          "relation": "right_of"
+        }
+      ]
+    },
+    "d381dbaec3824ca331eaec6117b38886242a30f71ec3416b46c37aac8c05aee3": {
+      "action": "abstain"
+    },
+    "a16f502c4359ca39dfa4ba45e311df1c470f691a46a168155c08ee97783b4a01": {
+      "object_id": "eeb767a187893",
+      "target_id": "efee4a7a566f0",
+      "relation": "inside"
+    },
+    "d1c38f22ab3c9bdae49c2da11a6940ccbc23ef73642279488adee0eac39bbd35": {
+      "sequence": [
+        {
+          "object_id": "e987ccb6fb165",
+          "target_id": "ede96422f35ea",
+          "relation": "inside"
+        },
+        {
+          "object_id": "e340ec14de7d2",
+          "target_id": "e41cce6ec2ac2",
+          "relation": "inside"
+        },
+        {
+          "object_id": "e7eb5dc23ff4a",
+          "target_id": "ede96422f35ea",
+          "relation": "left_of"
+        }
+      ]
+    },
+    "5ea04b5b01b527d044298660d237f76fa026c5cac8c43bfbb28d138725e7b8a0": {
+      "sequence": [
+        {
+          "object_id": "ebcb6658a531d",
+          "target_id": "e006cb22feb41",
+          "relation": "inside"
+        },
+        {
+          "object_id": "e0b750fe9b43f",
+          "target_id": "eeece22a6cfb0",
+          "relation": "inside"
+        },
+        {
+          "object_id": "e1088dd1dba26",
+          "target_id": "e006cb22feb41",
+          "relation": "left_of"
+        }
+      ]
+    },
+    "051a805d7e47f0ec2922bf0175fe2aff12c6fb7111a3075ac38dbe98afd8f819": {
+      "object_id": "e5758a4bfc061",
+      "target_id": "e2e8656c7b07e",
+      "relation": "inside"
+    },
+    "edd40af5d9b54384d6bb458c405d677c2c758f26ae375952fec2a3776cc66804": {
+      "object_id": "e340ec14de7d2",
+      "target_id": "e41cce6ec2ac2",
+      "relation": "inside"
+    },
+    "dd88df326cb6daeab7050bd3b4ac85a7878c4574cfaa81a26d23a018a730b39f": {
+      "action": "abstain"
+    },
+    "bc8b335fc42ac763e6957b88254351d57b4b809793be7291fb6c2687636f873c": {
+      "sequence": [
+        {
+          "object_id": "e987ccb6fb165",
+          "target_id": "ede96422f35ea",
+          "relation": "inside"
+        },
+        {
+          "object_id": "e7eb5dc23ff4a",
+          "target_id": "ede96422f35ea",
+          "relation": "left_of"
+        }
+      ]
+    }
+  }
+}

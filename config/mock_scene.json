@@ -1,0 +1,7 @@
+{
+  "schema_version": "g1-mock-scene-v1",
+  "entities": [
+    {"entity_id": "bread", "kind": "graspable", "aliases": ["面包"], "position_m": [0.42, 0.22, 0.12], "size_m": [0.09, 0.05, 0.04]},
+    {"entity_id": "green_box", "kind": "container", "aliases": ["绿色盒子", "绿盒", "绿盒子"], "position_m": [0.48, 0.4, 0.13], "size_m": [0.2, 0.16, 0.12]}
+  ]
+}

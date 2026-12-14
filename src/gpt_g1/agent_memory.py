@@ -13,7 +13,7 @@ import os
 from pathlib import Path
 import tempfile
 
-from .agent_contracts import AgentError, SKILL_ID, TERMINAL, digest, identifier
+from .agent_contracts import AgentError, MOTION_ID, SKILL_ID, TERMINAL, digest, identifier
 
 
 def write_json(path: Path, value: dict) -> None:
@@ -110,7 +110,8 @@ class MemoryStore:
             stages, failures, timing = episode.get("stage_annotations"), episode.get("failure_cases"), episode.get("timing")
             if not episode.get("source_evidence") or not isinstance(stages, list) or not isinstance(failures, list):
                 raise AgentError("invalid_episode", "Demonstration requires source evidence, annotations and failure cases")
-        if (skill_id not in {SKILL_ID, "g1.sequence.left.v1", "g1.sequence.right.v1"}
+        if (skill_id not in {SKILL_ID, MOTION_ID, "g1.sequence.left.v1", "g1.sequence.right.v1"}
+                or (skill_id == MOTION_ID and (scope != "simulation_only" or schema != "g1-episode-v1"))
                 or not isinstance(identity, dict) or not identity):
             raise AgentError("invalid_episode", "Missing supported skill/version and model/calibration identity")
         try:
@@ -141,6 +142,15 @@ class MemoryStore:
                                     "physical_validation_trials": 0,
                                     "human_assisted": bool(interventions),
                                     "promotion": "Requires separate scoped evaluation; import never promotes"}}
+        if skill_id == MOTION_ID:
+            recipe = candidate["recipe_candidate"]
+            recipe["goal"] = "follow_relative_path_and_release"
+            recipe["stage_dependencies"][2:4] = [
+                {"stage": "follow_path", "requires": ["grasp_verified", "checked_path"]},
+                {"stage": "check_support", "requires": ["motion_step", "object_still_held"]}]
+            recipe["geometry_policy"] = "Recompute XYZ increments and support from a fresh scene. No replay."
+        elif episode.get("plan", {}).get("request", {}).get("relation") in ("left_of", "right_of"):
+            candidate["recipe_candidate"]["goal"] = "place_beside_landmark_and_withdraw"
         if schema == "g1-actuator-episode-v1" and not episode.get("plan", {}).get("manipulation"):
             candidate["recipe_candidate"] = {"goal": "finite_actuator_sequence",
                 "stage_dependencies": [{"stage": s["stage"], "requires": ["fresh_actuator_feedback"]} for s in stages],

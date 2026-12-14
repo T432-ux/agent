@@ -27,10 +27,11 @@ class FakeG1:
     """Responds with actual G1 message layouts, not semantic grasp booleans."""
     can_command = True
 
-    def __init__(self, *, freeze=None, follow=True, stop_ack=True):
+    def __init__(self, *, freeze=None, follow=True, stop_ack=True, initial_state=None):
         self.now, self.owner = 100.0, None
         self.cache = FeedbackCache(clock=lambda: self.now)
-        self.state = {k: copy.deepcopy(v["message"]) for k, v in recorded_state().items() if k in TOPICS}
+        initial = recorded_state() if initial_state is None else initial_state
+        self.state = {k: copy.deepcopy(v["message"]) for k, v in initial.items() if k in TOPICS}
         self.commands, self.pending = [], {}
         self.freeze, self.follow, self.stop_ack = freeze, follow, stop_ack
         self.advance(.02)

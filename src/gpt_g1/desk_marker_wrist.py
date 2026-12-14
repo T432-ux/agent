@@ -11,6 +11,7 @@ import numpy as np
 from scipy import ndimage
 
 from .g1_perception import CameraGeometry, deproject_depth_pixels, normalized_camera_points
+from .g1_surface import principal_axes
 
 ROOT = Path(__file__).resolve().parents[2]
 PROFILE = ROOT/'assets/g1/calibration_20261105_factory_reuse/hand_left.json'
@@ -88,8 +89,7 @@ def observe_marker(packet, *, profile=None, with_endpoint=True):
         raise ValueError('Insufficient current wrist marker depth')
     points = deproject_depth_pixels(uv[good], z[good], camera)
     for _ in range(3):
-        center = np.median(points, axis=0)
-        _, _, axes = np.linalg.svd(points-center, full_matrices=False)
+        center, axes = principal_axes(points)
         axis = axes[0]; axis *= 1 if axis[1] >= 0 else -1
         transverse = np.linalg.norm(np.cross(points-center, axis), axis=1)
         points = points[transverse < .005]
@@ -122,8 +122,7 @@ def observe_marker(packet, *, profile=None, with_endpoint=True):
         if more:
             original=points.copy();candidate=np.vstack([points,more]);count=len(candidate)
             for _ in range(3):
-                center=np.median(candidate,axis=0)
-                _,_,axes=np.linalg.svd(candidate-center,full_matrices=False)
+                center, axes = principal_axes(candidate)
                 axis=axes[0];axis*=1 if axis[1]>=0 else -1
                 candidate=candidate[np.linalg.norm(np.cross(candidate-center,axis),axis=1)<.005]
             if (len(candidate)<.75*count or

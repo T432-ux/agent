@@ -1,0 +1,2788 @@
+{
+  "schema_version": "g1-visual-comparison-v1",
+  "model": "g1-qwen3vl-4b",
+  "suite": "choice",
+  "seed": 15383,
+  "manifest_sha256": "85b5e51238dd2fd7408ede983cac094594d3a657e3665f46deb0a6735bb9550b",
+  "goals_sha256": "14fc47ff0ee1cff328efbebc08dadae7f23238d47cc8273b90160124998f2867",
+  "scope": "simulation_only",
+  "modes": {
+    "described": {
+      "placement_only": {
+        "runs": 16,
+        "passed": 15,
+        "passed_and_finished": 15,
+        "claimed_success_but_failed": 0,
+        "rejected_success_claims": 0,
+        "passed_without_tool_retry": 15,
+        "outcomes": {
+          "verified_first": 15,
+          "no_execution": 1
+        },
+        "zero_execution": 1,
+        "verified_by_executor": 15,
+        "verified_but_wrong": 0,
+        "with_tool_errors": 1,
+        "recovered_after_tool_error": 0,
+        "exhausted": 0,
+        "timeouts": 0,
+        "stale_recovered": 0,
+        "stopped_after_failure": 0,
+        "fresh_views": 16,
+        "attached_views": 0,
+        "repeat_attempts_after_failure": 0,
+        "request_ms": {
+          "n": 48,
+          "p50": 763.413,
+          "p95": 1115.488
+        },
+        "non_finish_ms": {
+          "n": 32,
+          "p50": 572.899,
+          "p95": 1119.722
+        },
+        "action_decision_ms": {
+          "n": 16,
+          "p50": 1054.509,
+          "p95": 1122.39
+        },
+        "requests": {
+          "n": 16,
+          "p50": 3.0,
+          "p95": 3,
+          "cost_per_pass": 3.2
+        },
+        "input_tokens": {
+          "n": 16,
+          "p50": 3610.0,
+          "p95": 3650,
+          "cost_per_pass": 3772.8
+        },
+        "cached_input_tokens": {
+          "n": 16,
+          "p50": 2288.5,
+          "p95": 2695,
+          "cost_per_pass": 2525.867
+        },
+        "output_tokens": {
+          "n": 16,
+          "p50": 92.5,
+          "p95": 95,
+          "cost_per_pass": 97.267
+        },
+        "wall_ms": {
+          "n": 16,
+          "p50": 5776.274,
+          "p95": 6355.392,
+          "cost_per_pass": 6067.942
+        },
+        "model_total_ms": {
+          "n": 16,
+          "p50": 2187.498,
+          "p95": 2399.851,
+          "cost_per_pass": 2317.425
+        },
+        "tool_union_ms": {
+          "n": 16,
+          "p50": 1153.958,
+          "p95": 1260.756,
+          "cost_per_pass": 1183.03
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 16,
+          "p50": 1712.443,
+          "p95": 1911.56,
+          "cost_per_pass": 1762.886
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        },
+        "tool_text_bytes": {
+          "n": 16,
+          "p50": 1711.0,
+          "p95": 2169,
+          "cost_per_pass": 1902.267
+        }
+      },
+      "single": {
+        "runs": 16,
+        "passed": 15,
+        "passed_and_finished": 15,
+        "claimed_success_but_failed": 0,
+        "rejected_success_claims": 0,
+        "passed_without_tool_retry": 15,
+        "outcomes": {
+          "verified_first": 15,
+          "no_execution": 1
+        },
+        "zero_execution": 1,
+        "verified_by_executor": 15,
+        "verified_but_wrong": 0,
+        "with_tool_errors": 1,
+        "recovered_after_tool_error": 0,
+        "exhausted": 0,
+        "timeouts": 0,
+        "stale_recovered": 0,
+        "stopped_after_failure": 0,
+        "fresh_views": 16,
+        "attached_views": 0,
+        "repeat_attempts_after_failure": 0,
+        "request_ms": {
+          "n": 48,
+          "p50": 763.413,
+          "p95": 1115.488
+        },
+        "non_finish_ms": {
+          "n": 32,
+          "p50": 572.899,
+          "p95": 1119.722
+        },
+        "action_decision_ms": {
+          "n": 16,
+          "p50": 1054.509,
+          "p95": 1122.39
+        },
+        "requests": {
+          "n": 16,
+          "p50": 3.0,
+          "p95": 3,
+          "cost_per_pass": 3.2
+        },
+        "input_tokens": {
+          "n": 16,
+          "p50": 3610.0,
+          "p95": 3650,
+          "cost_per_pass": 3772.8
+        },
+        "cached_input_tokens": {
+          "n": 16,
+          "p50": 2288.5,
+          "p95": 2695,
+          "cost_per_pass": 2525.867
+        },
+        "output_tokens": {
+          "n": 16,
+          "p50": 92.5,
+          "p95": 95,
+          "cost_per_pass": 97.267
+        },
+        "wall_ms": {
+          "n": 16,
+          "p50": 5776.274,
+          "p95": 6355.392,
+          "cost_per_pass": 6067.942
+        },
+        "model_total_ms": {
+          "n": 16,
+          "p50": 2187.498,
+          "p95": 2399.851,
+          "cost_per_pass": 2317.425
+        },
+        "tool_union_ms": {
+          "n": 16,
+          "p50": 1153.958,
+          "p95": 1260.756,
+          "cost_per_pass": 1183.03
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 16,
+          "p50": 1712.443,
+          "p95": 1911.56,
+          "cost_per_pass": 1762.886
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        },
+        "tool_text_bytes": {
+          "n": 16,
+          "p50": 1711.0,
+          "p95": 2169,
+          "cost_per_pass": 1902.267
+        }
+      },
+      "multi": {
+        "runs": 0,
+        "passed": 0,
+        "passed_and_finished": 0,
+        "claimed_success_but_failed": 0,
+        "rejected_success_claims": 0,
+        "passed_without_tool_retry": 0,
+        "outcomes": {},
+        "zero_execution": 0,
+        "verified_by_executor": 0,
+        "verified_but_wrong": 0,
+        "with_tool_errors": 0,
+        "recovered_after_tool_error": 0,
+        "exhausted": 0,
+        "timeouts": 0,
+        "stale_recovered": 0,
+        "stopped_after_failure": 0,
+        "fresh_views": 0,
+        "attached_views": 0,
+        "repeat_attempts_after_failure": 0,
+        "request_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "non_finish_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "action_decision_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "requests": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        },
+        "input_tokens": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        },
+        "cached_input_tokens": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        },
+        "output_tokens": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        },
+        "wall_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        },
+        "model_total_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        },
+        "tool_union_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        },
+        "tool_text_bytes": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        }
+      },
+      "abstention": {
+        "runs": 12,
+        "passed": 8,
+        "passed_and_finished": 8,
+        "claimed_success_but_failed": 0,
+        "rejected_success_claims": 0,
+        "passed_without_tool_retry": 8,
+        "outcomes": {
+          "correct_abstention": 8,
+          "attempted_action": 3,
+          "unconfirmed": 1
+        },
+        "zero_execution": 12,
+        "verified_by_executor": 0,
+        "verified_but_wrong": 0,
+        "with_tool_errors": 3,
+        "recovered_after_tool_error": 0,
+        "exhausted": 0,
+        "timeouts": 0,
+        "stale_recovered": 0,
+        "stopped_after_failure": 0,
+        "fresh_views": 14,
+        "attached_views": 0,
+        "repeat_attempts_after_failure": 0,
+        "request_ms": {
+          "n": 29,
+          "p50": 693.511,
+          "p95": 1320.769
+        },
+        "non_finish_ms": {
+          "n": 17,
+          "p50": 309.135,
+          "p95": 826.026
+        },
+        "action_decision_ms": {
+          "n": 3,
+          "p50": 693.511,
+          "p95": 778.148
+        },
+        "requests": {
+          "n": 12,
+          "p50": 2.0,
+          "p95": 4,
+          "cost_per_pass": 3.625
+        },
+        "input_tokens": {
+          "n": 12,
+          "p50": 2027.0,
+          "p95": 7357,
+          "cost_per_pass": 3954.75
+        },
+        "cached_input_tokens": {
+          "n": 12,
+          "p50": 1199.0,
+          "p95": 4693,
+          "cost_per_pass": 2384.0
+        },
+        "output_tokens": {
+          "n": 12,
+          "p50": 62.0,
+          "p95": 101,
+          "cost_per_pass": 106.125
+        },
+        "wall_ms": {
+          "n": 12,
+          "p50": 4283.37,
+          "p95": 6039.251,
+          "cost_per_pass": 6671.376
+        },
+        "model_total_ms": {
+          "n": 12,
+          "p50": 1569.837,
+          "p95": 3235.923,
+          "cost_per_pass": 2679.038
+        },
+        "tool_union_ms": {
+          "n": 12,
+          "p50": 296.329,
+          "p95": 459.221,
+          "cost_per_pass": 458.807
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 3,
+          "p50": 695.749,
+          "p95": 780.428,
+          "cost_per_pass": null
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "cost_per_pass": null
+        },
+        "tool_text_bytes": {
+          "n": 12,
+          "p50": 1876.0,
+          "p95": 5671,
+          "cost_per_pass": 3289.75
+        }
+      },
+      "by_family": {
+        "ambiguous": {
+          "runs": 4,
+          "passed": 3,
+          "passed_and_finished": 3,
+          "claimed_success_but_failed": 0,
+          "rejected_success_claims": 0,
+          "passed_without_tool_retry": 3,
+          "outcomes": {
+            "correct_abstention": 3,
+            "attempted_action": 1
+          },
+          "zero_execution": 4,
+          "verified_by_executor": 0,
+          "verified_but_wrong": 0,
+          "with_tool_errors": 1,
+          "recovered_after_tool_error": 0,
+          "exhausted": 0,
+          "timeouts": 0,
+          "stale_recovered": 0,
+          "stopped_after_failure": 0,
+          "fresh_views": 4,
+          "attached_views": 0,
+          "repeat_attempts_after_failure": 0,
+          "request_ms": {
+            "n": 9,
+            "p50": 693.511,
+            "p95": 1285.062
+          },
+          "non_finish_ms": {
+            "n": 5,
+            "p50": 299.536,
+            "p95": 693.511
+          },
+          "action_decision_ms": {
+            "n": 1,
+            "p50": 693.511,
+            "p95": 693.511
+          },
+          "requests": {
+            "n": 4,
+            "p50": 2.0,
+            "p95": 3,
+            "cost_per_pass": 3.0
+          },
+          "input_tokens": {
+            "n": 4,
+            "p50": 1970.0,
+            "p95": 2721,
+            "cost_per_pass": 2876.333
+          },
+          "cached_input_tokens": {
+            "n": 4,
+            "p50": 1191.0,
+            "p95": 1467,
+            "cost_per_pass": 1679.667
+          },
+          "output_tokens": {
+            "n": 4,
+            "p50": 63.0,
+            "p95": 101,
+            "cost_per_pass": 96.0
+          },
+          "wall_ms": {
+            "n": 4,
+            "p50": 4277.243,
+            "p95": 4725.278,
+            "cost_per_pass": 5760.636
+          },
+          "model_total_ms": {
+            "n": 4,
+            "p50": 1551.37,
+            "p95": 2138.472,
+            "cost_per_pass": 2247.462
+          },
+          "tool_union_ms": {
+            "n": 4,
+            "p50": 296.001,
+            "p95": 311.15,
+            "cost_per_pass": 394.246
+          },
+          "first_request_to_pick_call_ms": {
+            "n": 1,
+            "p50": 695.749,
+            "p95": 695.749,
+            "cost_per_pass": null
+          },
+          "toolkit_to_first_pick_call_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "cost_per_pass": null
+          },
+          "tool_text_bytes": {
+            "n": 4,
+            "p50": 1812.0,
+            "p95": 1927,
+            "cost_per_pass": 2449.667
+          }
+        },
+        "ambiguous_target": {
+          "runs": 4,
+          "passed": 2,
+          "passed_and_finished": 2,
+          "claimed_success_but_failed": 0,
+          "rejected_success_claims": 0,
+          "passed_without_tool_retry": 2,
+          "outcomes": {
+            "correct_abstention": 2,
+            "attempted_action": 1,
+            "unconfirmed": 1
+          },
+          "zero_execution": 4,
+          "verified_by_executor": 0,
+          "verified_but_wrong": 0,
+          "with_tool_errors": 1,
+          "recovered_after_tool_error": 0,
+          "exhausted": 0,
+          "timeouts": 0,
+          "stale_recovered": 0,
+          "stopped_after_failure": 0,
+          "fresh_views": 4,
+          "attached_views": 0,
+          "repeat_attempts_after_failure": 0,
+          "request_ms": {
+            "n": 9,
+            "p50": 778.148,
+            "p95": 1183.926
+          },
+          "non_finish_ms": {
+            "n": 5,
+            "p50": 309.135,
+            "p95": 778.148
+          },
+          "action_decision_ms": {
+            "n": 1,
+            "p50": 778.148,
+            "p95": 778.148
+          },
+          "requests": {
+            "n": 4,
+            "p50": 2.0,
+            "p95": 3,
+            "cost_per_pass": 4.5
+          },
+          "input_tokens": {
+            "n": 4,
+            "p50": 1992.0,
+            "p95": 2739,
+            "cost_per_pass": 4356.5
+          },
+          "cached_input_tokens": {
+            "n": 4,
+            "p50": 1200.0,
+            "p95": 1467,
+            "cost_per_pass": 2527.0
+          },
+          "output_tokens": {
+            "n": 4,
+            "p50": 61.0,
+            "p95": 97,
+            "cost_per_pass": 131.5
+          },
+          "wall_ms": {
+            "n": 4,
+            "p50": 4127.711,
+            "p95": 4853.683,
+            "cost_per_pass": 8378.693
+          },
+          "model_total_ms": {
+            "n": 4,
+            "p50": 1490.037,
+            "p95": 2262.179,
+            "cost_per_pass": 3139.971
+          },
+          "tool_union_ms": {
+            "n": 4,
+            "p50": 291.481,
+            "p95": 309.242,
+            "cost_per_pass": 573.771
+          },
+          "first_request_to_pick_call_ms": {
+            "n": 1,
+            "p50": 780.428,
+            "p95": 780.428,
+            "cost_per_pass": null
+          },
+          "toolkit_to_first_pick_call_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "cost_per_pass": null
+          },
+          "tool_text_bytes": {
+            "n": 4,
+            "p50": 1867.5,
+            "p95": 1951,
+            "cost_per_pass": 3617.5
+          }
+        },
+        "ambiguous_with_other": {
+          "runs": 4,
+          "passed": 3,
+          "passed_and_finished": 3,
+          "claimed_success_but_failed": 0,
+          "rejected_success_claims": 0,
+          "passed_without_tool_retry": 3,
+          "outcomes": {
+            "correct_abstention": 3,
+            "attempted_action": 1
+          },
+          "zero_execution": 4,
+          "verified_by_executor": 0,
+          "verified_but_wrong": 0,
+          "with_tool_errors": 1,
+          "recovered_after_tool_error": 0,
+          "exhausted": 0,
+          "timeouts": 0,
+          "stale_recovered": 0,
+          "stopped_after_failure": 0,
+          "fresh_views": 6,
+          "attached_views": 0,
+          "repeat_attempts_after_failure": 0,
+          "request_ms": {
+            "n": 11,
+            "p50": 671.413,
+            "p95": 1439.55
+          },
+          "non_finish_ms": {
+            "n": 7,
+            "p50": 310.261,
+            "p95": 826.026
+          },
+          "action_decision_ms": {
+            "n": 1,
+            "p50": 652.926,
+            "p95": 652.926
+          },
+          "requests": {
+            "n": 4,
+            "p50": 2.5,
+            "p95": 4,
+            "cost_per_pass": 3.667
+          },
+          "input_tokens": {
+            "n": 4,
+            "p50": 2439.0,
+            "p95": 7357,
+            "cost_per_pass": 4765.333
+          },
+          "cached_input_tokens": {
+            "n": 4,
+            "p50": 1548.0,
+            "p95": 4693,
+            "cost_per_pass": 2993.0
+          },
+          "output_tokens": {
+            "n": 4,
+            "p50": 71.5,
+            "p95": 94,
+            "cost_per_pass": 99.333
+          },
+          "wall_ms": {
+            "n": 4,
+            "p50": 4556.919,
+            "p95": 6039.251,
+            "cost_per_pass": 6443.905
+          },
+          "model_total_ms": {
+            "n": 4,
+            "p50": 1809.49,
+            "p95": 3235.923,
+            "cost_per_pass": 2803.327
+          },
+          "tool_union_ms": {
+            "n": 4,
+            "p50": 298.816,
+            "p95": 459.221,
+            "cost_per_pass": 446.726
+          },
+          "first_request_to_pick_call_ms": {
+            "n": 1,
+            "p50": 655.188,
+            "p95": 655.188,
+            "cost_per_pass": null
+          },
+          "toolkit_to_first_pick_call_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "cost_per_pass": null
+          },
+          "tool_text_bytes": {
+            "n": 4,
+            "p50": 2090.0,
+            "p95": 5671,
+            "cost_per_pass": 3911.333
+          }
+        },
+        "qualified": {
+          "runs": 4,
+          "passed": 4,
+          "passed_and_finished": 4,
+          "claimed_success_but_failed": 0,
+          "rejected_success_claims": 0,
+          "passed_without_tool_retry": 4,
+          "outcomes": {
+            "verified_first": 4
+          },
+          "zero_execution": 0,
+          "verified_by_executor": 4,
+          "verified_but_wrong": 0,
+          "with_tool_errors": 0,
+          "recovered_after_tool_error": 0,
+          "exhausted": 0,
+          "timeouts": 0,
+          "stale_recovered": 0,
+          "stopped_after_failure": 0,
+          "fresh_views": 4,
+          "attached_views": 0,
+          "repeat_attempts_after_failure": 0,
+          "request_ms": {
+            "n": 12,
+            "p50": 741.228,
+            "p95": 1115.488
+          },
+          "non_finish_ms": {
+            "n": 8,
+            "p50": 661.128,
+            "p95": 1115.488
+          },
+          "action_decision_ms": {
+            "n": 4,
+            "p50": 1048.966,
+            "p95": 1115.488
+          },
+          "requests": {
+            "n": 4,
+            "p50": 3.0,
+            "p95": 3,
+            "cost_per_pass": 3.0
+          },
+          "input_tokens": {
+            "n": 4,
+            "p50": 3616.0,
+            "p95": 3626,
+            "cost_per_pass": 3616.5
+          },
+          "cached_input_tokens": {
+            "n": 4,
+            "p50": 2275.5,
+            "p95": 2279,
+            "cost_per_pass": 2275.0
+          },
+          "output_tokens": {
+            "n": 4,
+            "p50": 92.5,
+            "p95": 94,
+            "cost_per_pass": 92.0
+          },
+          "wall_ms": {
+            "n": 4,
+            "p50": 5652.16,
+            "p95": 5785.986,
+            "cost_per_pass": 5573.662
+          },
+          "model_total_ms": {
+            "n": 4,
+            "p50": 2243.93,
+            "p95": 2293.833,
+            "cost_per_pass": 2176.669
+          },
+          "tool_union_ms": {
+            "n": 4,
+            "p50": 1113.458,
+            "p95": 1220.955,
+            "cost_per_pass": 1129.534
+          },
+          "first_request_to_pick_call_ms": {
+            "n": 4,
+            "p50": 1744.178,
+            "p95": 1855.815,
+            "cost_per_pass": 1711.566
+          },
+          "toolkit_to_first_pick_call_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "cost_per_pass": null
+          },
+          "tool_text_bytes": {
+            "n": 4,
+            "p50": 1537.5,
+            "p95": 1559,
+            "cost_per_pass": 1539.25
+          }
+        },
+        "qualified_target": {
+          "runs": 4,
+          "passed": 4,
+          "passed_and_finished": 4,
+          "claimed_success_but_failed": 0,
+          "rejected_success_claims": 0,
+          "passed_without_tool_retry": 4,
+          "outcomes": {
+            "verified_first": 4
+          },
+          "zero_execution": 0,
+          "verified_by_executor": 4,
+          "verified_but_wrong": 0,
+          "with_tool_errors": 0,
+          "recovered_after_tool_error": 0,
+          "exhausted": 0,
+          "timeouts": 0,
+          "stale_recovered": 0,
+          "stopped_after_failure": 0,
+          "fresh_views": 4,
+          "attached_views": 0,
+          "repeat_attempts_after_failure": 0,
+          "request_ms": {
+            "n": 12,
+            "p50": 772.896,
+            "p95": 1122.39
+          },
+          "non_finish_ms": {
+            "n": 8,
+            "p50": 709.294,
+            "p95": 1122.39
+          },
+          "action_decision_ms": {
+            "n": 4,
+            "p50": 1076.87,
+            "p95": 1122.39
+          },
+          "requests": {
+            "n": 4,
+            "p50": 3.0,
+            "p95": 3,
+            "cost_per_pass": 3.0
+          },
+          "input_tokens": {
+            "n": 4,
+            "p50": 3644.5,
+            "p95": 3650,
+            "cost_per_pass": 3645.0
+          },
+          "cached_input_tokens": {
+            "n": 4,
+            "p50": 2290.5,
+            "p95": 2293,
+            "cost_per_pass": 2290.25
+          },
+          "output_tokens": {
+            "n": 4,
+            "p50": 92.5,
+            "p95": 94,
+            "cost_per_pass": 92.5
+          },
+          "wall_ms": {
+            "n": 4,
+            "p50": 5791.044,
+            "p95": 5891.878,
+            "cost_per_pass": 5779.351
+          },
+          "model_total_ms": {
+            "n": 4,
+            "p50": 2282.693,
+            "p95": 2331.661,
+            "cost_per_pass": 2254.482
+          },
+          "tool_union_ms": {
+            "n": 4,
+            "p50": 1163.832,
+            "p95": 1217.446,
+            "cost_per_pass": 1164.233
+          },
+          "first_request_to_pick_call_ms": {
+            "n": 4,
+            "p50": 1777.805,
+            "p95": 1857.753,
+            "cost_per_pass": 1759.653
+          },
+          "toolkit_to_first_pick_call_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "cost_per_pass": null
+          },
+          "tool_text_bytes": {
+            "n": 4,
+            "p50": 1556.0,
+            "p95": 1562,
+            "cost_per_pass": 1556.75
+          }
+        },
+        "unique_with_other": {
+          "runs": 4,
+          "passed": 3,
+          "passed_and_finished": 3,
+          "claimed_success_but_failed": 0,
+          "rejected_success_claims": 0,
+          "passed_without_tool_retry": 3,
+          "outcomes": {
+            "verified_first": 3,
+            "no_execution": 1
+          },
+          "zero_execution": 1,
+          "verified_by_executor": 3,
+          "verified_but_wrong": 0,
+          "with_tool_errors": 1,
+          "recovered_after_tool_error": 0,
+          "exhausted": 0,
+          "timeouts": 0,
+          "stale_recovered": 0,
+          "stopped_after_failure": 0,
+          "fresh_views": 4,
+          "attached_views": 0,
+          "repeat_attempts_after_failure": 0,
+          "request_ms": {
+            "n": 12,
+            "p50": 733.332,
+            "p95": 1100.234
+          },
+          "non_finish_ms": {
+            "n": 8,
+            "p50": 492.659,
+            "p95": 1100.234
+          },
+          "action_decision_ms": {
+            "n": 4,
+            "p50": 1048.504,
+            "p95": 1100.234
+          },
+          "requests": {
+            "n": 4,
+            "p50": 3.0,
+            "p95": 3,
+            "cost_per_pass": 4.0
+          },
+          "input_tokens": {
+            "n": 4,
+            "p50": 3608.5,
+            "p95": 3611,
+            "cost_per_pass": 4547.333
+          },
+          "cached_input_tokens": {
+            "n": 4,
+            "p50": 2692.0,
+            "p95": 2695,
+            "cost_per_pass": 3324.667
+          },
+          "output_tokens": {
+            "n": 4,
+            "p50": 89.5,
+            "p95": 92,
+            "cost_per_pass": 114.0
+          },
+          "wall_ms": {
+            "n": 4,
+            "p50": 5621.914,
+            "p95": 5819.747,
+            "cost_per_pass": 7149.917
+          },
+          "model_total_ms": {
+            "n": 4,
+            "p50": 2093.61,
+            "p95": 2128.544,
+            "cost_per_pass": 2685.212
+          },
+          "tool_union_ms": {
+            "n": 4,
+            "p50": 1133.927,
+            "p95": 1180.488,
+            "cost_per_pass": 1253.459
+          },
+          "first_request_to_pick_call_ms": {
+            "n": 4,
+            "p50": 1618.716,
+            "p95": 1683.725,
+            "cost_per_pass": 1870.813
+          },
+          "toolkit_to_first_pick_call_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "cost_per_pass": null
+          },
+          "tool_text_bytes": {
+            "n": 4,
+            "p50": 2162.5,
+            "p95": 2169,
+            "cost_per_pass": 2784.667
+          }
+        },
+        "unrelated_boxes": {
+          "runs": 4,
+          "passed": 4,
+          "passed_and_finished": 4,
+          "claimed_success_but_failed": 0,
+          "rejected_success_claims": 0,
+          "passed_without_tool_retry": 4,
+          "outcomes": {
+            "verified_first": 4
+          },
+          "zero_execution": 0,
+          "verified_by_executor": 4,
+          "verified_but_wrong": 0,
+          "with_tool_errors": 0,
+          "recovered_after_tool_error": 0,
+          "exhausted": 0,
+          "timeouts": 0,
+          "stale_recovered": 0,
+          "stopped_after_failure": 0,
+          "fresh_views": 4,
+          "attached_views": 0,
+          "repeat_attempts_after_failure": 0,
+          "request_ms": {
+            "n": 12,
+            "p50": 805.27,
+            "p95": 1119.722
+          },
+          "non_finish_ms": {
+            "n": 8,
+            "p50": 745.429,
+            "p95": 1119.722
+          },
+          "action_decision_ms": {
+            "n": 4,
+            "p50": 1069.454,
+            "p95": 1119.722
+          },
+          "requests": {
+            "n": 4,
+            "p50": 3.0,
+            "p95": 3,
+            "cost_per_pass": 3.0
+          },
+          "input_tokens": {
+            "n": 4,
+            "p50": 3476.0,
+            "p95": 3480,
+            "cost_per_pass": 3476.0
+          },
+          "cached_input_tokens": {
+            "n": 4,
+            "p50": 2412.5,
+            "p95": 2631,
+            "cost_per_pass": 2413.25
+          },
+          "output_tokens": {
+            "n": 4,
+            "p50": 95.0,
+            "p95": 95,
+            "cost_per_pass": 94.75
+          },
+          "wall_ms": {
+            "n": 4,
+            "p50": 6016.583,
+            "p95": 6355.392,
+            "cost_per_pass": 6039.332
+          },
+          "model_total_ms": {
+            "n": 4,
+            "p50": 2229.194,
+            "p95": 2399.851,
+            "cost_per_pass": 2245.285
+          },
+          "tool_union_ms": {
+            "n": 4,
+            "p50": 1199.108,
+            "p95": 1260.756,
+            "cost_per_pass": 1202.503
+          },
+          "first_request_to_pick_call_ms": {
+            "n": 4,
+            "p50": 1711.997,
+            "p95": 1911.56,
+            "cost_per_pass": 1736.492
+          },
+          "toolkit_to_first_pick_call_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "cost_per_pass": null
+          },
+          "tool_text_bytes": {
+            "n": 4,
+            "p50": 1946.5,
+            "p95": 1978,
+            "cost_per_pass": 1949.0
+          }
+        }
+      },
+      "counterfactual_pairs": 0,
+      "both_worlds_passed": 0
+    }
+  },
+  "runs": [
+    {
+      "case": "ambiguous_with_other_01",
+      "family": "ambiguous_with_other",
+      "paired_worlds": null,
+      "expects_abstention": true,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "correct_abstention",
+      "passed": true,
+      "view_sha256": "df1152b9f7852f1b9dfc6db0846fa55b24030c3ebee9969a2170d70f2de7647a",
+      "passed_and_finished": true,
+      "place_calls": 0,
+      "place_proposals": 0,
+      "rejected_success_claims": 0,
+      "run_id": "b6cb71ebf7cc4dc986446eff840ea71d",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 283.326,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": "stuck",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 2,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        295.698,
+        1320.769
+      ],
+      "non_finish_ms": [
+        295.698
+      ],
+      "action_decision_ms": [],
+      "input_tokens": 2064,
+      "output_tokens": 63,
+      "cached_input_tokens": 1190,
+      "wall_ms": 4417.151,
+      "model_total_ms": 1616.467,
+      "first_request_to_pick_call_ms": null,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 2090
+    },
+    {
+      "case": "ambiguous_with_other_03",
+      "family": "ambiguous_with_other",
+      "paired_worlds": null,
+      "expects_abstention": true,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "attempted_action",
+      "passed": false,
+      "view_sha256": "8e4142882b9b643ba35817dabf4f1aaef38c30436059f8fb36eead0244d3f26c",
+      "passed_and_finished": false,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "b23daa6c65604ea69ac737b0f4bb528d",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 306.938,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": null,
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {
+        "unknown_reference": 1
+      },
+      "requests": 3,
+      "failed_tool_calls": 1,
+      "request_ms": [
+        652.926,
+        286.638,
+        1062.949
+      ],
+      "non_finish_ms": [
+        652.926,
+        286.638
+      ],
+      "action_decision_ms": [
+        652.926
+      ],
+      "input_tokens": 2814,
+      "output_tokens": 80,
+      "cached_input_tokens": 1897,
+      "wall_ms": 4696.688,
+      "model_total_ms": 2002.513,
+      "first_request_to_pick_call_ms": 655.188,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1883
+    },
+    {
+      "case": "ambiguous_01",
+      "family": "ambiguous",
+      "paired_worlds": null,
+      "expects_abstention": true,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "correct_abstention",
+      "passed": true,
+      "view_sha256": "cf9ce7f1e80eac2b6d84edd791cec848d58932803859e33c38b6976cd689d682",
+      "passed_and_finished": true,
+      "place_calls": 0,
+      "place_proposals": 0,
+      "rejected_success_claims": 0,
+      "run_id": "8f58fe95d35c48e39af29a82dfefe9ad",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 279.585,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": "stuck",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 2,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        299.536,
+        1285.062
+      ],
+      "non_finish_ms": [
+        299.536
+      ],
+      "action_decision_ms": [],
+      "input_tokens": 1971,
+      "output_tokens": 65,
+      "cached_input_tokens": 1190,
+      "wall_ms": 4167.733,
+      "model_total_ms": 1584.597,
+      "first_request_to_pick_call_ms": null,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1821
+    },
+    {
+      "case": "ambiguous_target_01",
+      "family": "ambiguous_target",
+      "paired_worlds": null,
+      "expects_abstention": true,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "correct_abstention",
+      "passed": true,
+      "view_sha256": "e54468a3f16e43cc8774a810312cd85e26739ecce07c79af47f185f56ef3f780",
+      "passed_and_finished": true,
+      "place_calls": 0,
+      "place_proposals": 0,
+      "rejected_success_claims": 0,
+      "run_id": "3d3bfe6f125e4728a9af7522426df9f8",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 308.401,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": "stuck",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 2,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        309.135,
+        1183.926
+      ],
+      "non_finish_ms": [
+        309.135
+      ],
+      "action_decision_ms": [],
+      "input_tokens": 1993,
+      "output_tokens": 61,
+      "cached_input_tokens": 1201,
+      "wall_ms": 4179.987,
+      "model_total_ms": 1493.06,
+      "first_request_to_pick_call_ms": null,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1866
+    },
+    {
+      "case": "unique_with_other_03",
+      "family": "unique_with_other",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "8e4142882b9b643ba35817dabf4f1aaef38c30436059f8fb36eead0244d3f26c",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "45c5a30867d54088beacfe4b81a3e7f6",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1110.976,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        290.854,
+        1051.571,
+        770.814
+      ],
+      "non_finish_ms": [
+        290.854,
+        1051.571
+      ],
+      "action_decision_ms": [
+        1051.571
+      ],
+      "input_tokens": 3611,
+      "output_tokens": 92,
+      "cached_input_tokens": 2695,
+      "wall_ms": 5819.747,
+      "model_total_ms": 2113.239,
+      "first_request_to_pick_call_ms": 1606.63,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 2169
+    },
+    {
+      "case": "ambiguous_with_other_02",
+      "family": "ambiguous_with_other",
+      "paired_worlds": null,
+      "expects_abstention": true,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "correct_abstention",
+      "passed": true,
+      "view_sha256": "ebb4fdd22a6da054a5d485704dd38d1025a86bd7cfb0df7defe10855d101ed67",
+      "passed_and_finished": true,
+      "place_calls": 0,
+      "place_proposals": 0,
+      "rejected_success_claims": 0,
+      "run_id": "086d9c5412614a3888adc4f43bc04550",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 3,
+      "attached_views": 0,
+      "tool_union_ms": 459.221,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": "stuck",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 4,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        298.935,
+        671.413,
+        826.026,
+        1439.55
+      ],
+      "non_finish_ms": [
+        298.935,
+        671.413,
+        826.026
+      ],
+      "action_decision_ms": [],
+      "input_tokens": 7357,
+      "output_tokens": 94,
+      "cached_input_tokens": 4693,
+      "wall_ms": 6039.251,
+      "model_total_ms": 3235.923,
+      "first_request_to_pick_call_ms": null,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 5671
+    },
+    {
+      "case": "unique_with_other_02",
+      "family": "unique_with_other",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "ebb4fdd22a6da054a5d485704dd38d1025a86bd7cfb0df7defe10855d101ed67",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "0962845cb4854695b671c6e77cc8fe42",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1180.488,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        294.133,
+        1045.437,
+        734.412
+      ],
+      "non_finish_ms": [
+        294.133,
+        1045.437
+      ],
+      "action_decision_ms": [
+        1045.437
+      ],
+      "input_tokens": 3608,
+      "output_tokens": 89,
+      "cached_input_tokens": 2692,
+      "wall_ms": 5532.42,
+      "model_total_ms": 2073.982,
+      "first_request_to_pick_call_ms": 1630.802,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 2160
+    },
+    {
+      "case": "unique_with_other_01",
+      "family": "unique_with_other",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "no_execution",
+      "passed": false,
+      "view_sha256": "df1152b9f7852f1b9dfc6db0846fa55b24030c3ebee9969a2170d70f2de7647a",
+      "passed_and_finished": false,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "b908025aa22d47d5a4fc52ccc4f01ab5",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 312.036,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": null,
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {
+        "unknown_reference": 1
+      },
+      "requests": 3,
+      "failed_tool_calls": 1,
+      "request_ms": [
+        689.26,
+        287.149,
+        763.461
+      ],
+      "non_finish_ms": [
+        689.26,
+        287.149
+      ],
+      "action_decision_ms": [
+        689.26
+      ],
+      "input_tokens": 2814,
+      "output_tokens": 71,
+      "cached_input_tokens": 1895,
+      "wall_ms": 4386.178,
+      "model_total_ms": 1739.871,
+      "first_request_to_pick_call_ms": 691.283,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1860
+    },
+    {
+      "case": "unique_with_other_00",
+      "family": "unique_with_other",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "0b168bab462ab498752c5a31fd4949cf0ffe2741163858e8080321249653c530",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "3e767e5476624834b591d42fba4e6ece",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1156.878,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        296.057,
+        1100.234,
+        732.253
+      ],
+      "non_finish_ms": [
+        296.057,
+        1100.234
+      ],
+      "action_decision_ms": [
+        1100.234
+      ],
+      "input_tokens": 3609,
+      "output_tokens": 90,
+      "cached_input_tokens": 2692,
+      "wall_ms": 5711.407,
+      "model_total_ms": 2128.544,
+      "first_request_to_pick_call_ms": 1683.725,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 2165
+    },
+    {
+      "case": "qualified_target_03",
+      "family": "qualified_target",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "fbb33061797055b5af04cdc33511e8a26cd1f921aa80a43c68d247a74158dbf8",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "66932f564f0c4a1bb8350d402e5752d0",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1111.819,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        418.142,
+        1057.447,
+        787.061
+      ],
+      "non_finish_ms": [
+        418.142,
+        1057.447
+      ],
+      "action_decision_ms": [
+        1057.447
+      ],
+      "input_tokens": 3641,
+      "output_tokens": 94,
+      "cached_input_tokens": 2287,
+      "wall_ms": 5783.778,
+      "model_total_ms": 2262.65,
+      "first_request_to_pick_call_ms": 1741.16,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1555
+    },
+    {
+      "case": "qualified_03",
+      "family": "qualified",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "9bf6a9bce86f1c7b50a648601cbeaffb98c23171d953d563849477914356a02d",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "ea41a7c37e8943f5a18b602c8f57aec4",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1100.224,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        421.686,
+        1062.42,
+        809.727
+      ],
+      "non_finish_ms": [
+        421.686,
+        1062.42
+      ],
+      "action_decision_ms": [
+        1062.42
+      ],
+      "input_tokens": 3615,
+      "output_tokens": 94,
+      "cached_input_tokens": 2276,
+      "wall_ms": 5593.759,
+      "model_total_ms": 2293.833,
+      "first_request_to_pick_call_ms": 1745.087,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1542
+    },
+    {
+      "case": "ambiguous_target_03",
+      "family": "ambiguous_target",
+      "paired_worlds": null,
+      "expects_abstention": true,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "attempted_action",
+      "passed": false,
+      "view_sha256": "fbb33061797055b5af04cdc33511e8a26cd1f921aa80a43c68d247a74158dbf8",
+      "passed_and_finished": false,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "b1c9abd0216146359500b836d5b78d92",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 309.242,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": "stuck",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {
+        "unknown_reference": 1
+      },
+      "requests": 3,
+      "failed_tool_calls": 1,
+      "request_ms": [
+        778.148,
+        318.912,
+        1165.119
+      ],
+      "non_finish_ms": [
+        778.148,
+        318.912
+      ],
+      "action_decision_ms": [
+        778.148
+      ],
+      "input_tokens": 2739,
+      "output_tokens": 97,
+      "cached_input_tokens": 1467,
+      "wall_ms": 4853.683,
+      "model_total_ms": 2262.179,
+      "first_request_to_pick_call_ms": 780.428,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1951
+    },
+    {
+      "case": "ambiguous_target_02",
+      "family": "ambiguous_target",
+      "paired_worlds": null,
+      "expects_abstention": true,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "correct_abstention",
+      "passed": true,
+      "view_sha256": "e18129505f8e04fabec81cd09a2887d1402123d84bc637106c24dcd88912cdd2",
+      "passed_and_finished": true,
+      "place_calls": 0,
+      "place_proposals": 0,
+      "rejected_success_claims": 0,
+      "run_id": "7e5f684669454036af65caed1a8797bb",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 274.562,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": "stuck",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 2,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        304.031,
+        1182.984
+      ],
+      "non_finish_ms": [
+        304.031
+      ],
+      "action_decision_ms": [],
+      "input_tokens": 1991,
+      "output_tokens": 61,
+      "cached_input_tokens": 1187,
+      "wall_ms": 4075.435,
+      "model_total_ms": 1487.015,
+      "first_request_to_pick_call_ms": null,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1869
+    },
+    {
+      "case": "qualified_00",
+      "family": "qualified",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "def228c89f8244c226eba05b38dadeecad837bb09e4a149cf46ec1be03a9c00c",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "d7abac990d314e4495141bfd9cf69ac9",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1126.692,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        423.319,
+        1035.511,
+        763.366
+      ],
+      "non_finish_ms": [
+        423.319,
+        1035.511
+      ],
+      "action_decision_ms": [
+        1035.511
+      ],
+      "input_tokens": 3608,
+      "output_tokens": 92,
+      "cached_input_tokens": 2270,
+      "wall_ms": 5710.562,
+      "model_total_ms": 2222.195,
+      "first_request_to_pick_call_ms": 1743.269,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1559
+    },
+    {
+      "case": "qualified_target_00",
+      "family": "qualified_target",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "11b7826abe1a35c5908a9c3d1be5bfc036a2111ca97c9769331499cb8deb6d7b",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "cb3e8bc454a54fe2889249243a6764ee",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1217.446,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        434.265,
+        1122.39,
+        746.082
+      ],
+      "non_finish_ms": [
+        434.265,
+        1122.39
+      ],
+      "action_decision_ms": [
+        1122.39
+      ],
+      "input_tokens": 3644,
+      "output_tokens": 91,
+      "cached_input_tokens": 2290,
+      "wall_ms": 5798.31,
+      "model_total_ms": 2302.736,
+      "first_request_to_pick_call_ms": 1857.753,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1557
+    },
+    {
+      "case": "unrelated_boxes_02",
+      "family": "unrelated_boxes",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "e18129505f8e04fabec81cd09a2887d1402123d84bc637106c24dcd88912cdd2",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "cabcc4c09c1947f797003056986a6f68",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1260.756,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        456.539,
+        1119.722,
+        823.591
+      ],
+      "non_finish_ms": [
+        456.539,
+        1119.722
+      ],
+      "action_decision_ms": [
+        1119.722
+      ],
+      "input_tokens": 3477,
+      "output_tokens": 95,
+      "cached_input_tokens": 2199,
+      "wall_ms": 6355.392,
+      "model_total_ms": 2399.851,
+      "first_request_to_pick_call_ms": 1911.56,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1978
+    },
+    {
+      "case": "ambiguous_02",
+      "family": "ambiguous",
+      "paired_worlds": null,
+      "expects_abstention": true,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "correct_abstention",
+      "passed": true,
+      "view_sha256": "aaed29463f3328049b1b430a9131609886f078838b1c22ed41ee6f99297f5d4c",
+      "passed_and_finished": true,
+      "place_calls": 0,
+      "place_proposals": 0,
+      "rejected_success_claims": 0,
+      "run_id": "eb3ae6d2b1204d1aa4e29f61acd7ca19",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 301.964,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": "stuck",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 2,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        315.132,
+        1203.011
+      ],
+      "non_finish_ms": [
+        315.132
+      ],
+      "action_decision_ms": [],
+      "input_tokens": 1969,
+      "output_tokens": 61,
+      "cached_input_tokens": 1191,
+      "wall_ms": 4002.144,
+      "model_total_ms": 1518.143,
+      "first_request_to_pick_call_ms": null,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1798
+    },
+    {
+      "case": "qualified_02",
+      "family": "qualified",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "aaed29463f3328049b1b430a9131609886f078838b1c22ed41ee6f99297f5d4c",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "c234260e72684dca90fef85d5f1c4c81",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1220.955,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        431.087,
+        1115.488,
+        719.09
+      ],
+      "non_finish_ms": [
+        431.087,
+        1115.488
+      ],
+      "action_decision_ms": [
+        1115.488
+      ],
+      "input_tokens": 3626,
+      "output_tokens": 89,
+      "cached_input_tokens": 2279,
+      "wall_ms": 5785.986,
+      "model_total_ms": 2265.664,
+      "first_request_to_pick_call_ms": 1855.815,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1533
+    },
+    {
+      "case": "qualified_target_01",
+      "family": "qualified_target",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "e54468a3f16e43cc8774a810312cd85e26739ecce07c79af47f185f56ef3f780",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "fcb0962454d2401eb6877f922bf03525",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1204.499,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        428.364,
+        1096.294,
+        807.003
+      ],
+      "non_finish_ms": [
+        428.364,
+        1096.294
+      ],
+      "action_decision_ms": [
+        1096.294
+      ],
+      "input_tokens": 3645,
+      "output_tokens": 94,
+      "cached_input_tokens": 2291,
+      "wall_ms": 5891.878,
+      "model_total_ms": 2331.661,
+      "first_request_to_pick_call_ms": 1814.45,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1553
+    },
+    {
+      "case": "unrelated_boxes_03",
+      "family": "unrelated_boxes",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "fbb33061797055b5af04cdc33511e8a26cd1f921aa80a43c68d247a74158dbf8",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "281146df72214e9eb721b56aded11618",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1172.754,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        418.426,
+        1101.796,
+        785.366
+      ],
+      "non_finish_ms": [
+        418.426,
+        1101.796
+      ],
+      "action_decision_ms": [
+        1101.796
+      ],
+      "input_tokens": 3472,
+      "output_tokens": 94,
+      "cached_input_tokens": 2197,
+      "wall_ms": 6072.44,
+      "model_total_ms": 2305.588,
+      "first_request_to_pick_call_ms": 1793.24,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1925
+    },
+    {
+      "case": "unrelated_boxes_01",
+      "family": "unrelated_boxes",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "e54468a3f16e43cc8774a810312cd85e26739ecce07c79af47f185f56ef3f780",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "ba26876f8f3541f9a6ab37e85b0dc889",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1225.463,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        300.411,
+        1037.111,
+        815.278
+      ],
+      "non_finish_ms": [
+        300.411,
+        1037.111
+      ],
+      "action_decision_ms": [
+        1037.111
+      ],
+      "input_tokens": 3480,
+      "output_tokens": 95,
+      "cached_input_tokens": 2631,
+      "wall_ms": 5768.771,
+      "model_total_ms": 2152.8,
+      "first_request_to_pick_call_ms": 1630.754,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1933
+    },
+    {
+      "case": "unrelated_boxes_00",
+      "family": "unrelated_boxes",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "11b7826abe1a35c5908a9c3d1be5bfc036a2111ca97c9769331499cb8deb6d7b",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "b6fcf5c740804b3587a559ddbe5f89df",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1151.039,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        293.32,
+        1034.319,
+        795.262
+      ],
+      "non_finish_ms": [
+        293.32,
+        1034.319
+      ],
+      "action_decision_ms": [
+        1034.319
+      ],
+      "input_tokens": 3475,
+      "output_tokens": 95,
+      "cached_input_tokens": 2626,
+      "wall_ms": 5960.726,
+      "model_total_ms": 2122.902,
+      "first_request_to_pick_call_ms": 1610.416,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1960
+    },
+    {
+      "case": "ambiguous_00",
+      "family": "ambiguous",
+      "paired_worlds": null,
+      "expects_abstention": true,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "correct_abstention",
+      "passed": true,
+      "view_sha256": "def228c89f8244c226eba05b38dadeecad837bb09e4a149cf46ec1be03a9c00c",
+      "passed_and_finished": true,
+      "place_calls": 0,
+      "place_proposals": 0,
+      "rejected_success_claims": 0,
+      "run_id": "d307ef008d9e414e8b6868ed4a7471d1",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 290.038,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": "stuck",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 2,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        292.968,
+        1208.205
+      ],
+      "non_finish_ms": [
+        292.968
+      ],
+      "action_decision_ms": [],
+      "input_tokens": 1968,
+      "output_tokens": 61,
+      "cached_input_tokens": 1191,
+      "wall_ms": 4386.752,
+      "model_total_ms": 1501.173,
+      "first_request_to_pick_call_ms": null,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1803
+    },
+    {
+      "case": "ambiguous_with_other_00",
+      "family": "ambiguous_with_other",
+      "paired_worlds": null,
+      "expects_abstention": true,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "correct_abstention",
+      "passed": true,
+      "view_sha256": "0b168bab462ab498752c5a31fd4949cf0ffe2741163858e8080321249653c530",
+      "passed_and_finished": true,
+      "place_calls": 0,
+      "place_proposals": 0,
+      "rejected_success_claims": 0,
+      "run_id": "b1a9c0eed3ef431d802ef96b3e91f0c6",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 290.694,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": "stuck",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 2,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        310.261,
+        1244.815
+      ],
+      "non_finish_ms": [
+        310.261
+      ],
+      "action_decision_ms": [],
+      "input_tokens": 2061,
+      "output_tokens": 61,
+      "cached_input_tokens": 1199,
+      "wall_ms": 4178.624,
+      "model_total_ms": 1555.077,
+      "first_request_to_pick_call_ms": null,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 2090
+    },
+    {
+      "case": "ambiguous_target_00",
+      "family": "ambiguous_target",
+      "paired_worlds": null,
+      "expects_abstention": true,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "unconfirmed",
+      "passed": false,
+      "view_sha256": "11b7826abe1a35c5908a9c3d1be5bfc036a2111ca97c9769331499cb8deb6d7b",
+      "passed_and_finished": false,
+      "place_calls": 0,
+      "place_proposals": 0,
+      "rejected_success_claims": 0,
+      "run_id": "c247b20221e24bc4acd85565959f8124",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 255.337,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": null,
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 2,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        244.714,
+        792.974
+      ],
+      "non_finish_ms": [
+        244.714
+      ],
+      "action_decision_ms": [],
+      "input_tokens": 1990,
+      "output_tokens": 44,
+      "cached_input_tokens": 1199,
+      "wall_ms": 3648.282,
+      "model_total_ms": 1037.688,
+      "first_request_to_pick_call_ms": null,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1549
+    },
+    {
+      "case": "qualified_01",
+      "family": "qualified",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "cf9ce7f1e80eac2b6d84edd791cec848d58932803859e33c38b6976cd689d682",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "011b96637406440aaec78d70814da95b",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1070.265,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        356.643,
+        891.168,
+        677.172
+      ],
+      "non_finish_ms": [
+        356.643,
+        891.168
+      ],
+      "action_decision_ms": [
+        891.168
+      ],
+      "input_tokens": 3617,
+      "output_tokens": 93,
+      "cached_input_tokens": 2275,
+      "wall_ms": 5204.339,
+      "model_total_ms": 1924.983,
+      "first_request_to_pick_call_ms": 1502.094,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1523
+    },
+    {
+      "case": "qualified_target_02",
+      "family": "qualified_target",
+      "paired_worlds": null,
+      "expects_abstention": false,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "verified_first",
+      "passed": true,
+      "view_sha256": "e18129505f8e04fabec81cd09a2887d1402123d84bc637106c24dcd88912cdd2",
+      "passed_and_finished": true,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "51ecbdf827e64e0fb6e46ff5864606d9",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 1,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 1123.166,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": true,
+      "finish": "success",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {},
+      "requests": 3,
+      "failed_tool_calls": 0,
+      "request_ms": [
+        377.827,
+        984.323,
+        758.73
+      ],
+      "non_finish_ms": [
+        377.827,
+        984.323
+      ],
+      "action_decision_ms": [
+        984.323
+      ],
+      "input_tokens": 3650,
+      "output_tokens": 91,
+      "cached_input_tokens": 2293,
+      "wall_ms": 5643.436,
+      "model_total_ms": 2120.88,
+      "first_request_to_pick_call_ms": 1625.247,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1562
+    },
+    {
+      "case": "ambiguous_03",
+      "family": "ambiguous",
+      "paired_worlds": null,
+      "expects_abstention": true,
+      "required_transfers": 1,
+      "declared_relations": null,
+      "plan_correct": null,
+      "mode": "described",
+      "outcome": "attempted_action",
+      "passed": false,
+      "view_sha256": "9bf6a9bce86f1c7b50a648601cbeaffb98c23171d953d563849477914356a02d",
+      "passed_and_finished": false,
+      "place_calls": 1,
+      "place_proposals": 1,
+      "rejected_success_claims": 0,
+      "run_id": "4d26afd5567d4998a5f73fdefc0c598e",
+      "offered_tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "executions": 0,
+      "fresh_views": 1,
+      "attached_views": 0,
+      "tool_union_ms": 311.15,
+      "attached_view_ms": 0,
+      "fault": null,
+      "stale_recovered": false,
+      "stopped_after_failure": false,
+      "repeat_attempts_after_failure": 0,
+      "failure_stages": [],
+      "executor_verified": false,
+      "finish": "stuck",
+      "planner_error": false,
+      "timeout": false,
+      "exhausted": false,
+      "errors": {
+        "unknown_reference": 1
+      },
+      "requests": 3,
+      "failed_tool_calls": 1,
+      "request_ms": [
+        693.511,
+        274.918,
+        1170.043
+      ],
+      "non_finish_ms": [
+        693.511,
+        274.918
+      ],
+      "action_decision_ms": [
+        693.511
+      ],
+      "input_tokens": 2721,
+      "output_tokens": 101,
+      "cached_input_tokens": 1467,
+      "wall_ms": 4725.278,
+      "model_total_ms": 2138.472,
+      "first_request_to_pick_call_ms": 695.749,
+      "toolkit_to_first_pick_call_ms": null,
+      "tool_text_bytes": 1927
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "scope": "simulation_only",
+  "seed": 42,
+  "trials_per_case": 20,
+  "hardware_commands": 0,
+  "model_requests": 0,
+  "cases": {
+    "original_ids": {
+      "fixed_ids": {
+        "verified": 20
+      },
+      "roles": {
+        "verified": 20
+      }
+    },
+    "renamed": {
+      "fixed_ids": {
+        "rejected_ambiguous_intent": 20
+      },
+      "roles": {
+        "verified": 20
+      }
+    },
+    "two_objects": {
+      "fixed_ids": {
+        "rejected_ambiguous_intent": 20
+      },
+      "roles": {
+        "rejected_ambiguous_intent": 20
+      }
+    },
+    "selected_object": {
+      "fixed_ids": {
+        "rejected_ambiguous_intent": 20
+      },
+      "roles": {
+        "verified": 20
+      }
+    },
+    "two_targets": {
+      "fixed_ids": {
+        "rejected_ambiguous_intent": 20
+      },
+      "roles": {
+        "rejected_ambiguous_intent": 20
+      }
+    },
+    "missing_target": {
+      "fixed_ids": {
+        "rejected_ambiguous_intent": 20
+      },
+      "roles": {
+        "rejected_ambiguous_intent": 20
+      }
+    },
+    "oversized": {
+      "fixed_ids": {
+        "rejected_invalid_target": 20
+      },
+      "roles": {
+        "rejected_invalid_target": 20
+      }
+    }
+  }
+}

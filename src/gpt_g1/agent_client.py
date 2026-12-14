@@ -10,11 +10,13 @@ import threading
 import time
 import uuid
 
-from .agent_contracts import AgentError, TERMINAL
+from .agent_contracts import AgentError, METRIC_MOCK_VIEWS, MOCK_VIEWS, SURFACE_ORDERS, TERMINAL
 
 
 class ServiceClient:
-    def __init__(self, project_root, data_dir, *, backend="mock", python=None, cameras=True, rgbd=False, depth_cameras=None, geometry=None, perception=None, timeout_s=25):
+    def __init__(self, project_root, data_dir, *, backend="mock", python=None, cameras=True, rgbd=False,
+                 depth_cameras=None, geometry=None, perception=None, timeout_s=25, mock_scene=None, mock_fault=None,
+                 mock_vision=None, mock_source_order=None, mock_target_order=None):
         if backend not in {"mock", "g1-readonly", "g1-control", "gento-readonly", "gento-control"}:
             raise AgentError("invalid_backend", "Choose mock, g1-readonly/control or gento-readonly/control")
         root, self.data_dir = Path(project_root).resolve(), Path(data_dir).resolve()
@@ -22,6 +24,25 @@ class ServiceClient:
         executable = str(python or root / ".venv/bin/python")
         command = [executable, "-B", "-m", "gpt_g1", "agent-serve", "--backend", backend,
                    "--data-dir", str(self.data_dir)]
+        if mock_scene is not None:
+            if backend != "mock":
+                raise AgentError("invalid_backend", "Mock scene fixtures require the mock backend")
+            command.extend(["--mock-scene", str(Path(mock_scene).resolve())])
+        if mock_vision is not None:
+            if (backend != "mock" or mock_vision not in MOCK_VIEWS or not cameras
+                    or mock_scene is None or rgbd or geometry is not None or perception is not None):
+                raise AgentError("invalid_camera_options", "Mock vision requires a mock scene only")
+            command.extend(["--mock-vision", mock_vision])
+        for role, order in (("source", mock_source_order), ("target", mock_target_order)):
+            if order is not None:
+                if order not in SURFACE_ORDERS or mock_vision not in METRIC_MOCK_VIEWS:
+                    raise AgentError("invalid_camera_options", "Spatial tie breakers require a metric mock view")
+                command.extend([f"--mock-{role}-order", order])
+        if mock_fault is not None:
+            from .agent_backend import FAULTS
+            if backend != "mock" or mock_fault not in FAULTS or (mock_fault == "swap_once" and not mock_vision):
+                raise AgentError("invalid_mock_fault", "Choose a registered fault with the mock backend only")
+            command.extend(["--fault", mock_fault])
         if not cameras:
             command.append("--no-cameras")
         if rgbd:

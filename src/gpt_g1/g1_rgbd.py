@@ -13,7 +13,10 @@ def configured_stream_geometry(config):
     for camera, reference in config.get('rgbd_stream_geometry', {}).items():
         if camera not in ('head', 'hand_left', 'hand_right'):
             raise ValueError('Unknown RGB-D camera')
-        raw = Path(reference['profile']).read_bytes()
+        path = Path(reference['profile'])
+        if path.parts[:2] == ('assets', 'g1'):
+            path = Path(__file__).resolve().parents[2]/path
+        raw = path.read_bytes()
         if hashlib.sha256(raw).hexdigest() != reference['sha256']:
             raise ValueError('RGB-D stream profile changed; revalidate its evidence')
         profile = json.loads(raw)
@@ -37,7 +40,7 @@ def configured_stream_geometry(config):
             'depth_scale_m': geometry.depth_scale_m, 'depth_scale_verified': True,
             'rgb_depth_registered': True, 'depth_pixel_frame': 'color_optical',
             'depth_value_frame': geometry.depth_value_frame,
-            'sensor_serial': binding['sensor_serial'], 'profile': reference['profile'],
+            'sensor_serial': binding['sensor_serial'], 'profile': str(path.resolve()),
             'profile_sha256': reference['sha256'], 'camera_to_robot_verified': False,
             'tool_contact_verified': False}
     return result

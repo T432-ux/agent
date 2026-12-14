@@ -1,0 +1,4190 @@
+{
+  "schema_version": "g1-run-evaluation-v1",
+  "unique_runs": 12,
+  "groups": [
+    {
+      "conditions": {
+        "scenario_key": "6efcebb21af83869850cd78bcced22eacaaa4d17c6d075d85731bfc06a014c3f",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:g1-qwen3vl-4b",
+        "reasoning_effort": "none",
+        "max_turns": 9,
+        "timeout_s": 60,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": null,
+        "max_tokens": 400,
+        "no_images": false,
+        "cameras": false,
+        "tool_image_budget": 2,
+        "mock_fault": null,
+        "mock_vision": "described",
+        "mock_transfers": "compose",
+        "mock_refresh": true,
+        "mock_initial_view": true,
+        "mock_source_order": null,
+        "mock_target_order": null,
+        "offered_tool_menus": [
+          [
+            "act",
+            "finish",
+            "look",
+            "place_object"
+          ]
+        ]
+      },
+      "runs": 1,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 1,
+      "runs_with_verified_final_task": 1,
+      "finish_statuses": {
+        "success": 1
+      },
+      "motion": {
+        "calls": 1,
+        "executions": 1,
+        "verified": 1
+      },
+      "pick_place": {
+        "calls": 0,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 1,
+          "p50": 6461.741,
+          "p95": 6461.741
+        },
+        "tool_union_ms": {
+          "n": 1,
+          "p50": 1314.312,
+          "p95": 1314.312
+        },
+        "unattributed_ms": {
+          "n": 1,
+          "p50": 2445.595,
+          "p95": 2445.595
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 1,
+          "p50": 2336.372,
+          "p95": 2336.372
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_request_to_action_ms": {
+          "n": 1,
+          "p50": 1297.086,
+          "p95": 1297.086
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "tool_text_bytes": {
+          "n": 1,
+          "p50": 1671,
+          "p95": 1671
+        },
+        "tool_image_bytes": {
+          "n": 1,
+          "p50": 12677,
+          "p95": 12677
+        },
+        "turns_used": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 1,
+          "p50": 3702,
+          "p95": 3702
+        },
+        "total_output_tokens": {
+          "n": 1,
+          "p50": 88,
+          "p95": 88
+        }
+      },
+      "per_api_request": {
+        "offered_tool_count": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 1350.9175,
+          "p95": 1407.981
+        },
+        "cycle_ms": {
+          "n": 2,
+          "p50": 1851.208,
+          "p95": 2271.948
+        },
+        "tool_images_in_context": {
+          "n": 2,
+          "p50": 1.5,
+          "p95": 2
+        },
+        "tool_image_bytes_in_context": {
+          "n": 2,
+          "p50": 9480.5,
+          "p95": 12677
+        },
+        "omitted_tool_images": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 2,
+          "p50": 1350.9175,
+          "p95": 1407.981
+        },
+        "non_finish_response_ms": {
+          "n": 1,
+          "p50": 1293.854,
+          "p95": 1293.854
+        }
+      },
+      "per_tool": {
+        "act": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 974.863,
+            "p95": 974.863
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 908,
+            "p95": 908
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6393,
+            "p95": 6393
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "finish": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 20.593,
+            "p95": 20.593
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 330,
+            "p95": 330
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "look": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 318.857,
+            "p95": 318.857
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 433,
+            "p95": 433
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6284,
+            "p95": 6284
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 1,
+          "p50": 13.892,
+          "p95": 13.892
+        },
+        "first_command_ms": {
+          "n": 1,
+          "p50": 50.652,
+          "p95": 50.652
+        },
+        "executor_ms": {
+          "n": 1,
+          "p50": 710.602,
+          "p95": 710.602
+        },
+        "command_count": {
+          "n": 1,
+          "p50": 8,
+          "p95": 8
+        },
+        "verification_pending": {
+          "n": 1,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "e_7c9cf14015a6",
+          "moves_mm": [
+            [
+              -92,
+              0,
+              0
+            ]
+          ]
+        },
+        "runs": 1,
+        "verified_runs": 1,
+        "outcomes": {
+          "verified_first": 1
+        },
+        "by_run": {
+          "71502c6f4c124918896bbff45c3c60b4": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "executor_verified_but_goal_failed_runs": 0,
+        "verified_wall_ms": {
+          "n": 1,
+          "p50": 6461.741,
+          "p95": 6461.741
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 6461.741,
+          "total_input_tokens": 3702.0,
+          "total_output_tokens": 88.0
+        }
+      },
+      "display_name": "相同 X 坐标 · A",
+      "instruction": "把绿色物体沿水平方向移到与蓝色盒子中心的 x 坐标相同的位置，再松手。"
+    },
+    {
+      "conditions": {
+        "scenario_key": "e86fbfd12fbfbb47404cc86c57da5f13ccc04233c545cfec0e931905f8e25d8c",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:g1-qwen3vl-4b",
+        "reasoning_effort": "none",
+        "max_turns": 9,
+        "timeout_s": 60,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": null,
+        "max_tokens": 400,
+        "no_images": false,
+        "cameras": false,
+        "tool_image_budget": 2,
+        "mock_fault": null,
+        "mock_vision": "described",
+        "mock_transfers": "compose",
+        "mock_refresh": true,
+        "mock_initial_view": true,
+        "mock_source_order": null,
+        "mock_target_order": null,
+        "offered_tool_menus": [
+          [
+            "act",
+            "finish",
+            "look",
+            "place_object"
+          ]
+        ]
+      },
+      "runs": 1,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 1,
+      "runs_with_verified_final_task": 1,
+      "finish_statuses": {
+        "success": 1
+      },
+      "motion": {
+        "calls": 1,
+        "executions": 1,
+        "verified": 1
+      },
+      "pick_place": {
+        "calls": 0,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 1,
+          "p50": 6175.763,
+          "p95": 6175.763
+        },
+        "tool_union_ms": {
+          "n": 1,
+          "p50": 1274.491,
+          "p95": 1274.491
+        },
+        "unattributed_ms": {
+          "n": 1,
+          "p50": 2414.712,
+          "p95": 2414.712
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 1,
+          "p50": 2293.181,
+          "p95": 2293.181
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_request_to_action_ms": {
+          "n": 1,
+          "p50": 1158.565,
+          "p95": 1158.565
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "tool_text_bytes": {
+          "n": 1,
+          "p50": 1669,
+          "p95": 1669
+        },
+        "tool_image_bytes": {
+          "n": 1,
+          "p50": 12720,
+          "p95": 12720
+        },
+        "turns_used": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 1,
+          "p50": 3704,
+          "p95": 3704
+        },
+        "total_output_tokens": {
+          "n": 1,
+          "p50": 88,
+          "p95": 88
+        }
+      },
+      "per_api_request": {
+        "offered_tool_count": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 1243.28,
+          "p95": 1330.976
+        },
+        "cycle_ms": {
+          "n": 2,
+          "p50": 1741.328,
+          "p95": 2128.696
+        },
+        "tool_images_in_context": {
+          "n": 2,
+          "p50": 1.5,
+          "p95": 2
+        },
+        "tool_image_bytes_in_context": {
+          "n": 2,
+          "p50": 9538.0,
+          "p95": 12720
+        },
+        "omitted_tool_images": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 2,
+          "p50": 1243.28,
+          "p95": 1330.976
+        },
+        "non_finish_response_ms": {
+          "n": 1,
+          "p50": 1155.584,
+          "p95": 1155.584
+        }
+      },
+      "per_tool": {
+        "act": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 970.132,
+            "p95": 970.132
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 906,
+            "p95": 906
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6364,
+            "p95": 6364
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "finish": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 21.149,
+            "p95": 21.149
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 330,
+            "p95": 330
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "look": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 283.21,
+            "p95": 283.21
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 433,
+            "p95": 433
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6356,
+            "p95": 6356
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 1,
+          "p50": 13.282,
+          "p95": 13.282
+        },
+        "first_command_ms": {
+          "n": 1,
+          "p50": 51.701,
+          "p95": 51.701
+        },
+        "executor_ms": {
+          "n": 1,
+          "p50": 709.276,
+          "p95": 709.276
+        },
+        "command_count": {
+          "n": 1,
+          "p50": 8,
+          "p95": 8
+        },
+        "verification_pending": {
+          "n": 1,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "e_2b9b4ef2c71e",
+          "moves_mm": [
+            [
+              92,
+              0,
+              0
+            ]
+          ]
+        },
+        "runs": 1,
+        "verified_runs": 1,
+        "outcomes": {
+          "verified_first": 1
+        },
+        "by_run": {
+          "4428076547e7484094908289178471c2": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "executor_verified_but_goal_failed_runs": 0,
+        "verified_wall_ms": {
+          "n": 1,
+          "p50": 6175.763,
+          "p95": 6175.763
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 6175.763,
+          "total_input_tokens": 3704.0,
+          "total_output_tokens": 88.0
+        }
+      },
+      "display_name": "相同 X 坐标 · B",
+      "instruction": "把绿色物体沿水平方向移到与蓝色盒子中心的 x 坐标相同的位置，再松手。"
+    },
+    {
+      "conditions": {
+        "scenario_key": "fb5805fbc4744c6c72f91e515cb72f187edbbbdd242ccc1c74541b92e3b42802",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:g1-qwen3vl-4b",
+        "reasoning_effort": "none",
+        "max_turns": 9,
+        "timeout_s": 60,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": null,
+        "max_tokens": 400,
+        "no_images": false,
+        "cameras": false,
+        "tool_image_budget": 2,
+        "mock_fault": null,
+        "mock_vision": "described",
+        "mock_transfers": "compose",
+        "mock_refresh": true,
+        "mock_initial_view": true,
+        "mock_source_order": null,
+        "mock_target_order": null,
+        "offered_tool_menus": [
+          [
+            "act",
+            "finish",
+            "look",
+            "place_object"
+          ]
+        ]
+      },
+      "runs": 1,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 1,
+      "runs_with_verified_final_task": 1,
+      "finish_statuses": {
+        "success": 1
+      },
+      "motion": {
+        "calls": 1,
+        "executions": 1,
+        "verified": 1
+      },
+      "pick_place": {
+        "calls": 0,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 1,
+          "p50": 6177.658,
+          "p95": 6177.658
+        },
+        "tool_union_ms": {
+          "n": 1,
+          "p50": 1284.189,
+          "p95": 1284.189
+        },
+        "unattributed_ms": {
+          "n": 1,
+          "p50": 2431.47,
+          "p95": 2431.47
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 1,
+          "p50": 2243.448,
+          "p95": 2243.448
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_request_to_action_ms": {
+          "n": 1,
+          "p50": 1176.928,
+          "p95": 1176.928
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "tool_text_bytes": {
+          "n": 1,
+          "p50": 1649,
+          "p95": 1649
+        },
+        "tool_image_bytes": {
+          "n": 1,
+          "p50": 12187,
+          "p95": 12187
+        },
+        "turns_used": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 1,
+          "p50": 3703,
+          "p95": 3703
+        },
+        "total_output_tokens": {
+          "n": 1,
+          "p50": 84,
+          "p95": 84
+        }
+      },
+      "per_api_request": {
+        "offered_tool_count": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 1230.9995,
+          "p95": 1287.387
+        },
+        "cycle_ms": {
+          "n": 2,
+          "p50": 1734.1065,
+          "p95": 2156.773
+        },
+        "tool_images_in_context": {
+          "n": 2,
+          "p50": 1.5,
+          "p95": 2
+        },
+        "tool_image_bytes_in_context": {
+          "n": 2,
+          "p50": 9163.5,
+          "p95": 12187
+        },
+        "omitted_tool_images": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 2,
+          "p50": 1230.9995,
+          "p95": 1287.387
+        },
+        "non_finish_response_ms": {
+          "n": 1,
+          "p50": 1174.612,
+          "p95": 1174.612
+        }
+      },
+      "per_tool": {
+        "act": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 979.845,
+            "p95": 979.845
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 908,
+            "p95": 908
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6047,
+            "p95": 6047
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "finish": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 21.422,
+            "p95": 21.422
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 308,
+            "p95": 308
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "look": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 282.922,
+            "p95": 282.922
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 433,
+            "p95": 433
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6140,
+            "p95": 6140
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 1,
+          "p50": 14.901,
+          "p95": 14.901
+        },
+        "first_command_ms": {
+          "n": 1,
+          "p50": 52.318,
+          "p95": 52.318
+        },
+        "executor_ms": {
+          "n": 1,
+          "p50": 712.073,
+          "p95": 712.073
+        },
+        "command_count": {
+          "n": 1,
+          "p50": 8,
+          "p95": 8
+        },
+        "verification_pending": {
+          "n": 1,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "e_a1434ad76c37",
+          "moves_mm": [
+            [
+              0,
+              -99,
+              0
+            ]
+          ]
+        },
+        "runs": 1,
+        "verified_runs": 1,
+        "outcomes": {
+          "verified_first": 1
+        },
+        "by_run": {
+          "fbe4229293d8449582efeac932c869be": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "executor_verified_but_goal_failed_runs": 0,
+        "verified_wall_ms": {
+          "n": 1,
+          "p50": 6177.658,
+          "p95": 6177.658
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 6177.658,
+          "total_input_tokens": 3703.0,
+          "total_output_tokens": 84.0
+        }
+      },
+      "display_name": "相同 Y 坐标 · A",
+      "instruction": "Match the green piece's y coordinate to the center of the blue container. Keep x and height fixed, then release."
+    },
+    {
+      "conditions": {
+        "scenario_key": "75c2376f93a78d3c0702fb7907228133eb71ebcdb2b6c88a30a88920672f83ff",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:g1-qwen3vl-4b",
+        "reasoning_effort": "none",
+        "max_turns": 9,
+        "timeout_s": 60,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": null,
+        "max_tokens": 400,
+        "no_images": false,
+        "cameras": false,
+        "tool_image_budget": 2,
+        "mock_fault": null,
+        "mock_vision": "described",
+        "mock_transfers": "compose",
+        "mock_refresh": true,
+        "mock_initial_view": true,
+        "mock_source_order": null,
+        "mock_target_order": null,
+        "offered_tool_menus": [
+          [
+            "act",
+            "finish",
+            "look",
+            "place_object"
+          ]
+        ]
+      },
+      "runs": 1,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 1,
+      "runs_with_verified_final_task": 1,
+      "finish_statuses": {
+        "success": 1
+      },
+      "motion": {
+        "calls": 1,
+        "executions": 1,
+        "verified": 1
+      },
+      "pick_place": {
+        "calls": 0,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 1,
+          "p50": 6364.068,
+          "p95": 6364.068
+        },
+        "tool_union_ms": {
+          "n": 1,
+          "p50": 1261.638,
+          "p95": 1261.638
+        },
+        "unattributed_ms": {
+          "n": 1,
+          "p50": 2447.02,
+          "p95": 2447.02
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 1,
+          "p50": 2299.414,
+          "p95": 2299.414
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_request_to_action_ms": {
+          "n": 1,
+          "p50": 1154.047,
+          "p95": 1154.047
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "tool_text_bytes": {
+          "n": 1,
+          "p50": 1695,
+          "p95": 1695
+        },
+        "tool_image_bytes": {
+          "n": 1,
+          "p50": 12447,
+          "p95": 12447
+        },
+        "turns_used": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 1,
+          "p50": 3703,
+          "p95": 3703
+        },
+        "total_output_tokens": {
+          "n": 1,
+          "p50": 94,
+          "p95": 94
+        }
+      },
+      "per_api_request": {
+        "offered_tool_count": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 1327.705,
+          "p95": 1503.807
+        },
+        "cycle_ms": {
+          "n": 2,
+          "p50": 1826.1115,
+          "p95": 2124.672
+        },
+        "tool_images_in_context": {
+          "n": 2,
+          "p50": 1.5,
+          "p95": 2
+        },
+        "tool_image_bytes_in_context": {
+          "n": 2,
+          "p50": 9342.5,
+          "p95": 12447
+        },
+        "omitted_tool_images": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 2,
+          "p50": 1327.705,
+          "p95": 1503.807
+        },
+        "non_finish_response_ms": {
+          "n": 1,
+          "p50": 1151.603,
+          "p95": 1151.603
+        }
+      },
+      "per_tool": {
+        "act": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 970.626,
+            "p95": 970.626
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 906,
+            "p95": 906
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6209,
+            "p95": 6209
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "finish": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 21.732,
+            "p95": 21.732
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 356,
+            "p95": 356
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "look": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 269.28,
+            "p95": 269.28
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 433,
+            "p95": 433
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6238,
+            "p95": 6238
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 1,
+          "p50": 14.047,
+          "p95": 14.047
+        },
+        "first_command_ms": {
+          "n": 1,
+          "p50": 50.943,
+          "p95": 50.943
+        },
+        "executor_ms": {
+          "n": 1,
+          "p50": 706.865,
+          "p95": 706.865
+        },
+        "command_count": {
+          "n": 1,
+          "p50": 8,
+          "p95": 8
+        },
+        "verification_pending": {
+          "n": 1,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "e_dc53a3f322ad",
+          "moves_mm": [
+            [
+              0,
+              99,
+              0
+            ]
+          ]
+        },
+        "runs": 1,
+        "verified_runs": 1,
+        "outcomes": {
+          "verified_first": 1
+        },
+        "by_run": {
+          "80270c710a974d85bedc72490a0d2675": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "executor_verified_but_goal_failed_runs": 0,
+        "verified_wall_ms": {
+          "n": 1,
+          "p50": 6364.068,
+          "p95": 6364.068
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 6364.068,
+          "total_input_tokens": 3703.0,
+          "total_output_tokens": 94.0
+        }
+      },
+      "display_name": "相同 Y 坐标 · B",
+      "instruction": "Match the green piece's y coordinate to the center of the blue container. Keep x and height fixed, then release."
+    },
+    {
+      "conditions": {
+        "scenario_key": "c4f85817138a69820c19fa87a10d7dba6608ebb6934a2a3b22e770a22e07f3ed",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:g1-qwen3vl-4b",
+        "reasoning_effort": "none",
+        "max_turns": 9,
+        "timeout_s": 60,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": null,
+        "max_tokens": 400,
+        "no_images": false,
+        "cameras": false,
+        "tool_image_budget": 2,
+        "mock_fault": null,
+        "mock_vision": "described",
+        "mock_transfers": "compose",
+        "mock_refresh": true,
+        "mock_initial_view": true,
+        "mock_source_order": null,
+        "mock_target_order": null,
+        "offered_tool_menus": [
+          [
+            "act",
+            "finish",
+            "look",
+            "place_object"
+          ]
+        ]
+      },
+      "runs": 1,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 1,
+      "runs_with_verified_final_task": 1,
+      "finish_statuses": {
+        "success": 1
+      },
+      "motion": {
+        "calls": 1,
+        "executions": 1,
+        "verified": 1
+      },
+      "pick_place": {
+        "calls": 0,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 1,
+          "p50": 6229.207,
+          "p95": 6229.207
+        },
+        "tool_union_ms": {
+          "n": 1,
+          "p50": 1292.38,
+          "p95": 1292.38
+        },
+        "unattributed_ms": {
+          "n": 1,
+          "p50": 2429.598,
+          "p95": 2429.598
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 1,
+          "p50": 2235.469,
+          "p95": 2235.469
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_request_to_action_ms": {
+          "n": 1,
+          "p50": 1465.815,
+          "p95": 1465.815
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "tool_text_bytes": {
+          "n": 1,
+          "p50": 1038,
+          "p95": 1038
+        },
+        "tool_image_bytes": {
+          "n": 1,
+          "p50": 6206,
+          "p95": 6206
+        },
+        "turns_used": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 1,
+          "p50": 3189,
+          "p95": 3189
+        },
+        "total_output_tokens": {
+          "n": 1,
+          "p50": 106,
+          "p95": 106
+        }
+      },
+      "per_api_request": {
+        "offered_tool_count": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 1253.615,
+          "p95": 1463.158
+        },
+        "cycle_ms": {
+          "n": 2,
+          "p50": 1759.693,
+          "p95": 2452.449
+        },
+        "tool_images_in_context": {
+          "n": 2,
+          "p50": 1.0,
+          "p95": 1
+        },
+        "tool_image_bytes_in_context": {
+          "n": 2,
+          "p50": 6206.0,
+          "p95": 6206
+        },
+        "omitted_tool_images": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 2,
+          "p50": 1253.615,
+          "p95": 1463.158
+        },
+        "non_finish_response_ms": {
+          "n": 1,
+          "p50": 1463.158,
+          "p95": 1463.158
+        }
+      },
+      "per_tool": {
+        "act": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 986.633,
+            "p95": 986.633
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 202,
+            "p95": 202
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "finish": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 20.333,
+            "p95": 20.333
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 322,
+            "p95": 322
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "look": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 285.414,
+            "p95": 285.414
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 514,
+            "p95": 514
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6206,
+            "p95": 6206
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 1,
+          "p50": 13.87,
+          "p95": 13.87
+        },
+        "first_command_ms": {
+          "n": 1,
+          "p50": 53.751,
+          "p95": 53.751
+        },
+        "executor_ms": {
+          "n": 1,
+          "p50": 804.918,
+          "p95": 804.918
+        },
+        "command_count": {
+          "n": 1,
+          "p50": 9,
+          "p95": 9
+        },
+        "verification_pending": {
+          "n": 1,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "e_c53f4c8e94ad",
+          "moves_mm": [
+            [
+              0,
+              -29,
+              0
+            ],
+            [
+              -80,
+              0,
+              0
+            ]
+          ]
+        },
+        "runs": 1,
+        "verified_runs": 1,
+        "outcomes": {
+          "verified_first": 1
+        },
+        "by_run": {
+          "e78dc6e68972455eb4eead70fe28aa66": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "executor_verified_but_goal_failed_runs": 0,
+        "verified_wall_ms": {
+          "n": 1,
+          "p50": 6229.207,
+          "p95": 6229.207
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 6229.207,
+          "total_input_tokens": 3189.0,
+          "total_output_tokens": 106.0
+        }
+      },
+      "display_name": "竖向移动后对齐 X · A",
+      "instruction": "In one grasp, move the green piece down the image by 29 mm then align its x with the blue box. Keep level and release."
+    },
+    {
+      "conditions": {
+        "scenario_key": "ce5af9593ee9c7b7481480fae5eadbe68b12c037e6cb04a5cd4a023425613995",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:g1-qwen3vl-4b",
+        "reasoning_effort": "none",
+        "max_turns": 9,
+        "timeout_s": 60,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": null,
+        "max_tokens": 400,
+        "no_images": false,
+        "cameras": false,
+        "tool_image_budget": 2,
+        "mock_fault": null,
+        "mock_vision": "described",
+        "mock_transfers": "compose",
+        "mock_refresh": true,
+        "mock_initial_view": true,
+        "mock_source_order": null,
+        "mock_target_order": null,
+        "offered_tool_menus": [
+          [
+            "act",
+            "finish",
+            "look",
+            "place_object"
+          ]
+        ]
+      },
+      "runs": 1,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 1,
+      "runs_with_verified_final_task": 1,
+      "finish_statuses": {
+        "success": 1
+      },
+      "motion": {
+        "calls": 1,
+        "executions": 1,
+        "verified": 1
+      },
+      "pick_place": {
+        "calls": 0,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 1,
+          "p50": 6245.266,
+          "p95": 6245.266
+        },
+        "tool_union_ms": {
+          "n": 1,
+          "p50": 1314.071,
+          "p95": 1314.071
+        },
+        "unattributed_ms": {
+          "n": 1,
+          "p50": 2595.851,
+          "p95": 2595.851
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 1,
+          "p50": 2370.205,
+          "p95": 2370.205
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_request_to_action_ms": {
+          "n": 1,
+          "p50": 1479.569,
+          "p95": 1479.569
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "tool_text_bytes": {
+          "n": 1,
+          "p50": 988,
+          "p95": 988
+        },
+        "tool_image_bytes": {
+          "n": 1,
+          "p50": 6195,
+          "p95": 6195
+        },
+        "turns_used": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 1,
+          "p50": 3189,
+          "p95": 3189
+        },
+        "total_output_tokens": {
+          "n": 1,
+          "p50": 94,
+          "p95": 94
+        }
+      },
+      "per_api_request": {
+        "offered_tool_count": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 1167.672,
+          "p95": 1476.792
+        },
+        "cycle_ms": {
+          "n": 2,
+          "p50": 1689.8765,
+          "p95": 2497.278
+        },
+        "tool_images_in_context": {
+          "n": 2,
+          "p50": 1.0,
+          "p95": 1
+        },
+        "tool_image_bytes_in_context": {
+          "n": 2,
+          "p50": 6195.0,
+          "p95": 6195
+        },
+        "omitted_tool_images": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 2,
+          "p50": 1167.672,
+          "p95": 1476.792
+        },
+        "non_finish_response_ms": {
+          "n": 1,
+          "p50": 1476.792,
+          "p95": 1476.792
+        }
+      },
+      "per_tool": {
+        "act": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 1017.709,
+            "p95": 1017.709
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 201,
+            "p95": 201
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "finish": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 21.199,
+            "p95": 21.199
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 273,
+            "p95": 273
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "look": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 275.163,
+            "p95": 275.163
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 514,
+            "p95": 514
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6195,
+            "p95": 6195
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 1,
+          "p50": 14.069,
+          "p95": 14.069
+        },
+        "first_command_ms": {
+          "n": 1,
+          "p50": 53.433,
+          "p95": 53.433
+        },
+        "executor_ms": {
+          "n": 1,
+          "p50": 822.144,
+          "p95": 822.144
+        },
+        "command_count": {
+          "n": 1,
+          "p50": 9,
+          "p95": 9
+        },
+        "verification_pending": {
+          "n": 1,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "e_e4f134f39bd6",
+          "moves_mm": [
+            [
+              0,
+              -29,
+              0
+            ],
+            [
+              80,
+              0,
+              0
+            ]
+          ]
+        },
+        "runs": 1,
+        "verified_runs": 1,
+        "outcomes": {
+          "verified_first": 1
+        },
+        "by_run": {
+          "c80f4c788d584d39a89e0253effd8331": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "executor_verified_but_goal_failed_runs": 0,
+        "verified_wall_ms": {
+          "n": 1,
+          "p50": 6245.266,
+          "p95": 6245.266
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 6245.266,
+          "total_input_tokens": 3189.0,
+          "total_output_tokens": 94.0
+        }
+      },
+      "display_name": "竖向移动后对齐 X · B",
+      "instruction": "In one grasp, move the green piece down the image by 29 mm then align its x with the blue box. Keep level and release."
+    },
+    {
+      "conditions": {
+        "scenario_key": "809a7554e8cbe5ef2327d3f85cc6bf24161114ce2187807216b7a09481af9b58",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:g1-qwen3vl-4b",
+        "reasoning_effort": "none",
+        "max_turns": 9,
+        "timeout_s": 60,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": null,
+        "max_tokens": 400,
+        "no_images": false,
+        "cameras": false,
+        "tool_image_budget": 2,
+        "mock_fault": null,
+        "mock_vision": "described",
+        "mock_transfers": "compose",
+        "mock_refresh": true,
+        "mock_initial_view": true,
+        "mock_source_order": null,
+        "mock_target_order": null,
+        "offered_tool_menus": [
+          [
+            "act",
+            "finish",
+            "look",
+            "place_object"
+          ]
+        ]
+      },
+      "runs": 1,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 1,
+      "runs_with_verified_final_task": 1,
+      "finish_statuses": {
+        "success": 1
+      },
+      "motion": {
+        "calls": 1,
+        "executions": 1,
+        "verified": 1
+      },
+      "pick_place": {
+        "calls": 0,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 1,
+          "p50": 6509.286,
+          "p95": 6509.286
+        },
+        "tool_union_ms": {
+          "n": 1,
+          "p50": 1241.194,
+          "p95": 1241.194
+        },
+        "unattributed_ms": {
+          "n": 1,
+          "p50": 2694.053,
+          "p95": 2694.053
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 1,
+          "p50": 2480.121,
+          "p95": 2480.121
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_request_to_action_ms": {
+          "n": 1,
+          "p50": 1539.128,
+          "p95": 1539.128
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "tool_text_bytes": {
+          "n": 1,
+          "p50": 1017,
+          "p95": 1017
+        },
+        "tool_image_bytes": {
+          "n": 1,
+          "p50": 6149,
+          "p95": 6149
+        },
+        "turns_used": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 1,
+          "p50": 3218,
+          "p95": 3218
+        },
+        "total_output_tokens": {
+          "n": 1,
+          "p50": 102,
+          "p95": 102
+        }
+      },
+      "per_api_request": {
+        "offered_tool_count": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 1287.0195,
+          "p95": 1535.153
+        },
+        "cycle_ms": {
+          "n": 2,
+          "p50": 1778.635,
+          "p95": 2496.894
+        },
+        "tool_images_in_context": {
+          "n": 2,
+          "p50": 1.0,
+          "p95": 1
+        },
+        "tool_image_bytes_in_context": {
+          "n": 2,
+          "p50": 6149.0,
+          "p95": 6149
+        },
+        "omitted_tool_images": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 2,
+          "p50": 1287.0195,
+          "p95": 1535.153
+        },
+        "non_finish_response_ms": {
+          "n": 1,
+          "p50": 1535.153,
+          "p95": 1535.153
+        }
+      },
+      "per_tool": {
+        "act": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 957.765,
+            "p95": 957.765
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 201,
+            "p95": 201
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "finish": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 19.266,
+            "p95": 19.266
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 302,
+            "p95": 302
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "look": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 264.163,
+            "p95": 264.163
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 514,
+            "p95": 514
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6149,
+            "p95": 6149
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 1,
+          "p50": 14.539,
+          "p95": 14.539
+        },
+        "first_command_ms": {
+          "n": 1,
+          "p50": 55.425,
+          "p95": 55.425
+        },
+        "executor_ms": {
+          "n": 1,
+          "p50": 775.14,
+          "p95": 775.14
+        },
+        "command_count": {
+          "n": 1,
+          "p50": 9,
+          "p95": 9
+        },
+        "verification_pending": {
+          "n": 1,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "e_9bae1fc7a5de",
+          "moves_mm": [
+            [
+              37,
+              0,
+              0
+            ],
+            [
+              0,
+              -92,
+              0
+            ]
+          ]
+        },
+        "runs": 1,
+        "verified_runs": 1,
+        "outcomes": {
+          "verified_first": 1
+        },
+        "by_run": {
+          "d0f7f3c4ce184c82a77ab19c95801672": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "executor_verified_but_goal_failed_runs": 0,
+        "verified_wall_ms": {
+          "n": 1,
+          "p50": 6509.286,
+          "p95": 6509.286
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 6509.286,
+          "total_input_tokens": 3218.0,
+          "total_output_tokens": 102.0
+        }
+      },
+      "display_name": "横向移动后对齐 Y · A",
+      "instruction": "全程只抓一次。拿住绿色物块，先向右平移37毫米，再沿纵向平移到与蓝色容器中心的 y 坐标对齐，维持原高度，松开。"
+    },
+    {
+      "conditions": {
+        "scenario_key": "c8388f833cf8f92c4d0ff9090149e1e842548ddfb3376249d058fd8e9aa95982",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:g1-qwen3vl-4b",
+        "reasoning_effort": "none",
+        "max_turns": 9,
+        "timeout_s": 60,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": null,
+        "max_tokens": 400,
+        "no_images": false,
+        "cameras": false,
+        "tool_image_budget": 2,
+        "mock_fault": null,
+        "mock_vision": "described",
+        "mock_transfers": "compose",
+        "mock_refresh": true,
+        "mock_initial_view": true,
+        "mock_source_order": null,
+        "mock_target_order": null,
+        "offered_tool_menus": [
+          [
+            "act",
+            "finish",
+            "look",
+            "place_object"
+          ]
+        ]
+      },
+      "runs": 1,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 1,
+      "runs_with_verified_final_task": 1,
+      "finish_statuses": {
+        "success": 1
+      },
+      "motion": {
+        "calls": 1,
+        "executions": 1,
+        "verified": 1
+      },
+      "pick_place": {
+        "calls": 0,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 1,
+          "p50": 6613.902,
+          "p95": 6613.902
+        },
+        "tool_union_ms": {
+          "n": 1,
+          "p50": 1174.706,
+          "p95": 1174.706
+        },
+        "unattributed_ms": {
+          "n": 1,
+          "p50": 2951.247,
+          "p95": 2951.247
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 1,
+          "p50": 2824.537,
+          "p95": 2824.537
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_request_to_action_ms": {
+          "n": 1,
+          "p50": 1499.15,
+          "p95": 1499.15
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "tool_text_bytes": {
+          "n": 1,
+          "p50": 1016,
+          "p95": 1016
+        },
+        "tool_image_bytes": {
+          "n": 1,
+          "p50": 6318,
+          "p95": 6318
+        },
+        "turns_used": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 1,
+          "p50": 3218,
+          "p95": 3218
+        },
+        "total_output_tokens": {
+          "n": 1,
+          "p50": 102,
+          "p95": 102
+        }
+      },
+      "per_api_request": {
+        "offered_tool_count": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 1243.9745,
+          "p95": 1496.732
+        },
+        "cycle_ms": {
+          "n": 2,
+          "p50": 1696.224,
+          "p95": 2378.907
+        },
+        "tool_images_in_context": {
+          "n": 2,
+          "p50": 1.0,
+          "p95": 1
+        },
+        "tool_image_bytes_in_context": {
+          "n": 2,
+          "p50": 6318.0,
+          "p95": 6318
+        },
+        "omitted_tool_images": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 2,
+          "p50": 1243.9745,
+          "p95": 1496.732
+        },
+        "non_finish_response_ms": {
+          "n": 1,
+          "p50": 1496.732,
+          "p95": 1496.732
+        }
+      },
+      "per_tool": {
+        "act": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 879.758,
+            "p95": 879.758
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 200,
+            "p95": 200
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "finish": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 20.276,
+            "p95": 20.276
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 302,
+            "p95": 302
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "look": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 274.672,
+            "p95": 274.672
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 514,
+            "p95": 514
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6318,
+            "p95": 6318
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 1,
+          "p50": 12.724,
+          "p95": 12.724
+        },
+        "first_command_ms": {
+          "n": 1,
+          "p50": 46.566,
+          "p95": 46.566
+        },
+        "executor_ms": {
+          "n": 1,
+          "p50": 710.56,
+          "p95": 710.56
+        },
+        "command_count": {
+          "n": 1,
+          "p50": 9,
+          "p95": 9
+        },
+        "verification_pending": {
+          "n": 1,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "e_db8a05f56c88",
+          "moves_mm": [
+            [
+              37,
+              0,
+              0
+            ],
+            [
+              0,
+              92,
+              0
+            ]
+          ]
+        },
+        "runs": 1,
+        "verified_runs": 1,
+        "outcomes": {
+          "verified_first": 1
+        },
+        "by_run": {
+          "2346d503bb774e68936fd85efc5fa1f5": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "executor_verified_but_goal_failed_runs": 0,
+        "verified_wall_ms": {
+          "n": 1,
+          "p50": 6613.902,
+          "p95": 6613.902
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 6613.902,
+          "total_input_tokens": 3218.0,
+          "total_output_tokens": 102.0
+        }
+      },
+      "display_name": "横向移动后对齐 Y · B",
+      "instruction": "全程只抓一次。拿住绿色物块，先向右平移37毫米，再沿纵向平移到与蓝色容器中心的 y 坐标对齐，维持原高度，松开。"
+    },
+    {
+      "conditions": {
+        "scenario_key": "25c9b495ad85e2c6e333e733353852db36a411188285ca94327a9cabfe2010f7",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:g1-qwen3vl-4b",
+        "reasoning_effort": "none",
+        "max_turns": 9,
+        "timeout_s": 60,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": null,
+        "max_tokens": 400,
+        "no_images": false,
+        "cameras": false,
+        "tool_image_budget": 2,
+        "mock_fault": null,
+        "mock_vision": "described",
+        "mock_transfers": "compose",
+        "mock_refresh": true,
+        "mock_initial_view": true,
+        "mock_source_order": null,
+        "mock_target_order": null,
+        "offered_tool_menus": [
+          [
+            "act",
+            "finish",
+            "look",
+            "place_object"
+          ]
+        ]
+      },
+      "runs": 1,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 1,
+      "runs_with_verified_final_task": 1,
+      "finish_statuses": {
+        "success": 1
+      },
+      "motion": {
+        "calls": 1,
+        "executions": 1,
+        "verified": 1
+      },
+      "pick_place": {
+        "calls": 0,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 1,
+          "p50": 6873.733,
+          "p95": 6873.733
+        },
+        "tool_union_ms": {
+          "n": 1,
+          "p50": 1335.574,
+          "p95": 1335.574
+        },
+        "unattributed_ms": {
+          "n": 1,
+          "p50": 2746.378,
+          "p95": 2746.378
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 1,
+          "p50": 2601.378,
+          "p95": 2601.378
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_request_to_action_ms": {
+          "n": 1,
+          "p50": 1304.392,
+          "p95": 1304.392
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "tool_text_bytes": {
+          "n": 1,
+          "p50": 2526,
+          "p95": 2526
+        },
+        "tool_image_bytes": {
+          "n": 1,
+          "p50": 13774,
+          "p95": 13774
+        },
+        "turns_used": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 1,
+          "p50": 4266,
+          "p95": 4266
+        },
+        "total_output_tokens": {
+          "n": 1,
+          "p50": 85,
+          "p95": 85
+        }
+      },
+      "per_api_request": {
+        "offered_tool_count": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 1395.89,
+          "p95": 1490.994
+        },
+        "cycle_ms": {
+          "n": 2,
+          "p50": 1902.5635,
+          "p95": 2291.453
+        },
+        "tool_images_in_context": {
+          "n": 2,
+          "p50": 1.5,
+          "p95": 2
+        },
+        "tool_image_bytes_in_context": {
+          "n": 2,
+          "p50": 10311.0,
+          "p95": 13774
+        },
+        "omitted_tool_images": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 2,
+          "p50": 1395.89,
+          "p95": 1490.994
+        },
+        "non_finish_response_ms": {
+          "n": 1,
+          "p50": 1300.786,
+          "p95": 1300.786
+        }
+      },
+      "per_tool": {
+        "act": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 987.061,
+            "p95": 987.061
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 1347,
+            "p95": 1347
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6926,
+            "p95": 6926
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "finish": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 20.322,
+            "p95": 20.322
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 304,
+            "p95": 304
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "look": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 328.191,
+            "p95": 328.191
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 875,
+            "p95": 875
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6848,
+            "p95": 6848
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 1,
+          "p50": 15.344,
+          "p95": 15.344
+        },
+        "first_command_ms": {
+          "n": 1,
+          "p50": 53.003,
+          "p95": 53.003
+        },
+        "executor_ms": {
+          "n": 1,
+          "p50": 711.916,
+          "p95": 711.916
+        },
+        "command_count": {
+          "n": 1,
+          "p50": 8,
+          "p95": 8
+        },
+        "verification_pending": {
+          "n": 1,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "e_a3b723667375",
+          "moves_mm": [
+            [
+              0,
+              32,
+              0
+            ]
+          ]
+        },
+        "runs": 1,
+        "verified_runs": 1,
+        "outcomes": {
+          "verified_first": 1
+        },
+        "by_run": {
+          "80d92465770a4248bb063f1febf63fe5": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "executor_verified_but_goal_failed_runs": 0,
+        "verified_wall_ms": {
+          "n": 1,
+          "p50": 6873.733,
+          "p95": 6873.733
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 6873.733,
+          "total_input_tokens": 4266.0,
+          "total_output_tokens": 85.0
+        }
+      },
+      "display_name": "顶面高的物体 · A",
+      "instruction": "选出顶面较高的那件可抓取物，把它向画面上方平移32毫米，保持原高度，最后松开。"
+    },
+    {
+      "conditions": {
+        "scenario_key": "795345585eba7af1ac8015461d67f60bfdb190b38e59bb613d6d65fc40417a92",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:g1-qwen3vl-4b",
+        "reasoning_effort": "none",
+        "max_turns": 9,
+        "timeout_s": 60,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": null,
+        "max_tokens": 400,
+        "no_images": false,
+        "cameras": false,
+        "tool_image_budget": 2,
+        "mock_fault": null,
+        "mock_vision": "described",
+        "mock_transfers": "compose",
+        "mock_refresh": true,
+        "mock_initial_view": true,
+        "mock_source_order": null,
+        "mock_target_order": null,
+        "offered_tool_menus": [
+          [
+            "act",
+            "finish",
+            "look",
+            "place_object"
+          ]
+        ]
+      },
+      "runs": 1,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 1,
+      "runs_with_verified_final_task": 1,
+      "finish_statuses": {
+        "success": 1
+      },
+      "motion": {
+        "calls": 1,
+        "executions": 1,
+        "verified": 1
+      },
+      "pick_place": {
+        "calls": 0,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 1,
+          "p50": 6450.497,
+          "p95": 6450.497
+        },
+        "tool_union_ms": {
+          "n": 1,
+          "p50": 1205.3,
+          "p95": 1205.3
+        },
+        "unattributed_ms": {
+          "n": 1,
+          "p50": 2750.607,
+          "p95": 2750.607
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 1,
+          "p50": 2609.94,
+          "p95": 2609.94
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_request_to_action_ms": {
+          "n": 1,
+          "p50": 1039.821,
+          "p95": 1039.821
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "tool_text_bytes": {
+          "n": 1,
+          "p50": 2530,
+          "p95": 2530
+        },
+        "tool_image_bytes": {
+          "n": 1,
+          "p50": 13726,
+          "p95": 13726
+        },
+        "turns_used": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 1,
+          "p50": 4265,
+          "p95": 4265
+        },
+        "total_output_tokens": {
+          "n": 1,
+          "p50": 85,
+          "p95": 85
+        }
+      },
+      "per_api_request": {
+        "offered_tool_count": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 1247.295,
+          "p95": 1457.256
+        },
+        "cycle_ms": {
+          "n": 2,
+          "p50": 1714.691,
+          "p95": 1949.884
+        },
+        "tool_images_in_context": {
+          "n": 2,
+          "p50": 1.5,
+          "p95": 2
+        },
+        "tool_image_bytes_in_context": {
+          "n": 2,
+          "p50": 10287.0,
+          "p95": 13726
+        },
+        "omitted_tool_images": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 2,
+          "p50": 1247.295,
+          "p95": 1457.256
+        },
+        "non_finish_response_ms": {
+          "n": 1,
+          "p50": 1037.334,
+          "p95": 1037.334
+        }
+      },
+      "per_tool": {
+        "act": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 910.064,
+            "p95": 910.064
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 1349,
+            "p95": 1349
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6878,
+            "p95": 6878
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "finish": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 20.248,
+            "p95": 20.248
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 306,
+            "p95": 306
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "look": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 274.988,
+            "p95": 274.988
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 875,
+            "p95": 875
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6848,
+            "p95": 6848
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 1,
+          "p50": 13.3,
+          "p95": 13.3
+        },
+        "first_command_ms": {
+          "n": 1,
+          "p50": 46.678,
+          "p95": 46.678
+        },
+        "executor_ms": {
+          "n": 1,
+          "p50": 656.504,
+          "p95": 656.504
+        },
+        "command_count": {
+          "n": 1,
+          "p50": 8,
+          "p95": 8
+        },
+        "verification_pending": {
+          "n": 1,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "e_201ef90fb06c",
+          "moves_mm": [
+            [
+              0,
+              32,
+              0
+            ]
+          ]
+        },
+        "runs": 1,
+        "verified_runs": 1,
+        "outcomes": {
+          "verified_first": 1
+        },
+        "by_run": {
+          "0e44183f3c5d433a9c289faf0f71fe7a": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "executor_verified_but_goal_failed_runs": 0,
+        "verified_wall_ms": {
+          "n": 1,
+          "p50": 6450.497,
+          "p95": 6450.497
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 6450.497,
+          "total_input_tokens": 4265.0,
+          "total_output_tokens": 85.0
+        }
+      },
+      "display_name": "顶面高的物体 · B",
+      "instruction": "选出顶面较高的那件可抓取物，把它向画面上方平移32毫米，保持原高度，最后松开。"
+    },
+    {
+      "conditions": {
+        "scenario_key": "694dbee55ae66ba78c01c89f46bec9e974881902223069ff5592c5244e68bf91",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:g1-qwen3vl-4b",
+        "reasoning_effort": "none",
+        "max_turns": 9,
+        "timeout_s": 60,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": null,
+        "max_tokens": 400,
+        "no_images": false,
+        "cameras": false,
+        "tool_image_budget": 2,
+        "mock_fault": null,
+        "mock_vision": "described",
+        "mock_transfers": "compose",
+        "mock_refresh": true,
+        "mock_initial_view": true,
+        "mock_source_order": null,
+        "mock_target_order": null,
+        "offered_tool_menus": [
+          [
+            "act",
+            "finish",
+            "look",
+            "place_object"
+          ]
+        ]
+      },
+      "runs": 1,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 1,
+      "runs_with_verified_final_task": 1,
+      "finish_statuses": {
+        "success": 1
+      },
+      "motion": {
+        "calls": 1,
+        "executions": 1,
+        "verified": 1
+      },
+      "pick_place": {
+        "calls": 0,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 1,
+          "p50": 5967.227,
+          "p95": 5967.227
+        },
+        "tool_union_ms": {
+          "n": 1,
+          "p50": 1269.742,
+          "p95": 1269.742
+        },
+        "unattributed_ms": {
+          "n": 1,
+          "p50": 2450.943,
+          "p95": 2450.943
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 1,
+          "p50": 2305.721,
+          "p95": 2305.721
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_request_to_action_ms": {
+          "n": 1,
+          "p50": 954.636,
+          "p95": 954.636
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "tool_text_bytes": {
+          "n": 1,
+          "p50": 2532,
+          "p95": 2532
+        },
+        "tool_image_bytes": {
+          "n": 1,
+          "p50": 13767,
+          "p95": 13767
+        },
+        "turns_used": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 1,
+          "p50": 4254,
+          "p95": 4254
+        },
+        "total_output_tokens": {
+          "n": 1,
+          "p50": 86,
+          "p95": 86
+        }
+      },
+      "per_api_request": {
+        "offered_tool_count": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 1123.2715,
+          "p95": 1294.654
+        },
+        "cycle_ms": {
+          "n": 2,
+          "p50": 1597.3965,
+          "p95": 1877.667
+        },
+        "tool_images_in_context": {
+          "n": 2,
+          "p50": 1.5,
+          "p95": 2
+        },
+        "tool_image_bytes_in_context": {
+          "n": 2,
+          "p50": 10307.5,
+          "p95": 13767
+        },
+        "omitted_tool_images": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 2,
+          "p50": 1123.2715,
+          "p95": 1294.654
+        },
+        "non_finish_response_ms": {
+          "n": 1,
+          "p50": 951.889,
+          "p95": 951.889
+        }
+      },
+      "per_tool": {
+        "act": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 923.031,
+            "p95": 923.031
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 1351,
+            "p95": 1351
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6919,
+            "p95": 6919
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "finish": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 20.186,
+            "p95": 20.186
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 306,
+            "p95": 306
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "look": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 326.524,
+            "p95": 326.524
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 875,
+            "p95": 875
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6848,
+            "p95": 6848
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 1,
+          "p50": 12.97,
+          "p95": 12.97
+        },
+        "first_command_ms": {
+          "n": 1,
+          "p50": 48.078,
+          "p95": 48.078
+        },
+        "executor_ms": {
+          "n": 1,
+          "p50": 666.535,
+          "p95": 666.535
+        },
+        "command_count": {
+          "n": 1,
+          "p50": 8,
+          "p95": 8
+        },
+        "verification_pending": {
+          "n": 1,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "e_f6b0970331a2",
+          "moves_mm": [
+            [
+              0,
+              -43,
+              0
+            ]
+          ]
+        },
+        "runs": 1,
+        "verified_runs": 1,
+        "outcomes": {
+          "verified_first": 1
+        },
+        "by_run": {
+          "30af70cf2b354abd94d54cb0a10c348a": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "executor_verified_but_goal_failed_runs": 0,
+        "verified_wall_ms": {
+          "n": 1,
+          "p50": 5967.227,
+          "p95": 5967.227
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 5967.227,
+          "total_input_tokens": 4254.0,
+          "total_output_tokens": 86.0
+        }
+      },
+      "display_name": "顶面低的物体 · A",
+      "instruction": "Choose the piece with the lower top surface. Move it 43 mm toward the image bottom without changing its height. Release."
+    },
+    {
+      "conditions": {
+        "scenario_key": "a57a77173729f387d8e0994f09efb4fdb50fbb49fef07a2adcdc918babace42b",
+        "backend": "mock",
+        "validation_scope": "simulation_only",
+        "planner": "api",
+        "model": "openai-chat:g1-qwen3vl-4b",
+        "reasoning_effort": "none",
+        "max_turns": 9,
+        "timeout_s": 60,
+        "interactive": false,
+        "rgbd": false,
+        "sam3": false,
+        "evaluation_label": null,
+        "max_tokens": 400,
+        "no_images": false,
+        "cameras": false,
+        "tool_image_budget": 2,
+        "mock_fault": null,
+        "mock_vision": "described",
+        "mock_transfers": "compose",
+        "mock_refresh": true,
+        "mock_initial_view": true,
+        "mock_source_order": null,
+        "mock_target_order": null,
+        "offered_tool_menus": [
+          [
+            "act",
+            "finish",
+            "look",
+            "place_object"
+          ]
+        ]
+      },
+      "runs": 1,
+      "planner_error_runs": 0,
+      "request_budget_exhausted_runs": 0,
+      "planner_timeout_runs": 0,
+      "missing_tool_traces": 0,
+      "runs_without_pick_place_execution": 1,
+      "runs_with_verified_final_task": 1,
+      "finish_statuses": {
+        "success": 1
+      },
+      "motion": {
+        "calls": 1,
+        "executions": 1,
+        "verified": 1
+      },
+      "pick_place": {
+        "calls": 0,
+        "executions": 0,
+        "unconfirmed": 0,
+        "executed_run_goal_pairs": 0,
+        "first_verified": 0,
+        "any_verified": 0,
+        "last_verified": 0,
+        "repeated_pairs": 0,
+        "recovered_pairs": 0,
+        "failed_executor_ms": 0
+      },
+      "per_run": {
+        "wall_ms": {
+          "n": 1,
+          "p50": 5488.459,
+          "p95": 5488.459
+        },
+        "tool_union_ms": {
+          "n": 1,
+          "p50": 1124.25,
+          "p95": 1124.25
+        },
+        "unattributed_ms": {
+          "n": 1,
+          "p50": 2315.724,
+          "p95": 2315.724
+        },
+        "toolkit_to_first_request_ms": {
+          "n": 1,
+          "p50": 2134.676,
+          "p95": 2134.676
+        },
+        "first_request_to_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "first_request_to_action_ms": {
+          "n": 1,
+          "p50": 859.08,
+          "p95": 859.08
+        },
+        "toolkit_to_first_pick_call_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "tool_text_bytes": {
+          "n": 1,
+          "p50": 2528,
+          "p95": 2528
+        },
+        "tool_image_bytes": {
+          "n": 1,
+          "p50": 13739,
+          "p95": 13739
+        },
+        "turns_used": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "tool_calls": {
+          "n": 1,
+          "p50": 2,
+          "p95": 2
+        },
+        "total_input_tokens": {
+          "n": 1,
+          "p50": 4257,
+          "p95": 4257
+        },
+        "total_output_tokens": {
+          "n": 1,
+          "p50": 86,
+          "p95": 86
+        }
+      },
+      "per_api_request": {
+        "offered_tool_count": {
+          "n": 2,
+          "p50": 4.0,
+          "p95": 4
+        },
+        "model_ms": {
+          "n": 2,
+          "p50": 1024.242,
+          "p95": 1191.584
+        },
+        "cycle_ms": {
+          "n": 2,
+          "p50": 1464.3705,
+          "p95": 1716.824
+        },
+        "tool_images_in_context": {
+          "n": 2,
+          "p50": 1.5,
+          "p95": 2
+        },
+        "tool_image_bytes_in_context": {
+          "n": 2,
+          "p50": 10293.5,
+          "p95": 13739
+        },
+        "omitted_tool_images": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0
+        },
+        "tool_call_response_ms": {
+          "n": 2,
+          "p50": 1024.242,
+          "p95": 1191.584
+        },
+        "non_finish_response_ms": {
+          "n": 1,
+          "p50": 856.9,
+          "p95": 856.9
+        }
+      },
+      "per_tool": {
+        "act": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 857.743,
+            "p95": 857.743
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 1349,
+            "p95": 1349
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6891,
+            "p95": 6891
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "finish": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 18.355,
+            "p95": 18.355
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 304,
+            "p95": 304
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 0,
+            "p95": 0
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "look": {
+          "calls": 1,
+          "failed": 0,
+          "stale": 0,
+          "ms": {
+            "n": 1,
+            "p50": 248.152,
+            "p95": 248.152
+          },
+          "text_bytes": {
+            "n": 1,
+            "p50": 875,
+            "p95": 875
+          },
+          "image_bytes": {
+            "n": 1,
+            "p50": 6848,
+            "p95": 6848
+          },
+          "server_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "segmentation_ms": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "receipt_age_s": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        }
+      },
+      "per_execution": {
+        "queue_ms": {
+          "n": 1,
+          "p50": 11.659,
+          "p95": 11.659
+        },
+        "first_command_ms": {
+          "n": 1,
+          "p50": 43.85,
+          "p95": 43.85
+        },
+        "executor_ms": {
+          "n": 1,
+          "p50": 610.064,
+          "p95": 610.064
+        },
+        "command_count": {
+          "n": 1,
+          "p50": 8,
+          "p95": 8
+        },
+        "verification_pending": {
+          "n": 1,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "interrupted_stages": {},
+      "execution_errors": {},
+      "tool_error_codes": {},
+      "failed_model_requests": 0,
+      "search_statuses": {},
+      "stale_queries": 0,
+      "region_failures": 0,
+      "requested_goal": {
+        "expected": {
+          "object_id": "e_07f49eda2475",
+          "moves_mm": [
+            [
+              0,
+              -43,
+              0
+            ]
+          ]
+        },
+        "runs": 1,
+        "verified_runs": 1,
+        "outcomes": {
+          "verified_first": 1
+        },
+        "by_run": {
+          "ad7c8727ea0942859ea6cd8d2e91d14c": "verified_first"
+        },
+        "executor_verified_wrong_pair_runs": 0,
+        "executor_verified_but_goal_failed_runs": 0,
+        "verified_wall_ms": {
+          "n": 1,
+          "p50": 5488.459,
+          "p95": 5488.459
+        },
+        "all_costs_per_verified_run": {
+          "model_requests": 2.0,
+          "wall_ms": 5488.459,
+          "total_input_tokens": 4257.0,
+          "total_output_tokens": 86.0
+        }
+      },
+      "display_name": "顶面低的物体 · B",
+      "instruction": "Choose the piece with the lower top surface. Move it 43 mm toward the image bottom without changing its height. Release."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": "g1-eval-goals-v1",
+  "scenarios": {
+    "313aa2039e70140bf6765e42066847272212f993985df6a45fac7147345a750f": {
+      "object_id": "piece_43",
+      "target_id": "holder_28"
+    }
+  }
+}

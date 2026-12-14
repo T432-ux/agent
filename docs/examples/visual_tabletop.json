@@ -1,0 +1,9 @@
+{
+  "schema_version": "g1-mock-scene-v1",
+  "entities": [
+    {"entity_id": "unit_75", "kind": "graspable", "rgb": [222, 50, 44], "shape": "ellipse", "position_m": [0.30, 0.15, 0.13], "size_m": [0.09, 0.09, 0.06]},
+    {"entity_id": "bin_11", "kind": "container", "rgb": [23, 104, 206], "position_m": [0.64, 0.425, 0.16], "size_m": [0.19, 0.17, 0.12]},
+    {"entity_id": "unit_41", "kind": "graspable", "rgb": [228, 187, 25], "position_m": [0.59, 0.15, 0.15], "size_m": [0.11, 0.06, 0.10]},
+    {"entity_id": "bin_23", "kind": "container", "rgb": [39, 163, 94], "position_m": [0.25, 0.43, 0.16], "size_m": [0.20, 0.17, 0.12]}
+  ]
+}

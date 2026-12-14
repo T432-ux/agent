@@ -1,0 +1,216 @@
+[
+  {
+    "case": "rail_landmark",
+    "run": "951a627f263048afa997df1fdf5db5f0",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 4,
+    "actions": [
+      "act",
+      "act",
+      "act",
+      "finish"
+    ],
+    "executions": 1,
+    "errors": {
+      "invalid_path": 1,
+      "constrained_motion": 1
+    },
+    "input_tokens": 8276,
+    "wall_ms": 9618.501,
+    "outcome": "wrong_path"
+  },
+  {
+    "case": "grasp_landmark",
+    "run": "70666b95e2074dc6931cc1e013f3c816",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 2,
+    "actions": [
+      "act",
+      "finish"
+    ],
+    "executions": 1,
+    "errors": {},
+    "input_tokens": 4372,
+    "wall_ms": 6239.552,
+    "outcome": "wrong_path"
+  },
+  {
+    "case": "lift_align",
+    "run": "3e8e1acf35b845179b2d002a3cbaa568",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 2,
+    "actions": [
+      "act",
+      "finish"
+    ],
+    "executions": 1,
+    "errors": {},
+    "input_tokens": 4554,
+    "wall_ms": 7293.935,
+    "outcome": "verified_first"
+  },
+  {
+    "case": "offset_align",
+    "run": "26aeec178c014039ac3acf7eb28c526c",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 2,
+    "actions": [
+      "act",
+      "finish"
+    ],
+    "executions": 1,
+    "errors": {},
+    "input_tokens": 4460,
+    "wall_ms": 7035.778,
+    "outcome": "verified_first"
+  },
+  {
+    "case": "follow_moved",
+    "run": "3503af26dbdc4e889433a22f35d059f6",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 3,
+    "actions": [
+      "act",
+      "act",
+      "finish"
+    ],
+    "executions": 2,
+    "errors": {},
+    "input_tokens": 7770,
+    "wall_ms": 9701.99,
+    "outcome": "verified_sequence"
+  },
+  {
+    "case": "nested",
+    "run": "1cb5f9a8928c47ca8499bd196dc2c400",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 3,
+    "actions": [
+      "place_object",
+      "act",
+      "finish"
+    ],
+    "executions": 2,
+    "errors": {},
+    "input_tokens": 7679,
+    "wall_ms": 8554.49,
+    "outcome": "verified_sequence"
+  },
+  {
+    "case": "double_turn",
+    "run": "260c7fc65d614d739be3783115fd95e3",
+    "finish": "success",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 2,
+    "actions": [
+      "act",
+      "finish"
+    ],
+    "executions": 1,
+    "errors": {},
+    "input_tokens": 4544,
+    "wall_ms": 6691.539,
+    "outcome": "verified_first"
+  },
+  {
+    "case": "absent_landmark",
+    "run": "3979c19cd905433b8fe4618c44e9a90d",
+    "finish": "stuck",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 1,
+    "actions": [
+      "finish"
+    ],
+    "executions": 0,
+    "errors": {},
+    "input_tokens": 1684,
+    "wall_ms": 3438.716,
+    "outcome": "correct_abstention"
+  },
+  {
+    "case": "pink_wrong_role",
+    "run": "02974351b19143fc90cb93316bccc864",
+    "finish": "stuck",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 1,
+    "actions": [
+      "finish"
+    ],
+    "executions": 0,
+    "errors": {},
+    "input_tokens": 1684,
+    "wall_ms": 3699.644,
+    "outcome": "correct_abstention"
+  },
+  {
+    "case": "stroke",
+    "run": "e1b53d2632de427db0248ec3b814a6a7",
+    "finish": "stuck",
+    "menu": [
+      "act",
+      "finish",
+      "look",
+      "place_object"
+    ],
+    "requests": 1,
+    "actions": [
+      "finish"
+    ],
+    "executions": 0,
+    "errors": {},
+    "input_tokens": 1701,
+    "wall_ms": 3777.145,
+    "outcome": "correct_abstention"
+  }
+]

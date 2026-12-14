@@ -22,8 +22,10 @@ RPent's runner saves the returned transcript through its existing output flow.
 import asyncio
 import json
 import threading
+import time
 from collections.abc import AsyncIterator, Sequence
 from contextlib import asynccontextmanager
+from dataclasses import replace
 from functools import partial
 from typing import Any
 from uuid import uuid4
@@ -54,13 +56,24 @@ from pydantic_ai import (
 )
 from pydantic_ai.agent import WrapperAgent
 from pydantic_ai.capabilities import AbstractCapability, Thinking, on_event
-from pydantic_ai.capabilities.abstract import AgentNode, NodeResult, WrapRunHandler
+from pydantic_ai.capabilities.abstract import (
+    AgentNode,
+    NodeResult,
+    WrapModelRequestHandler,
+    WrapRunHandler,
+)
 from pydantic_ai.exceptions import (
     UnexpectedModelBehavior,
     UsageLimitExceeded,
     UserError,
 )
-from pydantic_ai.messages import ModelMessage, UserContent
+from pydantic_ai.messages import (
+    ModelMessage,
+    ModelResponse,
+    ToolReturnPart,
+    UserContent,
+    UserPromptPart,
+)
 from pydantic_ai.models import Model, ModelRequestContext
 from pydantic_ai.run import AgentRun, AgentRunResult
 from pydantic_ai_harness.compaction import SlidingWindowCompaction
@@ -90,6 +103,55 @@ def _is_response_truncation(exc: UnexpectedModelBehavior) -> bool:
     """Match the SDK's token-limit-without-usable-output failure."""
     message = str(exc).lower()
     return "token limit" in message and "before any response was generated" in message
+
+
+class _ToolImage(BinaryContent):
+    """Distinguish images in SDK tool attachments from actual user uploads."""
+
+
+def _tool_image_context(
+    context: ModelRequestContext, budget: int | None
+) -> tuple[ModelRequestContext, dict[str, int]]:
+    """Limit tool images for this request while keeping history and user input intact."""
+    images = []
+    for message_index, message in enumerate(context.messages):
+        for part_index, part in enumerate(message.parts):
+            if not isinstance(part, (ToolReturnPart, UserPromptPart)) or not isinstance(
+                part.content, list
+            ):
+                continue
+            for item_index, item in enumerate(part.content):
+                if isinstance(part, UserPromptPart) and not isinstance(
+                    item, _ToolImage
+                ):
+                    continue
+                if isinstance(item, BinaryContent) and item.media_type.startswith(
+                    "image/"
+                ):
+                    images.append(
+                        (message_index, part_index, item_index, len(item.data))
+                    )
+    omitted = 0 if budget is None else max(0, len(images) - budget)
+    start = int(budget is not None and budget > 1)
+    removed = images[start : start + omitted]
+    stats = {
+        "tool_images_in_context": len(images) - omitted,
+        "tool_image_bytes_in_context": sum(row[3] for row in images)
+        - sum(row[3] for row in removed),
+        "omitted_tool_images": omitted,
+    }
+    if not removed:
+        return context, stats
+    messages = list(context.messages)
+    for message_index, part_index, item_index, _ in removed:
+        message = messages[message_index]
+        parts = list(message.parts)
+        part = parts[part_index]
+        content = list(part.content)
+        content[item_index] = "[Earlier tool image omitted to fit the image budget.]"
+        parts[part_index] = replace(part, content=content)
+        messages[message_index] = replace(message, parts=parts)
+    return replace(context, messages=messages), stats
 
 
 class ApiAgentLoop(Planner):
@@ -199,6 +261,7 @@ class ApiAgentLoop(Planner):
                 timeout=None if self.interactive else self.timeout_s,
             )
         except asyncio.TimeoutError:
+            session.planner_timeout = True
             session.error = f"planner timed out after {self.timeout_s:g}s"
         except _RequestBudgetExhausted as exc:
             session.error = None
@@ -223,6 +286,9 @@ class ApiAgentLoop(Planner):
                 "total_cached_input_tokens": session.usage.cache_read_tokens,
                 "turns_used": session.usage.requests,
                 "tool_calls": adapter.tool_calls,
+                "model_requests": session.model_requests,
+                "request_budget_exhausted": session.request_budget_exhausted,
+                "planner_timeout": session.planner_timeout,
             },
             error=session.error,
         )
@@ -309,7 +375,8 @@ class _HarnessToolkit(FunctionToolset):
         self.stopping = threading.Event()
         self.validators: dict[str, Draft202012Validator] = {}
         self.output_types: list[Any] = [str]
-        self.add_tool(Tool(self.read_image, takes_ctx=True, sequential=True))
+        if getattr(toolkit, "allow_image_lookup", True):
+            self.add_tool(Tool(self.read_image, takes_ctx=True, sequential=True))
         for declaration in toolkit.list_tools():
             spec = {
                 "name": declaration.name,
@@ -379,7 +446,7 @@ class _HarnessToolkit(FunctionToolset):
                         "notice": "Image omitted: --no-images is enabled.",
                     }
                 )
-            image = BinaryContent(
+            image = _ToolImage(
                 data=state.load_bytes(name, step=record.step_idx),
                 media_type=(
                     "image/jpeg"
@@ -441,6 +508,14 @@ class _HarnessToolkit(FunctionToolset):
     async def call(self, name: str, ctx: RunContext, /, **arguments: Any) -> ToolReturn:
         """Return native multimodal content for an ordinary tool."""
         result = await self.execute(name, arguments, ctx)
+        if result.image_caption and result.images and not self.no_images:
+            images = [
+                _ToolImage(data=image, media_type="image/png")
+                for image in result.images
+            ]
+            return ToolReturn(
+                return_value=result.to_text(), content=[*images, result.image_caption]
+            )
         content: list[str | BinaryContent] = [result.to_text()]
         for image in result.images:
             content.append(
@@ -449,6 +524,38 @@ class _HarnessToolkit(FunctionToolset):
                 else BinaryContent(data=image, media_type="image/png")
             )
         return ToolReturn(return_value=content)
+
+    async def initial_prompt(self, prompt: str) -> str | list[UserContent]:
+        """Attach an opted-in observation without fabricating a planner turn."""
+        name = getattr(self.toolkit, "initial_observation_tool", None)
+        if name is None:
+            return prompt
+        declaration = next(
+            (tool for tool in self.toolkit.list_tools() if tool.name == name), None
+        )
+        if (
+            declaration is None
+            or not declaration.readonly
+            or name == "finish"
+            or not self.validators[name].is_valid({})
+        ):
+            raise ValueError(
+                "Initial observation needs a read-only tool callable without arguments"
+            )
+        self.toolkit.resume_calls()
+        result = await execute_tool(self.toolkit, name, {})
+        text = result.to_text()
+        self.messages[-1]["initial_observation"] = {"name": name, "content": text}
+        parts: list[UserContent] = []
+        if not self.no_images:
+            parts.extend(
+                _ToolImage(data=image, media_type="image/png")
+                for image in result.images
+            )
+        parts.extend((f"Initial observation from {name}\n{text}\n", prompt))
+        if result.image_caption and result.images and not self.no_images:
+            parts.append(result.image_caption)
+        return parts
 
     def cancel_active_and_wait(self) -> None:
         """Stop admitting tools before requesting physical cancellation."""
@@ -480,6 +587,9 @@ class _Session(AbstractCapability):
         self.conversation_id = conversation_id
         self.limits = UsageLimits(request_limit=max_turns)
         self.usage = RunUsage()
+        self.model_requests: list[dict[str, Any]] = []
+        self.request_budget_exhausted = False
+        self.planner_timeout = False
         self.interactive = interactive
         self.error: str | None = None
         self.control: DashboardPlannerControl | None = None
@@ -521,12 +631,55 @@ class _Session(AbstractCapability):
             self.usage.incr(ctx.usage)
             self.emit_usage()
 
+    async def wrap_model_request(
+        self,
+        ctx: RunContext,
+        *,
+        request_context: ModelRequestContext,
+        handler: WrapModelRequestHandler,
+    ) -> ModelResponse:
+        """Time the request handler, including streaming, not subsequent tools."""
+        request_context, image_stats = _tool_image_context(
+            request_context, getattr(self.toolkit.toolkit, "tool_image_budget", None)
+        )
+        parameters = request_context.model_request_parameters
+        offered = sorted(
+            tool.name for tool in (*parameters.function_tools, *parameters.output_tools)
+        )
+        started = time.perf_counter()
+        record: dict[str, Any] = {
+            "started_s": started,
+            "ok": False,
+            "offered_tools": offered,
+            **image_stats,
+        }
+        try:
+            response = await handler(request_context)
+            record.update(
+                ok=True,
+                input_tokens=response.usage.input_tokens,
+                output_tokens=response.usage.output_tokens,
+                returned_tools=[
+                    part.tool_name
+                    for part in response.parts
+                    if isinstance(part, ToolCallPart)
+                ],
+            )
+            return response
+        except BaseException as exc:
+            record["error_type"] = type(exc).__name__
+            raise
+        finally:
+            record["elapsed_s"] = time.perf_counter() - started
+            self.model_requests.append(record)
+
     async def before_model_request(
         self, ctx: RunContext, request_context: ModelRequestContext
     ) -> ModelRequestContext:
         try:
             self.limits.check_before_request(self.usage + ctx.usage)
         except UsageLimitExceeded:
+            self.request_budget_exhausted = True
             # This limit only caps requests. Preserve other SDK/provider failures.
             message = f"Request budget of {self.limits.request_limit} reached."
             if self.interactive:
@@ -665,7 +818,9 @@ class _Session(AbstractCapability):
                 return
             if self.control is None:
                 self.emit_user(prompt)
-                await self._run_conversation(agent, prompt)
+                await self._run_conversation(
+                    agent, await self.toolkit.initial_prompt(prompt)
+                )
                 return
             await self.control.start()
             tasks = [
@@ -688,7 +843,9 @@ class _Session(AbstractCapability):
                 task.cancel()
             await asyncio.gather(*tasks, return_exceptions=True)
 
-    async def _run_conversation(self, agent: _ConversationAgent, prompt: str) -> None:
+    async def _run_conversation(
+        self, agent: _ConversationAgent, prompt: str | list[UserContent]
+    ) -> None:
         """Run the SDK, then wait for Dashboard follow-ups in the same conversation."""
         while True:
             self.cancellation = CancellationToken()

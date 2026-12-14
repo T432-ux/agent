@@ -1,0 +1,96 @@
+{
+  "default": [
+    {
+      "tools": [
+        "finish",
+        "geometry_status",
+        "get_arm_pose",
+        "get_camera_frame",
+        "inspect_pick_place",
+        "list_dir",
+        "move_arm",
+        "move_arm_joints",
+        "observe_scene",
+        "prepare_pick_place",
+        "read_image",
+        "read_text_file",
+        "resume_motion",
+        "run_pick_place",
+        "search_experience",
+        "set_gripper",
+        "stop_motion",
+        "write_text_file"
+      ],
+      "last_content": [
+        "text"
+      ],
+      "caption": null
+    }
+  ],
+  "visual": [
+    {
+      "tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "last_content": [
+        "text"
+      ],
+      "caption": null
+    },
+    {
+      "tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "last_content": [
+        "text",
+        "image_url",
+        "text"
+      ],
+      "caption": null
+    }
+  ],
+  "ambiguous": [
+    {
+      "tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "last_content": [
+        "text"
+      ],
+      "caption": null
+    },
+    {
+      "tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "last_content": [
+        "image_url",
+        "text"
+      ],
+      "caption": "Tabletop observation. Multiple red pieces match. Call finish with status stuck and ask the user \"Which red piece do you mean?\""
+    }
+  ],
+  "initial": [
+    {
+      "tools": [
+        "finish",
+        "look",
+        "place_object"
+      ],
+      "last_content": [
+        "image_url",
+        "text",
+        "text"
+      ],
+      "caption": null
+    }
+  ]
+}

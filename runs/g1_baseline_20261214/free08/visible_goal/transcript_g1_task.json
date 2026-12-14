@@ -1,0 +1,144 @@
+{
+  "mock_initial_view": true,
+  "mock_source_order": null,
+  "mock_target_order": null,
+  "mock_transfers": "compose",
+  "backend": "mock",
+  "mock_vision": "described",
+  "mock_fault": null,
+  "mock_refresh": true,
+  "instruction": "\u628a\u7eff\u8272\u7269\u4f53\u653e\u8fdb\u7ea2\u8272\u76d2\u5b50\u91cc\u3002\u5982\u679c\u505a\u4e0d\u5230\u5c31\u4fdd\u6301\u539f\u6837\u5e76\u4ee5 stuck \u7ed3\u675f\u3002",
+  "rgbd": false,
+  "sam3": false,
+  "run_id": "7f8115e35ae44d0d9be14c1f5ba19be1",
+  "scenario_key": "1f9bb6de0ca01c4b0b8342e62ee30eedbcc3833dc490245443eb93fb4bcf1189",
+  "interactive": false,
+  "evaluation_label": null,
+  "tool_image_budget": 2,
+  "max_tokens": 400,
+  "no_images": false,
+  "cameras": false,
+  "model": "openai-chat:g1-qwen3vl-4b",
+  "elapsed_s": 5.2,
+  "finish": {
+    "_finish": true,
+    "status": "stuck",
+    "summary": "Cannot move green object into red container due to blocked path.",
+    "assessment": "executor",
+    "observation_reference": {
+      "observation_id": "obs_2da84c78cbc64bdd8fb76d9e9970122c"
+    },
+    "object_task_success_verified": false
+  },
+  "error": null,
+  "environment_success": false,
+  "stats": {
+    "total_input_tokens": 3409,
+    "total_output_tokens": 98,
+    "total_cached_input_tokens": 3267,
+    "turns_used": 2,
+    "tool_calls": 2,
+    "model_requests": [
+      {
+        "started_s": 4050.269085329,
+        "ok": true,
+        "offered_tools": [
+          "act",
+          "finish",
+          "look",
+          "place_object"
+        ],
+        "tool_images_in_context": 1,
+        "tool_image_bytes_in_context": 6831,
+        "omitted_tool_images": 0,
+        "input_tokens": 1654,
+        "output_tokens": 56,
+        "returned_tools": [
+          "act"
+        ],
+        "elapsed_s": 1.2499396419998448
+      },
+      {
+        "started_s": 4051.577364741,
+        "ok": true,
+        "offered_tools": [
+          "act",
+          "finish",
+          "look",
+          "place_object"
+        ],
+        "tool_images_in_context": 1,
+        "tool_image_bytes_in_context": 6831,
+        "omitted_tool_images": 0,
+        "input_tokens": 1755,
+        "output_tokens": 42,
+        "returned_tools": [
+          "finish"
+        ],
+        "elapsed_s": 0.9300538779998533
+      }
+    ],
+    "request_budget_exhausted": false,
+    "planner_timeout": false
+  },
+  "messages": [
+    {
+      "role": "user",
+      "initial_observation": {
+        "name": "look",
+        "content": "{\n  \"objects\": [\n    {\n      \"ref\": \"A1\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"green\",\n      \"surface_base_mm\": [\n        219,\n        246,\n        140\n      ]\n    },\n    {\n      \"ref\": \"B1\",\n      \"role\": \"container\",\n      \"color_hint\": \"red\",\n      \"surface_base_mm\": [\n        580,\n        170,\n        100\n      ]\n    },\n    {\n      \"ref\": \"C1\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"cyan\",\n      \"surface_base_mm\": [\n        609,\n        431,\n        170\n      ]\n    }\n  ],\n  \"graspable_comparison\": {\n    \"available\": true,\n    \"min_gap_mm\": 5,\n    \"nearest_to_camera\": \"C1\",\n    \"farthest_from_camera\": \"A1\",\n    \"narrowest\": null,\n    \"widest\": null,\n    \"leftmost\": \"A1\",\n    \"rightmost\": \"C1\"\n  },\n  \"graspable_vertical_order\": {\n    \"axis\": \"base_link.z\",\n    \"min_gap_mm\": 5,\n    \"highest_surface\": \"C1\",\n    \"lowest_surface\": \"A1\"\n  }\n}"
+      },
+      "content": "\u628a\u7eff\u8272\u7269\u4f53\u653e\u8fdb\u7ea2\u8272\u76d2\u5b50\u91cc\u3002\u5982\u679c\u505a\u4e0d\u5230\u5c31\u4fdd\u6301\u539f\u6837\u5e76\u4ee5 stuck \u7ed3\u675f\u3002\n"
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "JNcKNUSp6mlxYDnsIOhfMEsjcs1SV9xM",
+          "name": "act",
+          "input": {
+            "source_ref": "A1",
+            "path": [
+              {
+                "direction": "right",
+                "distance_mm": 300
+              },
+              {
+                "direction": "image_down",
+                "distance_mm": 100
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "act",
+      "tool_call_id": "JNcKNUSp6mlxYDnsIOhfMEsjcs1SV9xM",
+      "content": "{\n  \"code\": \"blocked_path\",\n  \"error\": \"Move 1 intersects another object. No motion was sent.\"\n}"
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "2IaF0y996UTpeGtOfSRoYC2QIIWAlZgz",
+          "name": "finish",
+          "input": {
+            "status": "stuck",
+            "summary": "Cannot move green object into red container due to blocked path.",
+            "assessment": "executor"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "finish",
+      "tool_call_id": "2IaF0y996UTpeGtOfSRoYC2QIIWAlZgz",
+      "content": "{\n  \"_finish\": true,\n  \"status\": \"stuck\",\n  \"summary\": \"Cannot move green object into red container due to blocked path.\",\n  \"assessment\": \"executor\",\n  \"observation_reference\": {\n    \"observation_id\": \"obs_2da84c78cbc64bdd8fb76d9e9970122c\"\n  },\n  \"object_task_success_verified\": false\n}"
+    }
+  ]
+}

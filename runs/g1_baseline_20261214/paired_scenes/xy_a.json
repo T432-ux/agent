@@ -1,0 +1,43 @@
+{
+  "schema_version": "g1-mock-scene-v1",
+  "entities": [
+    {
+      "entity_id": "e_68cbb8546a36",
+      "kind": "container",
+      "rgb": [
+        23,
+        104,
+        206
+      ],
+      "position_m": [
+        0.36,
+        0.445,
+        0.16
+      ],
+      "size_m": [
+        0.15,
+        0.14,
+        0.12
+      ]
+    },
+    {
+      "entity_id": "e_c53f4c8e94ad",
+      "kind": "graspable",
+      "rgb": [
+        53,
+        166,
+        88
+      ],
+      "position_m": [
+        0.44,
+        0.22,
+        0.13
+      ],
+      "size_m": [
+        0.058,
+        0.054,
+        0.06
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>G1 Agent · 决策与执行评估</title>
+<style>
+:root {
+  color-scheme:light dark;
+  --bg:light-dark(#fafbf9,#101617);
+  --ink:light-dark(#162425,#e7efec);
+  --dim:light-dark(#526968,#abc2bf);
+  --line:light-dark(#dbe4df,#314642);
+  --accent:light-dark(#08786e,#73dacc);
+  --warn:light-dark(#96450c,#ffc486);
+  font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+}
+* {box-sizing:border-box}
+body {margin:0 auto;max-width:1100px;padding:clamp(16px,4vw,44px);font-variant-numeric:tabular-nums}
+h1,h2,p {margin:0}
+h1 {font-size:clamp(1.55rem,4vw,2.2rem);font-weight:650;letter-spacing:-.02em}
+h2 {font-size:1.16rem;font-weight:600;margin:1.5rem 0 .45rem}
+small,p {color:var(--dim);font-size:.92rem}
+.kicker {color:var(--accent);font-size:.82rem;font-weight:650;letter-spacing:.09em}
+header {padding-bottom:1.3rem;border-bottom:1px solid var(--line)}
+header p {margin-top:.6rem}
+nav,.controls {display:flex;gap:.65rem;align-items:center;flex-wrap:wrap}
+nav {margin:1.35rem 0 1rem}
+button,select {min-height:42px;padding:.45rem .9rem;border:1px solid var(--line);border-radius:.55rem;
+  background:var(--bg);color:var(--ink);font:inherit;cursor:pointer;max-width:100%}
+button[aria-pressed=true] {background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:hover,select:hover {border-color:var(--accent)}
+label {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;font-size:.92rem}
+.tabular {overflow:auto;max-width:100%;margin:.6rem 0 1rem}
+table {width:100%;border-collapse:collapse;text-align:right;font-size:.93rem}
+td,th {padding:.62rem .58rem;border-bottom:1px solid var(--line);white-space:nowrap}
+td:first-child,th:first-child {text-align:left;padding-left:0}
+th {color:var(--dim);font-weight:500}
+tbody tr:hover {background:color-mix(in srgb,var(--accent) 6%,transparent)}
+summary {cursor:pointer;color:var(--accent);font-weight:550}
+details {border-top:1px solid var(--line);padding:.72rem 0}
+details p {overflow-wrap:anywhere;margin-top:.45rem}
+.warn {color:var(--warn)}
+#bars {margin:1.3rem 0 1rem;display:grid;gap:.8rem}
+.bar {display:grid;align-items:center;grid-template-columns:minmax(9rem,22%) 1fr minmax(120px,17%);gap:1rem}
+.name {overflow-wrap:anywhere}
+.track {background:var(--line);height:.78rem;border-radius:3px;overflow:hidden}
+.fill {background:var(--accent);height:100%;border-radius:3px}
+.amount {text-align:right;white-space:nowrap}
+.amount small {margin-left:.5rem;font-size:.81rem}
+footer {border-top:1px solid var(--line);padding-top:.8rem;margin-top:1.8rem}
+@media (prefers-reduced-motion:no-preference) {.fill {transition:width .25s ease}}
+@media (max-width:600px) {
+  .bar {grid-template-columns:1fr auto;gap:.2rem .7rem}
+  .track {grid-row:2;grid-column:1/-1}
+  nav button {padding:.4rem .68rem}
+  .controls {align-items:flex-start;flex-direction:column}
+  label,select {max-width:100%}
+  .controls label:first-child {width:100%}
+}
+@media print {
+  nav,.controls {display:none}
+  section[hidden] {display:block}
+  details:not([open]) {display:none}
+  .tabular {overflow:visible}
+  table {font-size:10pt}
+  td,th {white-space:normal;padding:4px}
+  .bar {break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">G1 &nbsp; / &nbsp; HARNESS</div>
+  <h1>决策与执行评估</h1>
+  <p id="context"></p>
+</header>
+<nav id="nav" aria-label="评估主题"></nav>
+<main>
+<section id="decisions" aria-label="决策对照">
+  <div class="controls">
+    <label>比较指标 <select id="metric"></select></label>
+    <label>统计量 <select id="percentile"><option value="p50">中位数 P50</option><option value="p95">P95</option></select></label>
+  </div>
+  <div id="bars" role="group" aria-live="polite"></div>
+  <p id="explain"></p>
+  <h2>从工具调用到验证结果</h2>
+  <p>抓放调用包含执行前拒绝。已接纳按执行 ID 计数。验证通过按整次运行的执行器终态计数。</p>
+  <div id="outcomes"></div>
+  <h2>运行条件与失败原因</h2>
+  <div id="details"></div>
+</section>
+<section id="roles" hidden>
+  <h2>注册角色与固定示例名称</h2>
+  <p id="roleInfo"></p>
+  <div id="roleTable"></div>
+  <p>多候选未指定、缺少容器和尺寸不合适时，应在执行前拒绝。这里的实体角色由合成场景给出。</p>
+</section>
+<section id="vision" hidden>
+  <h2>同一新帧上的位置复测</h2>
+  <p id="visionInfo"></p>
+  <div id="visionTable"></div>
+  <p class="warn">在原位置换成同颜色、同形状的物体，单帧几何无法确认身份。测得的表面不能作为动作授权。</p>
+</section>
+<section id="dispatch" hidden>
+  <h2>RGB-D 服务的本地开销</h2>
+  <p>仅统计工具分发到 JSON 编码结束的时间。图像传输、模型和动作不在计时范围内。前两项存档工作量不同。</p>
+  <div id="dispatchTable"></div>
+</section>
+</main>
+<footer><small>各条件单独统计。n 为当前指标的有效样本数，缺测用 — 表示。工具用时嵌套了执行器用时，不能叠加计算。</small></footer>
+<script id="inputs" type="application/json">{"decisions":{"schema_version":"g1-run-evaluation-v1","unique_runs":21,"groups":[{"conditions":{"scenario_key":"f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4","backend":"mock","validation_scope":"simulation_only","planner":"api","model":"openai-chat:rpent-offline-e2e","reasoning_effort":"high","max_turns":4,"timeout_s":30,"interactive":false,"rgbd":false,"sam3":false,"evaluation_label":"observe_scene","max_tokens":8192,"no_images":true,"cameras":false,"tool_image_budget":null,"mock_fault":null},"runs":3,"planner_error_runs":0,"request_budget_exhausted_runs":0,"planner_timeout_runs":0,"missing_tool_traces":0,"runs_without_pick_place_execution":0,"runs_with_verified_final_task":3,"finish_statuses":{"success":3},"pick_place":{"calls":3,"executions":3,"unconfirmed":0,"executed_run_goal_pairs":3,"first_verified":3,"any_verified":3,"last_verified":3,"repeated_pairs":0,"recovered_pairs":0,"failed_executor_ms":0},"per_run":{"wall_ms":{"n":3,"p50":3269.787,"p95":4716.55},"tool_union_ms":{"n":3,"p50":866.792,"p95":940.132},"unattributed_ms":{"n":3,"p50":2373.82,"p95":3727.124},"toolkit_to_first_request_ms":{"n":3,"p50":2041.332,"p95":3262.367},"first_request_to_pick_call_ms":{"n":3,"p50":43.624,"p95":46.349},"tool_text_bytes":{"n":3,"p50":3683,"p95":3683},"tool_image_bytes":{"n":3,"p50":0,"p95":0},"turns_used":{"n":3,"p50":3,"p95":3},"tool_calls":{"n":3,"p50":3,"p95":3},"total_input_tokens":{"n":3,"p50":3,"p95":3},"total_output_tokens":{"n":3,"p50":3,"p95":3}},"per_api_request":{"model_ms":{"n":9,"p50":11.191,"p95":27.068},"cycle_ms":{"n":9,"p50":31.711,"p95":933.327},"tool_images_in_context":{"n":9,"p50":0,"p95":0},"tool_image_bytes_in_context":{"n":9,"p50":0,"p95":0},"omitted_tool_images":{"n":9,"p50":0,"p95":0},"tool_call_response_ms":{"n":9,"p50":11.191,"p95":27.068},"non_finish_response_ms":{"n":6,"p50":17.3855,"p95":27.068}},"per_tool":{"finish":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":18.765,"p95":19.464},"text_bytes":{"n":3,"p50":241,"p95":241},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}},"observe_scene":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":1.024,"p95":1.362},"text_bytes":{"n":3,"p50":1116,"p95":1116},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}},"run_pick_place":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":846.535,"p95":920.344},"text_bytes":{"n":3,"p50":2326,"p95":2326},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}}},"per_execution":{"queue_ms":{"n":3,"p50":12.892,"p95":13.899},"first_command_ms":{"n":3,"p50":47.253,"p95":51.364},"executor_ms":{"n":3,"p50":671.105,"p95":734.017},"command_count":{"n":3,"p50":9,"p95":9},"verification_pending":{"n":3,"p50":0,"p95":0}},"interrupted_stages":{},"execution_errors":{},"tool_error_codes":{},"failed_model_requests":0,"search_statuses":{},"stale_queries":0,"region_failures":0},{"conditions":{"scenario_key":"f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4","backend":"mock","validation_scope":"simulation_only","planner":"api","model":"openai-chat:rpent-offline-e2e","reasoning_effort":"high","max_turns":4,"timeout_s":30,"interactive":false,"rgbd":false,"sam3":false,"evaluation_label":"inspect_pick_place","max_tokens":8192,"no_images":true,"cameras":false,"tool_image_budget":null,"mock_fault":null},"runs":3,"planner_error_runs":0,"request_budget_exhausted_runs":0,"planner_timeout_runs":0,"missing_tool_traces":0,"runs_without_pick_place_execution":0,"runs_with_verified_final_task":3,"finish_statuses":{"success":3},"pick_place":{"calls":3,"executions":3,"unconfirmed":0,"executed_run_goal_pairs":3,"first_verified":3,"any_verified":3,"last_verified":3,"repeated_pairs":0,"recovered_pairs":0,"failed_executor_ms":0},"per_run":{"wall_ms":{"n":3,"p50":3358.047,"p95":3511.582},"tool_union_ms":{"n":3,"p50":864.979,"p95":878.819},"unattributed_ms":{"n":3,"p50":2449.369,"p95":2568.609},"toolkit_to_first_request_ms":{"n":3,"p50":2108.31,"p95":2208.428},"first_request_to_pick_call_ms":{"n":3,"p50":40.589,"p95":65.58},"tool_text_bytes":{"n":3,"p50":2803,"p95":2803},"tool_image_bytes":{"n":3,"p50":0,"p95":0},"turns_used":{"n":3,"p50":3,"p95":3},"tool_calls":{"n":3,"p50":3,"p95":3},"total_input_tokens":{"n":3,"p50":3,"p95":3},"total_output_tokens":{"n":3,"p50":3,"p95":3}},"per_api_request":{"model_ms":{"n":9,"p50":10.613,"p95":41.88},"cycle_ms":{"n":9,"p50":32.944,"p95":872.914},"tool_images_in_context":{"n":9,"p50":0,"p95":0},"tool_image_bytes_in_context":{"n":9,"p50":0,"p95":0},"omitted_tool_images":{"n":9,"p50":0,"p95":0},"tool_call_response_ms":{"n":9,"p50":10.613,"p95":41.88},"non_finish_response_ms":{"n":6,"p50":18.0345,"p95":41.88}},"per_tool":{"finish":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":20.36,"p95":20.426},"text_bytes":{"n":3,"p50":241,"p95":241},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}},"inspect_pick_place":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":0.781,"p95":1.006},"text_bytes":{"n":3,"p50":236,"p95":236},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}},"run_pick_place":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":844.75,"p95":857.453},"text_bytes":{"n":3,"p50":2326,"p95":2326},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}}},"per_execution":{"queue_ms":{"n":3,"p50":12.498,"p95":12.575},"first_command_ms":{"n":3,"p50":47.367,"p95":47.71},"executor_ms":{"n":3,"p50":667.288,"p95":682.546},"command_count":{"n":3,"p50":9,"p95":9},"verification_pending":{"n":3,"p50":0,"p95":0}},"interrupted_stages":{},"execution_errors":{},"tool_error_codes":{},"failed_model_requests":0,"search_statuses":{},"stale_queries":0,"region_failures":0},{"conditions":{"scenario_key":"f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4","backend":"mock","validation_scope":"simulation_only","planner":"api","model":"openai-chat:rpent-offline-e2e","reasoning_effort":"high","max_turns":4,"timeout_s":30,"interactive":false,"rgbd":false,"sam3":false,"evaluation_label":"auto_roles","max_tokens":8192,"no_images":true,"cameras":false,"tool_image_budget":null,"mock_fault":null},"runs":3,"planner_error_runs":0,"request_budget_exhausted_runs":0,"planner_timeout_runs":0,"missing_tool_traces":0,"runs_without_pick_place_execution":0,"runs_with_verified_final_task":3,"finish_statuses":{"success":3},"pick_place":{"calls":3,"executions":3,"unconfirmed":0,"executed_run_goal_pairs":3,"first_verified":3,"any_verified":3,"last_verified":3,"repeated_pairs":0,"recovered_pairs":0,"failed_executor_ms":0},"per_run":{"wall_ms":{"n":3,"p50":3397.734,"p95":3470.389},"tool_union_ms":{"n":3,"p50":887.512,"p95":901.314},"unattributed_ms":{"n":3,"p50":2454.816,"p95":2546.323},"toolkit_to_first_request_ms":{"n":3,"p50":2093.977,"p95":2201.07},"first_request_to_pick_call_ms":{"n":3,"p50":28.128,"p95":33.883},"tool_text_bytes":{"n":3,"p50":2566,"p95":2567},"tool_image_bytes":{"n":3,"p50":0,"p95":0},"turns_used":{"n":3,"p50":2,"p95":2},"tool_calls":{"n":3,"p50":2,"p95":2},"total_input_tokens":{"n":3,"p50":2,"p95":2},"total_output_tokens":{"n":3,"p50":2,"p95":2}},"per_api_request":{"model_ms":{"n":6,"p50":18.7035,"p95":31.695},"cycle_ms":{"n":6,"p50":464.07599999999996,"p95":916.015},"tool_images_in_context":{"n":6,"p50":0.0,"p95":0},"tool_image_bytes_in_context":{"n":6,"p50":0.0,"p95":0},"omitted_tool_images":{"n":6,"p50":0.0,"p95":0},"tool_call_response_ms":{"n":6,"p50":18.7035,"p95":31.695},"non_finish_response_ms":{"n":3,"p50":26.14,"p95":31.695}},"per_tool":{"finish":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":19.182,"p95":19.736},"text_bytes":{"n":3,"p50":241,"p95":241},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}},"run_pick_place":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":868.481,"p95":882.132},"text_bytes":{"n":3,"p50":2325,"p95":2326},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}}},"per_execution":{"queue_ms":{"n":3,"p50":13.012,"p95":13.553},"first_command_ms":{"n":3,"p50":47.429,"p95":48.438},"executor_ms":{"n":3,"p50":685.18,"p95":698.527},"command_count":{"n":3,"p50":9,"p95":9},"verification_pending":{"n":3,"p50":0,"p95":0}},"interrupted_stages":{},"execution_errors":{},"tool_error_codes":{},"failed_model_requests":0,"search_statuses":{},"stale_queries":0,"region_failures":0},{"conditions":{"scenario_key":"f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4","backend":"mock","validation_scope":"simulation_only","planner":"api","model":"openai-chat:rpent-offline-e2e","reasoning_effort":"high","max_turns":4,"timeout_s":30,"interactive":false,"rgbd":false,"sam3":false,"evaluation_label":"rejected","max_tokens":8192,"no_images":true,"cameras":false,"tool_image_budget":null,"mock_fault":null},"runs":3,"planner_error_runs":0,"request_budget_exhausted_runs":0,"planner_timeout_runs":0,"missing_tool_traces":0,"runs_without_pick_place_execution":3,"runs_with_verified_final_task":0,"finish_statuses":{"stuck":3},"pick_place":{"calls":3,"executions":0,"unconfirmed":0,"executed_run_goal_pairs":0,"first_verified":0,"any_verified":0,"last_verified":0,"repeated_pairs":0,"recovered_pairs":0,"failed_executor_ms":0},"per_run":{"wall_ms":{"n":3,"p50":2507.44,"p95":2507.559},"tool_union_ms":{"n":3,"p50":72.327,"p95":75.818},"unattributed_ms":{"n":3,"p50":2387.392,"p95":2391.834},"toolkit_to_first_request_ms":{"n":3,"p50":2054.483,"p95":2057.752},"first_request_to_pick_call_ms":{"n":3,"p50":41.79,"p95":43.411},"tool_text_bytes":{"n":3,"p50":1698,"p95":1698},"tool_image_bytes":{"n":3,"p50":0,"p95":0},"turns_used":{"n":3,"p50":3,"p95":3},"tool_calls":{"n":3,"p50":3,"p95":3},"total_input_tokens":{"n":3,"p50":3,"p95":3},"total_output_tokens":{"n":3,"p50":3,"p95":3}},"per_api_request":{"model_ms":{"n":9,"p50":10.143,"p95":25.136},"cycle_ms":{"n":9,"p50":31.29,"p95":65.715},"tool_images_in_context":{"n":9,"p50":0,"p95":0},"tool_image_bytes_in_context":{"n":9,"p50":0,"p95":0},"omitted_tool_images":{"n":9,"p50":0,"p95":0},"tool_call_response_ms":{"n":9,"p50":10.143,"p95":25.136},"non_finish_response_ms":{"n":6,"p50":16.724,"p95":25.136}},"per_tool":{"finish":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":19.72,"p95":21.265},"text_bytes":{"n":3,"p50":240,"p95":240},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}},"inspect_pick_place":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":0.843,"p95":0.956},"text_bytes":{"n":3,"p50":236,"p95":236},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}},"run_pick_place":{"calls":3,"failed":3,"stale":0,"ms":{"n":3,"p50":52.709,"p95":53.711},"text_bytes":{"n":3,"p50":1222,"p95":1222},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}}},"per_execution":{"queue_ms":{"n":0,"p50":null,"p95":null},"first_command_ms":{"n":0,"p50":null,"p95":null},"executor_ms":{"n":0,"p50":null,"p95":null},"command_count":{"n":0,"p50":null,"p95":null},"verification_pending":{"n":0,"p50":null,"p95":null}},"interrupted_stages":{},"execution_errors":{},"tool_error_codes":{"ambiguous_intent":3},"failed_model_requests":0,"search_statuses":{},"stale_queries":0,"region_failures":0},{"conditions":{"scenario_key":"f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4","backend":"mock","validation_scope":"simulation_only","planner":"api","model":"openai-chat:rpent-offline-e2e","reasoning_effort":"high","max_turns":4,"timeout_s":30,"interactive":false,"rgbd":false,"sam3":false,"evaluation_label":"corrected","max_tokens":8192,"no_images":true,"cameras":false,"tool_image_budget":null,"mock_fault":null},"runs":3,"planner_error_runs":0,"request_budget_exhausted_runs":0,"planner_timeout_runs":0,"missing_tool_traces":0,"runs_without_pick_place_execution":0,"runs_with_verified_final_task":3,"finish_statuses":{"success":3},"pick_place":{"calls":6,"executions":3,"unconfirmed":0,"executed_run_goal_pairs":3,"first_verified":3,"any_verified":3,"last_verified":3,"repeated_pairs":0,"recovered_pairs":0,"failed_executor_ms":0},"per_run":{"wall_ms":{"n":3,"p50":3417.278,"p95":3418.392},"tool_union_ms":{"n":3,"p50":902.194,"p95":937.959},"unattributed_ms":{"n":3,"p50":2425.662,"p95":2456.607},"toolkit_to_first_request_ms":{"n":3,"p50":2066.543,"p95":2099.849},"first_request_to_pick_call_ms":{"n":3,"p50":44.601,"p95":50.177},"tool_text_bytes":{"n":3,"p50":4023,"p95":4025},"tool_image_bytes":{"n":3,"p50":0,"p95":0},"turns_used":{"n":3,"p50":4,"p95":4},"tool_calls":{"n":3,"p50":4,"p95":4},"total_input_tokens":{"n":3,"p50":4,"p95":4},"total_output_tokens":{"n":3,"p50":4,"p95":4}},"per_api_request":{"model_ms":{"n":12,"p50":10.780000000000001,"p95":28.404},"cycle_ms":{"n":12,"p50":47.141999999999996,"p95":877.999},"tool_images_in_context":{"n":12,"p50":0.0,"p95":0},"tool_image_bytes_in_context":{"n":12,"p50":0.0,"p95":0},"omitted_tool_images":{"n":12,"p50":0.0,"p95":0},"tool_call_response_ms":{"n":12,"p50":10.780000000000001,"p95":28.404},"non_finish_response_ms":{"n":9,"p50":11.359,"p95":28.404}},"per_tool":{"finish":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":19.716,"p95":20.149},"text_bytes":{"n":3,"p50":241,"p95":241},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}},"inspect_pick_place":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":0.872,"p95":0.884},"text_bytes":{"n":3,"p50":236,"p95":236},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}},"run_pick_place":{"calls":6,"failed":3,"stale":0,"ms":{"n":6,"p50":439.718,"p95":865.858},"text_bytes":{"n":6,"p50":1773.5,"p95":2326},"image_bytes":{"n":6,"p50":0.0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}}},"per_execution":{"queue_ms":{"n":3,"p50":12.567,"p95":12.623},"first_command_ms":{"n":3,"p50":47.809,"p95":48.158},"executor_ms":{"n":3,"p50":680.136,"p95":701.943},"command_count":{"n":3,"p50":9,"p95":9},"verification_pending":{"n":3,"p50":0,"p95":0}},"interrupted_stages":{},"execution_errors":{},"tool_error_codes":{"ambiguous_intent":3},"failed_model_requests":0,"search_statuses":{},"stale_queries":0,"region_failures":0},{"conditions":{"scenario_key":"f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4","backend":"mock","validation_scope":"simulation_only","planner":"api","model":"openai-chat:rpent-offline-e2e","reasoning_effort":"high","max_turns":4,"timeout_s":30,"interactive":false,"rgbd":false,"sam3":false,"evaluation_label":"grasp_miss","max_tokens":8192,"no_images":true,"cameras":false,"tool_image_budget":null,"mock_fault":"grasp_miss"},"runs":3,"planner_error_runs":0,"request_budget_exhausted_runs":0,"planner_timeout_runs":0,"missing_tool_traces":0,"runs_without_pick_place_execution":0,"runs_with_verified_final_task":0,"finish_statuses":{"stuck":3},"pick_place":{"calls":3,"executions":3,"unconfirmed":0,"executed_run_goal_pairs":3,"first_verified":0,"any_verified":0,"last_verified":0,"repeated_pairs":0,"recovered_pairs":0,"failed_executor_ms":759.783},"per_run":{"wall_ms":{"n":3,"p50":3006.964,"p95":3022.615},"tool_union_ms":{"n":3,"p50":454.88,"p95":472.38},"unattributed_ms":{"n":3,"p50":2497.61,"p95":2540.053},"toolkit_to_first_request_ms":{"n":3,"p50":2158.48,"p95":2190.586},"first_request_to_pick_call_ms":{"n":3,"p50":28.908,"p95":28.965},"tool_text_bytes":{"n":3,"p50":2599,"p95":2600},"tool_image_bytes":{"n":3,"p50":0,"p95":0},"turns_used":{"n":3,"p50":2,"p95":2},"tool_calls":{"n":3,"p50":2,"p95":2},"total_input_tokens":{"n":3,"p50":2,"p95":2},"total_output_tokens":{"n":3,"p50":2,"p95":2}},"per_api_request":{"model_ms":{"n":6,"p50":18.09,"p95":26.746},"cycle_ms":{"n":6,"p50":243.4745,"p95":482.277},"tool_images_in_context":{"n":6,"p50":0.0,"p95":0},"tool_image_bytes_in_context":{"n":6,"p50":0.0,"p95":0},"omitted_tool_images":{"n":6,"p50":0.0,"p95":0},"tool_call_response_ms":{"n":6,"p50":18.09,"p95":26.746},"non_finish_response_ms":{"n":3,"p50":26.391,"p95":26.746}},"per_tool":{"finish":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":19.011,"p95":20.111},"text_bytes":{"n":3,"p50":240,"p95":240},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}},"run_pick_place":{"calls":3,"failed":3,"stale":0,"ms":{"n":3,"p50":435.873,"p95":453.369},"text_bytes":{"n":3,"p50":2359,"p95":2360},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}}},"per_execution":{"queue_ms":{"n":3,"p50":13.771,"p95":14.34},"first_command_ms":{"n":3,"p50":51.042,"p95":53.458},"executor_ms":{"n":3,"p50":246.557,"p95":268.366},"command_count":{"n":3,"p50":3,"p95":3},"verification_pending":{"n":3,"p50":3,"p95":3}},"interrupted_stages":{"close_and_verify":3},"execution_errors":{"predicate_failed":3},"tool_error_codes":{"predicate_failed":3},"failed_model_requests":0,"search_statuses":{},"stale_queries":0,"region_failures":0},{"conditions":{"scenario_key":"f92cf6ab91f09f2ac3436a1777114fa3e1911d13eeaa9c73e78987e432f83ac4","backend":"mock","validation_scope":"simulation_only","planner":"api","model":"openai-chat:rpent-offline-e2e","reasoning_effort":"high","max_turns":4,"timeout_s":30,"interactive":false,"rgbd":false,"sam3":false,"evaluation_label":"delayed_grasp_evidence","max_tokens":8192,"no_images":true,"cameras":false,"tool_image_budget":null,"mock_fault":"delayed_grasp_evidence"},"runs":3,"planner_error_runs":0,"request_budget_exhausted_runs":0,"planner_timeout_runs":0,"missing_tool_traces":0,"runs_without_pick_place_execution":0,"runs_with_verified_final_task":3,"finish_statuses":{"success":3},"pick_place":{"calls":3,"executions":3,"unconfirmed":0,"executed_run_goal_pairs":3,"first_verified":3,"any_verified":3,"last_verified":3,"repeated_pairs":0,"recovered_pairs":0,"failed_executor_ms":0},"per_run":{"wall_ms":{"n":3,"p50":3310.81,"p95":3488.41},"tool_union_ms":{"n":3,"p50":927.868,"p95":931.899},"unattributed_ms":{"n":3,"p50":2349.369,"p95":2515.779},"toolkit_to_first_request_ms":{"n":3,"p50":2005.825,"p95":2176.949},"first_request_to_pick_call_ms":{"n":3,"p50":29.389,"p95":32.195},"tool_text_bytes":{"n":3,"p50":2567,"p95":2568},"tool_image_bytes":{"n":3,"p50":0,"p95":0},"turns_used":{"n":3,"p50":2,"p95":2},"tool_calls":{"n":3,"p50":2,"p95":2},"total_input_tokens":{"n":3,"p50":2,"p95":2},"total_output_tokens":{"n":3,"p50":2,"p95":2}},"per_api_request":{"model_ms":{"n":6,"p50":17.7755,"p95":29.603},"cycle_ms":{"n":6,"p50":454.60949999999997,"p95":945.68},"tool_images_in_context":{"n":6,"p50":0.0,"p95":0},"tool_image_bytes_in_context":{"n":6,"p50":0.0,"p95":0},"omitted_tool_images":{"n":6,"p50":0.0,"p95":0},"tool_call_response_ms":{"n":6,"p50":17.7755,"p95":29.603},"non_finish_response_ms":{"n":3,"p50":27.042,"p95":29.603}},"per_tool":{"finish":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":18.422,"p95":19.183},"text_bytes":{"n":3,"p50":241,"p95":241},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}},"run_pick_place":{"calls":3,"failed":0,"stale":0,"ms":{"n":3,"p50":908.685,"p95":913.485},"text_bytes":{"n":3,"p50":2326,"p95":2327},"image_bytes":{"n":3,"p50":0,"p95":0},"server_ms":{"n":0,"p50":null,"p95":null},"segmentation_ms":{"n":0,"p50":null,"p95":null},"receipt_age_s":{"n":0,"p50":null,"p95":null}}},"per_execution":{"queue_ms":{"n":3,"p50":12.87,"p95":15.13},"first_command_ms":{"n":3,"p50":47.442,"p95":52.135},"executor_ms":{"n":3,"p50":726.294,"p95":735.724},"command_count":{"n":3,"p50":9,"p95":9},"verification_pending":{"n":3,"p50":1,"p95":1}},"interrupted_stages":{},"execution_errors":{},"tool_error_codes":{},"failed_model_requests":0,"search_statuses":{},"stale_queries":0,"region_failures":0}]},"roles":{"scope":"simulation_only","seed":42,"trials_per_case":20,"hardware_commands":0,"model_requests":0,"cases":{"original_ids":{"fixed_ids":{"verified":20},"roles":{"verified":20}},"renamed":{"fixed_ids":{"rejected_ambiguous_intent":20},"roles":{"verified":20}},"two_objects":{"fixed_ids":{"rejected_ambiguous_intent":20},"roles":{"rejected_ambiguous_intent":20}},"selected_object":{"fixed_ids":{"rejected_ambiguous_intent":20},"roles":{"verified":20}},"two_targets":{"fixed_ids":{"rejected_ambiguous_intent":20},"roles":{"rejected_ambiguous_intent":20}},"missing_target":{"fixed_ids":{"rejected_ambiguous_intent":20},"roles":{"rejected_ambiguous_intent":20}},"oversized":{"fixed_ids":{"rejected_invalid_target":20},"roles":{"rejected_invalid_target":20}}}},"perception":{"scope":"synthetic_rgbd_only","seed":42,"trials_per_case":10,"hardware_commands":0,"model_requests":0,"cases":{"static":{"prior_box":{"within_5mm":10},"single_candidate":{"within_5mm":10},"refine":{"within_5mm":10},"status":{"unique":10},"p50_capture_and_refine_ms":35.02},"short_translation":{"prior_box":{"over_5mm":10},"single_candidate":{"within_5mm":10},"refine":{"within_5mm":10},"status":{"unique":10},"p50_capture_and_refine_ms":33.13},"translated":{"prior_box":{"over_5mm":10},"single_candidate":{"within_5mm":10},"refine":{"abstained":10},"status":{"review":10},"p50_capture_and_refine_ms":34.26},"center_hole":{"prior_box":{"abstained":10},"single_candidate":{"within_5mm":10},"refine":{"within_5mm":10},"status":{"unique":10},"p50_capture_and_refine_ms":33.71},"same_color":{"prior_box":{"within_5mm":10},"single_candidate":{"abstained":10},"refine":{"abstained":10},"status":{"ambiguous":10},"p50_capture_and_refine_ms":42.04},"missing_depth":{"prior_box":{"abstained":10},"single_candidate":{"abstained":10},"refine":{"abstained":10},"status":{"no_metric_depth":10},"p50_capture_and_refine_ms":30.42},"removed":{"prior_box":{"absent_but_returned":10},"single_candidate":{"abstained":10},"refine":{"abstained":10},"status":{"not_found":10},"p50_capture_and_refine_ms":28.64},"lookalike":{"prior_box":{"absent_but_returned":10},"single_candidate":{"absent_but_returned":10},"refine":{"abstained":10},"status":{"inconsistent":10},"p50_capture_and_refine_ms":30.28},"same_appearance_swap":{"prior_box":{"absent_but_returned":10},"single_candidate":{"absent_but_returned":10},"refine":{"abstained":10},"status":{"review":10},"p50_capture_and_refine_ms":35.72},"low_contrast":{"prior_box":{"over_5mm":10},"single_candidate":{"within_5mm":10},"refine":{"abstained":10},"status":{"review":10},"p50_capture_and_refine_ms":70.64},"swap_in_place":{"prior_box":{"absent_but_returned":10},"single_candidate":{"absent_but_returned":10},"refine":{"absent_but_returned":10},"status":{"unique":10},"p50_capture_and_refine_ms":36.4}}},"tools":{"scope":"synthetic_dispatch_only","size_px":[1280,800],"warmups":1,"hardware_commands":0,"model_requests":0,"tools":{"get_rgbd_frame":{"n":20,"median_bytes":1779,"p50_ms":41.39,"p95_ms":47.71},"get_rgbd_view":{"n":20,"median_bytes":507,"p50_ms":20.92,"p95_ms":25.42},"measure_rgbd":{"n":20,"median_bytes":825,"p50_ms":9.96,"p95_ms":11.7},"view_then_find":{"n":20,"median_bytes":1957,"p50_ms":42.46,"p95_ms":48.62},"view_with_queries":{"n":20,"median_bytes":1675,"p50_ms":41.46,"p95_ms":45.08}}}}</script>
+<script>
+"use strict";
+const element = id => document.getElementById(id);
+const data = JSON.parse(element("inputs").textContent);
+const groups = data.decisions.groups;
+const format = value => typeof value === "number" ? value.toLocaleString("zh-CN", {maximumFractionDigits:2}) : "—";
+const names = new Map(Object.entries({
+  observe_scene:"完整观测", inspect_pick_place:"角色查询", auto_roles:"唯一角色直接绑定",
+  rejected:"拒绝未注册目标", corrected:"选错后改正", grasp_miss:"模拟夹空",
+  delayed_grasp_evidence:"反馈迟到", original_ids:"原名称",renamed:"随机新名称",
+  two_objects:"两个物体，未指定",selected_object:"两个物体，已指定",two_targets:"两个容器，未指定",
+  missing_target:"缺少容器",oversized:"尺寸过大",static:"静止",short_translation:"小幅平移",
+  translated:"大幅平移",center_hole:"中心深度空洞",same_color:"同色干扰物",missing_depth:"缺少深度",
+  removed:"移除目标",lookalike:"换成较小的同色物体",same_appearance_swap:"异地替换同款",
+  low_contrast:"低色差并移动",swap_in_place:"原地替换同款",within_5mm:"误差 ≤5 mm",
+  over_5mm:"误差 >5 mm",absent_but_returned:"物体缺失仍返回",abstained:"暂不接受",
+  verified:"验证通过",rejected_ambiguous_intent:"角色未匹配",rejected_invalid_target:"目标不合适",
+  get_rgbd_frame:"完整归档",get_rgbd_view:"取原图",measure_rgbd:"同帧两框测量",
+  view_then_find:"取图再查询",view_with_queries:"取图并查询",unknown_frame:"帧失效",
+  ambiguous_intent:"角色未匹配",predicate_failed:"验证未通过",close_and_verify:"闭爪及验证"
+}));
+const label = key => names.get(key) || key;
+const titles = groups.map((group, index) => {
+  const name = group.conditions.evaluation_label;
+  return String(index+1).padStart(2,"0")+"　"+(name ? label(name) : group.conditions.model || "未命名");
+});
+const node = (parent, tag, text, className) => {
+  const child = document.createElement(tag);
+  if (text != null) child.textContent = text;
+  if (className) child.className = className;
+  parent.append(child);
+  return child;
+};
+function table(id, headers, lines) {
+  const container = element(id);
+  container.className = "tabular";
+  const grid = node(container,"table");
+  const head = node(node(grid,"thead"),"tr");
+  headers.forEach(name => node(head,"th",name).scope = "col");
+  const body = node(grid,"tbody");
+  for (const line of lines) {
+    const row = node(body,"tr");
+    line.forEach(value => node(row,"td",value ?? "—"));
+  }
+}
+const tally = obj => Object.entries(obj || {}).map(([key,value]) => label(key)+" × "+value).join("，") || "—";
+const onlyFixture = groups.every(group => group.conditions.model === "openai-chat:rpent-offline-e2e"
+  && group.conditions.validation_scope === "simulation_only");
+element("context").textContent = groups.length+" 组条件　/　"+data.decisions.unique_runs+" 次运行　·　"+
+  (onlyFixture ? "脚本化回环模型与模拟执行器。模型时延和 token 数不代表真实推理。" :
+    "按运行条件分别展示。展开下方各组可查看模型和验证范围。");
+const panes = [["decisions","决策效率",true],["roles","角色绑定",data.roles],
+               ["vision","跨帧感知",data.perception],["dispatch","工具开销",data.tools]];
+for (const [id, title, enabled] of panes) {
+  if (!enabled) {element(id).remove();continue;}
+  const button = node(element("nav"),"button",title);
+  button.type = "button";
+  button.setAttribute("aria-controls",id);
+  button.setAttribute("aria-pressed",String(id === "decisions"));
+  button.onclick = () => {
+    for (const other of element("nav").children) {
+      const selected = other === button;
+      other.setAttribute("aria-pressed",String(selected));
+      element(other.getAttribute("aria-controls")).hidden = !selected;
+    }
+  };
+}
+const metrics = [
+  ["模型请求轮数","per_run","turns_used","轮","含结束请求和选错后重新选择。工具内部的反馈复核不占模型轮次。"],
+  ["首次请求到抓放调用","per_run","first_request_to_pick_call_ms","ms","到首次进入抓放工具为止，包括此前的观测与规划等待。调用仍可能在执行前被拒绝。"],
+  ["整次运行","per_run","wall_ms","ms","主循环开始到关闭会话与清理，排除服务初始化。每次运行贡献一个样本。"],
+  ["请求到完整工具响应","per_api_request","tool_call_response_ms","ms","仅含成功返回工具调用的模型请求，包括流式与传输开销。一次响应可含多个工具。"],
+  ["请求到本轮工具完成","per_api_request","cycle_ms","ms","按相邻 API 请求之间的时间窗口归属工具，包含执行和等待。"],
+  ["工具文字量","per_run","tool_text_bytes","字节","按工具序列化文字累计，无法直接换算为计费 token。"],
+  ["首次请求前准备","per_run","toolkit_to_first_request_ms","ms","工具包创建到模型请求开始，单独反映启动与准备开销。"],
+  ["执行器用时","per_execution","executor_ms","ms","从入队到最后一个执行器事件。未入队及终态缺失时无用时样本。"],
+  ["工具并集时间","per_run","tool_union_ms","ms","重叠的工具区间只计一次。包含本地控制器和验证工作。"],
+  ["输入 token","per_run","total_input_tokens","token","规划器提供的原始用量。回环脚本只返回占位值。"],
+  ["输出 token","per_run","total_output_tokens","token","规划器提供的原始用量。回环脚本只返回占位值。"]
+];
+metrics.forEach(([title],index) => node(element("metric"),"option",title).value=index);
+const bars = groups.map((group,index) => {
+  const row = node(element("bars"),"div",null,"bar");
+  node(row,"span",titles[index],"name");
+  const fill = node(node(row,"div",null,"track"),"div",null,"fill");
+  const amount = node(row,"span",null,"amount");
+  return {fill,amount};
+});
+function update() {
+  const [title,kind,key,unit,note] = metrics[Number(element("metric").value)];
+  const stat = element("percentile").value;
+  const values = groups.map(group => group[kind]?.[key] || {});
+  const max = Math.max(1,...values.map(row => row[stat] || 0));
+  element("bars").setAttribute("aria-label",title+" "+stat);
+  for (const [index, item] of values.entries()) {
+    const {fill,amount} = bars[index];
+    fill.style.width = ((item[stat] || 0)*100/max)+"%";
+    amount.textContent = item[stat] == null ? "—" : format(item[stat])+" "+unit;
+    node(amount,"small","n="+(item.n ?? 0));
+  }
+  element("explain").textContent = note;
+}
+element("metric").onchange = update;
+element("percentile").onchange = update;
+update();
+table("outcomes",["条件","运行","抓放调用","已接纳","终态缺失","验证通过","失败执行耗时合计"],
+  groups.map((group,index) => {
+    const pick = group.pick_place;
+    const absent = group.missing_tool_traces === group.runs;
+    return [titles[index],group.runs,absent?null:pick.calls,absent?null:pick.executions,absent?null:pick.unconfirmed,
+      group.runs_with_verified_final_task+" / "+group.runs,absent?null:format(pick.failed_executor_ms)+" ms"];
+  }));
+groups.forEach((group,index) => {
+  const detail = node(element("details"),"details");
+  const config = group.conditions;
+  const pick = group.pick_place;
+  const faults = tally(group.tool_error_codes);
+  node(detail,"summary",titles[index]+"　·　"+(faults === "—" ? "无已记录工具错误" : faults));
+  node(detail,"p",[config.planner,config.model,config.reasoning_effort,config.backend,config.validation_scope].filter(Boolean).join("　/　"));
+  node(detail,"p","轮数上限 "+format(config.max_turns)+"　超时 "+format(config.timeout_s)+" 秒　轨迹缺失 "+
+    group.missing_tool_traces+"　规划失败 "+group.planner_error_runs+"　预算耗尽 "+
+    format(group.request_budget_exhausted_runs)+"　超时运行 "+format(group.planner_timeout_runs));
+  node(detail,"p","按运行和目标组合统计，共 "+pick.executed_run_goal_pairs+" 组，首次验证通过 "+
+    pick.first_verified+" 组，任一次通过 "+pick.any_verified+" 组，首次失败后恢复 "+pick.recovered_pairs+" 组。");
+  node(detail,"p","中断阶段　"+tally(group.interrupted_stages)+"　执行错误　"+tally(group.execution_errors));
+  const detailTable = node(detail,"div");
+  detailTable.id = "sample-"+index;
+  table(detailTable.id,["工具","调用","错误","过期","P50 ms","P95 ms","文字中位字节"],
+    Object.entries(group.per_tool || {}).map(([key,row]) =>
+      [key,row.calls,row.failed,row.stale,format(row.ms.p50),format(row.ms.p95),format(row.text_bytes.p50)]));
+});
+if (data.roles) {
+  element("roleInfo").textContent = "同一场景分别应用两种策略，每种条件 "+data.roles.trials_per_case+" 次，随机种子 "+data.roles.seed+"。";
+  table("roleTable",["场景","固定示例 ID","按注册角色绑定"],
+    Object.entries(data.roles.cases).map(([key,row]) => [label(key),tally(row.fixed_ids),tally(row.roles)]));
+}
+if (data.perception) {
+  element("visionInfo").textContent = "合成 RGB-D，每个条件 "+data.perception.trials_per_case+" 次。5 mm 仅为合成评分阈值。";
+  table("visionTable",["场景","沿用旧框","复测并检查状态","返回状态","取图复测 P50 ms"],
+    Object.entries(data.perception.cases).map(([key,row]) =>
+      [label(key),tally(row.prior_box),tally(row.refine),tally(row.status),format(row.p50_capture_and_refine_ms)]));
+}
+if (data.tools) {
+  table("dispatchTable",["调用","样本数","P50 ms","P95 ms","JSON 中位字节"],
+    Object.entries(data.tools.tools).map(([key,row]) =>
+      [label(key),row.n,format(row.p50_ms),format(row.p95_ms),format(row.median_bytes)]));
+}
+</script>
+</body>
+</html>

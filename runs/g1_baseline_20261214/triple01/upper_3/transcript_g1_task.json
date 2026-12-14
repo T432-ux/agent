@@ -1,0 +1,132 @@
+{
+  "mock_initial_view": true,
+  "mock_source_order": null,
+  "mock_target_order": null,
+  "mock_transfers": "compose",
+  "backend": "mock",
+  "mock_vision": "described",
+  "mock_fault": null,
+  "mock_refresh": true,
+  "instruction": "Move the piece with the highest top surface 24 mm left. If there is no unique highest piece, leave the scene unchanged and finish stuck.",
+  "rgbd": false,
+  "sam3": false,
+  "run_id": "1a94e65efed2456db2be7a6f628c708a",
+  "scenario_key": "1f58dadab70edbe4d687a7415cf4c2643d05a6202eaf45999a82c9d2664c1982",
+  "interactive": false,
+  "evaluation_label": null,
+  "tool_image_budget": 2,
+  "max_tokens": 400,
+  "no_images": false,
+  "cameras": false,
+  "model": "openai-chat:g1-qwen3vl-4b",
+  "elapsed_s": 4.6,
+  "finish": {
+    "_finish": true,
+    "status": "stuck",
+    "summary": "No unique highest top surface found.",
+    "assessment": "agent_observation",
+    "observation_reference": {
+      "frame_id": "view_68d635d1e1504882b880325936c3922a"
+    },
+    "object_task_success_verified": false
+  },
+  "error": null,
+  "environment_success": false,
+  "stats": {
+    "total_input_tokens": 4186,
+    "total_output_tokens": 54,
+    "total_cached_input_tokens": 3037,
+    "turns_used": 2,
+    "tool_calls": 2,
+    "model_requests": [
+      {
+        "started_s": 4458.803153321,
+        "ok": true,
+        "offered_tools": [
+          "act",
+          "finish",
+          "look",
+          "place_object"
+        ],
+        "tool_images_in_context": 1,
+        "tool_image_bytes_in_context": 7197,
+        "omitted_tool_images": 0,
+        "input_tokens": 1722,
+        "output_tokens": 15,
+        "returned_tools": [
+          "look"
+        ],
+        "elapsed_s": 0.5048473380002179
+      },
+      {
+        "started_s": 4459.414202516,
+        "ok": true,
+        "offered_tools": [
+          "act",
+          "finish",
+          "look",
+          "place_object"
+        ],
+        "tool_images_in_context": 2,
+        "tool_image_bytes_in_context": 14394,
+        "omitted_tool_images": 0,
+        "input_tokens": 2464,
+        "output_tokens": 39,
+        "returned_tools": [
+          "finish"
+        ],
+        "elapsed_s": 1.2438881429998219
+      }
+    ],
+    "request_budget_exhausted": false,
+    "planner_timeout": false
+  },
+  "messages": [
+    {
+      "role": "user",
+      "initial_observation": {
+        "name": "look",
+        "content": "{\n  \"objects\": [\n    {\n      \"ref\": \"A1\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"pink\",\n      \"surface_base_mm\": [\n        300,\n        301,\n        231\n      ]\n    },\n    {\n      \"ref\": \"B1\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"green\",\n      \"surface_base_mm\": [\n        449,\n        301,\n        231\n      ]\n    },\n    {\n      \"ref\": \"C1\",\n      \"role\": \"container\",\n      \"color_hint\": \"yellow\",\n      \"surface_base_mm\": [\n        519,\n        469,\n        100\n      ]\n    },\n    {\n      \"ref\": \"D1\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"blue\",\n      \"surface_base_mm\": [\n        616,\n        301,\n        151\n      ]\n    }\n  ],\n  \"graspable_comparison\": {\n    \"available\": true,\n    \"min_gap_mm\": 5,\n    \"nearest_to_camera\": null,\n    \"farthest_from_camera\": \"D1\",\n    \"narrowest\": null,\n    \"widest\": \"D1\",\n    \"leftmost\": \"A1\",\n    \"rightmost\": \"D1\"\n  },\n  \"graspable_vertical_order\": {\n    \"axis\": \"base_link.z\",\n    \"min_gap_mm\": 5,\n    \"highest_surface\": null,\n    \"lowest_surface\": \"D1\"\n  }\n}"
+      },
+      "content": "Move the piece with the highest top surface 24 mm left. If there is no unique highest piece, leave the scene unchanged and finish stuck.\n"
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "2wEAyWROKwApa2unzRXzt51DjWh7hpqc",
+          "name": "look",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "look",
+      "tool_call_id": "2wEAyWROKwApa2unzRXzt51DjWh7hpqc",
+      "content": "{\n  \"objects\": [\n    {\n      \"ref\": \"A2\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"pink\",\n      \"surface_base_mm\": [\n        300,\n        301,\n        231\n      ]\n    },\n    {\n      \"ref\": \"B2\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"green\",\n      \"surface_base_mm\": [\n        449,\n        301,\n        231\n      ]\n    },\n    {\n      \"ref\": \"C2\",\n      \"role\": \"container\",\n      \"color_hint\": \"yellow\",\n      \"surface_base_mm\": [\n        519,\n        469,\n        100\n      ]\n    },\n    {\n      \"ref\": \"D2\",\n      \"role\": \"graspable\",\n      \"color_hint\": \"blue\",\n      \"surface_base_mm\": [\n        616,\n        301,\n        151\n      ]\n    }\n  ],\n  \"graspable_comparison\": {\n    \"available\": true,\n    \"min_gap_mm\": 5,\n    \"nearest_to_camera\": null,\n    \"farthest_from_camera\": \"D2\",\n    \"narrowest\": null,\n    \"widest\": \"D2\",\n    \"leftmost\": \"A2\",\n    \"rightmost\": \"D2\"\n  },\n  \"graspable_vertical_order\": {\n    \"axis\": \"base_link.z\",\n    \"min_gap_mm\": 5,\n    \"highest_surface\": null,\n    \"lowest_surface\": \"D2\"\n  }\n}"
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "N1XP4FDx3swo26iMCuT7VPHCeJlSrCqL",
+          "name": "finish",
+          "input": {
+            "status": "stuck",
+            "summary": "No unique highest top surface found.",
+            "assessment": "agent_observation"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "finish",
+      "tool_call_id": "N1XP4FDx3swo26iMCuT7VPHCeJlSrCqL",
+      "content": "{\n  \"_finish\": true,\n  \"status\": \"stuck\",\n  \"summary\": \"No unique highest top surface found.\",\n  \"assessment\": \"agent_observation\",\n  \"observation_reference\": {\n    \"frame_id\": \"view_68d635d1e1504882b880325936c3922a\"\n  },\n  \"object_task_success_verified\": false\n}"
+    }
+  ]
+}

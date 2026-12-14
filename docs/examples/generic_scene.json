@@ -1,0 +1,7 @@
+{
+  "schema_version": "g1-mock-scene-v1",
+  "entities": [
+    {"entity_id": "tray_A", "kind": "container", "position_m": [0.49, 0.36, 0.14], "size_m": [0.25, 0.18, 0.12]},
+    {"entity_id": "part_17", "kind": "graspable", "position_m": [0.38, 0.12, 0.13], "size_m": [0.08, 0.04, 0.05]}
+  ]
+}

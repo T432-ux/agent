@@ -1,0 +1,62 @@
+{
+  "schema_version": "g1-mock-scene-v1",
+  "entities": [
+    {
+      "entity_id": "e_a3b723667375",
+      "kind": "graspable",
+      "rgb": [
+        17,
+        170,
+        183
+      ],
+      "position_m": [
+        0.3048,
+        0.3,
+        0.165
+      ],
+      "size_m": [
+        0.0624,
+        0.048,
+        0.13
+      ]
+    },
+    {
+      "entity_id": "e_1ee8837d01fd",
+      "kind": "graspable",
+      "rgb": [
+        230,
+        194,
+        45
+      ],
+      "position_m": [
+        0.61133333,
+        0.3,
+        0.125
+      ],
+      "size_m": [
+        0.06933333,
+        0.05333333,
+        0.05
+      ]
+    },
+    {
+      "entity_id": "e_5f162e83620b",
+      "kind": "container",
+      "rgb": [
+        148,
+        54,
+        214
+      ],
+      "position_m": [
+        0.45,
+        0.445,
+        0.16
+      ],
+      "size_m": [
+        0.14,
+        0.13,
+        0.12
+      ]
+    }
+  ]
+}

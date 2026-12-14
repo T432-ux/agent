@@ -1,0 +1,42 @@
+{
+  "scope": "synthetic_dispatch_only",
+  "size_px": [
+    1280,
+    800
+  ],
+  "warmups": 1,
+  "hardware_commands": 0,
+  "model_requests": 0,
+  "tools": {
+    "get_rgbd_frame": {
+      "n": 20,
+      "median_bytes": 1779,
+      "p50_ms": 41.39,
+      "p95_ms": 47.71
+    },
+    "get_rgbd_view": {
+      "n": 20,
+      "median_bytes": 507,
+      "p50_ms": 20.92,
+      "p95_ms": 25.42
+    },
+    "measure_rgbd": {
+      "n": 20,
+      "median_bytes": 825,
+      "p50_ms": 9.96,
+      "p95_ms": 11.7
+    },
+    "view_then_find": {
+      "n": 20,
+      "median_bytes": 1957,
+      "p50_ms": 42.46,
+      "p95_ms": 48.62
+    },
+    "view_with_queries": {
+      "n": 20,
+      "median_bytes": 1675,
+      "p50_ms": 41.46,
+      "p95_ms": 45.08
+    }
+  }
+}
