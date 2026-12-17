@@ -1,0 +1,7 @@
+# Optional camera replay only. Tested on Linux x86-64 with Python 3.10.
+# The summary reports and compact evidence checks use the standard library.
+numpy==1.26.4
+scipy==1.11.4
+Pillow==12.1.1
+opencv-python==4.10.0.84
+mujoco==3.3.0

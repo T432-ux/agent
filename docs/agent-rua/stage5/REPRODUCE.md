@@ -42,7 +42,16 @@ python3 -BS scripts/report_rua_placement.py
 
 ## 用发布的相机快照重放动作
 
-若只想查看三视角录像，可直接下载[全部 300 段原片](https://github.com/T432-ux/agent/releases/download/agent-rua-stage5-20261217/stage5-videos.zip)并查阅[录像索引](stage5-video-index.csv)。逐帧复验需要另外下载 `stage5-cameras-01.zip` 至 `stage5-cameras-16.zip` 和 `SHA256SUMS` 到同一空目录。每个 ZIP 可独立解压，批次和片段见[相机索引](stage5-camera-index.csv)。合计 2,223 份三视角观测，共 6,669 张 RGB 图像。下列命令从解压好的轻量复验包根目录或已补齐精简记录的仓库根目录执行。请将 `DOWNLOADS` 设为下载目录的绝对路径。
+若只想查看三视角录像，可直接下载[全部 300 段原片](https://github.com/T432-ux/agent/releases/download/agent-rua-stage5-20261217/stage5-videos.zip)并查阅[录像索引](stage5-video-index.csv)。逐帧复验需要另外下载 `stage5-cameras-01.zip` 至 `stage5-cameras-16.zip` 和 `SHA256SUMS` 到同一空目录。每个 ZIP 可独立解压，批次和片段见[相机索引](stage5-camera-index.csv)。合计 2,223 份三视角观测，共 6,669 张 RGB 图像。
+
+下列命令从解压好的轻量复验包根目录或已补齐精简记录的仓库根目录执行。完整相机重放使用 [NumPy、SciPy、Pillow、OpenCV 和 MuJoCo 的 Python 包](requirements-replay.txt)，用其中的几何和运动规划代码重建控制动作。无需启动 Isaac Sim 或模型服务。在 Linux x86-64 上用 Python 3.10 建立独立环境，安装依赖会访问包索引。已有这些库时可直接使用对应的 Python。
+
+```sh
+python3.10 -m venv .venv-replay
+.venv-replay/bin/python -m pip install -r docs/agent-rua/stage5/requirements-replay.txt
+```
+
+将 `DOWNLOADS` 设为下载目录的绝对路径。以下校验、解压和重放步骤可离线执行。
 
 ```sh
 DOWNLOADS=/path/to/downloads
@@ -53,10 +62,10 @@ DOWNLOADS=/path/to/downloads
         python3 -BS -m zipfile -e "$part" . || exit 1
     done
 ) || exit 1
-python3 -B scripts/report_rua_stage5.py --cameras "$DOWNLOADS/stage5-cameras"
+.venv-replay/bin/python -B scripts/report_rua_stage5.py --cameras "$DOWNLOADS/stage5-cameras"
 ```
 
-相机重放使用已归档的模型答复，核对输入画面、模型请求、控制动作和逐局判分。复验环境使用 Python 3.10、NumPy 1.26.4 和 OpenCV 4.10.0。对未交给策略的 1 次重置异常，公开入口核对归档证据，原始控制台日志留在本机。输出首行会说明这一区别。
+相机重放使用已归档的模型答复，核对输入画面、模型请求、控制动作和逐局判分。对未交给策略的 1 次重置异常，公开入口核对归档证据，原始控制台日志留在本机。输出首行会说明这一区别。末尾应分别显示常规 88 局和 1 次重置异常，以及单列的 12 局并发干预。
 
 ## 本机原始记录的附加检查
 
