@@ -12,11 +12,11 @@ from rua_revision.checkpoint import profile
 from verify_rua_layout import check_trace as layout_trace
 from verify_rua_panel import check_joint, grade_menu, sliding
 
-REPORT = ROOT / "docs/agent-rua/dojo/layout/readback/native"
+REPORT = ROOT / "docs/agent-rua/stage5/readback"
 
 
-def check_trace(rows, *, model):
-    result = layout_trace(rows, readback=True)
+def check_trace(rows, *, model, uncover=False):
+    result = layout_trace(rows, readback=True, uncover=uncover)
     if result["selection"] != "G":
         return result
     events = [e for row in rows for e in row["events"]]

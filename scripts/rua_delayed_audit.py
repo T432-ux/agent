@@ -43,7 +43,9 @@ def validate_motion(rows):
     return events
 
 
-def check_episode(rows, *, decision_tick, finishes=("finish_hold", "finish_stack")):
+def check_episode(
+    rows, *, decision_tick, finishes=("finish_hold", "finish_stack"), decision_limit=14
+):
     events = validate_motion(rows)
     replies = []
     for index, event in enumerate(events):
@@ -62,7 +64,7 @@ def check_episode(rows, *, decision_tick, finishes=("finish_hold", "finish_stack
             assert q["image_sha256"] == replies[0]["image_sha256"]
             assert q["request_sha256"] != replies[0]["request_sha256"]
         assert row["started"] <= q["sent"] <= q["first"] <= q["end"] <= row["decided"]
-        assert 0 < q["output_tokens"] <= 14 and q["input_tokens"] > 0
+        assert 0 < q["output_tokens"] <= decision_limit and q["input_tokens"] > 0
         assert all(
             re.fullmatch(r"[0-9a-f]{64}", q[key])
             for key in ("image_sha256", "request_sha256")

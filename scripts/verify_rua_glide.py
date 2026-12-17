@@ -51,6 +51,18 @@ def capture(root, bench, name):
         "AgentSurvey",
         "AgentLayout",
         "AgentReadback",
+        "AgentUncover",
+        "AgentCompose",
+        "AgentRequests",
+        "AgentAnchor",
+        "AgentAnchorRequests",
+        "AgentTurns",
+        "AgentTurnsRequests",
+        "AgentPending",
+        "AgentReentry",
+        "AgentButtonVeto",
+        "AgentUpright",
+        "AgentRecall",
         "AgentVantage",
     )
     result = (
@@ -92,6 +104,15 @@ def replay(
     survey=False,
     layout=False,
     readback=False,
+    uncover=False,
+    compose=False,
+    anchor=False,
+    turns=False,
+    reentry=False,
+    button_veto=False,
+    upright=False,
+    recall=False,
+    revoked=False,
     vantage=False,
 ):
     sys.path[:0] = [
@@ -112,13 +133,28 @@ def replay(
         + survey
         + layout
         + readback
+        + uncover
+        + compose
+        + anchor
+        + turns
+        + reentry
+        + button_veto
+        + upright
+        + recall
         + vantage
         <= 1
     )
+    assert not revoked or recall
     if vantage:
         from rua_vantage_replay import replay as verify_vantage
 
         return verify_vantage(folder, model, rows)
+    button_veto = button_veto or upright
+    turns = turns or reentry or button_veto or recall
+    anchor = anchor or turns
+    compose = compose or anchor
+    uncover = uncover or compose
+    readback = readback or uncover
     layout = layout or readback
     survey = survey or layout
     surface = surface or survey or fusion
@@ -127,8 +163,33 @@ def replay(
             from rua_survey.selection import packet as identify
 
             if layout:
-                from rua_layout.controller import Controller
-                from rua_layout.menu import goal_packet, review_packet
+                if turns:
+                    if upright:
+                        from rua_upright.controller import Controller
+                    elif recall:
+                        from rua_recall.controller import Controller
+                    elif button_veto:
+                        from rua_button_veto.controller import Controller
+                    elif reentry:
+                        from rua_reentry.controller import Controller
+                    else:
+                        from rua_turns.controller import Controller
+                    if button_veto:
+                        from rua_button_veto.panel import goal_packet
+                    else:
+                        from rua_options.menu import goal_packet
+                elif anchor:
+                    from rua_anchor.controller import Controller
+                    from rua_anchor.menu import goal_packet
+                elif compose:
+                    from rua_compose.controller import Controller
+                    from rua_compose.menu import goal_packet
+                elif uncover:
+                    from rua_uncover.controller import Controller
+                else:
+                    from rua_layout.controller import Controller
+                if not compose:
+                    from rua_layout.menu import goal_packet, review_packet
             else:
                 from rua_survey.controller import Controller
         elif fusion:
@@ -155,7 +216,13 @@ def replay(
     else:
         from rua_glide.controller import Controller
     if surface or panel:
-        if layout:
+        if button_veto:
+            from rua_button_veto.panel import packet
+        elif anchor:
+            from rua_anchor.menu import packet
+        elif compose:
+            from rua_compose.menu import packet
+        elif layout:
             from rua_layout.menu import packet
         else:
             from rua_panel.menu import packet
@@ -190,7 +257,16 @@ def replay(
         kind, reply = q.popleft()
         assert kind == "approval"
         if readback:
-            from rua_readback.validate import check
+            if button_veto:
+                from rua_button_veto.panel import check
+            elif turns:
+                from rua_turns.priority import check
+            elif anchor:
+                from rua_anchor.menu import check
+            elif compose:
+                from rua_compose.menu import check
+            else:
+                from rua_readback.validate import check
 
             check(*args, reply)
             return reply
@@ -241,6 +317,7 @@ def replay(
     robot = Reproduction(
         model,
         folder,
+        **(dict(revoked=lambda: revoked) if recall else {}),
         **(
             dict(choose_controls=lambda *args: answer("keys", taps(*args)))
             if tap or pulse or panel or surface

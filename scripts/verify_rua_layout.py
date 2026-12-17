@@ -40,7 +40,7 @@ def bottom(rows, e, history):
     return z
 
 
-def inventory(events, rows):
+def inventory(events, rows, *, uncover=False, compile_assignment=None):
     # Each accepted prefix must be a prefix of exactly the assigned program.
     # A stopped episode may end between any two of the required events.
     names = {
@@ -78,10 +78,25 @@ def inventory(events, rows):
     at = tuple(view["state"])
     pads = view["pads"]
     assert valid(at, len(pads)) and len(view["pieces"]) == len(at)
-    goal = parse(decisions[0]["response"]["text"], at, len(pads), view["switches"])
-    path = route(at, goal.positions, [p["xy"] for p in pads])
-    assert choice["goals"] == list(goal.positions) and choice["signal"] == goal.signal
-    assert choice["moves"] == [vars(m) for m in path]
+    text = decisions[0]["response"]["text"]
+    if compile_assignment:
+        goal = compile_assignment(view, text, approvals[0]["response"])
+        path = goal.moves
+        confirmations = goal.confirmations
+        assert choice == dict(event="assignment", tick=view["tick"], **goal.receipt())
+        info.update(
+            frequency=goal.frequency,
+            ordered=goal.ordered,
+            confirmations=list(confirmations),
+        )
+    else:
+        goal = parse(text, at, len(pads), view["switches"])
+        path = route(at, goal.positions, [p["xy"] for p in pads])
+        assert (
+            choice["goals"] == list(goal.positions) and choice["signal"] == goal.signal
+        )
+        assert choice["moves"] == [vars(m) for m in path]
+        confirmations = () if goal.signal == "-" else tuple(range(len(path)))
     info.update(
         assigned=True,
         planned=len(path),
@@ -96,7 +111,7 @@ def inventory(events, rows):
             (name, i, at, after)
             for name in ("transfer", "bind", "lift", "placement", "placed")
         )
-        if goal.signal != "-":
+        if i in confirmations:
             expected.extend(
                 (name, i, at, after)
                 for name in (
@@ -113,6 +128,7 @@ def inventory(events, rows):
     assert len(actions) <= len(expected)
     history = []
     good = True
+    low = lift = start_cap = None
     for e, (name, i, before, after) in zip(actions, expected):
         assert good and e["tick"] >= choice["tick"]
         event = e["event"] if e["event"] != "occupancy" else e["stage"]
@@ -149,6 +165,20 @@ def inventory(events, rows):
                 )
                 if name == "acknowledge":
                     side = e["side"]
+                    start_cap = e["cap"]
+                    low = lift = None
+                elif uncover:
+                    from rua_uncover.proof import same_control
+
+                    assert low and lift and start_cap
+                    assert same_control(start_cap, e["cap"], e["rim"])
+                    assert e["source"] == (
+                        "immediate" if lift["visible"] else "wrist_and_retreat"
+                    )
+                    assert lift["visible"] or (
+                        lift["exposed"] and visible_release(low["rim"], e["rim"])
+                    )
+                    assert rows[e["tick"]]["saved"] and e["tick"] > lift["tick"]
             else:
                 assert side == e["side"] and e["rep"] == i
                 if name == "bottom":
@@ -161,9 +191,15 @@ def inventory(events, rows):
                     )
                     assert abs(e["height"] - 0.064) < 0.002501
                     assert visible_release(low["rim"], e["rim"]) is e["visible"]
+                    if uncover:
+                        from rua_uncover.proof import exposed
+
+                        lift = e
+                        assert exposed(e["wrist"]) is e["exposed"]
+                        assert rows[low["tick"] - len(low["path"])]["saved"]
                     good = (
                         low["contact"]
-                        and e["visible"]
+                        and (uncover or e["visible"])
                         and z < 0.056
                         and e["height"] - z >= 0.008
                     )
@@ -172,6 +208,8 @@ def inventory(events, rows):
                     info["released"] += 1
         elif name == "arranged":
             assert tuple(e["goals"]) == goal.positions
+            if compile_assignment:
+                assert tuple(e["confirmations"]) == confirmations
     authorized = False
     for row in rows:
         for e in row["events"]:
@@ -190,7 +228,7 @@ def inventory(events, rows):
     if rows[-1]["terminal"] == "finished":
         assert good and not authorized and len(actions) == len(expected)
         assert events[-1]["event"] == "finish_layout"
-        assert info["seen"] == (0 if goal.signal == "-" else len(path))
+        assert info["seen"] == len(confirmations)
         assert [
             e["side"]
             for e in events
@@ -215,14 +253,20 @@ def inventory(events, rows):
     return info
 
 
-def check_trace(rows, *, readback=False):
+def check_trace(rows, *, readback=False, uncover=False, compile_assignment=None):
     events = [e for r in rows for e in r["events"]]
     assert events[0]["event"] == "select" and events[0]["tick"] == 0
     if events[0]["response"]["text"] != "G":
         return parent.check_trace(rows)
     first = rows[0]
     tick = next((e["tick"] for e in events if e["event"] == "board"), None)
-    result = check_episode(rows, decision_tick=tick, finishes=("finish_layout",))
+    decision_limit = 80 if compile_assignment else 12
+    result = check_episode(
+        rows,
+        decision_tick=tick,
+        finishes=("finish_layout",),
+        decision_limit=decision_limit,
+    )
     assert result["instructions"] == [first["instruction"]]
     assert len([e for e in events if e["event"] == "survey" and e["tick"] == 0]) == 1
     if tick is not None:
@@ -246,7 +290,9 @@ def check_trace(rows, *, readback=False):
         )
         assert (
             q["input_tokens"] > 0
-            and 0 < q["output_tokens"] <= (4, 12, 80 if readback else 3)[len(calls)]
+            and 0
+            < q["output_tokens"]
+            <= (4, decision_limit, 80 if readback else 3)[len(calls)]
         )
         assert re.fullmatch("[a-f0-9]{64}", q["request_sha256"])
         if e["event"] != "approval":
@@ -255,7 +301,9 @@ def check_trace(rows, *, readback=False):
             assert q["text"] in ("Y", "N")
         latest = q["end"]
         calls.append(q)
-    info = inventory(events, rows)
+    info = inventory(
+        events, rows, uncover=uncover, compile_assignment=compile_assignment
+    )
     info.update(
         program=result["proposal"],
         approved=len(calls) == 3 and calls[-1]["text"] == "Y",

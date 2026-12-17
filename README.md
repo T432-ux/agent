@@ -9,10 +9,13 @@
 
 ## Agent-RUA 在 RTX 5090 上的进展
 
-第三阶段已完成。第四阶段验证机器人能否根据新画面和途中变更的指令，重新选择工具并检查动作结果。当前实验已暂停。可查看[实测进度](docs/agent-rua/PROGRESS.md)、[视频与图片](docs/agent-rua/MEDIA.md)、[接手说明](docs/agent-rua/HANDOFF_5090.md)和[早期研发对话](docs/agent-rua/CONVERSATION.md)。
+[下载第五阶段复验包](https://github.com/T432-ux/agent/releases/download/agent-rua-stage5-20261217/agent-rua-stage5-review.zip) · [浏览 28 段录像和 9 张诊断图](docs/agent-rua/MEDIA.md#第五阶段的原始仿真录像) · [完整三视角录像与相机快照](https://github.com/T432-ux/agent/releases/tag/agent-rua-stage5-20261217) · [复验说明](docs/agent-rua/stage5/REPRODUCE.md)
+
+第五阶段首轮已完成。本机仿真中，Agent 根据相机画面规划连续搬放，交换并逐步按键在同任务新布局完成 9/10，另外三项原生任务完成 5/8。变更指令、推理中途改口和已知偏放修复单独计分。见[第五阶段结果](docs/agent-rua/stage5/RESULTS.md)、[逐局数据](docs/agent-rua/stage5/episodes.csv)和[改口记录](docs/agent-rua/stage5/interruptions.csv)。第四阶段的大样本采集已停止。可查[历史实测进度](docs/agent-rua/PROGRESS.md)、[视频与图片](docs/agent-rua/MEDIA.md)、[接手说明](docs/agent-rua/HANDOFF_5090.md)和[早期研发对话](docs/agent-rua/CONVERSATION.md)。
 
 | 任务 | 示例视频 | 研究说明 |
 | --- | --- | --- |
+| RoboDojo 组合操作 | [腾出空位、交换两块并逐次确认](docs/agent-rua/stage5/media/turns-new-head.mp4) | [已见、新布局与变更指令](docs/agent-rua/stage5/RESULTS.md) |
 | LIBERO 自主纠错 | [放错目标后重新观察](docs/agent-rua/unified/inspector/revisit/example/recovery.mp4) | [复核何时有用](docs/agent-rua/unified/inspector/revisit/RESULTS.md) |
 | RoboDojo 双臂操作 | [遮挡后的恢复](docs/agent-rua/dojo/example/occlusion.mp4) | [同布局反馈对照](docs/agent-rua/dojo/PAIRED.md) |
 | 语音与视觉反馈 | [听到改口时追踪物体](docs/agent-rua/relative/echo/example/order.mp4) | [语音期间的运动顺序](docs/agent-rua/relative/echo/RESULTS.md) |

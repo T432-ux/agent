@@ -281,7 +281,7 @@ def summary(results, d, actors, extra, replication, comparison):
     contents = [
         "# Agent-RUA 在 5090 上的实测进度",
         "第四阶段检验 Agent 能否在不同机器人、任务和布局上自主选工具、根据新观测纠错，并核对整条指令。第三阶段的环境和基线核验[已经完成](stage3_5090/RESULTS.md)。本页只计已归档核验的批次。运行到一半的布局、文字问答、重放和专项试验均不填补主实验分母。",
-        "**2026-12-17 已暂停。** 以下统计针对停止前已归档的主组。RoboDojo 后续补测还有 8 局，连同下表涉及的 259 局，共 267 局。LIBERO 从已有记录抽取了 500 局。见[抽样与停止位置](sample500/PLAN.md)和[视频与图像](MEDIA.md)。",
+        "**2026-12-17 已进入[第五阶段](stage5/RESULTS.md)。** 下表保留第四阶段停止采集时的主组数据。RoboDojo 后续补测还有 8 局，连同下表涉及的 259 局，共 267 局。LIBERO 从已有记录抽取了 500 局。见[抽样与停止位置](sample500/PLAN.md)和[视频与图像](MEDIA.md)。",
         "## 两套基准的已归档部分",
         f"- **LIBERO**　通用 27B 统一入口已测 {n:,}/{expected:,} 个任务与初态组合（{100 * n / expected:.1f}%）。四个各含 10 题的套件共 2,000 局，另有 90 题的套件 4,500 局。{headline}"
         + f"\n- **RoboDojo**　通用 27B 原控制器涉及 {robot['tasks_touched']}/42 种任务，有 {robot['task_seed_pairs_complete']}/126 个任务与种子组合达到布局数量要求，完成全部种子的任务 {robot['tasks_finished']}/42。能与策略记录对上的配额为 {robot['eligible_positions']:,}/{d['required']:,}，这只是覆盖度。模拟器使用 6.0.1 兼容环境，正式榜单仍未提交。"

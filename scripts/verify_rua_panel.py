@@ -165,7 +165,7 @@ def grade(data, root):
     )
 
 
-def grade_menu(data, root, adapter, schema, hashes, trace, mode):
+def grade_menu(data, root, adapter, schema, hashes, trace, mode, *, excluded_tail=()):
     name, study, official, raw, history, tips = data
     p = study["protocol"]
     assert p["adapter"] == adapter and p["schema"] == schema
@@ -188,12 +188,15 @@ def grade_menu(data, root, adapter, schema, hashes, trace, mode):
     if history is not None:
         assert not history["runtime"]
         restarts = grasping.check_resume(history, p, official, raw)
-    n = len(p["layouts"])
-    assert n == len(set(p["layouts"])) == len(raw) == len(tips)
+    total = len(p["layouts"])
+    n = len(raw)
+    assert total == len(set(p["layouts"])) and n == len(tips)
+    assert n + len(excluded_tail) == total
+    assert tuple(excluded_tail) == tuple(range(n, total))
     assert [r["layout_id"] for r in native] == list(range(n))
     assert (
         p["development_ids"] == list(range(len(p["development_ids"])))
-        and len(p["development_ids"]) <= n
+        and len(p["development_ids"]) <= total
     )
     rows = []
     for i, (r, v) in enumerate(zip(raw, native, strict=True)):

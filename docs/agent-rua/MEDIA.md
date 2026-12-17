@@ -1,8 +1,41 @@
 # Agent-RUA 视频与图片
 
-[实验进度](PROGRESS.md) · [第四阶段交接](HANDOFF_5090.md) · [下载补充媒体](https://github.com/T432-ux/agent/releases/tag/agent-rua-5090-media-20261217)
+[第五阶段结果](stage5/RESULTS.md) · [历史实验进度](PROGRESS.md) · [交接](HANDOFF_5090.md) · [下载第四阶段补充媒体](https://github.com/T432-ux/agent/releases/tag/agent-rua-5090-media-20261217)
 
-主分支有 16 段 MP4 和 46 张 PNG，覆盖动作执行、观察、纠错与失败案例。所有操作视频来自仿真。一个回合可能有多路录像或多个剪辑版本，成功率以[实验报告](PROGRESS.md)中对应组的判分为准。
+第四阶段发布时主分支有 16 段 MP4 和 46 张 PNG。以下第五阶段录像单列，未收入此前的发布包。所有操作视频来自仿真。一个回合可能有多路录像，成功率以对应组的实验报告为准。
+
+## 第五阶段的原始仿真录像
+
+本页收录 28 段示例录像。[下载全部 300 段原始录像](https://github.com/T432-ux/agent/releases/download/agent-rua-stage5-20261217/stage5-videos.zip)包括这些示例的原片，覆盖 100 局的头部、左腕、右腕三个同步视角。可用[录像索引](stage5/stage5-video-index.csv)按批次和布局查找。文件名的成功或失败表示原生任务判分。改指令、保护检查与改口是否成功请看索引的 `passed` 列。
+
+同组录像每秒 25 帧，可按帧对照。视频反映仿真步数，同步等待模型的时间见[实测计时](stage5/RESULTS.md)。[文件校验值](stage5/media/SHA256SUMS)可用于核对原始文件。
+
+| 内容 | 视频 | 观察重点 |
+|---|---|---|
+| 独立复述首测 | [头部](stage5/media/readback-head.mp4) · [右腕](stage5/media/readback-right_wrist.mp4) | 按键后缺回弹证据，主动停止 |
+| 首次完成交换 | [头部](stage5/media/compose-head.mp4) · [右腕](stage5/media/compose-right_wrist.mp4) | 观察被夹爪挡住，撤手再看 |
+| 同一已见布局 | [误报完成](stage5/media/anchor-false-head.mp4) · [新版完成](stage5/media/turns-corrected-head.mp4) | 最后一个方块是否离开临时位置 |
+| 新布局完整交换 | [头部](stage5/media/turns-new-head.mp4) · [左腕](stage5/media/turns-new-left_wrist.mp4) · [右腕](stage5/media/turns-new-right_wrist.mp4) | 三次搬放和三次确认 |
+| 证据不足 | [落点偏离](stage5/media/turns-stop-head.mp4) · [垫位识别丢失](stage5/media/turns-rim-stop-head.mp4) | 两种不同的停止原因 |
+| 更换用户要求 | [最后只按一次](stage5/media/final-only-head.mp4) · [不该按却按了](stage5/media/unwanted-press-head.mp4) | 两条原题都判失败，第一条满足用户新要求，第二条不满足 |
+| 明确禁止按键 | [左块先搬，全程不按](stage5/media/no-press-head.mp4) · [中文只搬左块](stage5/media/chinese-left-head.mp4) | 按原布局和新要求检查多余动作 |
+| 更换说法 | [左块先搬](stage5/media/left-first-head.mp4) · [右块先搬](stage5/media/right-first-head.mp4) | 两局对操作顺序和按键的要求不同 |
+| 偏放复查 | [原路径](stage5/media/shifted-head.mp4) · [右腕](stage5/media/shifted-right_wrist.mp4) · [换手后完成](stage5/media/upright-head.mp4) · [左腕](stage5/media/upright-left_wrist.mp4) | 同一布局原先停在第一步，改选手臂后完成。详见[位置记录](stage5/placement.csv) |
+| 推理时换要求 | [只搬右块](stage5/media/pending-right-head.mp4) · [中文交换，最后按一次](stage5/media/pending-chinese-head.mp4) | 两条新要求都完成，原任务未完成。改口的实际等待时间见[并发记录](stage5/interruptions.csv) |
+| 提前终止旧复核 | [右块偏放](stage5/media/recall-offset-head.mp4) · [中文交换完成](stage5/media/recall-final-head.mp4) | 与上一行同样的两条要求。省去过期推理后，第二条仍完成，第一条退化 |
+| 跨任务 | [木雕拾取](stage5/media/pickup-complete-head.mp4) · [读卡按键](stage5/media/press-number-head.mp4) · [三块叠放](stage5/media/stack-complete-head.mp4) | 同一控制器选择不同工具的成功样本 |
+
+### 第五阶段诊断图与相机快照
+
+以下 9 张 PNG 与相机快照中的像素逐张匹配。数字是策略收到观测的步号。见[截图校验值](stage5/frames/SHA256SUMS)。
+
+| 场景 | 头部相机 | 右腕相机 |
+|---|---|---|
+| 首测按键后遮挡，布局 0 | [112](stage5/frames/readback-swap-27b-0-112-head.png) · [150](stage5/frames/readback-swap-27b-0-150-head.png) · [155](stage5/frames/readback-swap-27b-0-155-head.png) | [139](stage5/frames/readback-swap-27b-0-139-right_wrist.png) · [150](stage5/frames/readback-swap-27b-0-150-right_wrist.png) · [155](stage5/frames/readback-swap-27b-0-155-right_wrist.png) |
+| 组合操作第三次确认后，布局 1 | [532](stage5/frames/compose-new-27b-1-532-head.png) | — |
+| 新布局 2 缺少左垫轮廓 | [363](stage5/frames/turns-new-27b-2-363-head.png) · [367](stage5/frames/turns-new-27b-2-367-head.png) | — |
+
+[第五阶段发布页](https://github.com/T432-ux/agent/releases/tag/agent-rua-stage5-20261217)提供 16 个可单独解压的相机包，共 2,223 组三视角快照、6,669 张 RGB 图像。每组是一个原始 NPZ 文件。完整图像约 3.26 GiB，可先用[相机索引](stage5/stage5-camera-index.csv)选择分包。仅复算结果和浏览示例时，下载[轻量复验包](https://github.com/T432-ux/agent/releases/download/agent-rua-stage5-20261217/agent-rua-stage5-review.zip)即可。详见[下载与复验说明](stage5/REPRODUCE.md)。
 
 ## 边观察边操作
 
