@@ -1,0 +1,238 @@
+{
+  "registered": "2026-12-16T04:16:35.737410+00:00",
+  "index": {
+    "source": "RoboDojo-Benchmark/RoboDojo",
+    "revision": "7289160159f99f9a65d3dc56921b053e14676326",
+    "episode": 0,
+    "split": "unseen",
+    "recordings": [
+      {
+        "task": "classify_objects",
+        "robot": "piper_x",
+        "path": "data/RoboDojo_real/classify_objects/piper_x/data/episode_0000000.hdf5",
+        "bytes": 213912142,
+        "sha256": "e290d61f7fc5398207e62eb8ea61755af38bed67129f8db339368a493a6fdf9f"
+      },
+      {
+        "task": "disassemble_LEGO",
+        "robot": "piper_x",
+        "path": "data/RoboDojo_real/disassemble_LEGO/piper_x/data/episode_0000000.hdf5",
+        "bytes": 104099677,
+        "sha256": "61f58c46afd5aefae8325963e9cc3fa1db828dc56e371770d31cf24661a9a41b"
+      },
+      {
+        "task": "fill_pen_holder",
+        "robot": "piper",
+        "path": "data/RoboDojo_real/fill_pen_holder/piper/data/episode_0000000.hdf5",
+        "bytes": 109512117,
+        "sha256": "3cb2e4fac1fa0bac1df8554d101070129dcb66e8d8bafa418a92c954385f0284"
+      },
+      {
+        "task": "hang_mugs",
+        "robot": "piper_x",
+        "path": "data/RoboDojo_real/hang_mugs/piper_x/data/episode_0000000.hdf5",
+        "bytes": 123477072,
+        "sha256": "ee4c916d644bc790cfd17eb00792be2fdf841b8823cea5af2348603bf5d7f637"
+      },
+      {
+        "task": "insert_charger",
+        "robot": "piper",
+        "path": "data/RoboDojo_real/insert_charger/piper/data/episode_0000000.hdf5",
+        "bytes": 190180217,
+        "sha256": "b6ad3c7ae07d54763ce991761c28f99806ade3f0463c3516f5a4810e23b91d83"
+      },
+      {
+        "task": "insert_tubes",
+        "robot": "arx_x5",
+        "path": "data/RoboDojo_real/insert_tubes/arx_x5/data/episode_0000000.hdf5",
+        "bytes": 130964392,
+        "sha256": "15a4c5358f281cb505ca78d29ba26dd5bcc7c6e83322e004c4e2199b170a92bd"
+      },
+      {
+        "task": "make_bread",
+        "robot": "arx_x5",
+        "path": "data/RoboDojo_real/make_bread/arx_x5/data/episode_0000000.hdf5",
+        "bytes": 246142772,
+        "sha256": "f8ad2e786296eef486339f54149f1e336116044838a3936e724f89ed0348a673"
+      },
+      {
+        "task": "make_food",
+        "robot": "arx_x5",
+        "path": "data/RoboDojo_real/make_food/arx_x5/data/episode_0000000.hdf5",
+        "bytes": 240273603,
+        "sha256": "e1f7cdcfa122ff5b6082ee404a5622b1a14a2aaa972a1b3298a15f31d638a9db"
+      },
+      {
+        "task": "pack_and_pour_fruit",
+        "robot": "arx_x5",
+        "path": "data/RoboDojo_real/pack_and_pour_fruit/arx_x5/data/episode_0000000.hdf5",
+        "bytes": 152395578,
+        "sha256": "515dcd5a3541ffa4e5563504d2e6746f10732c49aeba866760ba75db7c14c456"
+      },
+      {
+        "task": "pack_objects_into_backpack",
+        "robot": "piper_x",
+        "path": "data/RoboDojo_real/pack_objects_into_backpack/piper_x/data/episode_0000000.hdf5",
+        "bytes": 104012036,
+        "sha256": "5be0f32f4178c2d4b93c3d8d7245c0819a2a26f4fbf85315a93b29129c80879b"
+      },
+      {
+        "task": "put_objects_into_basket",
+        "robot": "piper",
+        "path": "data/RoboDojo_real/put_objects_into_basket/piper/data/episode_0000000.hdf5",
+        "bytes": 332716702,
+        "sha256": "a6cffe68eee7732de1f0399855ed46de42e268337d67ef02494cf22d15ed2357"
+      },
+      {
+        "task": "stack_and_cover_blocks",
+        "robot": "piper",
+        "path": "data/RoboDojo_real/stack_and_cover_blocks/piper/data/episode_0000000.hdf5",
+        "bytes": 141356376,
+        "sha256": "daae3b16fed0481ac7497ec4e310de160eae20c9232dada2934554eca4952640"
+      },
+      {
+        "task": "stand_up_bottles",
+        "robot": "piper",
+        "path": "data/RoboDojo_real/stand_up_bottles/piper/data/episode_0000000.hdf5",
+        "bytes": 109556377,
+        "sha256": "f868e6664d9bf1c7e9a0f3fefd9d759818e9b4950756515c174d6cfd261afe7f"
+      },
+      {
+        "task": "store_in_safe",
+        "robot": "arx_x5",
+        "path": "data/RoboDojo_real/store_in_safe/arx_x5/data/episode_0000000.hdf5",
+        "bytes": 173915012,
+        "sha256": "90125ebfbc87679e869fc80e6e9551793d45aae90c8147b420243b035ae7e338"
+      },
+      {
+        "task": "sweep_blocks",
+        "robot": "piper_x",
+        "path": "data/RoboDojo_real/sweep_blocks/piper_x/data/episode_0000000.hdf5",
+        "bytes": 111482392,
+        "sha256": "63514160688b042d9c273827cc6d7e4a51aa36104d81067c5e833f32cf7bb6e5"
+      }
+    ]
+  },
+  "version": {
+    "sources": {
+      "scripts/rua_stage3/serve.py": "9b9c14a6d475103c9e487390bb5e4e295b2bfd4251c3aefbe22edb624ce5966b",
+      "scripts/rua_stream/decide.py": "a26919dd99def94020646beda9e0a835bec73d4079fdf81e1239340701d80313",
+      "scripts/rua_transfer/serve_models.py": "74dcd22eb39aa20c76bc9b501421c0c2377c94b88ed1d752350cba9257469945",
+      "scripts/rua_wrist/alignment.py": "e5c5143e5dcbb14156f85f12dcb787463908952087e912977a1f658d3be60e58",
+      "scripts/rua_wrist/gaps.py": "a41df996006cacd82b9e6c500a6c5f3a9c60862da22e8e404171f114e9fdea26",
+      "scripts/rua_wrist/motion.py": "b5fbf0ffb87f4cac0b0970c136c4b13f97785cc005c05d810cf2d10266e6b24d",
+      "scripts/rua_wrist/questions.py": "4404fcae846e0995601db37f8700fa0e6e28596bfb8105053606d81e7aee0190",
+      "scripts/rua_wrist/run_wrist.py": "5b553b978fd27e4ef3278c028faf789a8d1dc3d1a40194f241d47718ed2b0321",
+      "scripts/rua_wrist/views.py": "ee74ad70a07288b03878b329e961b673e9547c686d35f1359fdd557e688b79c0",
+      "scripts/rua_wrist/windows.py": "78b178ab96161135dc06dc5912abb8392870154576e0676bdd1f0f710e5eab05"
+    },
+    "profiles": {
+      "4b": {
+        "model": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+        "revision": "1cd86afb9a95c410a6038ab3b40d8b578c892266",
+        "server": "llama.cpp b13171",
+        "server_args": [
+          "--offline",
+          "--no-webui",
+          "--no-slots",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "18746",
+          "-m",
+          "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+          "--mmproj",
+          "mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf",
+          "--alias",
+          "g1-qwen3vl-4b",
+          "--jinja",
+          "--reasoning",
+          "off",
+          "--temp",
+          "0",
+          "--seed",
+          "42",
+          "-ngl",
+          "99",
+          "-c",
+          "8192",
+          "-np",
+          "1",
+          "--cache-ram",
+          "0",
+          "-b",
+          "512",
+          "-ub",
+          "256",
+          "-t",
+          "6"
+        ],
+        "server_binary": "d45a47b24d10ce26808e3251bb7cff0b6dae4270e5c47ec885e6fca09f715010",
+        "weights": {
+          "Qwen3VL-4B-Instruct-Q4_K_M.gguf": "66358cb18bb6b3b1b6675aa412c7a88ef01d228f481184d13668e5201c730a0a",
+          "mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf": "30ba2c7dd3127a4561b6cba9d13d0f711c91bdb38742e2f56d73c8cb596bd06d"
+        }
+      },
+      "27b": {
+        "model": "bartowski/Qwen3.8-27B-GGUF",
+        "revision": "87410e7b9a5c21e6ca70c0c9cc5237de909fe621",
+        "server": "llama.cpp b13171",
+        "server_args": [
+          "--offline",
+          "--no-webui",
+          "--no-slots",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "18747",
+          "-m",
+          "Qwen3.8-27B-Q4_K_M.gguf",
+          "--mmproj",
+          "mmproj-Qwen3.8-27B-f16.gguf",
+          "--alias",
+          "rua-qwen38-27b",
+          "--jinja",
+          "--reasoning",
+          "off",
+          "--temp",
+          "0",
+          "--seed",
+          "42",
+          "-ngl",
+          "99",
+          "-c",
+          "8192",
+          "-np",
+          "1",
+          "--cache-ram",
+          "0",
+          "-b",
+          "512",
+          "-ub",
+          "256",
+          "-t",
+          "6"
+        ],
+        "server_binary": "d45a47b24d10ce26808e3251bb7cff0b6dae4270e5c47ec885e6fca09f715010",
+        "weights": {
+          "Qwen3.8-27B-Q4_K_M.gguf": "880a52af8317974f7b4b064a6bc29ff49e188b91aa218e08eea3078b6b1cc673",
+          "mmproj-Qwen3.8-27B-f16.gguf": "cb0a71fe9b84af2552fc6260acf8e9773a29d115c683aba01c72a7ac537b212b"
+        }
+      }
+    },
+    "modes": [
+      "last",
+      "pair",
+      "clip",
+      "measured"
+    ],
+    "packages": {
+      "h5py": "3.16.0",
+      "opencv-python": "4.10.0.84",
+      "numpy": "1.26.4",
+      "Pillow": "12.1.1"
+    }
+  },
+  "design": "Paired windows, same final wrist pixels. Five equally spaced samples spanning 48 frames of change vs 8 stationary, classification invariant to camera lag 0..12. Both wrists. At most 3 examples per direction per wrist, no overlapping long windows on a wrist. No filtering by camera quality or prediction. Reuse exactly one final-frame prediction per pair.",
+  "score": "Both C/O and S correct on each pair; window accuracy, opening, closing, steady and platform breakdown. X always fails. Report camera-only algorithm separately. Timing excludes fetching, decode and service start. No control or physical success rate."
+}

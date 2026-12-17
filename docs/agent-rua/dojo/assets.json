@@ -1,0 +1,2977 @@
+{
+  "release": "7289160159f99f9a65d3dc56921b053e14676326",
+  "files": {
+    "Assets/ASSET_VERSION.json": [
+      200,
+      "76d8bc49dcc99b9711a043ceb2b73b4cd695ba2835a7d87ea397669bf8176814"
+    ],
+    "Assets/Background/brown_photostudio_02_4k.hdr": [
+      25433817,
+      "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/align_blocks_0.json": [
+      9228,
+      "57c4d644783d0607dfb204523cf98ade746938f810c112b63b89598342654aeb"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/align_blocks_1.json": [
+      9224,
+      "f26d42837e961cd13f61b33dbb3f8bf3baa2bdae82b55f496f29cb87acdc2051"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/align_blocks_2.json": [
+      9229,
+      "bb196a67d1d0cb9859d406ad9e1064af53d57663e6cba8501d5c67ae6e6bf13b"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/align_blocks_3.json": [
+      9228,
+      "2a3bbfce6aa9d444c0e047a690171e4ce28f89799f8c03e0cc46079822611357"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/align_blocks_4.json": [
+      9226,
+      "ed1af67a5bbdcbd6d60f4e5295b1e5e07711d5a8502b5ec3e884459b694cdcfe"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/align_blocks_5.json": [
+      9223,
+      "91905a191de81149377de242786e2d86259c3aa95a2f28a3cd062d700f875d1c"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_0.json": [
+      11987,
+      "78a41b6230d844f86c73d94593784f2d00cde9caee3bd50b319ed837f945da3e"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_1.json": [
+      11987,
+      "a46b52d7ad51f7098626095e25823c3c3e6fe61916e3acebb7124b4ada09a50e"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_2.json": [
+      11987,
+      "42e42ec5c8bed6765a0ecf10bdafe9f4494426324c5d0cf449129c0cb93bd6c6"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_3.json": [
+      11987,
+      "78a41b6230d844f86c73d94593784f2d00cde9caee3bd50b319ed837f945da3e"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_4.json": [
+      11987,
+      "42e42ec5c8bed6765a0ecf10bdafe9f4494426324c5d0cf449129c0cb93bd6c6"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_5.json": [
+      11987,
+      "42e42ec5c8bed6765a0ecf10bdafe9f4494426324c5d0cf449129c0cb93bd6c6"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/general_pickup_0.json": [
+      11472,
+      "7d8ff4adb75e08ac7c7bdb0f8a0429cd7fedd6c9138a074d9f143c0fb8761ddd"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/general_pickup_1.json": [
+      13282,
+      "e58e1675f00ab258aef7943d5af67e1a5507ae91bfd8966101413722e83b162a"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/general_pickup_10.json": [
+      13210,
+      "9d97369110b7b820f8b5cb9456c051bbfffc0ff502a04d9ca372d5ceb767c726"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/general_pickup_11.json": [
+      12361,
+      "7cc4d0fe10585c9a6a9e816a3384714ab4d2ab0787f42672af5df4891a0708f9"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/general_pickup_2.json": [
+      12432,
+      "21994263f52c9b502697354d3d295a42173de6e2764c6d1045e6080c16bff638"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/general_pickup_3.json": [
+      13308,
+      "3df058fc65b8c241a5310d8b5f9bf1b402cd9ff8447a47dafb7367dd19a00072"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/general_pickup_4.json": [
+      13275,
+      "568076aa64385d3ee8e7f5678a3ada4811caf6c7d2fedbc029539052dd85b5a8"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/general_pickup_5.json": [
+      13240,
+      "f3d0bd725f38d7ccf3143181f78ac7712aa67147b2784a00d735d56a78b59ba5"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/general_pickup_6.json": [
+      13238,
+      "cabcfb15906552f37e82d510b60f8ba9861daae4f3f95d1e0623098dfa7b3ec7"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/general_pickup_7.json": [
+      12407,
+      "297247359d0606fd4d6c4e10ec9231e4344d7fd88df79853b0580040e9acedf4"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/general_pickup_8.json": [
+      13250,
+      "6ed9902fd78be1e69eb059fcba8467aa55ac3ac21f83382bac5661128ba820fd"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/general_pickup_9.json": [
+      13275,
+      "c053174f48670bff9d6cee79b7afacfee59ed9f27446f75ed9742bca133a022d"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_0.json": [
+      5809,
+      "9ea0e51324517f6a18bc8b0749faabf04ec136ed8e439d74dd6f23d94bdfbb1a"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_1.json": [
+      5806,
+      "ef7c8ba95400fb0091bcf44a8a918ac629fd6659ae3fc2bdc79276bc678b9e73"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_2.json": [
+      5805,
+      "9463f11813a0c1a563bfa88a939e564631532c428e4698c7701930ac3e5ae2d0"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_3.json": [
+      5804,
+      "f43aa6cc64ad139bb1875d421e7895cb9c4c2547042f3cf2a8640d84bbda59d1"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_4.json": [
+      5808,
+      "815823d7d69fea24d36fa8d6c2417a6c0dad85498870a4de901d78bcf3fbcc16"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_5.json": [
+      5806,
+      "08d15454dad671c9fe149fa2cebce5c42057c2bd68db50264b26f66672c56b88"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_0.json": [
+      10332,
+      "db2d18f2535c82bc40e3632eb8499e68fa0a0fce9ba1d9374c2a6839c4297a3f"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_1.json": [
+      10385,
+      "87e4df1808d93324df885558a64b917e2c90933dac212abba1b4da6c1ddeb81f"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_2.json": [
+      10427,
+      "11a8734b0f84f3e0d7dd2df260d0ec9c762afb3aa4ec4d94d49a6d0410635bcb"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_3.json": [
+      10381,
+      "4cce2a90027fd6dd458ba5c2ac28aae721a51ca9ef5324160650e74108608bab"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_4.json": [
+      10470,
+      "dca624a0dcb2c3cef2aeae5f08e4d306da256a7c979675ba7daf9e7e0a2bc04e"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_5.json": [
+      10388,
+      "c886e61f19de1ee5ad5749d7e14f1a25acd4366a9fa49d8fa1ff32a4c1c44184"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_0.json": [
+      7283,
+      "6b58b81e4dd483ea4b30ff2fa92464fdbea76a50939c12520a11439e58de5798"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_1.json": [
+      7279,
+      "83b141561eab458a0d174099bb3d45defe507ac157e6ad48654ae1c7b7f9b192"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_10.json": [
+      7421,
+      "aa443c736436055fecd35a184441845df3fe9fa5b1339fe6cbd336c8ec4d61ca"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_11.json": [
+      7404,
+      "6b46e90935e4f80d4c18326755e18fe64c5db0fd0143776c43c75f79cf2a9753"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_12.json": [
+      7281,
+      "586dffbc89aa2b2c7e86c607a6a162407f21c56fd388cb8ce8229afaf2e0bfee"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_13.json": [
+      7420,
+      "d7012943208590474c6cb2eb639c349ac9650002cadb543619be1251a3207c51"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_14.json": [
+      7283,
+      "df065ec309af29edc44a4e8a4ed433e31c1d7dd88afad47e61c781e47f1d5708"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_15.json": [
+      7279,
+      "0f3aa3480111cfd4b686b1a3236beca7e33d687bf94c3662f022d496793af03c"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_16.json": [
+      7420,
+      "437c67d407f6738f13599e6d42618cc590b339837874dbce57331d7ad534290e"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_17.json": [
+      7404,
+      "870b5eb553055a0bfc7750467a6a5a4f0027554a566b72cc23f5b322e1d85a54"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_18.json": [
+      7276,
+      "5519c6c6530400fea1f2baaadbe7e91d02cbed3f9698f46d6518d9a15547d37f"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_19.json": [
+      7284,
+      "acd63798b1b1d8f1b11db5a1270f1bff6d95b06c3f6c80ab050ecaff69580bf8"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_2.json": [
+      7281,
+      "c74021eacbf706e117aa0df5cc28988a592fd0b2bfea1ddfbafc5f4ddf55f8bf"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_20.json": [
+      7284,
+      "45c6f1d2aa1350c5116b1b48bdcabe1ef37f753ffb58ae0e9dd29413ee9f3921"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_21.json": [
+      7405,
+      "c3b4f3b6e4de8eb8d8974200d55e62096c03a791ec840e88bca2037617bb80db"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_22.json": [
+      7282,
+      "95ff120bea01c450dca0c6e0f6c779670f6866c07e0b4d07ce09dbb2634e0b46"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_23.json": [
+      7283,
+      "18e559cbdadfbf4831bc5c539677ae59bb1ad65f401e66f9707990404da9923a"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_24.json": [
+      7402,
+      "a825d7141ac34e94b646cc5e9c2b87a36ab295a2d0e577ab1a00677a733aa2eb"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_25.json": [
+      7279,
+      "0dddca898d2ebaa88deb286d73f3c1074468a7f46b0de1086aae7149bf2e3df8"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_26.json": [
+      7403,
+      "e8687ef9ee2bd69da92e6a3a715168485c3d8ae17d59944e4ade88dfa569b192"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_27.json": [
+      7282,
+      "bc3c8bb3ed9e815e6e56d84391debefe1c342f38fa128f12b8230d97c5b84ca0"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_28.json": [
+      7280,
+      "331e6b5d3bbaa3931e307b78358b27ed8e7dc97fa97ab19846e468394c0f8a0a"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_29.json": [
+      7404,
+      "72de207877202718b4db249a32b65ce1e488add2a3837f480e9076fe7e490f56"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_3.json": [
+      7278,
+      "037e7c5a46af2580a1a4f425e616f0f59f967e1de70cbfbf1a814f2290ce1ed6"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_30.json": [
+      7279,
+      "d80ab7285e34baa6283bac436ef1122840a8c421c0900197175d2268e953e495"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_31.json": [
+      7404,
+      "7a2ad9b83e24f2077fba0f872a82b42c25e89777d94ab835387d7bf1224e9f20"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_32.json": [
+      7281,
+      "42eefeaef295dcfcfa618d92d4fead88e21869d205e60673d5a4f537d9df42d7"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_33.json": [
+      7279,
+      "73e4c258bbb6db26a85ef2343009a774ba9b2bf06b22e1a4b1c6b56f3259f2e9"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_34.json": [
+      7278,
+      "92825a48ea3395096d25d4dee586593a4381993870aad799613b056663d7732f"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_35.json": [
+      7283,
+      "85c0e0551e77dc8480ba7d75128082de332f0ec64cc5513fb64216901cafb3d4"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_36.json": [
+      7285,
+      "f8e41bd686fe372ca7a8c12531f6668065ea2529bd73eaedeae65ae2d8efe78c"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_37.json": [
+      7284,
+      "d81afd2be7ac97893c3a4857b258dffbfc64d9ee4d66a0dcdf08eed43406e078"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_38.json": [
+      7401,
+      "ac11d10c452c14d131c4c120fa5a0e7f3417321e9fe8548301717ee641cd2024"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_39.json": [
+      7420,
+      "9089fa919b6026dd9d76f93914f4af7b1a41779c9a951876b2b2484933409aae"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_4.json": [
+      7281,
+      "95baeb6bb33eacd489ec3360c40c25295f6be020d1eb7eafd0bb152d649532e9"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_40.json": [
+      7274,
+      "dd2dc017cf1aad34e7b8e90f5fc04b9b5b95c316b013f5a6f43a9c7790394f43"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_41.json": [
+      7287,
+      "f4e43c910bb5700f1085c53f4505cbaea34c1522f0dad5879d9ba27e2ccd65fc"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_42.json": [
+      7278,
+      "c8300d6a1abebf93af73eeacfe82094ecc8329244294c46398f5f903441fc05e"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_43.json": [
+      7276,
+      "0c75d01dc4d2f3b05c43d941055dcd1105255449aff9b4bb018364118bb618de"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_44.json": [
+      7285,
+      "4c21e322ef5360081f6f0ca65e6d918c68e80f9bfd5cca247e72b2175a09bd6a"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_45.json": [
+      7399,
+      "762c3e5324db98cd60f3416a6510648d8bc6ee702f654fbdb3af2e65262bace4"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_46.json": [
+      7418,
+      "087a5e038dcb0d7e8b1adb411bff5ff4181e0923a666b0186226fd18fbd5d80b"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_47.json": [
+      7277,
+      "6f92c3a7caa91609fb8b668d7329ed33689c64daa9772176dc68ce4c129e7b80"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_48.json": [
+      7282,
+      "83d1f9af2965a0c524f9b9876e466a1da313c3fbf06d8320ee89b471898502d6"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_49.json": [
+      7418,
+      "d034d6f23610b7393f15e507524423c86312aa9cc945c35eb3dd0831b2b0a2b2"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_5.json": [
+      7287,
+      "a754b1f7f317eaed3e044d0241391d698bd38b2878f8132e3266f923ea19e852"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_50.json": [
+      7422,
+      "8bae871419be66041f867e6f7a6822686dfc6461de032eee85ec7eb074b68e51"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_51.json": [
+      7406,
+      "5d69712c3265c6e323c501a5460462d699c2302645066e7ef25818a56f863a68"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_52.json": [
+      7277,
+      "a16be066c1b582136b89e991d43849fab719953ef90ebe3a0fc52fa926f71c89"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_53.json": [
+      7421,
+      "37f6fa6f2c90b4c64ffb08c5af70d46616c265ca109fc22a09cbcec204d11777"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_54.json": [
+      7419,
+      "fdba1990fb8a98343cd70cacb84317926280f5cd96dde02cb13d132b1c59cf30"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_6.json": [
+      7281,
+      "d87f12bfa269f4438184fcdb8716bbcc72d4f1d5c4d46b586f299940c090e59e"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_7.json": [
+      7282,
+      "8f439bb7f8d47eed159dcdbf9515951127826ce70dd4f4595f71bf354f264877"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_8.json": [
+      7281,
+      "83bd165fff57366297ecf40488587ffb25f747921815e1c63bdce26d7c1ded88"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_9.json": [
+      7278,
+      "dd7f1e54f1d96583027a5adcaeb300530d393585d6583d5faa84c59176b4714d"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_0.json": [
+      7726,
+      "085d035de191f8710d71f6a9f2e7fe9f31f40bceeffafa820ec19351264e2360"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_1.json": [
+      7731,
+      "4e2f5c146100ae45fa197e282225ed51425cf6adb19c4f84d2ef7c640435e579"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_10.json": [
+      7731,
+      "92be44ed3df3d706b6ed0d06e8abf3ba0a621caaf555d1a22d1fc2ddc694e8cb"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_11.json": [
+      7728,
+      "95481a60f9d843fbd0d4c86b565de60923dad426a4afdadae1a01a8a4119854f"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_12.json": [
+      7731,
+      "8c60fca60e35f3b1e9ea7312050116c78d54eb68afa56a8652b4181e5d0307cb"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_13.json": [
+      7732,
+      "2bcb051cff0ac6a554d0a1fbeb21b357eaea04618bd91b1ae2dacdab5271f6db"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_14.json": [
+      7731,
+      "c49eff9beafd3310caa79940215ce49ca9e4734aea428df3c6bca24da6b2360c"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_15.json": [
+      7733,
+      "c1388de005690433de1b8d7486f0a951bcdae90cdc4eb583a961ab7b55719ed3"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_16.json": [
+      7727,
+      "6646b1e7687a0a2c591671ee58e4f55cda30febc90d0d72631c68d8c1120d81e"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_17.json": [
+      7726,
+      "62c83688dcd2e122abb47a17ddab338ec1cbbc4cb4c4c21d46b45f0138dfae95"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_18.json": [
+      7728,
+      "f40ccc1198400a2532d329835d7c19dd01c243490b23e9d8cd4833b9b0c2c7e0"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_19.json": [
+      7733,
+      "89fda47e05d20835ccf0c96e5dfd9443c3ceff1318df1c57ad06c5036967e7ad"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_2.json": [
+      7728,
+      "9abbf28e212cb2b60e4f0a7436f69e009a4a6614d132c30e0ba8a798cc09b95f"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_20.json": [
+      7730,
+      "6c22b3c88d7f9a8705fe4ebd8b1341fd0accf7a2b3cc0c48abbbc693cd5672f2"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_21.json": [
+      7730,
+      "95fc3995c37de71f4510c4b7d4c771f40187ee290487419ea74608462d53cf37"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_22.json": [
+      7729,
+      "70a6aaa9da55c173a433ba0ba041181de40c1274d2d7d4f1708e404536569968"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_23.json": [
+      7727,
+      "e5ff3d4d3371a873c7c2bae533444f7aa0b90a3cf77b3ccda957734ad5feaa00"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_24.json": [
+      7726,
+      "98ddf8070905d14c82ae884b62312a036e3d792afaa357dece7e2f6c0a60abbc"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_25.json": [
+      7728,
+      "042b12163fe0ecb28f258c14063cc1d3f2348b7403c18085a79e284bc4f06932"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_26.json": [
+      7726,
+      "7eeedb65db2c9feb04a4235889741452819927d3b32d0f569c5568a2a9fc2265"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_27.json": [
+      7731,
+      "3a6dfe40127fa0130cfa9a21349f5cfe49abf2b4057cbb352ea525ffedfc8a1b"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_28.json": [
+      7728,
+      "7403edb112619f4a7d521b8df70c3a9c41e6e280c8c6cd5e27b909bb454ef0b4"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_29.json": [
+      7723,
+      "26d2aec196057c5d038874222dec4c574f0285010b24f657cce5421cf841de1b"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_3.json": [
+      7728,
+      "a716b8d712c590fb6e03cfb305be337d92882ef32a2d51f16a1a62f872cb33ca"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_30.json": [
+      7732,
+      "e3e76ef3a68c1f74475f87c57ba6de3c2d0bf8b451eb3a68a7216671d9c48bb3"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_31.json": [
+      7733,
+      "a3f9d0e292bcda1e9d41556390343ec4c5d04c3500bff0e998d906b9e592d1b3"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_32.json": [
+      7729,
+      "6098bcc385182c88841eed8b0fca50bc26b771252558af4d5ccfc94894763b35"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_33.json": [
+      7730,
+      "82bc3e77601f84cb47477fd70439f85b2ac63dd6d6151703d6e73a7824c6fc2c"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_34.json": [
+      7731,
+      "fc1fb2fb0e9ceaa0fb0e836b70074808b10b2023c25350b2d17dde7b9324dc78"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_35.json": [
+      7728,
+      "e2f83d03be8933d8bc01bbef3e35515737a2879bf03a319d9e325f8d893a86cb"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_36.json": [
+      7730,
+      "72330544b2c450624808392e9f85fa1b6284df80dbaa9fe4cc76e50dd4b85f24"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_37.json": [
+      7729,
+      "883850562d79d3e802bb9808c12e8ce2d393d1311320e5a64fb85563742389bc"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_38.json": [
+      7727,
+      "5f6bf667174b37065c70d35a1371ee0da4cbfecc76f1b92a392a2d53d4590952"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_39.json": [
+      7731,
+      "697c08d9cfa2fe356aaa5f6bb7cbae9701d0640cb983c4d705f512596da4d518"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_4.json": [
+      7734,
+      "1538bbfab41fd0d626b61c667e9e2ed88c45068d7eda158c35b2d080628d936d"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_40.json": [
+      7729,
+      "73f830cbe74c9e16eb2d1f4973867f32dba4206a83d08c40cf2a21284313f74d"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_41.json": [
+      7728,
+      "b12cad3358cad373b84fa934ca5666ded49f53d97427e817c6535c37fcacd88f"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_42.json": [
+      7729,
+      "1279264e6caf784719466aec4cb27cf6d4930d30dcddc5d6c284ccee4b5ea5c8"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_43.json": [
+      7730,
+      "5117f96b1f8a1d1e644347716c786a498bd9ebd07eb95d684b4683ecab6087a6"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_44.json": [
+      7727,
+      "8a00eace27b40a9fc8c639f3c858c297f5b4527c126318846412e0b56b876405"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_45.json": [
+      7729,
+      "0f1c2ed166d33b9c9609465a9f90190be6f7908d38c2caa251c73049dd76546e"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_46.json": [
+      7732,
+      "239621be8e1851df5ccf86028c1ed1a3c39e0d994eae2e0cec07de0d73833cc5"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_47.json": [
+      7731,
+      "54ecae9f418c14982077cecbd7f50968c7ed74ca1631b5c1af4747905bb69414"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_48.json": [
+      7727,
+      "e427e1a588124c4a6826e27cd04f5da58b195c6fa482aaa47ebdc379a9f0eb0a"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_49.json": [
+      7732,
+      "e3190a5bea35d8e356ec96c21b53224fccb882770f51bcf6a97164ecbb6aa682"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_5.json": [
+      7733,
+      "8ebe4e516f31ed5d2364f85387a9b52ddb68717f12376f645cd1ed0fa7235fac"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_50.json": [
+      7727,
+      "0fcf131f969f885451effca12bc80d511263642742fe3890567a89f5e5a153d0"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_51.json": [
+      7733,
+      "f599329ca9c3253981f9e0abe6b04da190053e0a95f53f3263642d132011f327"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_52.json": [
+      7727,
+      "78d2a42a0bea541ba35d78962448b567cddfde00a10612eeefd14817d8cc828b"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_53.json": [
+      7732,
+      "67353ee6d6ee5e1412404132660fecc48ae5ea8a9251322c73450fc6a977b64e"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_54.json": [
+      7727,
+      "b6d9da1957c9996df0606d6ddcf316bd19853c37732d5f331a249f4a941ef6f4"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_6.json": [
+      7732,
+      "50cada8c94db89a2b85c53242da0f9c77359c051f1962dc591d42e9993d63254"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_7.json": [
+      7729,
+      "99058cf64c4bfd60a435cfc99382590fcdea50a0b8ee7cf4889338c76a0f7ec3"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_8.json": [
+      7727,
+      "274559df6a79a106b15cc32ae39d52e443ac6d5830f0bd9da7434193a711ff88"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_by_language_9.json": [
+      7731,
+      "1d609a0ff887d6828856958202a43ba56b7dfcc6afc2959389e5bcca34552cc7"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_0.json": [
+      7070,
+      "76e4a47c35711f79000fb86f1035230bacfd5b9ca966fd3d713e50166dc52612"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_1.json": [
+      7260,
+      "35be62894c558b8a273a991618ee02fe1a3561b2f3e0e8ee55b81a0702bd4cd1"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_10.json": [
+      7074,
+      "d4a410b02b73013cdc2d4e48b0ead864cddf65adb28f8c473c88492d3ba59914"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_11.json": [
+      7072,
+      "97a1bd8c4a991b24653e2f7ec704a02c1a3bfe2b233c5328da06ab3aee9a94fa"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_12.json": [
+      7074,
+      "3453b18e97f1deb762d65bce3d763ee0af5814d7de609823665b46fac27aaff1"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_13.json": [
+      7072,
+      "fb1efd4fb444dca90c4399f27c6a64fbdedc5498bd4faa4da61d7efa5e5cfbdd"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_14.json": [
+      7073,
+      "4302e2f25f2064a6a650ef2d75c07596c1bc5e9b97e8a20938bdfeb4b4a0635f"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_15.json": [
+      7257,
+      "47089fb316864ccf3e20d89fc55d1bd53e4f458a25468bbede6e4f08481760d8"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_16.json": [
+      7259,
+      "b96c930b5a09007a1c777b51a8c04b3426cb6b65512901b1653134c94ad279d0"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_17.json": [
+      7073,
+      "8a844ad6513fbe830ce0220310552d510bc018a8aeb937326bf0502386fd33a0"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_18.json": [
+      7271,
+      "ab78cb53fc9ced51020701100986b84fe7d6f30d24257905fb506df1e3d9243a"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_19.json": [
+      7072,
+      "d969b768bec9f9e22df84248a663eb9d9edf69351d747f517bb73aca3edada40"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_2.json": [
+      7263,
+      "28d4b738de51c4a0791cc01901373a0b01cb3150d60772fc868648a3965c74db"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_3.json": [
+      7272,
+      "1224c1f954af325a6eeba101d03f93bcc575939f2668e965b4ed773a1120047b"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_4.json": [
+      7262,
+      "79c280637bcd1f7eab2b259002e1a02debd8681002c5e98914cc4aaaeb9223c8"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_5.json": [
+      7262,
+      "683d22ff3b647cf08afc03bebc31380aa075918c40648cf6f860778921e77e4e"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_6.json": [
+      7073,
+      "7b5acc3a1c68b33f7b343ea01d6c660681055ba17a017047b5f58e637315278e"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_7.json": [
+      7261,
+      "bace2ca0ebf8c3c1ba4defb7449fbd28fa8e0fe79ce048892bf2f0703917dbb4"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_8.json": [
+      7072,
+      "4ab1046dac67e7fb198fb1bf0d9dc2493a9795c1c0b461a03f440b47ddd43995"
+    ],
+    "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_9.json": [
+      7271,
+      "a70a56d7579c99ea8a2b0cbd63af9ae7b423308bbaa7e184cb02b1932441e6fb"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/138x108/FlatPatch_3x.thumbnail.usd.auto.png": [
+      9627,
+      "89017f498b764ae4bdba518b65bdd6321678f806b816c581d55f16a3f310fb5e"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/Asphalt.mdl.png": [
+      180855,
+      "47a60ca4a9c7720599a5db59e1d84f94d08aa1f471115ad3a1f06ec7982894e4"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/Dirt.mdl.png": [
+      212069,
+      "7269fdb0116d0707f44137211b4043d9bb84ae9b9f4399c8e8ba474ee8e49d91"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/FlatPatch_3x.thumbnail.usd.auto.png": [
+      33347,
+      "fcbdbbf0cf5a49b01e1766b1874e3d03d5131a7181b9e1ecb6ce843ecf17ff30"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/FlatPatch_3x.thumbnail.usd.png": [
+      104753,
+      "5864a24799fe98c368b578a311df1296fd7fb249ab7c7d4c6c0991355f2327ac"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/Grass_Countryside.mdl.png": [
+      169132,
+      "f28b8e6ef69278b7231bb2f366f66d97745e561aa5b52079ece1bade7359df75"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/Grass_Cut.mdl.png": [
+      170292,
+      "3cb0ab05a1aa45b739ecfb562efeb993905cf0529db193c641f01248fac72c21"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/Grass_Winter.mdl.png": [
+      228319,
+      "06b19ff90d0a25c8c1400c91a44849d4cc8891d682186a1c67783386f94cdc59"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/Leaves.mdl.png": [
+      220076,
+      "f0105598b57962fa2206336776ff66487ac51a89c6af5ee4e595ee523207d5d1"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/Mulch_Brown.mdl.png": [
+      211359,
+      "287221ef021d73866212fa845f6f1f5773b40f7681689616bac923793cad4fdc"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/Sand.mdl.png": [
+      150336,
+      "8ff9db9cd62ddcf46db8f6f3cc961ca2616ca331a8960051b986272ee596028b"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/Soil_Rocky.mdl.png": [
+      195737,
+      "dfa0743aba7c4ef9a944c66efca32d95a42ec86fa0be2904bb6cc67fc170d51e"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/Water.mdl.png": [
+      40281,
+      "fb290b516b8707430a264556772d9ab30c22f0b0f3f4820e38908ec6cf745133"
+    ],
+    "Assets/Material/Base/Natural/.thumbs/256x256/Water_Opaque.mdl.png": [
+      107651,
+      "17470f9d159029d6c4c25f1a7161c3817286e268b57a125e366ce6ae0537bf9d"
+    ],
+    "Assets/Material/Base/Natural/Water.mdl": [
+      615,
+      "5a5d9c44846a7ea56b5e836edb89062f499725cd144a0a4ed06f6cb2645943ca"
+    ],
+    "Assets/Material/Base/Natural/Water/.thumbs/138x108/Water_Normal.png.png": [
+      14337,
+      "ffd80974f9fa53e1fb31e881d495d4bb7b1fe78911fba58a28df387ffbc0a3fc"
+    ],
+    "Assets/Material/Base/Natural/Water/.thumbs/256x256/Water_Normal.png.png": [
+      68853,
+      "e9dd61fb1299a71d2d4365c570e7515c4f8d91d0818ac5e22dc6b24f5c75107e"
+    ],
+    "Assets/Material/Base/Natural/Water/Water_Normal.png": [
+      1647671,
+      "af668cd9f0017237cf52ec4e838928f03c66529c7b293a2bf1fa4626fb271892"
+    ],
+    "Assets/Material/Base/Natural/Water_Opaque.mdl": [
+      1369,
+      "1e6cb2a304d61b09527561289745161da7934876bf9e43ca6d2003150a4fa6d9"
+    ],
+    "Assets/Material/Base/Templates/GlassUtils.mdl": [
+      2417,
+      "18baaa8cd508d85075148b80097c56c4924212928bb196f2d9ee2352d5c618a4"
+    ],
+    "Assets/Material/Base/Templates/GlassWithVolume.mdl": [
+      4906,
+      "54f4f99e1bd8c6cde022dd246a954b9efe9b251a169854f49f582501a9bdf089"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/138x108/Textiles_Thick.thumbnail.usd.auto.png": [
+      9001,
+      "c7e958e397e078a3e4c32d2f7114d32fb40d80eb7dec8df33d5a1e019696539e"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Cloth_Black.mdl.png": [
+      68417,
+      "9f5ea823c706b1d44775dae326fe4fb0f6f0f02d0d860cfa0f815a64f31e75d9"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Cloth_Gray.mdl.png": [
+      83900,
+      "8ecb220268eab2653acc3c8f842befa0871d0275f5e0d476e0ab1020e16ad4a0"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Coth_Gray.mdl.png": [
+      102916,
+      "209d83a20967483fea14f8b2b407aec626acac6d89b4a0e8011d5c8a06ab0e39"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Leather_Black.mdl.png": [
+      85705,
+      "85e14b1e13207b691f9b3636cb5e522fc0ec4415bade9b474e246083ec6d130f"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Leather_Brown.mdl.png": [
+      93399,
+      "33ee9013c84b2705925322fdc717d29cc6257d58d1f6b8ca9959373e2debe086"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Leather_Pumpkin.mdl.png": [
+      6099,
+      "337737faa040309acecb7ff531b7a38f437e8379d290fa9a6ad797e4949db39a"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Linen_Beige.mdl.png": [
+      82412,
+      "bec9f63b2bad9bef7ec42724a89cc19e9f5894dbbd4008d35505b0b21ac70e05"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Linen_Black.mdl.png": [
+      70371,
+      "e7b317d7cd37ca99b2ff1d792295a60473f4b9f57ebeb084fe827deb534db73b"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Linen_Blue.mdl.png": [
+      96085,
+      "6cbf301bae1275ff3f8c2e03dd1566285f6edf8112dbff78e3840fb2d30f6bc3"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Linen_Brown.mdl.png": [
+      70371,
+      "e7b317d7cd37ca99b2ff1d792295a60473f4b9f57ebeb084fe827deb534db73b"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Linen_White.mdl.png": [
+      78037,
+      "36ba2fa26168f268f44515b949289dd2d88d11c3a07258a31948b4d56260a3c3"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Textiles.thumbnail.usd.png": [
+      55349,
+      "4b5f4a935d1c2083203326fc800df93f6e39bf4d2e9c614785b15c51e6a3b341"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Textiles_Thick.thumbnail.usd.auto.png": [
+      31291,
+      "6b356cb6a5b73b1475056d0013a8b42d8db770613a1f63073dff9974e9182f33"
+    ],
+    "Assets/Material/Base/Textiles/.thumbs/256x256/Textiles_Thick.thumbnail.usd.png": [
+      58475,
+      "74e5e7dc43aa5d0ac6eb13de59100f2320c76c8f12645eb77b24fc2d9c952118"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Black.mdl": [
+      1753,
+      "02ab2528ff9185036efbb8e5bdcca72e568f10c49eae1392a73ba6ca2ff8af62"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Black/.thumbs/138x108/Leather_Black_BaseColor.png.png": [
+      8516,
+      "53e5dfe393855b65cfa5cf52a1dbb86e57fc35687e90e50cb9dc9c2874a576d1"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Black/.thumbs/138x108/Leather_Black_N.png.png": [
+      6726,
+      "6ecbb6aef1fae75e91fc0b097dd859fa45c27a4e3ced817ec086fcbac608b01c"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Black/.thumbs/138x108/Leather_Black_ORM.png.png": [
+      6615,
+      "4c473290ce0c073b6c3c29c839b5806e7e2ac87b0b2ea4eb1e2c47895709faf0"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Black/.thumbs/256x256/Leather_Black_BaseColor.png.png": [
+      54211,
+      "51de10ecbef6cb12a3ef4b1041e34a496bf5159933a8573e33cdaaa95e315311"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Black/.thumbs/256x256/Leather_Black_N.png.png": [
+      51077,
+      "6e8037164154a1dc652433f446c9e8b80a1f8d4606e46b6b757a7ed0a12a1eeb"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Black/.thumbs/256x256/Leather_Black_ORM.png.png": [
+      46833,
+      "73fc7c8fdc112350e3e00c5aabcc264166f7c78a6d4198b1ee66ce0d98ea3a8c"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Black/Leather_Black_BaseColor.png": [
+      24180197,
+      "ec625975acf04611dd213178c5332a915daf3e21a61b62e5c8d6883c69f6f795"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Black/Leather_Black_N.png": [
+      22560250,
+      "6f3f45d7ec9be281a55b0967b648887c11a9e4f7a69e5934bd55a7ff55a44acf"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Black/Leather_Black_ORM.png": [
+      11860089,
+      "e494958731c917a6ba5c901392aa3bcc4b535aab3e710c4fcdd2902c79dc1227"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Brown.mdl": [
+      1753,
+      "19277908383d3c0f6077789ca498f070027ebfc9fb0cb9d462e7e8b91da13ff8"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Brown/.thumbs/138x108/Leather_Brown_BaseColor.png.png": [
+      9529,
+      "1e59a3b4b7c1c6827832889023b33948fc8edb68efb7ada5072ea04bd7823686"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Brown/.thumbs/138x108/Leather_Brown_N.png.png": [
+      7931,
+      "2dcec2f5e5499031558888b46d2b5b3f21fdc3cea52ae95bac6b7051e6c4c1d6"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Brown/.thumbs/138x108/Leather_Brown_ORM.png.png": [
+      5775,
+      "f94888358cef1eaa129170f08f9eafdf0e46e6d2db701b69df9bc6a775f76848"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Brown/.thumbs/256x256/Leather_Brown_BaseColor.png.png": [
+      58251,
+      "179d310ca88b78cf0242f312937d3939d0cb7dad0d3caa3da3b4e881049ae6bc"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Brown/.thumbs/256x256/Leather_Brown_N.png.png": [
+      68035,
+      "fc186469a31fc88c64099c5fc021d6d7432b96aa970266e0fb55343cbb572be2"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Brown/.thumbs/256x256/Leather_Brown_ORM.png.png": [
+      40423,
+      "14b1411faad45eec693608d19d9bb2d802e38cdeb41d34b5db27ba22d35948bf"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Brown/Leather_Brown_BaseColor.png": [
+      6210642,
+      "03612a9987b68f7c2912d85b33470b24bd3a1f2412ae86c1de213f286294e345"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Brown/Leather_Brown_N.png": [
+      23691175,
+      "2fb39c1e82b2965699faca4f47d2022573f90c8d03ef6f4a737a119a10ede870"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Brown/Leather_Brown_ORM.png": [
+      4838867,
+      "3d6e543d993bb1f4211aac6c3ee6c7bdaf333f361126caa62323e1044b6fa06b"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Pumpkin.mdl": [
+      1605,
+      "779c139adb3d9361441ddaf3007d43f917a0969e969e25a913f5ce9d06ddb5c6"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Pumpkin/.thumbs/138x108/Leather_Pumpkin_BaseColor.png.png": [
+      7841,
+      "eaf087e3f23e776fdbe20fccfa816bdf6018155c6d0ae84f44938f4e0922b472"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Pumpkin/.thumbs/256x256/Leather_Pumpkin_BaseColor.png.png": [
+      50512,
+      "56c693b02ce4b0f5685f7e956f9ecff4ef9c1ea8105ee969e852ee62f595cd77"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Pumpkin/Leather_Brown_N.png": [
+      23691175,
+      "2fb39c1e82b2965699faca4f47d2022573f90c8d03ef6f4a737a119a10ede870"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Pumpkin/Leather_Brown_ORM.png": [
+      4838867,
+      "3d6e543d993bb1f4211aac6c3ee6c7bdaf333f361126caa62323e1044b6fa06b"
+    ],
+    "Assets/Material/Base/Textiles/Leather_Pumpkin/Leather_Pumpkin_BaseColor.png": [
+      2431331,
+      "db5d8d6f502c293a2e53df0caf0281cdbd5870572c2c4df0e5ccf15455dc598b"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue.mdl": [
+      1714,
+      "d99be241427d52acf4e7b4d59c795a48931fe2b284c08e7cf0d127fa5b515435"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/138x108/Linen_Blue_BaseColor.png.png": [
+      13123,
+      "5d69006d753d34e186287fd4fbe977bbb76be2485f4618283985f4621d268f3a"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/138x108/Linen_Blue_DN.png.png": [
+      2466,
+      "679fdca1276ac596910c42fab724ac3fdd02d5a82977ed822a9abc7977720b85"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/138x108/Linen_Blue_N.png.png": [
+      14401,
+      "0c1ffa77fd043ad797de64764160ec1ec8e259e9149b84a8603862c48d108f2c"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/138x108/Linen_Blue_ORM.png.png": [
+      3887,
+      "b1ad2c8a774d1ab0cd6fbdccc9e602a176b431261f8ba55e28059c9429b276be"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/256x256/Linen_Blue_BaseColor.png.png": [
+      66461,
+      "ecddee52d79a1d57f5c2dde5892daa1fe921f6cd95abbf5772a9f5000bc66520"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/256x256/Linen_Blue_DN.png.png": [
+      31441,
+      "00dd8486b7545d889a9ab496f1c12bd43a2fd4c4dc8734d839c5a56249b10a06"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/256x256/Linen_Blue_N.png.png": [
+      97594,
+      "d4555faf446113db7743e4bcde34dfb04de0fc0098bbc055dfb5d3b199a5c3da"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/256x256/Linen_Blue_ORM.png.png": [
+      18455,
+      "6199d917b689acec3e2d9e88cc5525eb225474443b5856816788f9c180107363"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue/Linen_Blue_BaseColor.png": [
+      1259856,
+      "879b88c315491d4d5639dfc2078c79648d9db084c592c7603d1ee689de932901"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue/Linen_Blue_DN.png": [
+      426540,
+      "01539c4dc33c314a174e508ed54ad4c6e0cec679c94083e77430d23fa18a89db"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue/Linen_Blue_N.png": [
+      1602817,
+      "fa714886c449b08620be0b21d56b49cbc1a65dbe50a0c6011ffd6178e3813e52"
+    ],
+    "Assets/Material/Base/Textiles/Linen_Blue/Linen_Blue_ORM.png": [
+      4872184,
+      "44086ab0178b69e15a1bef7e53aef40fe64f8aa20c21f7b2508862850df898da"
+    ],
+    "Assets/Material/material_0122/Mahogany_Planks.mdl": [
+      1940,
+      "c3c19fec59419b77a73deb0dfca6f8303fa6629af1ad93b8f4d792da8131b4cb"
+    ],
+    "Assets/Material/material_0122/Mahogany_Planks_BaseColor.png": [
+      5750346,
+      "d3e69dacd264d481738b2a995ad793531515a153ec8a168e5c4b6d5a4dfb38ec"
+    ],
+    "Assets/Material/material_0122/Mahogany_Planks_N.png": [
+      5656449,
+      "04b0e9d1611c4e1722085e15299197c69d9f813f0b77e96b476fc04b38407edb"
+    ],
+    "Assets/Material/material_0122/Mahogany_Planks_ORM.png": [
+      6246551,
+      "5fe20889ad4737833ca2a4425aedf28c1bf34a0d1730827bf4f0403482404797"
+    ],
+    "Assets/Material/material_0564/Wood_Tiles_Fineline.mdl": [
+      123967,
+      "60ca84bd62482b1f444f5fefab4ae74a2fa4e6b3304a08142accc50575d6be31"
+    ],
+    "Assets/Material/material_0564/brickbond_R_edgewear_G_gaps_B_gaps_rough.jpg": [
+      5190594,
+      "72708e20c100534f06761e90010e339b21807c03ab5339fdc0f6c70298aa34b2"
+    ],
+    "Assets/Material/material_0564/brickbond_R_id_G_offs_B_rotation.png": [
+      61671,
+      "9fd00d71ac34a2bc3ae995a93f3b3b4bef47c4a9b672ed5eec66c1a8af8b8894"
+    ],
+    "Assets/Material/material_0564/brickbond_norm.png": [
+      5097857,
+      "36f065ec0cc3be3632cd9855942e0022e651ea2704c5eb4b3c93914679eaac46"
+    ],
+    "Assets/Material/material_0564/chantilly_R_edgewear_G_gaps_B_gaps_rough.jpg": [
+      5192773,
+      "2e0cabf2d39d63984f8dc6b45304b1d6dce0fa7b462ba5cda17a564c63c13ba2"
+    ],
+    "Assets/Material/material_0564/chantilly_R_id_G_offs_B_rotation.png": [
+      165856,
+      "3eac1bf2d9fefaba86c8160cdc1413206682c7eee1b92ae78e790ac7fcf49dd8"
+    ],
+    "Assets/Material/material_0564/chantilly_norm.png": [
+      5219533,
+      "a49b4ddd3eb9d1aca27491dc5a46ee821f26adebc8c50a5d7c04d8cf8d4d7bb4"
+    ],
+    "Assets/Material/material_0564/chevron_R_edgewear_G_gaps_B_gaps_rough.jpg": [
+      5561847,
+      "3a7cded4f69a5bf02630fbd6e68d177d6ca31f73dcafe5125efdf3ed77d8f235"
+    ],
+    "Assets/Material/material_0564/chevron_R_id_G_offs_B_rotation.png": [
+      253093,
+      "a8672aa9e976b6f1f4414269e05b09eef306c75d8ac8e711f8daa2b617213c3f"
+    ],
+    "Assets/Material/material_0564/chevron_norm.png": [
+      7660298,
+      "efcf37cdd9bd301b9e3513f3df53cbc9f0e74ca6ec7db8d2be6047ae893b6257"
+    ],
+    "Assets/Material/material_0564/cubes_R_edgewear_G_gaps_B_gaps_rough.jpg": [
+      5282713,
+      "7903a3bf94df642d678feec55c7798a16fd18bb8e3f50dff1873b4ebc7068400"
+    ],
+    "Assets/Material/material_0564/cubes_R_id_G_offs_B_rotation.png": [
+      188376,
+      "9bdd0f5580f45c8112000f0ce338d0bf95cf9a91cf3851adddcff2ee7c42a53b"
+    ],
+    "Assets/Material/material_0564/cubes_norm.png": [
+      5932734,
+      "bc8219f0ac1573a4871777d26a773bccd4084e850f88e30a4b03fd1cec0f07be"
+    ],
+    "Assets/Material/material_0564/diagonal_R_edgewear_G_gaps_B_gaps_rough.jpg": [
+      5507965,
+      "ec63497a0ed3753608d8904a91abbad0bff232d1fa51ab5d2f7598a2e53f1481"
+    ],
+    "Assets/Material/material_0564/diagonal_R_id_G_offs_B_rotation.png": [
+      278035,
+      "95db350abe05f308e61f9e8ee81e8bfd926ae4a44105248b03dd2120fd2a551f"
+    ],
+    "Assets/Material/material_0564/diagonal_norm.png": [
+      7421414,
+      "0708f89b7dc534c9681783946bb01386a49d4d16afb417e16ac27b16f06e9c92"
+    ],
+    "Assets/Material/material_0564/fineline_diff.jpg": [
+      2216725,
+      "36f485d03362d1f853e73c617005e44e800608cb3616a71c8c7fd92e565ba605"
+    ],
+    "Assets/Material/material_0564/fineline_norm.jpg": [
+      2748933,
+      "991f65d02adcb3c0b1fa285531dd478bfda2480bbc07009e7f1f44fb06c49bdb"
+    ],
+    "Assets/Material/material_0564/fineline_rough_detail.jpg": [
+      2583516,
+      "882f61d1a41796829c3b8f919ec316331d7444b79f21341140ef567ecda71b2e"
+    ],
+    "Assets/Material/material_0564/fineline_rough_grain.jpg": [
+      1592267,
+      "534d2005cb09b2eb8c9ab730ead8483ac838aa204c3cf250650184ab70a0c038"
+    ],
+    "Assets/Material/material_0564/herringbone_R_edgewear_G_gaps_B_gaps_rough.jpg": [
+      5509842,
+      "f6d1d4db4b5d09f95f27e90fb17dbe60b8f4a9ab266d98bcd4ee9b0506480962"
+    ],
+    "Assets/Material/material_0564/herringbone_R_id_G_offs_B_rotation.png": [
+      304083,
+      "d9c4f7944ddcb9e6c919e4f2f044ab1efe9660042a568f142365e08a424194fd"
+    ],
+    "Assets/Material/material_0564/herringbone_norm.png": [
+      7592872,
+      "e7b5c153686bfdfe25af7ed9820b2ae2bbd9b73986d51e85f326d7bde2d67b58"
+    ],
+    "Assets/Material/material_0564/mosaic_R_edgewear_G_gaps_B_gaps_rough.jpg": [
+      5345943,
+      "b6b9fb4c15e1ad3fe24783be2897c00447f3374433fd923e7a42bf4920fcf8ba"
+    ],
+    "Assets/Material/material_0564/mosaic_R_id_G_offs_B_rotation.png": [
+      74735,
+      "1c4f6877c6be7b39bb705ee1a53c65691e23de2f66d5be524bac2b0890d7859a"
+    ],
+    "Assets/Material/material_0564/mosaic_norm.png": [
+      5988778,
+      "fdf922e6866e7e39fd4aa23e7f82374c1fcd5f1b65c17ffde7aa18eba457d8ec"
+    ],
+    "Assets/Material/material_0564/stackbond_R_edgewear_G_gaps_B_gaps_rough.jpg": [
+      5339370,
+      "361f1c0bcd09e62fdce1fade132a4129e660efe17f3c610ecbff83a6c72a2b09"
+    ],
+    "Assets/Material/material_0564/stackbond_R_id_G_offs_B_rotation.png": [
+      622237,
+      "fb0d4cdde31299ff9b1c3a7ef65eb7b29a2c7c1e881f33f70131c37493a9b4f1"
+    ],
+    "Assets/Material/material_0564/stackbond_norm.png": [
+      5205492,
+      "083c1c77a805a98d962d9c3d9066b8121c9513cb8bca941d2f1a20a7d012459e"
+    ],
+    "Assets/Material/material_0564/tiles_wood_R_rough_G_dents_B_spots.jpg": [
+      5318464,
+      "73f07f9f0053a64f77123e0c2c6b7c04fb13c6c3845fbdb73a899c13e1416ad0"
+    ],
+    "Assets/Material/material_0564/tiles_wood_orangepeel_norm.jpg": [
+      583443,
+      "14b18dba2a5e4978a8d14cb1efd17e3a7a8c7ad5e5b3438ddc7d025c6453fbfe"
+    ],
+    "Assets/Material/material_0564/versailles_R_edgewear_G_gaps_B_gaps_rough.jpg": [
+      5489803,
+      "7bf177cbb47fb36b44923ad36bad818f405604b6e1113119314f4e8291800cf1"
+    ],
+    "Assets/Material/material_0564/versailles_R_id_G_offs_B_rotation.png": [
+      164987,
+      "bb6e5627e4bd516c16a2e14ee94b05e2e527697a7d7139dd87bdc79ac3f175e8"
+    ],
+    "Assets/Material/material_0564/versailles_norm.png": [
+      6678546,
+      "bd57efebab075c03b8f290d7c47651eee8650d04c650d0ca3fdd33b1e662d006"
+    ],
+    "Assets/Material/material_0564/woodstrip_R_edgewear_G_gaps_B_gaps_rough.jpg": [
+      5342612,
+      "5fbe05e89f160fb283e17f621a33844ecc6b3abd555b43e94a1ff8f3b9d8a336"
+    ],
+    "Assets/Material/material_0564/woodstrip_R_id_G_offs_B_rotation.png": [
+      525457,
+      "f57463c41a8cb21a1b69253d37c0d33b808d367f789765b2290d8fbff3e18c73"
+    ],
+    "Assets/Material/material_0564/woodstrip_norm.png": [
+      5122769,
+      "ff6c49a20fca5088736b8fa0cc2612a2f8225466824189af7f96df818481511a"
+    ],
+    "Assets/Object/RoboDojo/Clutter/audio/00002/metadata.json": [
+      3496,
+      "fa7a82120c02b2d7388b18f3ba2a4caacfdd56ec80deda245cc494b9b1493e91"
+    ],
+    "Assets/Object/RoboDojo/Clutter/audio/00002/object.usdz": [
+      77934506,
+      "478ed240bea81d5a09927327abba44da4cd7b30a9ad40d690ce13c1b6ceb24dd"
+    ],
+    "Assets/Object/RoboDojo/Clutter/ball/00000/metadata.json": [
+      3486,
+      "0ae7d033858f1ea64d0b45061be6f90f725d185a904528319ab1ebf88c07b7c3"
+    ],
+    "Assets/Object/RoboDojo/Clutter/ball/00000/object.usdz": [
+      4659644,
+      "62a02e3d8b7ff74684d514cfaad7e893adc0fd8c1d260c6f58f79f13014efa47"
+    ],
+    "Assets/Object/RoboDojo/Clutter/ball/00001/metadata.json": [
+      3475,
+      "2e0dd9200094e72f36f626dcab85b4570caaae95a091ffcb97a2caee5935605a"
+    ],
+    "Assets/Object/RoboDojo/Clutter/ball/00001/object.usdz": [
+      5531600,
+      "e081ac1e847b5e3042bbc726f7404d83916dbb611bdade6071faadebc5189b46"
+    ],
+    "Assets/Object/RoboDojo/Clutter/baseball_bat/00000/metadata.json": [
+      3512,
+      "ed7014e0b42fa77399103abd717897f870692840c9c9f3670bb4e07e6b62d751"
+    ],
+    "Assets/Object/RoboDojo/Clutter/baseball_bat/00000/object.usdz": [
+      3698192,
+      "5871ff8ac753a4b01eb8b685ea658fdec4452f4e916d9a1a0e327d206d2ab329"
+    ],
+    "Assets/Object/RoboDojo/Clutter/book/00004/metadata.json": [
+      3503,
+      "e63b5fe487d9fde23f2b631195fdd7feaf4e97589bef0d50a32ff9f8b2eecbe0"
+    ],
+    "Assets/Object/RoboDojo/Clutter/book/00004/object.usdz": [
+      15152290,
+      "185f5b9c6c1ee568fb638973c9ac45764fafb74c538b55ba7b9431260f1d0939"
+    ],
+    "Assets/Object/RoboDojo/Clutter/book_shelf/00000/metadata.json": [
+      3491,
+      "f563829125d3aa0a3ac0e6175ccdb2af578f85caa29e6515283551d8cadc80c0"
+    ],
+    "Assets/Object/RoboDojo/Clutter/book_shelf/00000/object.usdz": [
+      1061199,
+      "9f25e26a26cd410cc39eb054c596673bff85a130daef6aeb5dd9767187700e24"
+    ],
+    "Assets/Object/RoboDojo/Clutter/bowl/00001/metadata.json": [
+      3465,
+      "1a428a3dff2eea8623973f1cf525edd94bae492cd4f25c62f20536db67e731ee"
+    ],
+    "Assets/Object/RoboDojo/Clutter/bowl/00001/object.usdz": [
+      565369,
+      "5dabcfdc408940cab33a5eabc01bc50bc9fa7e7a95b2374da5a43c268204984d"
+    ],
+    "Assets/Object/RoboDojo/Clutter/box/00003/metadata.json": [
+      3478,
+      "6d038a8b4a8c3fe7d6024ee61cfd2606ee59b151d7e970d4721589d2c31465ff"
+    ],
+    "Assets/Object/RoboDojo/Clutter/box/00003/object.usdz": [
+      13741108,
+      "0d82eafcb390636964ff710a44b1db606e5f2aaf84527d91909572b32df23fd0"
+    ],
+    "Assets/Object/RoboDojo/Clutter/cake/00000/metadata.json": [
+      3498,
+      "3476dad5c96683be1ebc9e9e80364803127a0e5dc8dcf1aa500288c4315002e0"
+    ],
+    "Assets/Object/RoboDojo/Clutter/cake/00000/object.usdz": [
+      7915154,
+      "dc08d947017c5315f4ceb65150bb36bc518847421bc31d448a45bbe866aa3747"
+    ],
+    "Assets/Object/RoboDojo/Clutter/cake/00001/metadata.json": [
+      3478,
+      "a5ec00eb0ab87fb0bf076b51c26b9ccc02e49088f1823286590a01b0ff14ddee"
+    ],
+    "Assets/Object/RoboDojo/Clutter/cake/00001/object.usdz": [
+      6475738,
+      "7017ff4aa00817534443b54d59d5d12dbebfd155f65f65cb93acc0dbecf34aa5"
+    ],
+    "Assets/Object/RoboDojo/Clutter/calculator/00000/metadata.json": [
+      3430,
+      "b87f94571f248b29cc5fd734d6c070541e3b5405232449980f2bf7c2e7d1bb8b"
+    ],
+    "Assets/Object/RoboDojo/Clutter/calculator/00000/object.usdz": [
+      5021042,
+      "463b1eec268159d04b2f8bda85efd81d063f079767260d2ac2681e51db197c46"
+    ],
+    "Assets/Object/RoboDojo/Clutter/can/00000/metadata.json": [
+      3473,
+      "9116862b4d086bdf77eabd8de98ff2128974b2e110e45ad3bd723c151de027ab"
+    ],
+    "Assets/Object/RoboDojo/Clutter/can/00000/object.usdz": [
+      7041987,
+      "65421562b375ac5540e6486810ea162a0bb45e621fa3a64c09e7872872ac4d9a"
+    ],
+    "Assets/Object/RoboDojo/Clutter/card/00001/metadata.json": [
+      3451,
+      "cbef1ec6e87a4e5120444b4505e872da970b4e8f159acdc78be895c05faf2e5a"
+    ],
+    "Assets/Object/RoboDojo/Clutter/card/00001/object.usdz": [
+      272787,
+      "13cfe671c729bbedb6b8bc4d6359411304476fec9357114ae69a1c434ba76cf9"
+    ],
+    "Assets/Object/RoboDojo/Clutter/cereal/00000/metadata.json": [
+      3456,
+      "3c2b9bd60c38af0fd63abc1c8200f1e3e1a2e9a4516e821ca6d36cea3f1e4a12"
+    ],
+    "Assets/Object/RoboDojo/Clutter/cereal/00000/object.usdz": [
+      120243,
+      "e2895fcdc911e564d0c4320fa507c5b89333d82a9f5f7d1f1c7a7365ecd4763e"
+    ],
+    "Assets/Object/RoboDojo/Clutter/coffee_bag/00000/metadata.json": [
+      3499,
+      "ac7fe91fa06cb39e8fb02190172a1d6732f23b35997e3317c55e4d0e37088be8"
+    ],
+    "Assets/Object/RoboDojo/Clutter/coffee_bag/00000/object.usdz": [
+      11870096,
+      "c5d191cc4ae4cf1712003ff8d5c4be3552c40e033e68f022e014c6bd48fe3b25"
+    ],
+    "Assets/Object/RoboDojo/Clutter/coin/00001/metadata.json": [
+      3500,
+      "46cc4e82e2e206270ffcd8c5fbbfaef7a7775299210d5d73039a634a2a461d66"
+    ],
+    "Assets/Object/RoboDojo/Clutter/coin/00001/object.usdz": [
+      5701244,
+      "6ee86565361eae80c56b28e5219633efd4657f8d1a2d9c4fbbfce2fdc5120087"
+    ],
+    "Assets/Object/RoboDojo/Clutter/comb/00000/metadata.json": [
+      3466,
+      "2c997a65db06bb0df896d63052720651e7fccdc3cf2ba42c9ac4110d215379b2"
+    ],
+    "Assets/Object/RoboDojo/Clutter/comb/00000/object.usdz": [
+      4638436,
+      "a3891ae5dd1d5f4e9c0605a24b6320e45bf07ba171cbc8e66dce2b505ec7f929"
+    ],
+    "Assets/Object/RoboDojo/Clutter/cutter/00000/metadata.json": [
+      3433,
+      "9fcf89e259597e2dcd6451d427c1b8b2b8951d8a532979b3e1c5f54e540b0ed5"
+    ],
+    "Assets/Object/RoboDojo/Clutter/cutter/00000/object.usdz": [
+      975928,
+      "9723ebdf203c8f128eb24b0028ce4d6cd8a23f0e52f43c215eb24ed5ed34839d"
+    ],
+    "Assets/Object/RoboDojo/Clutter/darts_board/00000/metadata.json": [
+      3491,
+      "c0742ade3b191badcac3c0dd3b07f81f60bbe2a43a792bc11d2824d89dc95671"
+    ],
+    "Assets/Object/RoboDojo/Clutter/darts_board/00000/object.usdz": [
+      7750177,
+      "1a43233695ac8d32f830d2252a654ec5e6b0ae955d36997d3b0aee58c73315c2"
+    ],
+    "Assets/Object/RoboDojo/Clutter/dice/00000/metadata.json": [
+      3413,
+      "4878d61a9527618a51a8693a5842dcbc3952ff72375a803342ff8651d65048ef"
+    ],
+    "Assets/Object/RoboDojo/Clutter/dice/00000/object.usdz": [
+      8213540,
+      "c841bdaa155635dfc47f18f6424b65a1f1d7b7f33c920ee473e9301fa0398052"
+    ],
+    "Assets/Object/RoboDojo/Clutter/earbuds/00000/metadata.json": [
+      3490,
+      "f573f5290b35524e4dff7bf6c59c4ce199844d8ec43c73c44516cf9c8dd393ea"
+    ],
+    "Assets/Object/RoboDojo/Clutter/earbuds/00000/object.usdz": [
+      42218867,
+      "df14807cfee0bca04cb4ed8fa9e1652c0d435dd0d85b92f027f1c207d896620c"
+    ],
+    "Assets/Object/RoboDojo/Clutter/eraser/00000/metadata.json": [
+      3473,
+      "82e0ad3e1eae1d60bc8067d88c094ac5414b678d93c3b124882a9aec1ad2ba74"
+    ],
+    "Assets/Object/RoboDojo/Clutter/eraser/00000/object.usdz": [
+      89825,
+      "09c76e00975966c76f1c3fb369bfef79ee78765db44f01885b033b528aa6b2de"
+    ],
+    "Assets/Object/RoboDojo/Clutter/game_machine/00000/metadata.json": [
+      3508,
+      "a51de1c6d10ea18081a25e1abb97c9062dc93f29be437984268884c8e3e89367"
+    ],
+    "Assets/Object/RoboDojo/Clutter/game_machine/00000/object.usdz": [
+      151044644,
+      "9b2c9089ec1011dcc26a2e36572d711f3e0505fc1e0b70118e0f1d19ef5bf519"
+    ],
+    "Assets/Object/RoboDojo/Clutter/garage/00000/metadata.json": [
+      3499,
+      "8c5b53ebf25d8d251c330671baaf92ec091732b929201f15e098028d249bdf16"
+    ],
+    "Assets/Object/RoboDojo/Clutter/garage/00000/object.usdz": [
+      30283057,
+      "508714199d2130492b3e37b407415d7cc5145ee62a17546ca31c371e3c91c1d2"
+    ],
+    "Assets/Object/RoboDojo/Clutter/garage/00005/metadata.json": [
+      3512,
+      "804ad0d319bb21a4527729548dd172cee6b080c80aba342930ddaa632ab7a2c9"
+    ],
+    "Assets/Object/RoboDojo/Clutter/garage/00005/object.usdz": [
+      32515766,
+      "0a092fa19689404b3b0755f15fe140459087b106229026c95ca337b1fb545ae5"
+    ],
+    "Assets/Object/RoboDojo/Clutter/garage/00017/metadata.json": [
+      3498,
+      "bcddb7a2ceb777148188aa110d3108a33c5bc7dc9303817277fab7f5fd4d2434"
+    ],
+    "Assets/Object/RoboDojo/Clutter/garage/00017/object.usdz": [
+      12100221,
+      "7f0fb319dfd7f5f91746dfdac4a18e6a81876f392ee9dec695efd1995f98704e"
+    ],
+    "Assets/Object/RoboDojo/Clutter/glasses/00000/metadata.json": [
+      3458,
+      "4b638a774656a2ea25dbd500820b9ee1045cc12c2a75d24f8a0d5e2f678eb4cd"
+    ],
+    "Assets/Object/RoboDojo/Clutter/glasses/00000/object.usdz": [
+      3050682,
+      "3416aa9a20485720f4e80c11552db11ce4200e6967c00447bfe51b14e90207d3"
+    ],
+    "Assets/Object/RoboDojo/Clutter/house/00002/metadata.json": [
+      3494,
+      "0e16b07afffc5fb45e54ede7fb4c9ad0e2dd7a2fb34d011eac0f371415943942"
+    ],
+    "Assets/Object/RoboDojo/Clutter/house/00002/object.usdz": [
+      21560232,
+      "f6bcedbb5c146a4c533ef45110824e468e44d13200edfdf8020a9d88140cda84"
+    ],
+    "Assets/Object/RoboDojo/Clutter/ice_cream/00001/metadata.json": [
+      3509,
+      "94c01a7195ea34e47fc468179390787af931b1726fa180253e3b6e8db4dfc86a"
+    ],
+    "Assets/Object/RoboDojo/Clutter/ice_cream/00001/object.usdz": [
+      2549413,
+      "5c1707024656671a618e06bf98ab84e794a3e650da8b676f37de91d5df06ebc4"
+    ],
+    "Assets/Object/RoboDojo/Clutter/jeans/00000/metadata.json": [
+      3461,
+      "00486172149e1114ba527fb82ecf9df0774ecbc506a0edc83974e5eb60e274a7"
+    ],
+    "Assets/Object/RoboDojo/Clutter/jeans/00000/object.usdz": [
+      7171408,
+      "0acb83ed7af7b9c402592176e20d53276bc1b16aa412df24415e69812523d25e"
+    ],
+    "Assets/Object/RoboDojo/Clutter/key/00000/metadata.json": [
+      3519,
+      "afda6f09b745ca97cb095273456702be2a1b94e70aa1943844bcb5784d186a3d"
+    ],
+    "Assets/Object/RoboDojo/Clutter/key/00000/object.usdz": [
+      34159751,
+      "cfab2ab2f8bc587c5d14be87b52a027c639fbfd4efa85bc64fe2d72fa73d3bb0"
+    ],
+    "Assets/Object/RoboDojo/Clutter/keyboard/00000/metadata.json": [
+      3518,
+      "28932cb452e31702cc35c633068ffd2d261a5105479b8edf142fa9ad9a3a58de"
+    ],
+    "Assets/Object/RoboDojo/Clutter/keyboard/00000/object.usdz": [
+      13606887,
+      "27079f9b0060f583ab83f9730978fc42ea64e483a9cc603b9c50cb0e5c056ecd"
+    ],
+    "Assets/Object/RoboDojo/Clutter/keyboard/00001/metadata.json": [
+      3479,
+      "c57123c8ea2ac1a93424d79ee1b4b5e6d144fd7aa150ed27f1d33d230e5feb9a"
+    ],
+    "Assets/Object/RoboDojo/Clutter/keyboard/00001/object.usdz": [
+      21857124,
+      "72f93ece983a62a086e5fad0c4670690784592157df55a180feb5fd07e8818c7"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00001/metadata.json": [
+      3379,
+      "332d53dc5d00ccfbed53faf29fb7a0e9a8b13b2ae1267dab0d316aa70dd4aa14"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00001/object.usdz": [
+      9228,
+      "0794cd4d47dcf62f429027572ef58cac316e92f1bb27db4cf2e0ecaa82c93e91"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00002/metadata.json": [
+      3379,
+      "aba7713ed6549ff62ffcd5197bec5ceae19586e4109f9d724cddf58ad2669db1"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00002/object.usdz": [
+      9829,
+      "e4885032acce080e36ea6ad36fe86a4418069847b810d9be2837e2338ed67464"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00004/metadata.json": [
+      3349,
+      "3eb5c0e45f2b20e04087c4557871342d809fd6ea418d119a4f2c298a77285823"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00004/object.usdz": [
+      10470,
+      "26cb20cbd1cf26ddf2ca6f9dd87d5ee19806dd917ea64532984690bcb3aeb619"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00006/metadata.json": [
+      3349,
+      "5209dcb4982dd885f4d4355dfbabab59d4a9139879bf8269b1cf39a7b87ce19a"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00006/object.usdz": [
+      9881,
+      "653faf71b2a586f5a1c6eaa160f48b5386e546530d4af3110c1427a0a9d79971"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00007/metadata.json": [
+      3379,
+      "147f6a17511f183865cd591c3b6769f53904933edad96efbb4153f542636b301"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00007/object.usdz": [
+      9775,
+      "df9d23735c32d6d628eb0cc6090e98d1f9c3d36cb037ac8eaa0a2cb427491631"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00012/metadata.json": [
+      3370,
+      "f716d23c5893feacba5f488cdcfbc551c4d72b3b6983518cecfaf4519e5ee67b"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00012/object.usdz": [
+      9156,
+      "5792c7e10fd838fe49e3617e371a56d3382babcc2ba455187dfd10dd78b96bd3"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00013/metadata.json": [
+      3347,
+      "367a3e2d851182a838953f57037325d043da37dcca28d50a3cf6a8b79e635611"
+    ],
+    "Assets/Object/RoboDojo/Clutter/minecraft_blocks/00013/object.usdz": [
+      9773,
+      "a258b3b523691ef6cda6e5e946507ff1939aa9e4af6e1fcc138f76d5bab9bdb7"
+    ],
+    "Assets/Object/RoboDojo/Clutter/mini_fan/00000/metadata.json": [
+      3508,
+      "758dd7102e9b2f8ac8aae2fcf05ab238c3c72b159f0c8eb7058af932309474b1"
+    ],
+    "Assets/Object/RoboDojo/Clutter/mini_fan/00000/object.usdz": [
+      94395820,
+      "2ba6a0641b7bb131a48fac86a2999688a57688088d081b5ca44d8969f5dd1a71"
+    ],
+    "Assets/Object/RoboDojo/Clutter/mini_fan/00002/metadata.json": [
+      3509,
+      "27694389911ca769a14a6cae6bc8cb1561edee8918d5fd1aee7064acd34a3aa9"
+    ],
+    "Assets/Object/RoboDojo/Clutter/mini_fan/00002/object.usdz": [
+      55240643,
+      "a603f43345491e6f7d0c1e18a488f9a125b66cae1dd31af2e93c90fdcdd46172"
+    ],
+    "Assets/Object/RoboDojo/Clutter/money_stack/00000/metadata.json": [
+      3483,
+      "92a2fbc5b9c5851f05d0d178b85c6835ca08966ebcb1b77099779580063aea38"
+    ],
+    "Assets/Object/RoboDojo/Clutter/money_stack/00000/object.usdz": [
+      14390846,
+      "c1ffdfe07c508c79ada18aac06460f2328fe30c0b86709a136e33be0855639be"
+    ],
+    "Assets/Object/RoboDojo/Clutter/nvlink/00000/metadata.json": [
+      3457,
+      "b628ff58a76f253254bd9facbb7c18edb76f1f42cc2f2887bfa6120feb71c546"
+    ],
+    "Assets/Object/RoboDojo/Clutter/nvlink/00000/object.usdz": [
+      1538001,
+      "7bd1a343e95eacc4bda863bcabbafb31bec1288a489c4d92f2fa79bb3242fc6c"
+    ],
+    "Assets/Object/RoboDojo/Clutter/office_mail/00000/metadata.json": [
+      3474,
+      "adbb704699e3a88bb489d8a01870097a1b4f57fa2b35ebb90b90a184bcbee06d"
+    ],
+    "Assets/Object/RoboDojo/Clutter/office_mail/00000/object.usdz": [
+      4142471,
+      "1def639a7a2907680551f9264a9b3ba7158ba5c3f8811e7ae19d836bbab214ca"
+    ],
+    "Assets/Object/RoboDojo/Clutter/palette/00000/metadata.json": [
+      3501,
+      "ba64dd4f7f1cb552d779ef46079f8a0823a223e24cb2f55bc4eb09fa81d31fa9"
+    ],
+    "Assets/Object/RoboDojo/Clutter/palette/00000/object.usdz": [
+      106508,
+      "0bb15f2341b1a40bc17faf11088ddd08f1ae4ddb095294d751d70f70458c45f8"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pen/00000/metadata.json": [
+      3508,
+      "b73fe71c2f5402e78fd863bf3365e79e38f0a9a8629adcaaa6d23e979b194c0d"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pen/00000/object.usdz": [
+      5956755,
+      "109c46cf5e5524058002e6dea411792fd7a9e433014da9c366dbf3c38b76e924"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pen/00001/metadata.json": [
+      3516,
+      "bb564c623f3af4b3fb7fd8771b09227d47607c81082ce58203fa1239ec9d95ef"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pen/00001/object.usdz": [
+      419241,
+      "d74e2782b6fc222dc11524749375281d7dfeaa0de8cf3557b5274820994fae36"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pen/00002/metadata.json": [
+      3508,
+      "dfd28d52f84ac7da7ba3483835cf19e35ad13e2b1a17e30064959377b901dfbb"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pen/00002/object.usdz": [
+      2024598,
+      "d4c612004fb864e4e7db30e455aadcc0571e195f62246da9029aabf614f1583e"
+    ],
+    "Assets/Object/RoboDojo/Clutter/phone_stand/00001/metadata.json": [
+      3518,
+      "d01fe9344bdeabb7628e7e070187c3fa98fb1b4aa0f98447da9bb0bacb736462"
+    ],
+    "Assets/Object/RoboDojo/Clutter/phone_stand/00001/object.usdz": [
+      49511458,
+      "46e4a1c1d9346ed2382becce08805acffbda555a17e330978362bb0e30e0072b"
+    ],
+    "Assets/Object/RoboDojo/Clutter/piano/00000/metadata.json": [
+      3484,
+      "e80615f843ff399276c65fae53df4ee6cbec35e0827d8ab480eb62f275465ae5"
+    ],
+    "Assets/Object/RoboDojo/Clutter/piano/00000/object.usdz": [
+      249771023,
+      "d5f7efa06b37a09b915003a31990b04bf73c129b5d61c865fd21faa10cfa9e2e"
+    ],
+    "Assets/Object/RoboDojo/Clutter/plane/00000/metadata.json": [
+      3497,
+      "6d4d69e0b20c38792546c5dd36016a40579aa30f90650d6bd90fe31ac8bd0e69"
+    ],
+    "Assets/Object/RoboDojo/Clutter/plane/00000/object.usdz": [
+      2594011,
+      "589ca834fae962d39c8532dcad11942df6071f9a1428bae6fc55f03c1a3e3bb8"
+    ],
+    "Assets/Object/RoboDojo/Clutter/plate/00000/metadata.json": [
+      3521,
+      "c4ec9dd571efb57cc70133133214e3ec263128e2da865c7000d2a14db943cae8"
+    ],
+    "Assets/Object/RoboDojo/Clutter/plate/00000/object.usdz": [
+      43299154,
+      "c18aa01d30c6f13d7007f35be0b10b1940ca01689012e17419dba1bfce0c9bd3"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pokeball/00000/metadata.json": [
+      3503,
+      "8be737c1e04244dfaa242119013b094a4dfaa7451ea64168e0701b070e9b286a"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pokeball/00000/object.usdz": [
+      4914244,
+      "071b8c9aa8b598a52e1f2a469db2fa6760c8530b4088a204eb0421a5c6e03d21"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pokeball/00005/metadata.json": [
+      3506,
+      "caf71625221aa455e302907c46f755878f3d133f080e47968b9ab0661fe2849f"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pokeball/00005/object.usdz": [
+      5455509,
+      "fbc463c9348522aedb23d6a59a8dc10bf21f3512aeb1f265a54a23909389c83c"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pokeball/00006/metadata.json": [
+      3499,
+      "8d1bfcd2295da70f7d3c95fae83943499cbaa8e3cf4dda3aa7add772c07ddc38"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pokeball/00006/object.usdz": [
+      6324809,
+      "3b6a844500f85a8c8b96c77eb331d1f2118e04ed41fdc7bdaac12624964a3f3a"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pokeball/00007/metadata.json": [
+      3507,
+      "cb0b68f04523cbac6c4dd21bd18a2b102acf461076590a6947411dd390334126"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pokeball/00007/object.usdz": [
+      5658812,
+      "5f771b1c15eddd48ee6fc81f749b6dd207c9e79b3b42b9e28ddb7b673623eae7"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pokeball/00008/metadata.json": [
+      3513,
+      "107e010ed4af8ea292f6fde3b47132f54eb37eb29104b2265302212e7399f61f"
+    ],
+    "Assets/Object/RoboDojo/Clutter/pokeball/00008/object.usdz": [
+      5853490,
+      "4e9cd6e19c3269a04b4566f7be330d8498aa1208819ca65cd190d5b9f9164da0"
+    ],
+    "Assets/Object/RoboDojo/Clutter/puzzle_pieces/00000/metadata.json": [
+      3464,
+      "126b368b96c4af173256d7e93af9556b899b500f94eb42ebf3877a2e673db89c"
+    ],
+    "Assets/Object/RoboDojo/Clutter/puzzle_pieces/00000/object.usdz": [
+      2455198,
+      "6f155648463b537e8b9a49d68059282aae64e3662fbb0311e53d90d6f0bf0ac3"
+    ],
+    "Assets/Object/RoboDojo/Clutter/racket/00001/metadata.json": [
+      3485,
+      "fdf9094b9249bdbd1cc53674375e22dd92e58c7f91c53f0bf2e0944b4cad493b"
+    ],
+    "Assets/Object/RoboDojo/Clutter/racket/00001/object.usdz": [
+      3790272,
+      "9394d167ef74dd51b5ab994318cdc32e66eeacee2c010f6f6aa12439d33e1fdb"
+    ],
+    "Assets/Object/RoboDojo/Clutter/racket/00003/metadata.json": [
+      3489,
+      "621b7328a21033e46b07f7d396bfb82623dabf70938f8ad254cdbbcc47b8afe3"
+    ],
+    "Assets/Object/RoboDojo/Clutter/racket/00003/object.usdz": [
+      7070136,
+      "60453a47ecdb1c313901d32d8d70fc4f997f339711f71472f273d5ebcd458923"
+    ],
+    "Assets/Object/RoboDojo/Clutter/racket/00004/metadata.json": [
+      3515,
+      "e6079f786ba1318bf07c4d39b16976e2034a6c93ec501463df21e8e96b9631ed"
+    ],
+    "Assets/Object/RoboDojo/Clutter/racket/00004/object.usdz": [
+      35693721,
+      "a4fce62eb96794d85a81d3f1a889a7c806be347482fd50755e4593738803ff07"
+    ],
+    "Assets/Object/RoboDojo/Clutter/scale/00001/metadata.json": [
+      3498,
+      "ff7915f8d0974563f165401a2e045a2fbd3c4e97ebe5239a756cb6c0d285e660"
+    ],
+    "Assets/Object/RoboDojo/Clutter/scale/00001/object.usdz": [
+      37506993,
+      "ceb2e50d92781724e1f5796b2ab96dc7517ddd71075d43bf7a5d8e69be6d87a8"
+    ],
+    "Assets/Object/RoboDojo/Clutter/screwdriver/00000/metadata.json": [
+      3509,
+      "d2fd5bc9be057f46e93b6d709655bbb37f3a28825f9902302bc34721ec2d584b"
+    ],
+    "Assets/Object/RoboDojo/Clutter/screwdriver/00000/object.usdz": [
+      10385907,
+      "250db29978833e1a864bb610b0779ca7ad4ebedddcaeca900d3a9b56f31e7ff6"
+    ],
+    "Assets/Object/RoboDojo/Clutter/sculpture/00001/metadata.json": [
+      3489,
+      "576c42292a7d3ee86c290ebff547967e2c01759b81d013972678b6c7403debe4"
+    ],
+    "Assets/Object/RoboDojo/Clutter/sculpture/00001/object.usdz": [
+      35540448,
+      "0ca0ec1600250ecfef43ea6691f7ee20d8dd4a2354ca5ce159a02472bd57d824"
+    ],
+    "Assets/Object/RoboDojo/Clutter/shampoo/00000/metadata.json": [
+      3473,
+      "a2758114e62abab418f948a0a96fb1200032ddedf21f79e1326f8d34fe5a4e1d"
+    ],
+    "Assets/Object/RoboDojo/Clutter/shampoo/00000/object.usdz": [
+      4051793,
+      "a4bf7c120462ff60ad4b011e705170936d077d02b17d58c9c93691c4674abb2a"
+    ],
+    "Assets/Object/RoboDojo/Clutter/sound_card/00000/metadata.json": [
+      3496,
+      "2dcd3a6cb34b0cb7930a19d3e62fc99ee30f475c5f48835cd996b7e80665fea3"
+    ],
+    "Assets/Object/RoboDojo/Clutter/sound_card/00000/object.usdz": [
+      5678211,
+      "1ce4fe4d51cf08290b660e8a36d83f00332ff09115c4c9a7e3607a1fa8487d8d"
+    ],
+    "Assets/Object/RoboDojo/Clutter/stapler/00000/metadata.json": [
+      3498,
+      "fc1b355b9b048a4e34cecedc58c8df236bb088b6152a8f5789ea3038889a8027"
+    ],
+    "Assets/Object/RoboDojo/Clutter/stapler/00000/object.usdz": [
+      32560949,
+      "bc2279ba00ebbd53f44a6f20f0bad2b02871829ce2541883668bab673ad2fb7c"
+    ],
+    "Assets/Object/RoboDojo/Clutter/stapler/00002/metadata.json": [
+      3495,
+      "8f4bdfaf05064d316248213a2458e3b4a3f5cf8524877f6b1cc4da9565cc6674"
+    ],
+    "Assets/Object/RoboDojo/Clutter/stapler/00002/object.usdz": [
+      29147182,
+      "a8114298a1e5830f8a957fb00887a2eb78c40cd91f2d85f7bd2ee9cb805aff70"
+    ],
+    "Assets/Object/RoboDojo/Clutter/stapler/00004/metadata.json": [
+      3483,
+      "dbfa2aa5394e7564df2c7c0777c908dee6990fb87b2aeefc4cc547e11c6a39ce"
+    ],
+    "Assets/Object/RoboDojo/Clutter/stapler/00004/object.usdz": [
+      30969110,
+      "7a851489439def8591dd0588dc78ae2904705b5ee0e291e664b9d222f4936104"
+    ],
+    "Assets/Object/RoboDojo/Clutter/tape_measure/00000/metadata.json": [
+      3508,
+      "757f75ceebea1750dc57f7386a98116368c1c95803d0088bc76cebe9c1b5cd73"
+    ],
+    "Assets/Object/RoboDojo/Clutter/tape_measure/00000/object.usdz": [
+      11292674,
+      "a2409589f2cfb6bf57cecc58e56a2368310397244a3d2cf79320c2bb766aa76b"
+    ],
+    "Assets/Object/RoboDojo/Clutter/tissue/00002/metadata.json": [
+      3494,
+      "8aa680b21d28dea85ba9d689a87a364294b0092a0b8bb7954226143504a2d6d0"
+    ],
+    "Assets/Object/RoboDojo/Clutter/tissue/00002/object.usdz": [
+      34649847,
+      "d73266d4766d8dc0897bd6597a08c3a9754d1b2ce7497f1b7f2cc54ecdc94a12"
+    ],
+    "Assets/Object/RoboDojo/Clutter/tissue/00003/metadata.json": [
+      3505,
+      "f766654d615de508f39ec956d696d436faff521ebe10568257855c4e928eab69"
+    ],
+    "Assets/Object/RoboDojo/Clutter/tissue/00003/object.usdz": [
+      37989299,
+      "f3c2878496d379e6501ea4fd323c4557fcc66e91cdfb338043396968115bb53c"
+    ],
+    "Assets/Object/RoboDojo/Clutter/toothpaste/00000/metadata.json": [
+      3484,
+      "2bb9399b6f549e89edb1268b4811bd0d622fa198c6c02625d9f041d85d0429c1"
+    ],
+    "Assets/Object/RoboDojo/Clutter/toothpaste/00000/object.usdz": [
+      321227,
+      "4807e531b9b046b164f6f7c238f516afb034dd051ff6185d6069851c2f54630d"
+    ],
+    "Assets/Object/RoboDojo/Clutter/toothpaste/00001/metadata.json": [
+      3512,
+      "eeb2a0c7ea82f01538fe51e9cc8dff3c359d4b9901929bbde4c1a1c84def929f"
+    ],
+    "Assets/Object/RoboDojo/Clutter/toothpaste/00001/object.usdz": [
+      32077095,
+      "778fea2e1ff55b7d73642f654a2f048fd2a0954ebe4cd20e06c82b2b45a54bee"
+    ],
+    "Assets/Object/RoboDojo/Clutter/toy/00002/metadata.json": [
+      3512,
+      "5a658443593b229077b8bb2796e72aee2e530505217810f81292785a7cab5df5"
+    ],
+    "Assets/Object/RoboDojo/Clutter/toy/00002/object.usdz": [
+      25213437,
+      "499a5295eb746c6a556e633bdbb41f954b408fdec6cb18ce67b2766167671b48"
+    ],
+    "Assets/Object/RoboDojo/Clutter/toy_car/00000/metadata.json": [
+      3519,
+      "1ceff5f8aaa6ff2179908cbfe307016953b83d1c0c471b843b8618d788b59843"
+    ],
+    "Assets/Object/RoboDojo/Clutter/toy_car/00000/object.usdz": [
+      24263626,
+      "841d963dba06b8d8216f2c0586939587faaadc7fa5013e297acc8db09c677f9f"
+    ],
+    "Assets/Object/RoboDojo/Clutter/toy_car/00001/metadata.json": [
+      3508,
+      "7f0cece2d9f7810f13c8419812615d3fdadf3b690ddf25a5635e872ca5cb5c5f"
+    ],
+    "Assets/Object/RoboDojo/Clutter/toy_car/00001/object.usdz": [
+      21888869,
+      "979100c5b96f139c9a17ebe1bd5038e6860473c96f9c37ad8ef391a336caaf33"
+    ],
+    "Assets/Object/RoboDojo/Clutter/wrench/00000/metadata.json": [
+      3501,
+      "ace6b174d595fb8b608558b61999ae2f2132d81551e6cd21b69d926d138e3ac7"
+    ],
+    "Assets/Object/RoboDojo/Clutter/wrench/00000/object.usdz": [
+      3286583,
+      "a0ba10d11f1a520bf14b445ce82e6ebe4c2e3eb61a833803252db8d64d7c62f5"
+    ],
+    "Assets/Object/RoboDojo/Geometry/camera_stand/00000/metadata.json": [
+      2460,
+      "4ab0f419e3347c667ce8cbb9d7c5de9697eaaa5a1367792fc9a0b4c61e868ece"
+    ],
+    "Assets/Object/RoboDojo/Geometry/camera_stand/00000/object.usd": [
+      8103315,
+      "6c4b9ec4cd325f6e47d862b87e7dddbe9adc5e9a5aa0f04224c47d0f16a600a8"
+    ],
+    "Assets/Object/RoboDojo/Geometry/dustbin/00000/metadata.json": [
+      3909,
+      "509875d4e96bd06b7285717073a6b53ec886940af7cc67afee8831e23360665d"
+    ],
+    "Assets/Object/RoboDojo/Geometry/dustbin/00000/object.usdz": [
+      5915111,
+      "74810fdf0cf1f000732cbcdc304676b7294ac606cad364880426430eb2abd0b2"
+    ],
+    "Assets/Object/RoboDojo/Geometry/t_cushion/00000/metadata.json": [
+      3850,
+      "59344d9f4ef2936d8a76a22ad3ce481d0294b5658cc544e11b7fb23a218aadf6"
+    ],
+    "Assets/Object/RoboDojo/Geometry/t_cushion/00000/object.usdz": [
+      8862,
+      "4823fa3cfaf1a41cd26dd29deca0f5549da20f1211284d5d944618701a2115bf"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00005/metadata.json": [
+      4107,
+      "c5bb71b63bf93d4826660249820f9ae50ad00cc740d6ccbf9480831b35d18e79"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00005/object.usdz": [
+      10402306,
+      "81b22f7917231d48714e1e15eb283857e60d2b97a48286b187dcbf616dde65a1"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00006/metadata.json": [
+      3968,
+      "4078f7021b0419bd98e4f2052f0b36d611a94a71e95400e163eca8b235303e2b"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00006/object.usdz": [
+      10402306,
+      "4ef81752cbaaf830dfd0e0d547f2e1f088c41adbee5833c28bf774f159675d00"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00007/metadata.json": [
+      4079,
+      "9ad56a1deeb59fc6a205f457e580fc8caf92f74adace7cb4a4b0e29032d30339"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00007/object.usdz": [
+      10402306,
+      "91c02c87a9b47ff031514b6da6b541896faff493c78ab49d1101d410cb09248d"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00008/metadata.json": [
+      3913,
+      "0b40a4562162fcbcb58c4c42959a7d6f5de7c3770a4841da1604baf40941e168"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00008/object.usdz": [
+      9329025,
+      "ba6f0da261446f22140b9faeb92fd5e30fa1557f4c6cc7b0421315ead4b71751"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00009/metadata.json": [
+      3968,
+      "9ef4aab4a4cecc44c0464956cc2116511e49c53925abf94d5a7ea3beedb58b15"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00009/object.usdz": [
+      9329025,
+      "edce904abea5428dbcc91972d3a26ac9bf6482511d962c9485d9c96ed7d1f46e"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00010/metadata.json": [
+      3875,
+      "7ca29dbee3941692b896997c787b8165e05d4d89aeab21347eb221fc5825c463"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00010/object.usdz": [
+      9329025,
+      "e09c8d4f5b27e7286cd033cf6535fe880baa524345421e9170e118d8bddc839f"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00011/metadata.json": [
+      3913,
+      "81c7b9a44da4c1eb660d0173c13cd75d79e9805368d928bc588df30c7fa909b6"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00011/object.usdz": [
+      9120428,
+      "d2549aa1b83d8d4a684df1244caf0bbfbe1cdbb6c12ebcb2abf0c49dee5cb922"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00012/metadata.json": [
+      3968,
+      "57ff678193937958e1c55fa8fa4a77aa83d4d35175e06e170c18b7e73e1e4d0a"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00012/object.usdz": [
+      9120428,
+      "de1de2a3912a3a3cba5cc4d07c41205272eb958e50c4882d0fe28ea690730c6e"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00013/metadata.json": [
+      3875,
+      "d1adbd1466fd2bdc4f5f4ecdb13d1a1b406515bcc71f8d0cb0a1383982408de7"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00013/object.usdz": [
+      9120428,
+      "24365b7b52d25ba759ba42bac44cbb8c591e22989e345b180995a1bcd371e6fa"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00014/metadata.json": [
+      3913,
+      "7a3312b9f1ec0f51b43befa60e50adbda3c641959377e00bae9b492abafebabb"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00014/object.usdz": [
+      8602857,
+      "1d4c373f7d6656676237c45ab6b1b3343c8aeded751f87b54ac12e5d2f8a6c9c"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00015/metadata.json": [
+      3968,
+      "f590492ea58647d28550c44eef36ee1a767a7f05511dab2c8955f478980728c1"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00015/object.usdz": [
+      8602857,
+      "697f736c68fd7173ca54838b9f98dc5a4424d8dc567b6019d48bae6e5e7d99b0"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00016/metadata.json": [
+      3875,
+      "13917436a3d82a521612690fa6219078e206d10927bde7376542ac832e3f0160"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00016/object.usdz": [
+      8602857,
+      "120a7719d5554e687f7f96298970c566ba3779a3d09d4fdec3c537d6aae7e94d"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00017/metadata.json": [
+      3913,
+      "47dd9965c11c642e3f63f7ab3c413bdafd72357edd01dafdb9acd2a32f19e7c4"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00017/object.usdz": [
+      9402869,
+      "0a7f51a5ee935cc031944c621147f65f32ea138f0193f81fa8908715479e1394"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00018/metadata.json": [
+      3968,
+      "8e13b5e0d745b48409be45ebe921be78f3cd220d96cd6aee922255f4dce1cd33"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00018/object.usdz": [
+      9402869,
+      "492383081d92e01aa1a760f62687bcdb45dfd9b337a7589e855e9bd619ad3233"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00019/metadata.json": [
+      3875,
+      "f6182e706a6f9699c9d2e6495f19dd3485ab250543f2a834875585d15ad983b5"
+    ],
+    "Assets/Object/RoboDojo/Rigid/block/00019/object.usdz": [
+      9402869,
+      "b27c6d47c21a07cf89280a55576769ef63418cea6108f9241271d6802e7afd9b"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00000/metadata.json": [
+      4444,
+      "2dd0c27e4c6b9dc88deb0e6f07231d19748071480ce266b7c854bf0026ec4eff"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00000/object.usdz": [
+      30579391,
+      "3a2ea65ba9d44eaab2f1916b8ddf599d9d4a8a62181bc28ed3036062073aac57"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00002/metadata.json": [
+      4445,
+      "bda9fba72aeb145916b13f85bb3c1b1b3ed562dfba807e3964d13679b6644071"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00002/object.usdz": [
+      31310748,
+      "f826b43ecd2035b86af53181711f73cf5a08d7d8c8339e466d0a7d47edc2241e"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00005/metadata.json": [
+      4429,
+      "963568224530d592151d026d4ee4d3507611c35f614f0289835c276e0f91d531"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00005/object.usdz": [
+      5841716,
+      "063da52c617716a1a27010e462e4e7aa29abd8fb2d931465c61f7b0c97874e58"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00022/metadata.json": [
+      4414,
+      "70a33fae4a74095b67e98564559c2c0df6720393f902183db7c06bc4bd6c938f"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00022/object.usdz": [
+      8499555,
+      "f353f09b4ff29b86385eaa09a32f2ccfe37d32c08dc3a3836efc1ed4107b1eb4"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00025/metadata.json": [
+      4441,
+      "5eda4a4d4d936e7c39815d338bd3c6fa0796ddf94440813a55c66ef1ba5ac1be"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00025/object.usdz": [
+      10497549,
+      "3a85f2de30fc3dc68684d03520abb8efc220225c9f271dfd32d79e9be5adf9d5"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00041/metadata.json": [
+      4420,
+      "b6785927bda307fb900b032a6d2f84ff3d828e3766ac941ae427018fb4288ced"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00041/object.usdz": [
+      8427257,
+      "94cb6ca014712f65d9e2a98a29f709e85eedf4c3d5251a1d94e3606817ee07bd"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00050/metadata.json": [
+      4389,
+      "2aef10dd93123097c0a8396993cd09060a6a8dceca19e907689929d413bd0b0b"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00050/object.usdz": [
+      4970109,
+      "bc8b7897b7aebee90498b3cfdd632f908c1b087aaf65ab1b0ca33942544e60d9"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00055/metadata.json": [
+      4412,
+      "1d5b08cc40ea1c05eabae98924c0dde061ea183a89379a31fb631746e4984135"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00055/object.usdz": [
+      580682,
+      "5c2f62fa09c548723ccd5a0b2ce8ec2d367fb2872f824a03c79da8bacd3779b9"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00059/metadata.json": [
+      4384,
+      "eb0df723799dd005896e6522af6006fa37b9f25a8fc08d18bcffbf59f970b8e0"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00059/object.usdz": [
+      333514,
+      "71e140fabf0726768b51e1e828dc0da396ffc12148e23c667192e2a302100689"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00060/metadata.json": [
+      4383,
+      "48ddfd8c42fb74333776255b0ec04f6f0de262a28e02377f7a4bbb6b248d23ac"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bottle/00060/object.usdz": [
+      1038749,
+      "08b47c2f2f708e04cc87abf11ffdf14042b4ec1f6faea5b30d2070dc967b9fc0"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00001/metadata.json": [
+      3463,
+      "6b9ee3e7750889667c3cf3ea10209255db5407dc3b3d36259d1eb4a0fd80770b"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00001/object.usdz": [
+      41955422,
+      "86bfd510726f18e6db20d421ee6cdbeabd8c7aaa84c1c579d55d7c3dc671a727"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00002/metadata.json": [
+      3448,
+      "e277398038179def40515d7ba0e2282721b2f4149c028f153fb8b6c1acb9464e"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00002/object.usdz": [
+      41955422,
+      "7d470f07fe87b02b323c4b0e87a59913f3766b06b48058051332370ae0bcdd73"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00003/metadata.json": [
+      3454,
+      "f2a688d843098e0f8be85ca860b4e9a2e7580bf02978edb8872c69ab7383266c"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00003/object.usdz": [
+      6335297,
+      "f99d6ce01a551e1d04664232aa7647701912f9b4da881e84c22d2f1c637595b7"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00005/metadata.json": [
+      3468,
+      "459ed5b5f5d707620bdad7f2ccce694f5ef345bc6d732bb5c84c040b76713991"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00005/object.usdz": [
+      30300260,
+      "83698d648317ccbb96b68a4948361d392684ec0a293b4aa3a0ba7cdcfbb0d560"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00007/metadata.json": [
+      3457,
+      "d6c257470d7ccb17adf056548bfcc90d1112bd41e96f3c084cfd103104e6ab28"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00007/object.usdz": [
+      5526859,
+      "bbc09f450a687e5dbc46ec6e8fe4a3217b0f593facea011ea2b576d47b835ff3"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00008/metadata.json": [
+      3454,
+      "20a0830084ac52b4de4bd77e4f9ac6cd9b0fdd8ede0a22ba1f9feaa6cbf29fc3"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00008/object.usdz": [
+      5176155,
+      "9d831f2b3bd05b30198cfbb7b7c351e2eeddef469bf175e769907aee42659b9e"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00010/metadata.json": [
+      3458,
+      "ce56319182d62ec59f1f133da95e403468514b8e04360546233b1894fda51d56"
+    ],
+    "Assets/Object/RoboDojo/Rigid/bowl/00010/object.usdz": [
+      21789731,
+      "cc8ad8ca44c288f8887f0b344ddee3fc01d90aa5bd4da9e433caba6cb3909ba5"
+    ],
+    "Assets/Object/RoboDojo/Rigid/car/00009/description.json": [
+      94,
+      "71bb9036bf93dbfe84e14a961b2bd52af01aa044002117ee721a3d11d641c1df"
+    ],
+    "Assets/Object/RoboDojo/Rigid/car/00009/metadata.json": [
+      3505,
+      "83a1e433f655ce3e9b77bf9e4e96be968a45755ede3a6a25d5ee45361b26263f"
+    ],
+    "Assets/Object/RoboDojo/Rigid/car/00009/object.usdz": [
+      37454952,
+      "08fde127be4db6a7a9e25e993ed8e3cd522311159c7c8564be7e02362e21913b"
+    ],
+    "Assets/Object/RoboDojo/Rigid/car/00011/description.json": [
+      90,
+      "49c32c49e1b38f2e9035cc7b5e0d1d37f3089d92a08ca575b5e26b4c578bf0d6"
+    ],
+    "Assets/Object/RoboDojo/Rigid/car/00011/metadata.json": [
+      3493,
+      "a0b72bb87a496028ac6ed09df8d35fb29d116a3334222c3b48924b00d4ae83a9"
+    ],
+    "Assets/Object/RoboDojo/Rigid/car/00011/object.usdz": [
+      24544328,
+      "be611d41d2e2e83d836d1344d88a081a5fa05f70adc41e379d8637887705a54c"
+    ],
+    "Assets/Object/RoboDojo/Rigid/clock/00000/description.json": [
+      100,
+      "ae6000ca59a90a82ae6223e642a7fc1cff9427d4f7966c93b37da245fc3fb4d1"
+    ],
+    "Assets/Object/RoboDojo/Rigid/clock/00000/metadata.json": [
+      3515,
+      "7fe1207a3afb98197e3b6d5e9a2de5755e264ba860ae88cc0308f3313ddebea1"
+    ],
+    "Assets/Object/RoboDojo/Rigid/clock/00000/object.usdz": [
+      14785943,
+      "f1a71b46363c5f04685169bc179c5e2c4b1f2d0e436194ec01d536b8f8314e7c"
+    ],
+    "Assets/Object/RoboDojo/Rigid/corkscrew/00000/description.json": [
+      98,
+      "3ebf73fd044ad9ae05fb08cdcef8bdb5607dc7abf92cc414b15ab054e5c63ee7"
+    ],
+    "Assets/Object/RoboDojo/Rigid/corkscrew/00000/metadata.json": [
+      3859,
+      "9eb7f415e1fb65da4cd8d62e2b136e69e5e067d495c08485559ec4bec1d42677"
+    ],
+    "Assets/Object/RoboDojo/Rigid/corkscrew/00000/object.usdz": [
+      1660524,
+      "cfd8df509ce58037461c2cc106309050179a7f532c682e965b0e53a5e12cb4f7"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00000/metadata.json": [
+      4348,
+      "9c7267cb05cbd8e42f38ef1a3851c749a00cd0f2d68a8eff7aca6976345eb6c5"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00000/object.usdz": [
+      6753,
+      "a1e271a77bb8d364038845aefbebf753c04f36a7f9fd8bc0a7d589a25097d2b7"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00001/metadata.json": [
+      4348,
+      "049bf8f2c0a02c846224928c1a226b12be1c9718068c0f271824fb8cf8348b41"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00001/object.usdz": [
+      6737,
+      "95a555a472401952403660e99faa3b0791d523b71e28c3e923c6fc6aaf89bba4"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00002/metadata.json": [
+      4348,
+      "2fc8e5d4222cb3f02fe3d168ca32adfedcbd7fab8ed830fab4c837b1402725ca"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00002/object.usdz": [
+      6632,
+      "d2e6b6b0a40d599b30a4dbcf84fa5081a71cbe55ae5b3c90bbe35f03d9c510b1"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00003/metadata.json": [
+      4349,
+      "a3677a17912bb32c0dfd4e8458995befe4f7fb4b33eb0f76e3897c4ca91c4a3b"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00003/object.usdz": [
+      6632,
+      "66eb66bdd05680c118dc0c8996a392625c712f244735a487f323038e7ccf4640"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00004/metadata.json": [
+      3836,
+      "7c3b813aaa922fa49aebdd8c715fe8b40163453fa9edd4fd447d63333b5dd482"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00004/object.usdz": [
+      5685,
+      "5de13bc5a5ba93f1bf1a69d70206ec921c384a24a2b582877a3334b53f048be9"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00005/metadata.json": [
+      3836,
+      "dfdc62c7f9f498d121154c9f99d0dc496253bbeab2c8718e4fccd762b59ad1c4"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00005/object.usdz": [
+      5684,
+      "cd04c29d3f4bac5caa33266ea400e71b0bacbba4761260dc4fc61f82966b1c7d"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00006/metadata.json": [
+      3836,
+      "0145873556037151bf51f22393948f61630761eac4d87aab73020fd7e4d446fc"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00006/object.usdz": [
+      5683,
+      "60b612d503c93ed0b24e83d64242040d35394d29ad0d4329b3bd072724bcc01c"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00007/metadata.json": [
+      4348,
+      "a1b570f3c73446bd35dc63fa269fbb1f3fdc466422808edcaf0b5e95b713942b"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00007/object.usdz": [
+      6737,
+      "103f29d3e13be778780c69589693cf74a32fa70c78b6807ddb197cba6c213788"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00008/metadata.json": [
+      4348,
+      "d698e3c774e1b4b0cab40db35aaa0f7e204762a2bafd2ca76fe810fd2e0fd180"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00008/object.usdz": [
+      6651,
+      "f17119453bf6e1ba536a42b342f8b2dc0286eceb407d1506200e9b761ba76529"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00009/metadata.json": [
+      4349,
+      "6f08914f5055751442ff83d0c934ea1b0c983cd73c2d4c1dc4a4a161fdbbdf39"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cube/00009/object.usdz": [
+      6651,
+      "af9f9ff5012aa62deea9878798d861d5409f100fae2c1a5814e7a1aadd548c2f"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cup/00001/metadata.json": [
+      4347,
+      "3d72ce3b141b6206ff5c59bffcca0455d3239d971727be373093d7836568ef94"
+    ],
+    "Assets/Object/RoboDojo/Rigid/cup/00001/object.usdz": [
+      2919082,
+      "ccee68b7e35e05728db3c4d9b95920b6b7ebe7f22159c9dcbfce63098accf52b"
+    ],
+    "Assets/Object/RoboDojo/Rigid/noodles/00000/description.json": [
+      87,
+      "4763c85bcc5e083422f10d80fa74ad4babd5150687a8a187f5dabe49cc966863"
+    ],
+    "Assets/Object/RoboDojo/Rigid/noodles/00000/metadata.json": [
+      3493,
+      "e50646fd8b899b436cf8e279bb37271683557f66597c10b564037ab97e088032"
+    ],
+    "Assets/Object/RoboDojo/Rigid/noodles/00000/object.usdz": [
+      3326856,
+      "19a41ccdcb4370e1e559be100e5ce08be80450bd0996f6a9102e6e737a6e264a"
+    ],
+    "Assets/Object/RoboDojo/Rigid/paint_roller/00000/description.json": [
+      110,
+      "b3f3a0016c8eba6e116df033733ef012703a0e1c102dfe8db5485b831d3965f1"
+    ],
+    "Assets/Object/RoboDojo/Rigid/paint_roller/00000/metadata.json": [
+      3506,
+      "d5659f149625073da541e3654be937325f61202452a45993eaf4f268610d43fa"
+    ],
+    "Assets/Object/RoboDojo/Rigid/paint_roller/00000/object.usdz": [
+      21094537,
+      "a0942739134a256bff39cd65d0a5ce2eb6200e68525fde94975e2c4353ef0640"
+    ],
+    "Assets/Object/RoboDojo/Rigid/power_bank/00002/description.json": [
+      94,
+      "4b9d9f60dbbb3f2a025aeff39496ad28e2b372635d9b4c120b4ef178e6816d8b"
+    ],
+    "Assets/Object/RoboDojo/Rigid/power_bank/00002/metadata.json": [
+      3508,
+      "26cda7b3289fc612a0704430fc5a8995eedff80e9da340b6149fc6acc43d1c65"
+    ],
+    "Assets/Object/RoboDojo/Rigid/power_bank/00002/object.usdz": [
+      11563183,
+      "1b79f0ff610f6f67c2146c872733e96c050dae26d966e24275acef5f32de4cea"
+    ],
+    "Assets/Object/RoboDojo/Rigid/remote/00000/description.json": [
+      89,
+      "6a257b4014d2e3ac4e783ed7b0b49dae56043a6dea55d151de84dd9ed7fef06c"
+    ],
+    "Assets/Object/RoboDojo/Rigid/remote/00000/metadata.json": [
+      3479,
+      "fa90e04d7c33575d3628535a27439b9d48d4c0c2e3954b3f0a3bbe1f6b72e03d"
+    ],
+    "Assets/Object/RoboDojo/Rigid/remote/00000/object.usdz": [
+      1877362,
+      "9a9d29d189ce8c249767dd23a57990ab09b72a7998963039ccc8299470c4464b"
+    ],
+    "Assets/Object/RoboDojo/Rigid/scissor/00000/description.json": [
+      97,
+      "5742cca427e2bf7c512b81030490b1133d17ecac027f2ef1461a8768b3607b2b"
+    ],
+    "Assets/Object/RoboDojo/Rigid/scissor/00000/metadata.json": [
+      4467,
+      "f8c39f1022e74f0ec59713022983026e996f0337c6f5a78cd0d4e16ad14dc84b"
+    ],
+    "Assets/Object/RoboDojo/Rigid/scissor/00000/object.usdz": [
+      26171443,
+      "2a66fb3a38baf987cbf6788365fa39e476f770396dd883df9659a317b490594e"
+    ],
+    "Assets/Object/RoboDojo/Rigid/seashell/00000/description.json": [
+      89,
+      "0765fa1a022bdf5c19314f7b36285ffd25806c608a6c9cadd1febb0f8b047a5d"
+    ],
+    "Assets/Object/RoboDojo/Rigid/seashell/00000/metadata.json": [
+      3514,
+      "4292c8e084ee3502618c33d1414e7c1bdc04d119d6e74210f14c0be5bf4294a4"
+    ],
+    "Assets/Object/RoboDojo/Rigid/seashell/00000/object.usdz": [
+      23056742,
+      "195a9d0389d856fd1dcc8cec9598ab52590ac056f1bf9f1fdfc26388a7d2c60e"
+    ],
+    "Assets/Object/RoboDojo/Rigid/shovel/00000/description.json": [
+      101,
+      "4d8831af64f292dba6d380591f1563a0675bdb4b95192184a046dadcb455bd90"
+    ],
+    "Assets/Object/RoboDojo/Rigid/shovel/00000/metadata.json": [
+      3506,
+      "f2d568233a175ba5d8f49db55f5941e5c5366c929cc5ca82f9db3338d4fa9801"
+    ],
+    "Assets/Object/RoboDojo/Rigid/shovel/00000/object.usdz": [
+      21415431,
+      "cd9e370bcc00e927899436e396fe0c1641e06a2df715c793d1056180e0eb046a"
+    ],
+    "Assets/Object/RoboDojo/Rigid/t/00000/metadata.json": [
+      3394,
+      "e845c8b65c3d0c3f06a0e13862b2962b068db11f273fac98608e074192e7ec37"
+    ],
+    "Assets/Object/RoboDojo/Rigid/t/00000/object.usdz": [
+      10357,
+      "98bae9ae3dddf67e58004695930c09f3d36f715dfa2bf5d65d1ed2b7179fa493"
+    ],
+    "Assets/Object/RoboDojo/Rigid/triangular_prism/00000/metadata.json": [
+      3461,
+      "8a8cc64aaa3e15252a98c8bf091bf22ffa158f1f2a55b2d7394e419704f4ecff"
+    ],
+    "Assets/Object/RoboDojo/Rigid/triangular_prism/00000/object.usdz": [
+      10406394,
+      "903f1bed9ddb0c756fb4e56b2683a26dd15f0b01eef7552240c2a3cc48fb3278"
+    ],
+    "Assets/Object/RoboDojo/Rigid/whisk/00000/description.json": [
+      97,
+      "adcc07906ff677de749c4bfbd29850200f9fa08dcc65742d65f7993dbb807b1a"
+    ],
+    "Assets/Object/RoboDojo/Rigid/whisk/00000/metadata.json": [
+      3518,
+      "1d33c59c48baf794e5e45b7b7b063db208ebb7f1ccee0c0147bece19697ddf44"
+    ],
+    "Assets/Object/RoboDojo/Rigid/whisk/00000/object.usdz": [
+      37151657,
+      "aacf38411b7c631ceffcdd1866c693c44bba9c2119b9a3c10b509f2bd4e89e3c"
+    ],
+    "Assets/Robots/x5/ARX.usd": [
+      28300821,
+      "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
+    ],
+    "Assets/Robots/x5/X5A.urdf": [
+      9218,
+      "7aaa308a1a5b6a213d914db86ba09ddd6252f25cb498ac9a148bfa6c7166a423"
+    ],
+    "Assets/Robots/x5/configuration/ARX_base.usd": [
+      28281338,
+      "01a382332e3a60ee2fc61013d2ad13dd0df287d43142e2b854a6b3853e0c892b"
+    ],
+    "Assets/Robots/x5/configuration/ARX_physics.usd": [
+      5459,
+      "96369690dd2a0bdc583f21e7a985e2a0c0d9a50e0f4c6d41d8dc4d9c918df53b"
+    ],
+    "Assets/Robots/x5/configuration/ARX_robot.usd": [
+      1843,
+      "89b2d4349c05691d71d13007f7747e61b64ab5bf7707cca55fcb0e575f45a063"
+    ],
+    "Assets/Robots/x5/configuration/ARX_sensor.usd": [
+      643,
+      "7dfddb8b25ea5ff43e327b63b22c496141bc727c89b616a06e022abcca847677"
+    ],
+    "Assets/Robots/x5/configuration/X5A_temp_base.usd": [
+      28282173,
+      "18ac17e17edc1e6e1661f3b20cf59edd3ba4292150dfcb02c4f5c1def2a199ec"
+    ],
+    "Assets/Robots/x5/configuration/X5A_temp_physics.usd": [
+      5752,
+      "71959c376a0cb79c9cfef3e7c6449c9aa204590095965bdc37a094c1dad9f1e5"
+    ],
+    "Assets/Robots/x5/configuration/X5A_temp_robot.usd": [
+      1843,
+      "89b2d4349c05691d71d13007f7747e61b64ab5bf7707cca55fcb0e575f45a063"
+    ],
+    "Assets/Robots/x5/configuration/X5A_temp_sensor.usd": [
+      643,
+      "7dfddb8b25ea5ff43e327b63b22c496141bc727c89b616a06e022abcca847677"
+    ],
+    "Assets/Robots/x5/curobo_tmp.yml": [
+      12526,
+      "5eea08bf7ef276bf9dfd078ef9f69221e9a67c8cf6cd19fce5ef66d42e96b3f2"
+    ],
+    "Assets/Robots/x5/meshes/base_link.STL": [
+      1611284,
+      "898dbe3af3a98857358ac5a3d74e085ec9c69946737e767dad139776761cbd92"
+    ],
+    "Assets/Robots/x5/meshes/camera.glb": [
+      15899328,
+      "9833e436988bcd83f3113ab1071428427c80d6a1392d9e0b7cf35d2b6e949d7c"
+    ],
+    "Assets/Robots/x5/meshes/camera_base.glb": [
+      62332,
+      "d771a24ab886166536ffe4a0719af1163e44fac4067e07110cf72a7a01d260b0"
+    ],
+    "Assets/Robots/x5/meshes/link1.STL": [
+      162184,
+      "04a52b86a5b28c847377a9167e7effab0478fa591052e83b0b32cf8709bb3885"
+    ],
+    "Assets/Robots/x5/meshes/link2.STL": [
+      4353884,
+      "2865da6a962c814abaf9251497bcf5f5e3b67610e3b657ddcaa9de8b3d45e83e"
+    ],
+    "Assets/Robots/x5/meshes/link3.STL": [
+      1052684,
+      "3ac2411b0cbffcf4808cae4c215cfeab607f240cd124eeba209ac7986ac047c0"
+    ],
+    "Assets/Robots/x5/meshes/link4.STL": [
+      142784,
+      "3447ddef920c22e4607b887e1cc588037dfb51c37825c4cac86a5391425469c4"
+    ],
+    "Assets/Robots/x5/meshes/link5.STL": [
+      679584,
+      "934b3e70ce2987f8de999de29d8ef72c8370dced8e9fdf6f9ddd3e7e24c1e464"
+    ],
+    "Assets/Robots/x5/meshes/link6.STL": [
+      643784,
+      "32dca4ededcf3215163207b9aea1046114ae59921555d1e068ee46fa6e53915e"
+    ],
+    "Assets/Robots/x5/meshes/link7.STL": [
+      65284,
+      "ec3d40b39cccde0075ca3d16603f14f180fce41a46b446473d384def7a1b0be0"
+    ],
+    "Assets/Robots/x5/meshes/link8.STL": [
+      65284,
+      "29f7a8379cad81797e82e4ba099455cc275ac6ac5bb9e264ce46719fd7d2bb60"
+    ],
+    "Assets/Robots/x5/robot_config.yml": [
+      794,
+      "9de4f63b84c0f730623c09af7a2d530d84973981397280b6e4b626b50ba6f1c9"
+    ],
+    "Assets/Room/Simple_Room_nolight/.thumbs/256x256/SimpleRoom.usd.png": [
+      54337,
+      "26aa63c797b2b85bec13865521c60f7f34f15f8bffa34799ae0678aa44b85668"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/SimpleRoom.json": [
+      416,
+      "ea5adc9b0a1602b1a4c301c01c386a1adf7e49dc18e1239080ebe4a04bda73d2"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/SimpleRoom.png": [
+      871,
+      "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/SimpleRoom_room001.json": [
+      28181,
+      "a6226f57d18aeb57a70c5e76d951fdb242231ff8d3747c7dd18c77bfe264c09f"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice000.png": [
+      901,
+      "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice001.png": [
+      901,
+      "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice002.png": [
+      901,
+      "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice003.png": [
+      901,
+      "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice004.png": [
+      879,
+      "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice005.png": [
+      879,
+      "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice006.png": [
+      879,
+      "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice007.png": [
+      879,
+      "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice008.png": [
+      879,
+      "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice009.png": [
+      879,
+      "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice010.png": [
+      879,
+      "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice011.png": [
+      879,
+      "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice012.png": [
+      879,
+      "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice013.png": [
+      879,
+      "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice014.png": [
+      877,
+      "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice015.png": [
+      877,
+      "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice016.png": [
+      877,
+      "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice017.png": [
+      877,
+      "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice018.png": [
+      877,
+      "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice019.png": [
+      877,
+      "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice020.png": [
+      877,
+      "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice021.png": [
+      877,
+      "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice022.png": [
+      877,
+      "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice023.png": [
+      878,
+      "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice024.png": [
+      878,
+      "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice025.png": [
+      878,
+      "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice026.png": [
+      878,
+      "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice027.png": [
+      878,
+      "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice028.png": [
+      878,
+      "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice029.png": [
+      882,
+      "d4723cea179d0b1e37107c97aa58684bce13a575e65957eb75ca5d4b09a0fd43"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice030.png": [
+      882,
+      "d4723cea179d0b1e37107c97aa58684bce13a575e65957eb75ca5d4b09a0fd43"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice031.png": [
+      882,
+      "d4723cea179d0b1e37107c97aa58684bce13a575e65957eb75ca5d4b09a0fd43"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice032.png": [
+      880,
+      "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice033.png": [
+      880,
+      "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice034.png": [
+      880,
+      "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice035.png": [
+      880,
+      "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice036.png": [
+      880,
+      "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice037.png": [
+      880,
+      "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice038.png": [
+      880,
+      "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice039.png": [
+      880,
+      "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice040.png": [
+      880,
+      "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice041.png": [
+      880,
+      "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice042.png": [
+      880,
+      "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice043.png": [
+      880,
+      "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice044.png": [
+      880,
+      "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice045.png": [
+      880,
+      "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice046.png": [
+      880,
+      "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice047.png": [
+      880,
+      "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice048.png": [
+      902,
+      "27bfe7c7e69352e3d7b76f090d99336c9a085171050df06428abf0c77b5d00dd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice049.png": [
+      902,
+      "27bfe7c7e69352e3d7b76f090d99336c9a085171050df06428abf0c77b5d00dd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice050.png": [
+      902,
+      "27bfe7c7e69352e3d7b76f090d99336c9a085171050df06428abf0c77b5d00dd"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice051.png": [
+      902,
+      "53cabbf69d4eb817315198ef19be6b3171f1ed2ec73f9203e02152e01e436e4c"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice052.png": [
+      902,
+      "53cabbf69d4eb817315198ef19be6b3171f1ed2ec73f9203e02152e01e436e4c"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice053.png": [
+      903,
+      "ee32043a3662e1b91209b247c21b38cb9b7fd4b906a758e19f34e7579a9475ca"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice054.png": [
+      903,
+      "ee32043a3662e1b91209b247c21b38cb9b7fd4b906a758e19f34e7579a9475ca"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice055.png": [
+      907,
+      "67efc49c6554776e7b2e0c6c4dbbe46697dfb5a403c0b6af5ccc3b89ba4d4e3f"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice056.png": [
+      907,
+      "67efc49c6554776e7b2e0c6c4dbbe46697dfb5a403c0b6af5ccc3b89ba4d4e3f"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice057.png": [
+      907,
+      "67efc49c6554776e7b2e0c6c4dbbe46697dfb5a403c0b6af5ccc3b89ba4d4e3f"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice058.png": [
+      905,
+      "4c2ac213ba37ca8a68357b52b4e8e1e24c0f6ebe6ae8c5b9d819e3d6a600a6b7"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice000.png": [
+      885,
+      "6eca35c75aab7f66c9c90db8ebfe5b35d412ba17003763eadd85426410209683"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice001.png": [
+      885,
+      "6eca35c75aab7f66c9c90db8ebfe5b35d412ba17003763eadd85426410209683"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice002.png": [
+      885,
+      "6eca35c75aab7f66c9c90db8ebfe5b35d412ba17003763eadd85426410209683"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice003.png": [
+      885,
+      "fb8321cc6d9add94513f92c40c73097b8ff20ac86250ff049c3745dd1970f57c"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice004.png": [
+      860,
+      "1e747c42e4ce57ad9f745b77d230d34ae2ecfb6c0b74e77043729b08afbf485b"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice005.png": [
+      860,
+      "1e747c42e4ce57ad9f745b77d230d34ae2ecfb6c0b74e77043729b08afbf485b"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice006.png": [
+      856,
+      "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice007.png": [
+      856,
+      "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice008.png": [
+      856,
+      "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice009.png": [
+      856,
+      "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice010.png": [
+      856,
+      "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice011.png": [
+      856,
+      "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice012.png": [
+      855,
+      "985c786f2e4c1adbcaca0eb00ed3ac003a573b5b50e0bea3df6dad29b3f22fa9"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice013.png": [
+      855,
+      "985c786f2e4c1adbcaca0eb00ed3ac003a573b5b50e0bea3df6dad29b3f22fa9"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice014.png": [
+      862,
+      "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice015.png": [
+      862,
+      "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice016.png": [
+      862,
+      "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice017.png": [
+      862,
+      "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice018.png": [
+      862,
+      "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice019.png": [
+      862,
+      "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice020.png": [
+      862,
+      "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice021.png": [
+      862,
+      "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice022.png": [
+      862,
+      "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice023.png": [
+      865,
+      "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice024.png": [
+      865,
+      "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice025.png": [
+      865,
+      "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice026.png": [
+      865,
+      "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice027.png": [
+      865,
+      "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice028.png": [
+      865,
+      "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice029.png": [
+      869,
+      "94fbc396548542a0bf45f57a11f045ea45b415712069e0b31345a70f227b0856"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice030.png": [
+      869,
+      "94fbc396548542a0bf45f57a11f045ea45b415712069e0b31345a70f227b0856"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice031.png": [
+      869,
+      "94fbc396548542a0bf45f57a11f045ea45b415712069e0b31345a70f227b0856"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice032.png": [
+      869,
+      "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice033.png": [
+      869,
+      "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice034.png": [
+      869,
+      "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice035.png": [
+      869,
+      "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice036.png": [
+      869,
+      "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice037.png": [
+      869,
+      "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice038.png": [
+      871,
+      "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice039.png": [
+      871,
+      "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice040.png": [
+      871,
+      "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice041.png": [
+      871,
+      "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice042.png": [
+      871,
+      "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice043.png": [
+      871,
+      "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice044.png": [
+      871,
+      "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice045.png": [
+      871,
+      "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice046.png": [
+      871,
+      "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice047.png": [
+      871,
+      "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice048.png": [
+      895,
+      "d20e10ba6fa7e608db3a236ac385a990d79cd64f3bbc3daf5def64b70c8e6e2a"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice049.png": [
+      895,
+      "d20e10ba6fa7e608db3a236ac385a990d79cd64f3bbc3daf5def64b70c8e6e2a"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice050.png": [
+      895,
+      "d20e10ba6fa7e608db3a236ac385a990d79cd64f3bbc3daf5def64b70c8e6e2a"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice051.png": [
+      892,
+      "e0693626ccad288973567af279978e379b9f910d0254cb8c841c10a2442c7eca"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice052.png": [
+      892,
+      "e0693626ccad288973567af279978e379b9f910d0254cb8c841c10a2442c7eca"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice053.png": [
+      891,
+      "b0adca0340da745695f9d18ff927fdb5f016a49dc15f89a001edf0a8ee91e696"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice054.png": [
+      891,
+      "b0adca0340da745695f9d18ff927fdb5f016a49dc15f89a001edf0a8ee91e696"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice055.png": [
+      892,
+      "a4260b45cccbff6d80e9178b8f4ffeda6ff5865586cad5a310a98b73e1352cbf"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice056.png": [
+      892,
+      "a4260b45cccbff6d80e9178b8f4ffeda6ff5865586cad5a310a98b73e1352cbf"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice057.png": [
+      892,
+      "a4260b45cccbff6d80e9178b8f4ffeda6ff5865586cad5a310a98b73e1352cbf"
+    ],
+    "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice058.png": [
+      885,
+      "8308fb4d1fedf684c85a4b7aa3d7262f5de814bf465945ccf164e322ab2e24c4"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Base_Color.png": [
+      309606,
+      "49a93f3124cc628d579ac7ad39708ef1692c642668fd9ae784264dd728069bfd"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Mixed_AO.png": [
+      1110839,
+      "1a53593fa84590c8339714c247a7b5b71bd578ce72fc0168b1e335efb0a17cd5"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Normal_DirectX.png": [
+      2052839,
+      "12aec50406cf9ba8f5c32cb27d35dd1af367433a7cd91de5d191fe0ddec57009"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Roughness.png": [
+      87313,
+      "0ab8364b5adfab4bd74ac4df359eb271595b3f0593eaf7e50ffd539b6155ad7c"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_AO.png": [
+      100361,
+      "8917fc3f37e3e5985823f01339d5009eb2094ba3156f6f1326cd3ada0e9836c3"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Color.png": [
+      17770200,
+      "c67a4b0c0d77134cbe667af01b81861b5c157a738d7659fb3d348dabc204fe2f"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Normal.png": [
+      9157075,
+      "ef2d766ab27ff02e3b519a9438746d94264dc130bdc23f6ddddd89fed57e8c81"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Rough.png": [
+      7945746,
+      "dd7abcbf1627299aaddc730f4399683a51dbae4dca8180e683d71e4533d67b96"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Color.png": [
+      22115990,
+      "5890ba4255bf7ce41465c5ec8131d02aa04853480ceafa99dbee2106bdc15906"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Normal.png": [
+      11588550,
+      "9082f2f18db24a5e9d92282aab6b01c930d9d1d1d97825540e7cb7465f561b94"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Rough.png": [
+      7578363,
+      "52246dd49107cec33307654ae1021b88cd65af53069b9e235f703aa34f90be7b"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Color.png": [
+      4639472,
+      "f1705e778fe56e1b22f86d7e4fb8e12def7e5e0a1c053be46db5100fec093861"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Normal.png": [
+      304449,
+      "67eac4ffbea3538fcf40a44c63abfa432517c78895c5537396dea7b87cca7f7c"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Rough.png": [
+      8055045,
+      "9f94f83edcfb93a03f79df531db6f5237fceb20eacee46c0cb8c07c1ed66c86e"
+    ],
+    "Assets/Room/Simple_Room_nolight/SubUSDs/textures/abandoned_parking_4k.hdr": [
+      25661358,
+      "3797789e0e71990f3129c5ebdd052883c458b5834845a239d8c822f5a577a389"
+    ],
+    "Assets/Room/Simple_Room_nolight/simple_room_nolight.usd": [
+      2206556,
+      "699c27f4a28af012a8e6fb7e5daaab9f87e0a6fcb6fa874912e73a70fe48e88d"
+    ],
+    "Assets/Sensor/Camera/.thumbs/256x256/kinect.usd.png": [
+      14710,
+      "b84af20b4bc69fe97f899f3c5b051ed0fbd054afddfaa52da09727e3801185e3"
+    ],
+    "Assets/Sensor/Camera/d435/configuration/d435_base.usd": [
+      16722445,
+      "ae411320e9dfee5a9105802ba82fcdb4ab62d4c36912fc55ae33f488a0c97107"
+    ],
+    "Assets/Sensor/Camera/d435/configuration/d435_physics.usd": [
+      1262,
+      "35e2166c1eff8bb1cdf6114ca45176d31f0f486fc682c301253177da5002c813"
+    ],
+    "Assets/Sensor/Camera/d435/configuration/d435_robot.usd": [
+      1092,
+      "a9f55686fcf197a1819f592fc025b79abc9d388fd3ce1889acf4ab5bb1160c51"
+    ],
+    "Assets/Sensor/Camera/d435/configuration/d435_sensor.usd": [
+      657,
+      "1855185cfd6c99ec7c07d11c1830a1192f6c6fca440222a2cf74b0f2c0c9a927"
+    ],
+    "Assets/Sensor/Camera/d435/d435.usd": [
+      3983,
+      "e362c184d7dc445510b2513d1b8d379131af1a23708866cffdd1632175c5b65b"
+    ],
+    "Assets/Sensor/Camera/kinect.usd": [
+      6296680,
+      "eef0dbe023189bd36454d9bc28eaeb9a72a0e03438ae5af67453cc580498df64"
+    ],
+    "Assets/Sensor/Camera/realsense.usd": [
+      4452170,
+      "faa959e07afe6acfb53e2330cc5aca5643ab6e950503ce782c1304552d393594"
+    ]
+  }
+}

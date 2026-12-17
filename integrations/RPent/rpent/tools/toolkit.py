@@ -297,9 +297,16 @@ class Toolkit:
                         for key, value in native.data.items():
                             observed.data.setdefault(key, value)
                         observed.data["error"] = native.data["error"]
+                    # Keep tool-authored context in the same order as the image batches.
+                    captions = [
+                        batch.image_caption
+                        for batch in (native, observed)
+                        if batch.images and batch.image_caption
+                    ]
                     native = ToolResult(
                         data=observed.data,
                         images=native.images + observed.images,
+                        image_caption="\n".join(captions) or None,
                     )
                 if record is not None:
                     self._publish_step(record)

@@ -73,7 +73,9 @@ def test_state_capture_preserves_action_error_and_images(
     def move() -> ToolResult:
         """Move the robot."""
         return ToolResult(
-            data={"error": action_error, "interrupted": True}, images=[b"action"]
+            data={"error": action_error, "interrupted": True},
+            images=[b"action"],
+            image_caption="View before recheck.",
         )
 
     captured = []
@@ -81,7 +83,9 @@ def test_state_capture_preserves_action_error_and_images(
     def observe(**kwargs: Any) -> ToolResult:
         captured.append(kwargs["result"])
         return ToolResult(
-            data={"step": 1, "error": observation_error}, images=[b"observation"]
+            data={"step": 1, "error": observation_error},
+            images=[b"observation"],
+            image_caption="Updated measurement.",
         )
 
     toolkit.add_tool(move)
@@ -94,6 +98,7 @@ def test_state_capture_preserves_action_error_and_images(
     assert result.is_error is (expected_error is not None)
     assert result.data["step"] == 1
     assert result.images == [b"action", b"observation"]
+    assert result.image_caption == "View before recheck.\nUpdated measurement."
     if action_error is not None:
         assert result.data["interrupted"] is True
 

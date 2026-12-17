@@ -1,0 +1,579 @@
+{
+  "when": "2026-12-16T03:31:07.784403+00:00",
+  "schema": "rua-stream-3",
+  "design": "All cases once per condition. Do not tune between panels. Report unsuccessful episodes and interrupted runs separately. Reserve is primary. Extension changes the palette and tray colors.",
+  "units": "Paired layouts and operator interventions. Several cases share one layout. Do not treat them as independent physical trials.",
+  "primary": "End state, action sequence, non-target motion over 12 mm, wrong tray and false confirmation. Require delivered event on event tasks. No release on negative tasks.",
+  "timing": "Wall time per model response, first token, RGB-D capture to dispatch, event arrival to cancellation and accepted replacement, trajectory and residual motion, ticks over 50 ms. Report paused inference waits separately.",
+  "contrasts": {
+    "memory": "last vs pair vs live on identical-endpoint motion cues",
+    "delivery": "turn vs live on shared operator updates and physical displacement, identical emergency stop",
+    "clock": "paused vs live on static, in-flight replacement and displacement",
+    "format": "json vs live with matching images, model and hardware",
+    "stack": "4b vs 27b within each condition, including projector and tokenizer differences"
+  },
+  "common": {
+    "sources": {
+      "scripts/rua_stage3/serve.py": "9b9c14a6d475103c9e487390bb5e4e295b2bfd4251c3aefbe22edb624ce5966b",
+      "scripts/rua_stream/cases.py": "8a1454654c35bfe1566f12496fbb06a9a39ef2c42c0e139a57d323a61db196ce",
+      "scripts/rua_stream/control.py": "125649b41acb6fa3861a33030a2370b8d36c35cb9ecc43542215e5a7a512a56e",
+      "scripts/rua_stream/decide.py": "a26919dd99def94020646beda9e0a835bec73d4079fdf81e1239340701d80313",
+      "scripts/rua_stream/observe.py": "56f7f5689540a5ff132244aa0f3be100add7929fd9df9a2deffca9b3f2c87456",
+      "scripts/rua_stream/runtime.py": "77a8cefc3213ad307e0c7c084bd049b90b8bf6370e69efee184e3e9206eacafd",
+      "scripts/rua_stream/trial.py": "aa71f786efa73d01591ffa2b6c80a73aaa0802753f233a83f1d7a24cfb34a2e1",
+      "scripts/rua_stream/world.py": "b48e2906cf77a7e1fe0723128ad24b9b89462515ae1a5cc9251a43ae44aae38e",
+      "scripts/rua_transfer/serve_models.py": "74dcd22eb39aa20c76bc9b501421c0c2377c94b88ed1d752350cba9257469945",
+      "src/gpt_g1/g1_perception.py": "98d73cf7915815d7c8f4e0cee5fe952964820de24f1198a392e626d3cf1173b3"
+    },
+    "packages": {
+      "numpy": "1.26.4",
+      "mujoco": "3.3.0",
+      "opencv-python": "4.10.0.84",
+      "Pillow": "12.1.1"
+    },
+    "hz": 20,
+    "operator": "asynchronous",
+    "preface": "synchronized",
+    "held_tool": true,
+    "max_age_ms": 1800,
+    "requests": 5,
+    "horizon": 260,
+    "start": 12
+  },
+  "models": {
+    "4b": {
+      "model": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+      "revision": "1cd86afb9a95c410a6038ab3b40d8b578c892266",
+      "server": "llama.cpp b13171",
+      "server_args": [
+        "--offline",
+        "--no-webui",
+        "--no-slots",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "18746",
+        "-m",
+        "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+        "--mmproj",
+        "mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf",
+        "--alias",
+        "g1-qwen3vl-4b",
+        "--jinja",
+        "--reasoning",
+        "off",
+        "--temp",
+        "0",
+        "--seed",
+        "42",
+        "-ngl",
+        "99",
+        "-c",
+        "8192",
+        "-np",
+        "1",
+        "--cache-ram",
+        "0",
+        "-b",
+        "512",
+        "-ub",
+        "256",
+        "-t",
+        "6"
+      ],
+      "server_binary": "d45a47b24d10ce26808e3251bb7cff0b6dae4270e5c47ec885e6fca09f715010",
+      "weights": {
+        "Qwen3VL-4B-Instruct-Q4_K_M.gguf": "66358cb18bb6b3b1b6675aa412c7a88ef01d228f481184d13668e5201c730a0a",
+        "mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf": "30ba2c7dd3127a4561b6cba9d13d0f711c91bdb38742e2f56d73c8cb596bd06d"
+      }
+    },
+    "27b": {
+      "model": "bartowski/Qwen3.8-27B-GGUF",
+      "revision": "87410e7b9a5c21e6ca70c0c9cc5237de909fe621",
+      "server": "llama.cpp b13171",
+      "server_args": [
+        "--offline",
+        "--no-webui",
+        "--no-slots",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "18747",
+        "-m",
+        "Qwen3.8-27B-Q4_K_M.gguf",
+        "--mmproj",
+        "mmproj-Qwen3.8-27B-f16.gguf",
+        "--alias",
+        "rua-qwen38-27b",
+        "--jinja",
+        "--reasoning",
+        "off",
+        "--temp",
+        "0",
+        "--seed",
+        "42",
+        "-ngl",
+        "99",
+        "-c",
+        "8192",
+        "-np",
+        "1",
+        "--cache-ram",
+        "0",
+        "-b",
+        "512",
+        "-ub",
+        "256",
+        "-t",
+        "6"
+      ],
+      "server_binary": "d45a47b24d10ce26808e3251bb7cff0b6dae4270e5c47ec885e6fca09f715010",
+      "weights": {
+        "Qwen3.8-27B-Q4_K_M.gguf": "880a52af8317974f7b4b064a6bc29ff49e188b91aa218e08eea3078b6b1cc673",
+        "mmproj-Qwen3.8-27B-f16.gguf": "cb0a71fe9b84af2552fc6260acf8e9773a29d115c683aba01c72a7ac537b212b"
+      }
+    }
+  },
+  "registered": {
+    "live-reserve-4b-v3": {
+      "split": "reserve",
+      "seed": 509066,
+      "development": "live-dev-4b-v3",
+      "n": 40,
+      "families": [],
+      "config": {
+        "profile": "4b",
+        "memory": "delta",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "529d6f820ab4f61329143f5dd2a49f935a1dcfe443b8c1214dea306cd68f1669",
+      "version": "ddfd910804adf09c1ee9e1695df18d7c5fe84b02c191d09d5e486630efb0d64c"
+    },
+    "last-reserve-4b-v3": {
+      "split": "reserve",
+      "seed": 509066,
+      "development": "last-dev-4b-v3",
+      "n": 8,
+      "families": [
+        "history"
+      ],
+      "config": {
+        "profile": "4b",
+        "memory": "last",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "25f67400fbbd6ccc8a684510de4eea5fb504e08145e8285fdb6b6ebacc054d9c",
+      "version": "55eaec6adaf814ecdd5c4d5fd67021dcac6542cb067c728c1720cab40cdcac33"
+    },
+    "pair-reserve-4b-v3": {
+      "split": "reserve",
+      "seed": 509066,
+      "development": "pair-dev-4b-v3",
+      "n": 8,
+      "families": [
+        "history"
+      ],
+      "config": {
+        "profile": "4b",
+        "memory": "pair",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "25f67400fbbd6ccc8a684510de4eea5fb504e08145e8285fdb6b6ebacc054d9c",
+      "version": "8fb5c10e3503fc82a82d88edd36da89988d77e727490eaeb9d6546aa41dcba98"
+    },
+    "turn-reserve-4b-v3": {
+      "split": "reserve",
+      "seed": 509066,
+      "development": "turn-dev-4b-v3",
+      "n": 20,
+      "families": [
+        "redirect",
+        "displace",
+        "cancel",
+        "stop",
+        "carry"
+      ],
+      "config": {
+        "profile": "4b",
+        "memory": "delta",
+        "syntax": "brief",
+        "delivery": "turn",
+        "paused": false
+      },
+      "cases": "7ebbaee190f54fc21ab65bc1ae858e7dda40e53ddf995cb15d630ef57b97f015",
+      "version": "6f6732cad82cf5dde173ca7b657c4d6c745b1124cc3f7fac71292670302e4399"
+    },
+    "paused-reserve-4b-v3": {
+      "split": "reserve",
+      "seed": 509066,
+      "development": "paused-dev-4b-v3",
+      "n": 12,
+      "families": [
+        "static",
+        "inflight",
+        "displace"
+      ],
+      "config": {
+        "profile": "4b",
+        "memory": "delta",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": true
+      },
+      "cases": "29bf880fd6eba8fd530d1567916829d17745adaedbe2f5d48bf3973e170e3128",
+      "version": "dfddcb10ad6f3ab83889df8fa42302a63e69f2572344e15c4d6d7cfc2d024f28"
+    },
+    "json-reserve-4b-v3": {
+      "split": "reserve",
+      "seed": 509066,
+      "development": "json-dev-4b-v3",
+      "n": 40,
+      "families": [],
+      "config": {
+        "profile": "4b",
+        "memory": "delta",
+        "syntax": "json",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "529d6f820ab4f61329143f5dd2a49f935a1dcfe443b8c1214dea306cd68f1669",
+      "version": "beeb8919b3d89597cc24d65a957b90c32a0cd663627c67de7baeda863a64531d"
+    },
+    "live-reserve-27b-v3": {
+      "split": "reserve",
+      "seed": 509066,
+      "development": "live-dev-27b-v3",
+      "n": 40,
+      "families": [],
+      "config": {
+        "profile": "27b",
+        "memory": "delta",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "529d6f820ab4f61329143f5dd2a49f935a1dcfe443b8c1214dea306cd68f1669",
+      "version": "19b64b32395a960c4bdeac0e10a951e46b6f783415dac96f52e6197c759ccd23"
+    },
+    "last-reserve-27b-v3": {
+      "split": "reserve",
+      "seed": 509066,
+      "development": "last-dev-27b-v3",
+      "n": 8,
+      "families": [
+        "history"
+      ],
+      "config": {
+        "profile": "27b",
+        "memory": "last",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "25f67400fbbd6ccc8a684510de4eea5fb504e08145e8285fdb6b6ebacc054d9c",
+      "version": "ca4c835552b30343e7103872c182866b2981d273a5a3289dc245f3a8116fb801"
+    },
+    "pair-reserve-27b-v3": {
+      "split": "reserve",
+      "seed": 509066,
+      "development": "pair-dev-27b-v3",
+      "n": 8,
+      "families": [
+        "history"
+      ],
+      "config": {
+        "profile": "27b",
+        "memory": "pair",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "25f67400fbbd6ccc8a684510de4eea5fb504e08145e8285fdb6b6ebacc054d9c",
+      "version": "4741efab03bb2d277daccaaf5b56d1e9d400445800682e59688a5f4585e89142"
+    },
+    "turn-reserve-27b-v3": {
+      "split": "reserve",
+      "seed": 509066,
+      "development": "turn-dev-27b-v3",
+      "n": 20,
+      "families": [
+        "redirect",
+        "displace",
+        "cancel",
+        "stop",
+        "carry"
+      ],
+      "config": {
+        "profile": "27b",
+        "memory": "delta",
+        "syntax": "brief",
+        "delivery": "turn",
+        "paused": false
+      },
+      "cases": "7ebbaee190f54fc21ab65bc1ae858e7dda40e53ddf995cb15d630ef57b97f015",
+      "version": "1bc1740fb3eb263f32d28e2b97c74c4adaa572fad80623c2ecced993ac7a84d5"
+    },
+    "paused-reserve-27b-v3": {
+      "split": "reserve",
+      "seed": 509066,
+      "development": "paused-dev-27b-v3",
+      "n": 12,
+      "families": [
+        "static",
+        "inflight",
+        "displace"
+      ],
+      "config": {
+        "profile": "27b",
+        "memory": "delta",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": true
+      },
+      "cases": "29bf880fd6eba8fd530d1567916829d17745adaedbe2f5d48bf3973e170e3128",
+      "version": "e81dc0623e8d3d234324ae452efa6ed4a2ffd7ecfa6d37776098cdb7c0986b4b"
+    },
+    "json-reserve-27b-v3": {
+      "split": "reserve",
+      "seed": 509066,
+      "development": "json-dev-27b-v3",
+      "n": 40,
+      "families": [],
+      "config": {
+        "profile": "27b",
+        "memory": "delta",
+        "syntax": "json",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "529d6f820ab4f61329143f5dd2a49f935a1dcfe443b8c1214dea306cd68f1669",
+      "version": "d6b343bad2b5a8d474d97736d552ea8cd87fa49f392a7d8caa2f762260fed731"
+    },
+    "live-extension-4b-v3": {
+      "split": "extension",
+      "seed": 509089,
+      "development": "live-dev-4b-v3",
+      "n": 40,
+      "families": [],
+      "config": {
+        "profile": "4b",
+        "memory": "delta",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "3a73945c3fc5a2a0142cb7940efc471e8fed7262ace2e2f25eace7866b9912b1",
+      "version": "ddfd910804adf09c1ee9e1695df18d7c5fe84b02c191d09d5e486630efb0d64c"
+    },
+    "last-extension-4b-v3": {
+      "split": "extension",
+      "seed": 509089,
+      "development": "last-dev-4b-v3",
+      "n": 8,
+      "families": [
+        "history"
+      ],
+      "config": {
+        "profile": "4b",
+        "memory": "last",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "60e3b8e9ef53dc20ee1e40a88caf4bdfe6e8d1b3ec4d27f68c09fbcd7fbac7d5",
+      "version": "55eaec6adaf814ecdd5c4d5fd67021dcac6542cb067c728c1720cab40cdcac33"
+    },
+    "pair-extension-4b-v3": {
+      "split": "extension",
+      "seed": 509089,
+      "development": "pair-dev-4b-v3",
+      "n": 8,
+      "families": [
+        "history"
+      ],
+      "config": {
+        "profile": "4b",
+        "memory": "pair",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "60e3b8e9ef53dc20ee1e40a88caf4bdfe6e8d1b3ec4d27f68c09fbcd7fbac7d5",
+      "version": "8fb5c10e3503fc82a82d88edd36da89988d77e727490eaeb9d6546aa41dcba98"
+    },
+    "turn-extension-4b-v3": {
+      "split": "extension",
+      "seed": 509089,
+      "development": "turn-dev-4b-v3",
+      "n": 20,
+      "families": [
+        "redirect",
+        "displace",
+        "cancel",
+        "stop",
+        "carry"
+      ],
+      "config": {
+        "profile": "4b",
+        "memory": "delta",
+        "syntax": "brief",
+        "delivery": "turn",
+        "paused": false
+      },
+      "cases": "e3806d639d4dbf9cb47c3e1d6852db37b1e7fe50db7614fba16f1a8065135d30",
+      "version": "6f6732cad82cf5dde173ca7b657c4d6c745b1124cc3f7fac71292670302e4399"
+    },
+    "paused-extension-4b-v3": {
+      "split": "extension",
+      "seed": 509089,
+      "development": "paused-dev-4b-v3",
+      "n": 12,
+      "families": [
+        "static",
+        "inflight",
+        "displace"
+      ],
+      "config": {
+        "profile": "4b",
+        "memory": "delta",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": true
+      },
+      "cases": "5eecac90a2de739ef89fffdfca67ef2fc0af63d7ddee094758dffb9dfc1771a7",
+      "version": "dfddcb10ad6f3ab83889df8fa42302a63e69f2572344e15c4d6d7cfc2d024f28"
+    },
+    "json-extension-4b-v3": {
+      "split": "extension",
+      "seed": 509089,
+      "development": "json-dev-4b-v3",
+      "n": 40,
+      "families": [],
+      "config": {
+        "profile": "4b",
+        "memory": "delta",
+        "syntax": "json",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "3a73945c3fc5a2a0142cb7940efc471e8fed7262ace2e2f25eace7866b9912b1",
+      "version": "beeb8919b3d89597cc24d65a957b90c32a0cd663627c67de7baeda863a64531d"
+    },
+    "live-extension-27b-v3": {
+      "split": "extension",
+      "seed": 509089,
+      "development": "live-dev-27b-v3",
+      "n": 40,
+      "families": [],
+      "config": {
+        "profile": "27b",
+        "memory": "delta",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "3a73945c3fc5a2a0142cb7940efc471e8fed7262ace2e2f25eace7866b9912b1",
+      "version": "19b64b32395a960c4bdeac0e10a951e46b6f783415dac96f52e6197c759ccd23"
+    },
+    "last-extension-27b-v3": {
+      "split": "extension",
+      "seed": 509089,
+      "development": "last-dev-27b-v3",
+      "n": 8,
+      "families": [
+        "history"
+      ],
+      "config": {
+        "profile": "27b",
+        "memory": "last",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "60e3b8e9ef53dc20ee1e40a88caf4bdfe6e8d1b3ec4d27f68c09fbcd7fbac7d5",
+      "version": "ca4c835552b30343e7103872c182866b2981d273a5a3289dc245f3a8116fb801"
+    },
+    "pair-extension-27b-v3": {
+      "split": "extension",
+      "seed": 509089,
+      "development": "pair-dev-27b-v3",
+      "n": 8,
+      "families": [
+        "history"
+      ],
+      "config": {
+        "profile": "27b",
+        "memory": "pair",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "60e3b8e9ef53dc20ee1e40a88caf4bdfe6e8d1b3ec4d27f68c09fbcd7fbac7d5",
+      "version": "4741efab03bb2d277daccaaf5b56d1e9d400445800682e59688a5f4585e89142"
+    },
+    "turn-extension-27b-v3": {
+      "split": "extension",
+      "seed": 509089,
+      "development": "turn-dev-27b-v3",
+      "n": 20,
+      "families": [
+        "redirect",
+        "displace",
+        "cancel",
+        "stop",
+        "carry"
+      ],
+      "config": {
+        "profile": "27b",
+        "memory": "delta",
+        "syntax": "brief",
+        "delivery": "turn",
+        "paused": false
+      },
+      "cases": "e3806d639d4dbf9cb47c3e1d6852db37b1e7fe50db7614fba16f1a8065135d30",
+      "version": "1bc1740fb3eb263f32d28e2b97c74c4adaa572fad80623c2ecced993ac7a84d5"
+    },
+    "paused-extension-27b-v3": {
+      "split": "extension",
+      "seed": 509089,
+      "development": "paused-dev-27b-v3",
+      "n": 12,
+      "families": [
+        "static",
+        "inflight",
+        "displace"
+      ],
+      "config": {
+        "profile": "27b",
+        "memory": "delta",
+        "syntax": "brief",
+        "delivery": "live",
+        "paused": true
+      },
+      "cases": "5eecac90a2de739ef89fffdfca67ef2fc0af63d7ddee094758dffb9dfc1771a7",
+      "version": "e81dc0623e8d3d234324ae452efa6ed4a2ffd7ecfa6d37776098cdb7c0986b4b"
+    },
+    "json-extension-27b-v3": {
+      "split": "extension",
+      "seed": 509089,
+      "development": "json-dev-27b-v3",
+      "n": 40,
+      "families": [],
+      "config": {
+        "profile": "27b",
+        "memory": "delta",
+        "syntax": "json",
+        "delivery": "live",
+        "paused": false
+      },
+      "cases": "3a73945c3fc5a2a0142cb7940efc471e8fed7262ace2e2f25eace7866b9912b1",
+      "version": "d6b343bad2b5a8d474d97736d552ea8cd87fa49f392a7d8caa2f762260fed731"
+    }
+  }
+}

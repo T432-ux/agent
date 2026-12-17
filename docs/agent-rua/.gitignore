@@ -1,0 +1,37 @@
+# Experimental output stays on the machine that ran it. Keep new recipes,
+# fixture descriptions and asset inventories explicit when adding a study.
+*.json
+*.jsonl
+*.xz
+*.xz.sha256
+*.npz
+*.npy
+*.sqlite3
+*.pkl
+/dojo/example/sha256.txt
+
+# Protocols, planned inputs and environment specifications
+!protocol*.json
+!speech-protocol.json
+!plan.json
+!sensors.json
+!/coverage/grid-plan.json
+!/coverage/27b/lock-*.json
+!/wrist/cascade/lock.json
+!/stage3_5090/environment/server.json
+# Conversion recipe and hashes only, no tensors
+!/revision/weights.json
+
+# Asset manifests and fixed image fixtures
+!/dojo/assets*.json
+!/dojo/range/assets.json
+!/dojo/range/catalog.json
+!/dojo/range/complete.json
+!/dojo/range/required.json.xz
+!/dojo/range/payloads.json
+!/dojo/range/fluid/materials.json
+!/dojo/buttons/head.npz
+!/dojo/buttons/input.json
+!/dojo/surface/manual.json
+!/unified/desk/examples/manifest.json
+!/unified/desk/cue/cards/[0-9][0-9][0-9].json

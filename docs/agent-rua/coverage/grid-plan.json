@@ -1,0 +1,15 @@
+{
+  "sources": {
+    "scripts/verify_rua_grid.py": "180940054ccb858b6833173496ee301a76453a07ce439b27cd50c0f97fe2bdee",
+    "scripts/rua_support_grid.py": "684f59373717269956ef890e17fd40c9894521d3b2836ad91a374c5d169bbd96",
+    "scripts/rua_witness.py": "0945e90dd554a32f95220b13cabb0227d56a59e2de66232fa66860e076eca09d",
+    "scripts/rua_transfer/sensing.py": "6ee5de1d7cb2fff72b7dca0bdfc3fdc39fbb214a868fc9da71c1a692c17c177e",
+    "scripts/verify_rua_witness.py": "83af482bc47a18651dfcbe3d2a05b8f1884741b50120e95e710be77c8f2c4977"
+  },
+  "development": "27b",
+  "followup": [
+    "4b",
+    "fast"
+  ],
+  "criterion": "all unconfirmed final deposits across 650 fixed starts per release"
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent-RUA · 屏幕操作</title>
+<link rel="stylesheet" href="/screen.css">
+<script src="/screen.js" defer></script>
+</head>
+<body>
+<main>
+<header><h1>仿真控制台</h1><p id="phase" role="status">正在连接本机仿真</p></header>
+<section aria-label="仿真画面和六轴控制按键">
+  <img id="scene" width="1024" height="672" draggable="false" alt="上方和腕部相机、当前位置、当前画面可使用的六轴和夹爪快捷键">
+</section>
+<form id="panel">
+  <label for="step">单次步数</label>
+  <select id="step" aria-label="单次步数"></select>
+  <span class="hint">点击图中按键或按 A–P</span>
+  <button type="button" id="reset">重置</button>
+  <button type="button" id="stop">停止 · Esc</button>
+</form>
+<form id="user" hidden>
+  <input aria-label="给模型的指令" id="text" type="text" autocomplete="off" maxlength="300" placeholder="输入指令，执行中可以改口">
+  <button type="submit">发送</button>
+</form>
+<p id="event" aria-live="polite"></p>
+<footer>本地 MuJoCo 仿真 · 每次重置后请核对快捷键 · 图中 DONE 是操作员的确认，未经过独立判分。</footer>
+</main>
+</body>
+</html>

@@ -18,6 +18,7 @@ from gpt_g1.agent_motion import motion_evidence
 from gpt_g1.agent_policy import demo_intent, resolve_intent
 from gpt_g1.agent_runtime import AgentRuntime
 from gpt_g1.agent_tool import AgentTools
+from gpt_g1.mock_scenario import ScenarioBackend
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -53,6 +54,75 @@ class VisualTests(unittest.TestCase):
     def motion_refs(self, tools):
         view = call(tools, "get_rgbd_view", camera="head")
         return {row["color_hint"]: row["ref"] for row in view["objects"]}
+
+    def test_scripted_rechecks_preserve_a_completed_grasp_and_expire_each_old_view(self):
+        scene = self.motion_scene()
+        scene.update(schema_version="g1-mock-scenario-v1", changes=[
+            dict(after_releases=1, positions_m={"bin_18": [x, .44, .16]}) for x in (.46, .69)])
+        backend = ScenarioBackend(scene=scene, vision="described")
+        with AgentRuntime(self.root, backend) as runtime:
+            tools = AgentTools(runtime)
+            refs = self.motion_refs(tools)
+            plan = call(tools, "prepare_visual_motion", source_ref=refs["orange"], moves_mm=[[35, 0, 0]])
+            self.assertEqual(finish(runtime, plan)["outcome"], "completed")
+            sent = list(backend.commands)
+            for rev, x in enumerate((.46, .69), 2):
+                refs = self.motion_refs(tools)
+                args = dict(source_ref=refs["purple"], moves_mm=[dict(align="x", target_ref=refs["blue"])])
+                for error in ("stale_scene", "unknown_reference"):
+                    self.assertEqual(tools.dispatch("prepare_visual_motion", args)["error"]["code"], error)
+                    self.assertEqual(backend.commands, sent)
+                world = backend.observe()
+                self.assertEqual(world.scene_revision, rev)
+                self.assertAlmostEqual(world.entity("part_32").position_m[0], .345)
+                self.assertAlmostEqual(world.entity("bin_18").position_m[0], x)
+            refs = self.motion_refs(tools)
+            plan = call(tools, "prepare_visual_motion", source_ref=refs["purple"],
+                        moves_mm=[dict(align="x", target_ref=refs["blue"])])
+            self.assertLessEqual(abs(plan["request"]["moves_mm"][0][0] - 130), 2)
+            self.assertEqual(backend.commands, sent)
+        backend.save_log(self.root / "scene_events.json")
+        log = json.loads((self.root / "scene_events.json").read_text())
+        self.assertEqual([c.get("change_index") for c in log["checks"]], [None, 0, 1, None])
+        self.assertEqual(log["commands"], sent)
+
+    def test_private_scenario_never_publishes_edits_or_hidden_tracks(self):
+        scene = self.motion_scene()
+        new = dict(scene["entities"][1], entity_id="replacement", rgb=[222, 50, 44])
+        scene.update(schema_version="g1-mock-scenario-v1", changes=[
+            dict(after_releases=0, remove=["part_57"], add=[new])])
+        path = self.root / "scenario.json"
+        path.write_text(json.dumps(scene))
+        with ServiceClient(ROOT, self.root, python=sys.executable, mock_scene=path, mock_vision="described") as client:
+            first = client.call("get_rgbd_view", {"camera": "head"})
+            ref = next(r["ref"] for r in first["objects"] if r["color_hint"] == "purple")
+            with self.assertRaises(AgentError) as caught:
+                client.call("prepare_visual_motion", {"source_ref": ref, "moves_mm": [[0, 30, 0]]})
+            self.assertEqual(caught.exception.code, "stale_scene")
+            fresh = client.call("get_rgbd_view", {"camera": "head"})
+            self.assertEqual({o["color_hint"] for o in fresh["objects"]}, {"orange", "blue", "red"})
+            public = json.dumps([first, fresh, client.ready["tools"]])
+            for key in ("after_releases", "replacement", "part_57", "positions_m"):
+                self.assertNotIn(key, public)
+        log = json.loads((self.root / "scene_events.json").read_text())
+        self.assertFalse(log["commands"])
+        self.assertEqual(log["checks"][0]["after"]["scene_revision"], 1)
+
+    def test_invalid_schedules_fail_before_the_first_command(self):
+        initial = self.motion_scene()
+        missing_rgb = dict(initial["entities"][1], entity_id="new")
+        del missing_rgb["rgb"]
+        remove = dict(after_releases=1, remove=["part_32"])
+        for changes in (None, [{}], [dict(after_releases=0)], [remove, remove],
+                        [dict(remove, after_releases=True)], [dict(remove, remove=["missing"])],
+                        [dict(remove, positions_m={"part_32": [.3, .2, .1]})],
+                        [dict(remove, positions_m={"part_57": [0., float("nan"), 0.]})],
+                        [dict(remove, add=[initial["entities"][0]])], [dict(remove, add=[missing_rgb])],
+                        [remove, dict(after_releases=0, remove=["part_57"])],
+                        [dict(remove, goal="hidden")]):
+            with self.subTest(changes=changes), self.assertRaises(AgentError):
+                ScenarioBackend(scene=dict(initial, schema_version="g1-mock-scenario-v1", changes=changes),
+                                vision="described")
 
     def test_relative_path_tracks_the_body_through_a_turn_and_return(self):
         scene = self.motion_scene()
@@ -378,6 +448,8 @@ class VisualTests(unittest.TestCase):
             self.assertFalse(stale["graspable_comparison"]["available"])
             self.assertNotIn("simulated_vertical_order", stale)
             self.assertNotIn("simulated_surfaces_mm", stale)
+            self.assertIn("simulated_spans_mm", current)
+            self.assertNotIn("simulated_spans_mm", stale)
             self.assertFalse(runtime.backend.commands)
 
     def test_rgbd_queries_and_measurement_use_raw_grid_and_disallow_unknown_motion_handles(self):

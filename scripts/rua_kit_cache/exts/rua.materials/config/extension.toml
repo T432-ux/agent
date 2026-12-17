@@ -1,0 +1,13 @@
+[core]
+reloadable = false
+
+[package]
+version = "1.0.0"
+title = "Agent-RUA local camera stand materials"
+description = "Use local material copies before loading the evaluation scene."
+
+[dependencies]
+"omni.client" = {}
+
+[[python.module]]
+name = "rua.materials"

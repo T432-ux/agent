@@ -9,6 +9,16 @@ runs/
 g1_connection_*/
 *.log
 
+# Keep model downloads and converted checkpoints out of source releases.
+*.gguf
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.onnx
+pytorch_model*.bin
+/agent-rua-records.zip
+
 # Local environments and generated files are preserved in the backup release.
 .venv-*/
 .repositories/

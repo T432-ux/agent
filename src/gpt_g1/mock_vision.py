@@ -193,6 +193,7 @@ class TabletopSession(MeasurementSession):
         view = super().view(camera, queries, compare, support_box_px)
         if view["stale"] and self.mode == "described":
             view.pop("simulated_surfaces_mm", None)
+            view.pop("simulated_spans_mm", None)
             view.pop("simulated_vertical_order", None)
             view["graspable_comparison"] = {"available": False, "reason": "stale_frame"}
         return view
@@ -260,6 +261,10 @@ class TabletopSession(MeasurementSession):
             points = _surface_points(frame, rows)
             public["simulated_surfaces_mm"] = {
                 ref: [round(x*1000) for x in points[key]] for ref, key in self.bindings.items()}
+            # The overhead calibration maps camera X/Y to base X/-Y, preserving spans.
+            public["simulated_spans_mm"] = {
+                ref: [round(x*1000) for x in row["visible_span_p90_m"][:2]]
+                for ref, (_, row) in zip(self.bindings, rows, strict=True)}
             if public["graspable_comparison"]["available"]:
                 # Only compare graspables. A visible container floor is not a movable top.
                 public["simulated_vertical_order"] = frame.pose.preview(graspables)["vertical_order"]

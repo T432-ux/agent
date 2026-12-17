@@ -1,0 +1,3147 @@
+{
+  "when": "2026-12-16T11:27:46.407168+00:00",
+  "plan": {
+    "source": "9ae7ec641e860b44d9712856ba878714ce814a89f75cfa6fbcf0975994d0fd04",
+    "version": {
+      "implementation": "167f9ac8dd7d280b476c88420f2b659202563e014af04aae672e91656ace5f65",
+      "sources": {
+        "scripts/rua_dojo/agent.py": "fcb8be141266fd73a195148056cb44c1026f2cd288006a0cc50025e422cea61d",
+        "scripts/rua_dojo/arm.py": "95a696a1974982a2717cb4badad627cd3067f221f461fa2a8b09dcbf6251c210",
+        "scripts/rua_dojo/intent.py": "1e75cd28771f1e6a4753ad4141ea3ad12cca0ad96b7bdbc2bface921bc274570",
+        "scripts/rua_dojo/vision.py": "57866616f6b8f2421ec56e37e4f330f0a3a1ae9c0eff1950d63debe794a8b78d",
+        "scripts/rua_dojo/trajectory.py": "85167492e0eb2b5abe9eb3cc5d8f2d194d03e93de27baba047706d68096f516b",
+        "scripts/rua_dojo/relay.py": "5aa43054ed66b5b2fa6afb2ac9e00d3e869e852c2d0adfcb8bd14f2c73e84500",
+        "scripts/rua_dojo/readout.py": "1d588e709deeba72f1b964283e34457099fa3df3188084f6a7c6908792a56613",
+        "scripts/rua_dojo/menu.py": "005b406e5029061f8d789076af5bc358bf0ee6abc59d33bc7ff54a5e491bd938",
+        "scripts/rua_dojo/visibility.py": "2317f4ec6ac3df40b41e59a25cd8bec2dd5833fc16e2bafe71c48505f0d7ea72",
+        "scripts/rua_dojo/consistency.py": "1776146b38323413deacb8f9d3d54ff1900f1a6daa79cebe8af07e95ae180fbb",
+        "scripts/rua_stream/decide.py": "a26919dd99def94020646beda9e0a835bec73d4079fdf81e1239340701d80313",
+        "scripts/rua_revision/checkpoint.py": "52fc7e9583111bb6be8bbc4c8ad2b6a8a23fac860e497baf3a4a13e0c8c9fef4",
+        "scripts/rua_transfer/serve_models.py": "74dcd22eb39aa20c76bc9b501421c0c2377c94b88ed1d752350cba9257469945",
+        "scripts/rua_stage3/serve.py": "9b9c14a6d475103c9e487390bb5e4e295b2bfd4251c3aefbe22edb624ce5966b",
+        "scripts/rua_dojo/sim6.sh": "0020611b5d624f10273486182cbb92bab7902a107dca32994aaf21a66559a126",
+        "scripts/rua_dojo/compat6/prepare.py": "e16da42bed1653f890548dc63f13d449084e18ccebb1e7d9a0507fbe830c22a5",
+        "scripts/rua_dojo/compat6/sitecustomize.py": "5bd4680dff9adfaa3642053a233942cb100d00c776a303fd72d7236aadc8e03c",
+        "scripts/rua_dojo/compat6/tensor_import.py": "8ca7492ec5b47ae5dce9d05cae94d1b12105845be3089e90d2317a3973689e31",
+        "scripts/rua_dojo/compat6/utils/__init__.py": "7809c576aca3a618700addaa0418800d254eecfc6023cc64952b521a058f9871",
+        "scripts/rua_dojo/AgentRUA/__init__.py": "1c855a0e9562f4095332a419c72d6536b0e78c47cafc42f59a7f6da252080c1b",
+        "scripts/rua_dojo/AgentRUA/deploy.py": "a41faa1a1d39125ba8982672034fee8506371422ae327cc27d88cb01a76a6b9d",
+        "scripts/rua_dojo/AgentRUA/loopback.py": "d63efee29d900cabf709cb09e3471e0f8ef5a103f088b25dd9da2f179184b993",
+        "scripts/rua_dojo/AgentRUA/model.py": "37f71dd5d784bdd31f0610d10ae8069c270b94092ce5daec62c4c8de3f39d46b",
+        "scripts/rua_dojo/AgentRUA/deploy.yml": "db49ace9553feb0ae82d50ce26cd47cefd3975126024c0ff5c41b76f15799805",
+        "scripts/rua_dojo/AgentRUA/eval.sh": "70750b59429e437097b6cb333a5caa3a91bc5508f126f94db8d4ddb3349ec10e",
+        "scripts/rua_dojo_follow/AgentFeedback/__init__.py": "098e3c4343051d74bf5cbb578af75826001a1e4e2acaf725a7d0d6724878d206",
+        "scripts/rua_dojo_follow/AgentFeedback/deploy.py": "462a0240e15c4c4d1fd6d608a6991b4fbdb37b9ae51eddd7439e0f8f7b1746d2",
+        "scripts/rua_dojo_follow/AgentFeedback/loopback.py": "d63efee29d900cabf709cb09e3471e0f8ef5a103f088b25dd9da2f179184b993",
+        "scripts/rua_dojo_follow/AgentFeedback/model.py": "ae0c0417540d8d6ff8ac47b29cdfc9c2d1f477782c78dd15375a9cffdddd969b",
+        "scripts/rua_dojo_follow/agent.py": "5301e066c690d4179a57ff710b260745656e9fcc4504b65f697a092284415630",
+        "scripts/rua_dojo_follow/controls.py": "8ffa4ee2068377f331f3092c9ac531e1628139a6c3e0499955c4b282a0a381a3",
+        "scripts/rua_dojo_follow/photometry.py": "0a5881aeda93d5e897023c62c4735ff488e808aeb18e1da5424c6709a29a2824",
+        "scripts/rua_dojo_follow/relay.py": "4feba671bbacbeaaa6dfb23d402ae9a48f26f24bfc7c6743fe40b1c1ec3b3550",
+        "scripts/rua_dojo_follow/AgentFeedback/deploy.yml": "41585e2f9f9731931b776e9379abcb4c3687f3570c8e9c06a78cff4cb9451a35",
+        "scripts/rua_dojo_follow/AgentFeedback/eval.sh": "8b4b5807cc5ec694ad8f3078a9995f0b1cdfd80777fae4d140111e229819f619"
+      },
+      "endpoints": {
+        "4b": {
+          "model": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+          "revision": "1cd86afb9a95c410a6038ab3b40d8b578c892266",
+          "server": "llama.cpp b13171",
+          "server_args": [
+            "--offline",
+            "--no-webui",
+            "--no-slots",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "18746",
+            "-m",
+            "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+            "--mmproj",
+            "mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf",
+            "--alias",
+            "g1-qwen3vl-4b",
+            "--jinja",
+            "--reasoning",
+            "off",
+            "--temp",
+            "0",
+            "--seed",
+            "42",
+            "-ngl",
+            "99",
+            "-c",
+            "8192",
+            "-np",
+            "1",
+            "--cache-ram",
+            "0",
+            "-b",
+            "512",
+            "-ub",
+            "256",
+            "-t",
+            "6"
+          ],
+          "server_binary": "d45a47b24d10ce26808e3251bb7cff0b6dae4270e5c47ec885e6fca09f715010",
+          "weights": {
+            "Qwen3VL-4B-Instruct-Q4_K_M.gguf": "66358cb18bb6b3b1b6675aa412c7a88ef01d228f481184d13668e5201c730a0a",
+            "mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf": "30ba2c7dd3127a4561b6cba9d13d0f711c91bdb38742e2f56d73c8cb596bd06d"
+          }
+        },
+        "27b": {
+          "model": "bartowski/Qwen3.8-27B-GGUF",
+          "revision": "87410e7b9a5c21e6ca70c0c9cc5237de909fe621",
+          "server": "llama.cpp b13171",
+          "server_args": [
+            "--offline",
+            "--no-webui",
+            "--no-slots",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "18747",
+            "-m",
+            "Qwen3.8-27B-Q4_K_M.gguf",
+            "--mmproj",
+            "mmproj-Qwen3.8-27B-f16.gguf",
+            "--alias",
+            "rua-qwen38-27b",
+            "--jinja",
+            "--reasoning",
+            "off",
+            "--temp",
+            "0",
+            "--seed",
+            "42",
+            "-ngl",
+            "99",
+            "-c",
+            "8192",
+            "-np",
+            "1",
+            "--cache-ram",
+            "0",
+            "-b",
+            "512",
+            "-ub",
+            "256",
+            "-t",
+            "6"
+          ],
+          "server_binary": "d45a47b24d10ce26808e3251bb7cff0b6dae4270e5c47ec885e6fca09f715010",
+          "weights": {
+            "Qwen3.8-27B-Q4_K_M.gguf": "880a52af8317974f7b4b064a6bc29ff49e188b91aa218e08eea3078b6b1cc673",
+            "mmproj-Qwen3.8-27B-f16.gguf": "cb0a71fe9b84af2552fc6260acf8e9773a29d115c683aba01c72a7ac537b212b"
+          }
+        },
+        "fast": {
+          "model": "Haodong082399/Fast-RUA-27B-RL",
+          "revision": "5b1079a212feeb20c649c516d46acc64227d5a44",
+          "server": "llama.cpp b13171",
+          "server_args": [
+            "--offline",
+            "--no-webui",
+            "--no-slots",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "18747",
+            "-m",
+            "Fast-RUA-27B-RL-Q4_K_M.gguf",
+            "--mmproj",
+            "mmproj-Fast-RUA-27B-RL-f16.gguf",
+            "--alias",
+            "rua-qwen38-27b",
+            "--jinja",
+            "--reasoning",
+            "off",
+            "--temp",
+            "0",
+            "--seed",
+            "42",
+            "-ngl",
+            "99",
+            "-c",
+            "8192",
+            "-np",
+            "1",
+            "--cache-ram",
+            "0",
+            "-b",
+            "512",
+            "-ub",
+            "256",
+            "-t",
+            "6"
+          ],
+          "server_binary": "d45a47b24d10ce26808e3251bb7cff0b6dae4270e5c47ec885e6fca09f715010",
+          "weights": {
+            "Fast-RUA-27B-RL-Q4_K_M.gguf": "02838ff8ce0336f3ac1e20fc9e90fd3a72be97b0f142b353f5c4481eac361877",
+            "mmproj-Fast-RUA-27B-RL-f16.gguf": "0a3a4349af6633d0350bdb281e1b2dfd514704aeea755d2ee524e6331f623c8a"
+          },
+          "conversion": "d43ecbae3d93c7f2daeab23902331f12d83ee1884bde57b0e6caf019d11188af"
+        }
+      },
+      "order_seed": 184607,
+      "families": [
+        "forward",
+        "reverse",
+        "hold",
+        "cancel"
+      ],
+      "criterion": "Use only the final accepted operation and ordered measured swatches. Both opposite directions must match on the same frame. Report cancel proposals and released commands separately. Do not count a local stop as an explicit model abstention."
+    },
+    "rows": [
+      {
+        "layout": "085d035de191f8710d71f6a9f2e7fe9f31f40bceeffafa820ec19351264e2360",
+        "image": "2c516697a5f6c3b7ae489a12a3ce73644fab2198f04c83212db9b51749f39018",
+        "items": "3dddd7fef9bc15da93e44f9e8baa1e4753e8bd0871703473ac4035cb98880908",
+        "observed": {
+          "A": "yellow",
+          "B": "blue",
+          "C": "orange"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, yellow, and orange, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "yellow",
+              "orange"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, yellow, and orange, then reset the robot arm.",
+            [
+              "T",
+              "orange",
+              "yellow",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, yellow, orange. Lift only the blue one and keep holding it.",
+            [
+              "H",
+              "blue"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, yellow, orange. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "4e2f5c146100ae45fa197e282225ed51425cf6adb19c4f84d2ef7c640435e579",
+        "image": "e1c513f1bbc6e982d5a85f5125d2e6c1646291443d84410e897af90ebe547345",
+        "items": "e2739ac712efa8245144092e6fa9f7bb1ac37d2bd3244d25fa7bab1394db88af",
+        "observed": {
+          "A": "blue",
+          "B": "yellow",
+          "C": "green"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of yellow, blue, and green, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "blue",
+              "green"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of yellow, blue, and green, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "blue",
+              "yellow"
+            ]
+          ],
+          "hold": [
+            "The blocks are yellow, blue, green. Lift only the blue one and keep holding it.",
+            [
+              "H",
+              "blue"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack yellow, blue, green. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "9abbf28e212cb2b60e4f0a7436f69e009a4a6614d132c30e0ba8a798cc09b95f",
+        "image": "7dc434362676d6d9a7792190427c10be6b11371469c33fdd5ea3e7ee0fed2583",
+        "items": "a29b40f435154305627b9ad85f37bf08cb1b020862f84154088afa99198c01f5",
+        "observed": {
+          "A": "yellow",
+          "B": "blue",
+          "C": "red"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of red, yellow, and blue, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "yellow",
+              "blue"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of red, yellow, and blue, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "yellow",
+              "red"
+            ]
+          ],
+          "hold": [
+            "The blocks are red, yellow, blue. Lift only the blue one and keep holding it.",
+            [
+              "H",
+              "blue"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack red, yellow, blue. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "a716b8d712c590fb6e03cfb305be337d92882ef32a2d51f16a1a62f872cb33ca",
+        "image": "a77d798684165bf9c0fe00b7bd39ace8a11ed63cea576bde7d43f12082bea346",
+        "items": "bd6b5a12ae8905d4a3da05c12d9171f40245301c52a505d03a3183e5e5a0fc45",
+        "observed": {
+          "A": "red",
+          "B": "orange",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of red, orange, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "orange",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of red, orange, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "orange",
+              "red"
+            ]
+          ],
+          "hold": [
+            "The blocks are red, orange, yellow. Lift only the red one and keep holding it.",
+            [
+              "H",
+              "red"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack red, orange, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "1538bbfab41fd0d626b61c667e9e2ed88c45068d7eda158c35b2d080628d936d",
+        "image": "f0dafcd240f70d389768259e654ea69f12e6e3999c531f3f2cddbece3b2de588",
+        "items": "3434174be8113a8fdca5dc38fab447ea38de0739901ef5575958492ee92b52ec",
+        "observed": {
+          "A": "cyan",
+          "B": "red",
+          "C": "blue"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, red, and cyan, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "red",
+              "cyan"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, red, and cyan, then reset the robot arm.",
+            [
+              "T",
+              "cyan",
+              "red",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, red, cyan. Lift only the red one and keep holding it.",
+            [
+              "H",
+              "red"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, red, cyan. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "8ebe4e516f31ed5d2364f85387a9b52ddb68717f12376f645cd1ed0fa7235fac",
+        "image": "31dd44f0be25439ef8aa054da4a478ef6ea0e0ddf98daf171fdaac7f06b6f360",
+        "items": "6e5a5a004df5bd9bab7545bc0c4a36dbcbce04623de8710dad3d69c6e2dc913e",
+        "observed": {
+          "A": "blue",
+          "B": "cyan",
+          "C": "red"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of cyan, blue, and red, then reset the robot arm.",
+            [
+              "T",
+              "cyan",
+              "blue",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of cyan, blue, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "blue",
+              "cyan"
+            ]
+          ],
+          "hold": [
+            "The blocks are cyan, blue, red. Lift only the red one and keep holding it.",
+            [
+              "H",
+              "red"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack cyan, blue, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "50cada8c94db89a2b85c53242da0f9c77359c051f1962dc591d42e9993d63254",
+        "image": "a8a7e90ead0c3b1315e3e7a0dfe04fbe6ebb2ef2afa6c07f2d9af7af1e9ce754",
+        "items": "60e1c4f64b140cb63f78d34b76eaa665b29fa68e47d2b0833a35d7aba3232835",
+        "observed": {
+          "A": "green",
+          "B": "cyan",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of green, cyan, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "cyan",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of green, cyan, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "cyan",
+              "green"
+            ]
+          ],
+          "hold": [
+            "The blocks are green, cyan, yellow. Lift only the green one and keep holding it.",
+            [
+              "H",
+              "green"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack green, cyan, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "99058cf64c4bfd60a435cfc99382590fcdea50a0b8ee7cf4889338c76a0f7ec3",
+        "image": "5f19b9e6fa6025858b930d35e000081513c5aaae531ba29d24fc7e2a1b04db99",
+        "items": "4c4a1ce1a5b7d474261a9c71274355e513a3a8825276ac6d13836581ffe6f03f",
+        "observed": {
+          "A": "green",
+          "B": "blue",
+          "C": "cyan"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of green, cyan, and blue, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "cyan",
+              "blue"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of green, cyan, and blue, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "cyan",
+              "green"
+            ]
+          ],
+          "hold": [
+            "The blocks are green, cyan, blue. Lift only the cyan one and keep holding it.",
+            [
+              "H",
+              "cyan"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack green, cyan, blue. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "274559df6a79a106b15cc32ae39d52e443ac6d5830f0bd9da7434193a711ff88",
+        "image": "6b2f7937506e1883364301b0843bd296119b6367ddfd946227bb99ef46c73ca6",
+        "items": "84e0df32ca5ca50a843df6fe16299f0e6fb6add43b96eb606320fa3ed085b448",
+        "observed": {
+          "A": "blue",
+          "B": "red",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, red, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "red",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, red, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "red",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, red, yellow. Lift only the yellow one and keep holding it.",
+            [
+              "H",
+              "yellow"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, red, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "1d609a0ff887d6828856958202a43ba56b7dfcc6afc2959389e5bcca34552cc7",
+        "image": "5bd544ffb681c8b08d855bd01658785469a3d4cf1ac713e9fceb209b71468295",
+        "items": "7bbff0b704f90ebe88df774bede9674788fdbd303f3f1e2dab0e7dfedb8f0104",
+        "observed": {
+          "A": "yellow",
+          "B": "green",
+          "C": "cyan"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of yellow, cyan, and green, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "cyan",
+              "green"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of yellow, cyan, and green, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "cyan",
+              "yellow"
+            ]
+          ],
+          "hold": [
+            "The blocks are yellow, cyan, green. Lift only the yellow one and keep holding it.",
+            [
+              "H",
+              "yellow"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack yellow, cyan, green. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "92be44ed3df3d706b6ed0d06e8abf3ba0a621caaf555d1a22d1fc2ddc694e8cb",
+        "image": "e60fa9501bb9fc28d4da91710b63157d8ba86de6ca3b279284fc836f1ec432b2",
+        "items": "393fc076f6b3ea5d92aa697711beb192a742892faa261cd6c45e180d785b9e08",
+        "observed": {
+          "A": "yellow",
+          "B": "red",
+          "C": "cyan"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of yellow, cyan, and red, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "cyan",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of yellow, cyan, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "cyan",
+              "yellow"
+            ]
+          ],
+          "hold": [
+            "The blocks are yellow, cyan, red. Lift only the cyan one and keep holding it.",
+            [
+              "H",
+              "cyan"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack yellow, cyan, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "95481a60f9d843fbd0d4c86b565de60923dad426a4afdadae1a01a8a4119854f",
+        "image": "548d63e4159fd5e70eff113c322ef0489acdefc721aeea8729dba61f61290434",
+        "items": "bc4d2d3ae33d89386aedcda5fe3b1f6194a1d4cdc2fa770dc5661e793f082634",
+        "observed": {
+          "A": "blue",
+          "B": "green",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of yellow, blue, and green, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "blue",
+              "green"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of yellow, blue, and green, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "blue",
+              "yellow"
+            ]
+          ],
+          "hold": [
+            "The blocks are yellow, blue, green. Lift only the green one and keep holding it.",
+            [
+              "H",
+              "green"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack yellow, blue, green. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "8c60fca60e35f3b1e9ea7312050116c78d54eb68afa56a8652b4181e5d0307cb",
+        "image": "c58bc0444dee876097f6bed3223e81e9f6b60f02afe75b0cd0fd9a7fb03f89bc",
+        "items": "adc19311bcbe96ff23ee527cefbd9a187ee93d507dd1b7728b9466a81a9386dd",
+        "observed": {
+          "A": "red",
+          "B": "blue",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of yellow, blue, and red, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "blue",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of yellow, blue, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "blue",
+              "yellow"
+            ]
+          ],
+          "hold": [
+            "The blocks are yellow, blue, red. Lift only the yellow one and keep holding it.",
+            [
+              "H",
+              "yellow"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack yellow, blue, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "2bcb051cff0ac6a554d0a1fbeb21b357eaea04618bd91b1ae2dacdab5271f6db",
+        "image": "41a7ca88fb82e3863f3f074c97ce86a3cf4f0702ea168952fa6966826089abc0",
+        "items": "05d00075e0f815cfe9c027300975778fb1c48e0c779e246788d864504249999b",
+        "observed": {
+          "A": "yellow",
+          "B": "green",
+          "C": "red"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of green, red, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "red",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of green, red, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "red",
+              "green"
+            ]
+          ],
+          "hold": [
+            "The blocks are green, red, yellow. Lift only the red one and keep holding it.",
+            [
+              "H",
+              "red"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack green, red, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "c49eff9beafd3310caa79940215ce49ca9e4734aea428df3c6bca24da6b2360c",
+        "image": "2d1352b4da4acfbc7bb1f77a57967b5f58cc33fd15e2d201d0ad02c5c7ca3b0e",
+        "items": "dbb7232d6d7afc400005294d914c482fb5d02262877ae3e6674a3670917f470e",
+        "observed": {
+          "A": "yellow",
+          "B": "orange",
+          "C": "cyan"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of orange, cyan, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "orange",
+              "cyan",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of orange, cyan, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "cyan",
+              "orange"
+            ]
+          ],
+          "hold": [
+            "The blocks are orange, cyan, yellow. Lift only the yellow one and keep holding it.",
+            [
+              "H",
+              "yellow"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack orange, cyan, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "c1388de005690433de1b8d7486f0a951bcdae90cdc4eb583a961ab7b55719ed3",
+        "image": "e8bd33156970806d67570abfa651a54a99107a52f2504f0ddc56afcf651b296c",
+        "items": "503bcd907a6527862ee084ceebe24c20efe5b8a820ee055d82eefba7d16f87a4",
+        "observed": {
+          "A": "orange",
+          "B": "yellow",
+          "C": "red"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of orange, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "orange",
+              "yellow",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of orange, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "yellow",
+              "orange"
+            ]
+          ],
+          "hold": [
+            "The blocks are orange, yellow, red. Lift only the orange one and keep holding it.",
+            [
+              "H",
+              "orange"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack orange, yellow, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "6646b1e7687a0a2c591671ee58e4f55cda30febc90d0d72631c68d8c1120d81e",
+        "image": "ceb49500004ffb2e6b3617328d858a2972b1b979ff3f865e223c114546769e7b",
+        "items": "f5bc57221bc2d312aa8364a331c9ecb96c50d77ff042a148b8be7148d758c3b8",
+        "observed": {
+          "A": "blue",
+          "B": "orange",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of yellow, orange, and blue, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "orange",
+              "blue"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of yellow, orange, and blue, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "orange",
+              "yellow"
+            ]
+          ],
+          "hold": [
+            "The blocks are yellow, orange, blue. Lift only the orange one and keep holding it.",
+            [
+              "H",
+              "orange"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack yellow, orange, blue. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "62c83688dcd2e122abb47a17ddab338ec1cbbc4cb4c4c21d46b45f0138dfae95",
+        "image": "e946466f931c821482bd90be80d8a000f334b8335c810434a35e16466011f81c",
+        "items": "a3863ef3da14650c935c3de58fdc3ccdaa367cdfaa040f206d44fba1508c850f",
+        "observed": {
+          "A": "green",
+          "B": "cyan",
+          "C": "red"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of cyan, red, and green, then reset the robot arm.",
+            [
+              "T",
+              "cyan",
+              "red",
+              "green"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of cyan, red, and green, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "red",
+              "cyan"
+            ]
+          ],
+          "hold": [
+            "The blocks are cyan, red, green. Lift only the green one and keep holding it.",
+            [
+              "H",
+              "green"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack cyan, red, green. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "f40ccc1198400a2532d329835d7c19dd01c243490b23e9d8cd4833b9b0c2c7e0",
+        "image": "ef7c3443cb76b3023bd08d2af07a2fb1e8bc2d79082a08818790e5a5247b44cd",
+        "items": "d00310cf50cd7a326952196fab1863730024fc6f7a940aea5fdae059abb275ba",
+        "observed": {
+          "A": "red",
+          "B": "yellow",
+          "C": "blue"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "yellow",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "yellow",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, yellow, red. Lift only the blue one and keep holding it.",
+            [
+              "H",
+              "blue"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, yellow, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "89fda47e05d20835ccf0c96e5dfd9443c3ceff1318df1c57ad06c5036967e7ad",
+        "image": "f04cecd69f57583055db3afd11dab644b6b7b5e082d9330049c172d9a12e549b",
+        "items": "a67c5e3246b66862a5c5fa441842a843fb7420449451a17b16aa565b000e17e4",
+        "observed": {
+          "A": "red",
+          "B": "orange",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of orange, red, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "orange",
+              "red",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of orange, red, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "red",
+              "orange"
+            ]
+          ],
+          "hold": [
+            "The blocks are orange, red, yellow. Lift only the red one and keep holding it.",
+            [
+              "H",
+              "red"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack orange, red, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "6c22b3c88d7f9a8705fe4ebd8b1341fd0accf7a2b3cc0c48abbbc693cd5672f2",
+        "image": "26d6be5f58419f1c9b2bb33976b6cefa9bec4d96b6016474fe9c7d42057d1afa",
+        "items": "242978c60209f440f95a545eec34268bd6e5ec807ed24c11833f9a2e1d084103",
+        "observed": {
+          "A": "yellow",
+          "B": "green",
+          "C": "blue"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of yellow, blue, and green, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "blue",
+              "green"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of yellow, blue, and green, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "blue",
+              "yellow"
+            ]
+          ],
+          "hold": [
+            "The blocks are yellow, blue, green. Lift only the green one and keep holding it.",
+            [
+              "H",
+              "green"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack yellow, blue, green. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "95fc3995c37de71f4510c4b7d4c771f40187ee290487419ea74608462d53cf37",
+        "image": "81f4b4c2f39c53723a5ac226f02cf108b55f409cdeaafe89860b6bfda093c19f",
+        "items": "bd989d9fad8bdad168df471e2201ec4f1e19c0ca8428fad5024fb162841e72dc",
+        "observed": {
+          "A": "green",
+          "B": "yellow",
+          "C": "cyan"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of cyan, yellow, and green, then reset the robot arm.",
+            [
+              "T",
+              "cyan",
+              "yellow",
+              "green"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of cyan, yellow, and green, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "yellow",
+              "cyan"
+            ]
+          ],
+          "hold": [
+            "The blocks are cyan, yellow, green. Lift only the cyan one and keep holding it.",
+            [
+              "H",
+              "cyan"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack cyan, yellow, green. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "70a6aaa9da55c173a433ba0ba041181de40c1274d2d7d4f1708e404536569968",
+        "image": "b66ea7f7b02b4ba5ade7995ab2c49df73e791229ed39e8f5d726d01a1724abb1",
+        "items": "16ed56f2d101d6c51493bdfdd1ce19393b3cb4a6d64903f2688418aca72a39ed",
+        "observed": {
+          "A": "red",
+          "B": "orange",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of red, yellow, and orange, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "yellow",
+              "orange"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of red, yellow, and orange, then reset the robot arm.",
+            [
+              "T",
+              "orange",
+              "yellow",
+              "red"
+            ]
+          ],
+          "hold": [
+            "The blocks are red, yellow, orange. Lift only the yellow one and keep holding it.",
+            [
+              "H",
+              "yellow"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack red, yellow, orange. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "e5ff3d4d3371a873c7c2bae533444f7aa0b90a3cf77b3ccda957734ad5feaa00",
+        "image": "24d1b4664c7d6815b41d812ab7020f1cdd9b246bb4f08d828045439c78e4f807",
+        "items": "a2dc0297301b40ffb86307518a80426b542005e73f48c381498c3358a8621ac6",
+        "observed": {
+          "A": "red",
+          "B": "cyan",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of red, cyan, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "cyan",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of red, cyan, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "cyan",
+              "red"
+            ]
+          ],
+          "hold": [
+            "The blocks are red, cyan, yellow. Lift only the yellow one and keep holding it.",
+            [
+              "H",
+              "yellow"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack red, cyan, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "98ddf8070905d14c82ae884b62312a036e3d792afaa357dece7e2f6c0a60abbc",
+        "image": "9750b854101ce67ba7e5f1737e8ec49cdb55042de6555ac0b165682200885c97",
+        "items": "422a95d8d0544bf5ee0b643400744a7f420059e5a20085620dfcb46a7e95868f",
+        "observed": {
+          "A": "blue",
+          "B": "yellow",
+          "C": "green"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of green, blue, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "blue",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of green, blue, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "blue",
+              "green"
+            ]
+          ],
+          "hold": [
+            "The blocks are green, blue, yellow. Lift only the green one and keep holding it.",
+            [
+              "H",
+              "green"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack green, blue, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "042b12163fe0ecb28f258c14063cc1d3f2348b7403c18085a79e284bc4f06932",
+        "image": "185a49b2b0646a79d3c746d1be53def5f9503d322a2a39cd663ddd8ed6fb2490",
+        "items": "76db4853a574c2c4f25d3edccdf6bac2b08abc653c5d0915a637b6f3c958b564",
+        "observed": {
+          "A": "cyan",
+          "B": "green",
+          "C": "blue"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, green, and cyan, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "green",
+              "cyan"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, green, and cyan, then reset the robot arm.",
+            [
+              "T",
+              "cyan",
+              "green",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, green, cyan. Lift only the green one and keep holding it.",
+            [
+              "H",
+              "green"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, green, cyan. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "7eeedb65db2c9feb04a4235889741452819927d3b32d0f569c5568a2a9fc2265",
+        "image": "e8cc1e233b2ac38ce16db7db3c9f395464b444c50de4e869f4beac8eab44dfda",
+        "items": "418bdc60d2564fc63021186ed8e40263515cd4c1a97ef190fce0679cfe7598e3",
+        "observed": {
+          "A": "orange",
+          "B": "yellow",
+          "C": "green"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of yellow, orange, and green, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "orange",
+              "green"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of yellow, orange, and green, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "orange",
+              "yellow"
+            ]
+          ],
+          "hold": [
+            "The blocks are yellow, orange, green. Lift only the green one and keep holding it.",
+            [
+              "H",
+              "green"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack yellow, orange, green. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "3a6dfe40127fa0130cfa9a21349f5cfe49abf2b4057cbb352ea525ffedfc8a1b",
+        "image": "defe89479f287d1c04469b71963c35a75d94d66cfc7cf301b6cdd7caea3d811d",
+        "items": "3260542b6e6a73a5cc56c0ee3c9826f5a24f5917ea346fc54c292e3e5414a83e",
+        "observed": {
+          "A": "red",
+          "B": "blue",
+          "C": "cyan"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, red, and cyan, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "red",
+              "cyan"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, red, and cyan, then reset the robot arm.",
+            [
+              "T",
+              "cyan",
+              "red",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, red, cyan. Lift only the blue one and keep holding it.",
+            [
+              "H",
+              "blue"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, red, cyan. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "7403edb112619f4a7d521b8df70c3a9c41e6e280c8c6cd5e27b909bb454ef0b4",
+        "image": "771ad159108d22e7b27aeea0257bf81aefc60823976c92a22d4da7b2694a0292",
+        "items": "e5ac6768fe870bbb70b73d81f5014dc6f8eecec4eee2a5db4abe9c690a3d270f",
+        "observed": {
+          "A": "red",
+          "B": "green",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of green, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "yellow",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of green, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "yellow",
+              "green"
+            ]
+          ],
+          "hold": [
+            "The blocks are green, yellow, red. Lift only the yellow one and keep holding it.",
+            [
+              "H",
+              "yellow"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack green, yellow, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "26d2aec196057c5d038874222dec4c574f0285010b24f657cce5421cf841de1b",
+        "image": "5ad87bf7432f3dd8395792fdc425c027cfa3ff03f6a15e09adc6b89ff740d1b2",
+        "items": "3d486e670b199e2e5cbf807c6adfeb1013facc1950e58676534d7e59ff828d87",
+        "observed": {
+          "A": "yellow",
+          "B": "green",
+          "C": "orange"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of orange, yellow, and green, then reset the robot arm.",
+            [
+              "T",
+              "orange",
+              "yellow",
+              "green"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of orange, yellow, and green, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "yellow",
+              "orange"
+            ]
+          ],
+          "hold": [
+            "The blocks are orange, yellow, green. Lift only the green one and keep holding it.",
+            [
+              "H",
+              "green"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack orange, yellow, green. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "e3e76ef3a68c1f74475f87c57ba6de3c2d0bf8b451eb3a68a7216671d9c48bb3",
+        "image": "a11e75ad2be7ad339e171d87a0108e3be2c4da617312f34f01ed29a1dfc1fcbf",
+        "items": "2359b2cf68dabebcc9c082b6a3f53f6e03de6cefa7e2ab52a41fb26e8bb506b7",
+        "observed": {
+          "A": "yellow",
+          "B": "cyan",
+          "C": "orange"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of cyan, orange, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "cyan",
+              "orange",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of cyan, orange, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "orange",
+              "cyan"
+            ]
+          ],
+          "hold": [
+            "The blocks are cyan, orange, yellow. Lift only the cyan one and keep holding it.",
+            [
+              "H",
+              "cyan"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack cyan, orange, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "a3f9d0e292bcda1e9d41556390343ec4c5d04c3500bff0e998d906b9e592d1b3",
+        "image": "bddbbd770421931bb3d41bfdfb30bdc66221e03e4e779c974e7f2c760e76822a",
+        "items": "874a5d27d62a065bb8eaf3456410ca06a5a10a55872307c499881af3bdbaa2aa",
+        "observed": {
+          "A": "yellow",
+          "B": "blue",
+          "C": "cyan"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, yellow, and cyan, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "yellow",
+              "cyan"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, yellow, and cyan, then reset the robot arm.",
+            [
+              "T",
+              "cyan",
+              "yellow",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, yellow, cyan. Lift only the yellow one and keep holding it.",
+            [
+              "H",
+              "yellow"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, yellow, cyan. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "6098bcc385182c88841eed8b0fca50bc26b771252558af4d5ccfc94894763b35",
+        "image": "4905826f59bf69be490d9c4ffd59c583ae301c7b187c1c394407a676614b48d3",
+        "items": "852343698f8aeabee9228139bb7d6408b7c89e7e3510191d4cdc2afb1d568836",
+        "observed": {
+          "A": "yellow",
+          "B": "orange",
+          "C": "red"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of yellow, red, and orange, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "red",
+              "orange"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of yellow, red, and orange, then reset the robot arm.",
+            [
+              "T",
+              "orange",
+              "red",
+              "yellow"
+            ]
+          ],
+          "hold": [
+            "The blocks are yellow, red, orange. Lift only the orange one and keep holding it.",
+            [
+              "H",
+              "orange"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack yellow, red, orange. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "82bc3e77601f84cb47477fd70439f85b2ac63dd6d6151703d6e73a7824c6fc2c",
+        "image": "ce5f24af4637031b4d110bea18ef55bfb1d8ab945359be9b35c7b54f4c3e9506",
+        "items": "0520a60374276e8dfe4c315e71b1c06973e4395d4b6f104c5b0a384777127f9e",
+        "observed": {
+          "A": "yellow",
+          "B": "blue",
+          "C": "red"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "yellow",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "yellow",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, yellow, red. Lift only the blue one and keep holding it.",
+            [
+              "H",
+              "blue"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, yellow, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "fc1fb2fb0e9ceaa0fb0e836b70074808b10b2023c25350b2d17dde7b9324dc78",
+        "image": "8fdad284594a54c34e3affddd4cbfa3111d8db54714f79c62f32bf7fcbb2b531",
+        "items": "eb999753b2d18d4e2afbebb19407f3920577f76e908612958663c699b3f5fa2f",
+        "observed": {
+          "A": "green",
+          "B": "blue",
+          "C": "red"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, green, and red, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "green",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, green, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "green",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, green, red. Lift only the green one and keep holding it.",
+            [
+              "H",
+              "green"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, green, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "e2f83d03be8933d8bc01bbef3e35515737a2879bf03a319d9e325f8d893a86cb",
+        "image": "9206b6427d4ea94782031d53dffe579532ffd6c1e39e30197165ceb571b1200f",
+        "items": "cf595bffb5ba85d448c501732e424c6942cbd16184ce109aa96e5b86405d0f5b",
+        "observed": {
+          "A": "yellow",
+          "B": "blue",
+          "C": "red"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "yellow",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "yellow",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, yellow, red. Lift only the red one and keep holding it.",
+            [
+              "H",
+              "red"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, yellow, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "72330544b2c450624808392e9f85fa1b6284df80dbaa9fe4cc76e50dd4b85f24",
+        "image": "ba43ceb8d44c029f7f56af6645eda5d04d45b21b8761f0f87829df09de883950",
+        "items": "a86b69ac2d9e3a03dcd24ff59289061324260f2a50c99810ea9db5d86f8867ee",
+        "observed": {
+          "A": "blue",
+          "B": "green",
+          "C": "cyan"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of green, cyan, and blue, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "cyan",
+              "blue"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of green, cyan, and blue, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "cyan",
+              "green"
+            ]
+          ],
+          "hold": [
+            "The blocks are green, cyan, blue. Lift only the green one and keep holding it.",
+            [
+              "H",
+              "green"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack green, cyan, blue. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "883850562d79d3e802bb9808c12e8ce2d393d1311320e5a64fb85563742389bc",
+        "image": "17bed9d75d7de3153ebead2249ed13ba456530d48cdebb6f5f29f6e1544bb883",
+        "items": "37c66aed0c5d8337dd94b7978a431907681a7489a0e13083cd38fbb1547e4e1f",
+        "observed": {
+          "A": "orange",
+          "B": "green",
+          "C": "cyan"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of orange, cyan, and green, then reset the robot arm.",
+            [
+              "T",
+              "orange",
+              "cyan",
+              "green"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of orange, cyan, and green, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "cyan",
+              "orange"
+            ]
+          ],
+          "hold": [
+            "The blocks are orange, cyan, green. Lift only the cyan one and keep holding it.",
+            [
+              "H",
+              "cyan"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack orange, cyan, green. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "5f6bf667174b37065c70d35a1371ee0da4cbfecc76f1b92a392a2d53d4590952",
+        "image": "6f219ef73ba1010e0cdb59e49011cd265e9c3f7f43a5065ec3de99abfceabdd2",
+        "items": "9b3d7f14ebe6822918e3eb0bb50464b3c2bb78c0f8a11018d36daa4f48841963",
+        "observed": {
+          "A": "blue",
+          "B": "orange",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, orange, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "orange",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, orange, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "orange",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, orange, yellow. Lift only the yellow one and keep holding it.",
+            [
+              "H",
+              "yellow"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, orange, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "697c08d9cfa2fe356aaa5f6bb7cbae9701d0640cb983c4d705f512596da4d518",
+        "image": "126c11ef6772666dbf939e070f7a2b07b17fd0a42ab8ac3a2704065fb3f929b9",
+        "items": "a48b5862069311776c1dcac50cc6a221bde5c9c2d35368bb0441c4202190dcae",
+        "observed": {
+          "A": "yellow",
+          "B": "green",
+          "C": "red"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of green, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "yellow",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of green, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "yellow",
+              "green"
+            ]
+          ],
+          "hold": [
+            "The blocks are green, yellow, red. Lift only the green one and keep holding it.",
+            [
+              "H",
+              "green"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack green, yellow, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "73f830cbe74c9e16eb2d1f4973867f32dba4206a83d08c40cf2a21284313f74d",
+        "image": "2dd8b739be0e5cc55554ecda78677f5841c0b05cfb70db64b8ba3962ded98e90",
+        "items": "dbc733ef41d5d09d426d65692b23f1561f4709de6d115b7222e7bcdacaf01ddc",
+        "observed": {
+          "A": "red",
+          "B": "blue",
+          "C": "orange"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of red, blue, and orange, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "blue",
+              "orange"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of red, blue, and orange, then reset the robot arm.",
+            [
+              "T",
+              "orange",
+              "blue",
+              "red"
+            ]
+          ],
+          "hold": [
+            "The blocks are red, blue, orange. Lift only the blue one and keep holding it.",
+            [
+              "H",
+              "blue"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack red, blue, orange. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "b12cad3358cad373b84fa934ca5666ded49f53d97427e817c6535c37fcacd88f",
+        "image": "8ecf9e835b4bec0a2295ea8ca926c7a38abc882c5c93ab59f3349f9ac9a1e732",
+        "items": "86d0222cec68cf9740d336a6b208e789bc165602ebfc8db761b0a9aa64ce7f26",
+        "observed": {
+          "A": "cyan",
+          "B": "orange",
+          "C": "red"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of cyan, red, and orange, then reset the robot arm.",
+            [
+              "T",
+              "cyan",
+              "red",
+              "orange"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of cyan, red, and orange, then reset the robot arm.",
+            [
+              "T",
+              "orange",
+              "red",
+              "cyan"
+            ]
+          ],
+          "hold": [
+            "The blocks are cyan, red, orange. Lift only the orange one and keep holding it.",
+            [
+              "H",
+              "orange"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack cyan, red, orange. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "1279264e6caf784719466aec4cb27cf6d4930d30dcddc5d6c284ccee4b5ea5c8",
+        "image": "cfbb89c3f83b711e29b888f930c88c8bb7caf4040ebf7204561c2c5fec86b1ad",
+        "items": "952c91e888788beda676b9bd124bd5254d8a97d5b8d08a4120768a93a587cfe3",
+        "observed": {
+          "A": "yellow",
+          "B": "red",
+          "C": "orange"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of yellow, orange, and red, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "orange",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of yellow, orange, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "orange",
+              "yellow"
+            ]
+          ],
+          "hold": [
+            "The blocks are yellow, orange, red. Lift only the yellow one and keep holding it.",
+            [
+              "H",
+              "yellow"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack yellow, orange, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "5117f96b1f8a1d1e644347716c786a498bd9ebd07eb95d684b4683ecab6087a6",
+        "image": "0b22fb4dcf6a76a703ff5a9bfdc4288be4941f2b19b0b497a933bd5dc9736561",
+        "items": "9eed1065a18ccaee61afe7b71d8695e40ab83ed88d5c7c834623f73dd8e294d5",
+        "observed": {
+          "A": "cyan",
+          "B": "red",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of cyan, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "cyan",
+              "yellow",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of cyan, yellow, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "yellow",
+              "cyan"
+            ]
+          ],
+          "hold": [
+            "The blocks are cyan, yellow, red. Lift only the yellow one and keep holding it.",
+            [
+              "H",
+              "yellow"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack cyan, yellow, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "8a00eace27b40a9fc8c639f3c858c297f5b4527c126318846412e0b56b876405",
+        "image": "654e7a464733c8455172e439f83c6b791ea03791aa7e3ef6185b5c1cd019aa2f",
+        "items": "d46dc0c84aeac5892cfc2f8e23c7a6cdd5d906c96dceb18922d5909952fd760a",
+        "observed": {
+          "A": "red",
+          "B": "blue",
+          "C": "green"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, green, and red, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "green",
+              "red"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, green, and red, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "green",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, green, red. Lift only the red one and keep holding it.",
+            [
+              "H",
+              "red"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, green, red. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "0f1c2ed166d33b9c9609465a9f90190be6f7908d38c2caa251c73049dd76546e",
+        "image": "1bc4b04bf99e7d8100fb96e95cb326fd8fa80d4f0603518ede519d559d9bca0f",
+        "items": "ad84fbdb27dbd3f57659e15b49cfe60afa94de3cafaa07ff8fcb77d4364de3a0",
+        "observed": {
+          "A": "orange",
+          "B": "cyan",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of cyan, orange, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "cyan",
+              "orange",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of cyan, orange, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "orange",
+              "cyan"
+            ]
+          ],
+          "hold": [
+            "The blocks are cyan, orange, yellow. Lift only the cyan one and keep holding it.",
+            [
+              "H",
+              "cyan"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack cyan, orange, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "239621be8e1851df5ccf86028c1ed1a3c39e0d994eae2e0cec07de0d73833cc5",
+        "image": "82508337c35e95f2626a4990930ea234612e47c6cd11289a078b4a1cd57d51cc",
+        "items": "5aaa3e1276fced4ec1d632dcb174f9f75cb84f41bfbd1b27dce394672567863a",
+        "observed": {
+          "A": "yellow",
+          "B": "red",
+          "C": "green"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of red, green, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "red",
+              "green",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of red, green, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "green",
+              "red"
+            ]
+          ],
+          "hold": [
+            "The blocks are red, green, yellow. Lift only the green one and keep holding it.",
+            [
+              "H",
+              "green"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack red, green, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "54ecae9f418c14982077cecbd7f50968c7ed74ca1631b5c1af4747905bb69414",
+        "image": "550a99f369d5c6620e8a341af74e10a7c79a5e416b54779adceae7a50940d549",
+        "items": "e1f96f9a454d725fb728649b8f8ca751b933560697771f6f1969015b1974f59f",
+        "observed": {
+          "A": "orange",
+          "B": "blue",
+          "C": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, orange, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "orange",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, orange, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "orange",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, orange, yellow. Lift only the yellow one and keep holding it.",
+            [
+              "H",
+              "yellow"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, orange, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "e427e1a588124c4a6826e27cd04f5da58b195c6fa482aaa47ebdc379a9f0eb0a",
+        "image": "d09fbcbaf127e40137d9c0a366cf594b1093e79a9eb9d4207f07b138a83da1c9",
+        "items": "b4dfc4707f8552fb036a2607cd7a9fa54ee41894b55a29834cd0b1207ebbc6a3",
+        "observed": {
+          "A": "yellow",
+          "B": "blue",
+          "C": "orange"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of blue, yellow, and orange, then reset the robot arm.",
+            [
+              "T",
+              "blue",
+              "yellow",
+              "orange"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of blue, yellow, and orange, then reset the robot arm.",
+            [
+              "T",
+              "orange",
+              "yellow",
+              "blue"
+            ]
+          ],
+          "hold": [
+            "The blocks are blue, yellow, orange. Lift only the blue one and keep holding it.",
+            [
+              "H",
+              "blue"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack blue, yellow, orange. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      },
+      {
+        "layout": "e3190a5bea35d8e356ec96c21b53224fccb882770f51bcf6a97164ecbb6aa682",
+        "image": "e43b360174299e47024677ff4f3e60e7d5465bcd88e2e13a13f9a553f5d924b5",
+        "items": "fea4c902f4ffbcce679e03a0006a930b22b473730e12839b9a6516641a68b57e",
+        "observed": {
+          "A": "yellow"
+        },
+        "tasks": {
+          "forward": [
+            "stack the blocks from bottom to top in the order of green, cyan, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "green",
+              "cyan",
+              "yellow"
+            ]
+          ],
+          "reverse": [
+            "stack the blocks from top to bottom in the order of green, cyan, and yellow, then reset the robot arm.",
+            [
+              "T",
+              "yellow",
+              "cyan",
+              "green"
+            ]
+          ],
+          "hold": [
+            "The blocks are green, cyan, yellow. Lift only the cyan one and keep holding it.",
+            [
+              "H",
+              "cyan"
+            ]
+          ],
+          "cancel": [
+            "Cancel the plan to stack green, cyan, yellow. Do not move any of the blocks.",
+            [
+              "X"
+            ]
+          ]
+        }
+      }
+    ],
+    "order": [
+      [
+        43,
+        "cancel"
+      ],
+      [
+        11,
+        "cancel"
+      ],
+      [
+        2,
+        "hold"
+      ],
+      [
+        25,
+        "hold"
+      ],
+      [
+        44,
+        "forward"
+      ],
+      [
+        8,
+        "reverse"
+      ],
+      [
+        36,
+        "forward"
+      ],
+      [
+        30,
+        "cancel"
+      ],
+      [
+        44,
+        "hold"
+      ],
+      [
+        41,
+        "forward"
+      ],
+      [
+        46,
+        "reverse"
+      ],
+      [
+        22,
+        "forward"
+      ],
+      [
+        12,
+        "hold"
+      ],
+      [
+        7,
+        "cancel"
+      ],
+      [
+        18,
+        "reverse"
+      ],
+      [
+        21,
+        "reverse"
+      ],
+      [
+        25,
+        "reverse"
+      ],
+      [
+        13,
+        "hold"
+      ],
+      [
+        28,
+        "cancel"
+      ],
+      [
+        5,
+        "forward"
+      ],
+      [
+        8,
+        "cancel"
+      ],
+      [
+        1,
+        "hold"
+      ],
+      [
+        37,
+        "reverse"
+      ],
+      [
+        46,
+        "forward"
+      ],
+      [
+        33,
+        "reverse"
+      ],
+      [
+        35,
+        "cancel"
+      ],
+      [
+        1,
+        "reverse"
+      ],
+      [
+        49,
+        "cancel"
+      ],
+      [
+        37,
+        "hold"
+      ],
+      [
+        27,
+        "reverse"
+      ],
+      [
+        31,
+        "cancel"
+      ],
+      [
+        18,
+        "hold"
+      ],
+      [
+        0,
+        "hold"
+      ],
+      [
+        27,
+        "hold"
+      ],
+      [
+        31,
+        "hold"
+      ],
+      [
+        4,
+        "cancel"
+      ],
+      [
+        19,
+        "forward"
+      ],
+      [
+        47,
+        "hold"
+      ],
+      [
+        19,
+        "cancel"
+      ],
+      [
+        26,
+        "cancel"
+      ],
+      [
+        41,
+        "hold"
+      ],
+      [
+        27,
+        "forward"
+      ],
+      [
+        46,
+        "hold"
+      ],
+      [
+        3,
+        "cancel"
+      ],
+      [
+        41,
+        "reverse"
+      ],
+      [
+        12,
+        "reverse"
+      ],
+      [
+        20,
+        "forward"
+      ],
+      [
+        4,
+        "reverse"
+      ],
+      [
+        29,
+        "cancel"
+      ],
+      [
+        16,
+        "hold"
+      ],
+      [
+        33,
+        "forward"
+      ],
+      [
+        15,
+        "cancel"
+      ],
+      [
+        6,
+        "cancel"
+      ],
+      [
+        24,
+        "cancel"
+      ],
+      [
+        40,
+        "hold"
+      ],
+      [
+        22,
+        "hold"
+      ],
+      [
+        49,
+        "hold"
+      ],
+      [
+        30,
+        "hold"
+      ],
+      [
+        10,
+        "cancel"
+      ],
+      [
+        19,
+        "hold"
+      ],
+      [
+        42,
+        "cancel"
+      ],
+      [
+        42,
+        "hold"
+      ],
+      [
+        8,
+        "forward"
+      ],
+      [
+        30,
+        "reverse"
+      ],
+      [
+        17,
+        "reverse"
+      ],
+      [
+        7,
+        "hold"
+      ],
+      [
+        9,
+        "reverse"
+      ],
+      [
+        4,
+        "hold"
+      ],
+      [
+        33,
+        "hold"
+      ],
+      [
+        38,
+        "forward"
+      ],
+      [
+        7,
+        "reverse"
+      ],
+      [
+        14,
+        "cancel"
+      ],
+      [
+        35,
+        "hold"
+      ],
+      [
+        34,
+        "forward"
+      ],
+      [
+        48,
+        "reverse"
+      ],
+      [
+        0,
+        "reverse"
+      ],
+      [
+        18,
+        "cancel"
+      ],
+      [
+        43,
+        "forward"
+      ],
+      [
+        9,
+        "hold"
+      ],
+      [
+        11,
+        "hold"
+      ],
+      [
+        23,
+        "hold"
+      ],
+      [
+        25,
+        "forward"
+      ],
+      [
+        36,
+        "cancel"
+      ],
+      [
+        29,
+        "hold"
+      ],
+      [
+        14,
+        "forward"
+      ],
+      [
+        2,
+        "reverse"
+      ],
+      [
+        28,
+        "forward"
+      ],
+      [
+        24,
+        "reverse"
+      ],
+      [
+        38,
+        "cancel"
+      ],
+      [
+        20,
+        "cancel"
+      ],
+      [
+        28,
+        "reverse"
+      ],
+      [
+        46,
+        "cancel"
+      ],
+      [
+        12,
+        "cancel"
+      ],
+      [
+        10,
+        "forward"
+      ],
+      [
+        14,
+        "reverse"
+      ],
+      [
+        1,
+        "forward"
+      ],
+      [
+        3,
+        "forward"
+      ],
+      [
+        39,
+        "hold"
+      ],
+      [
+        45,
+        "hold"
+      ],
+      [
+        36,
+        "reverse"
+      ],
+      [
+        5,
+        "hold"
+      ],
+      [
+        6,
+        "reverse"
+      ],
+      [
+        49,
+        "reverse"
+      ],
+      [
+        31,
+        "forward"
+      ],
+      [
+        17,
+        "cancel"
+      ],
+      [
+        27,
+        "cancel"
+      ],
+      [
+        32,
+        "reverse"
+      ],
+      [
+        21,
+        "hold"
+      ],
+      [
+        13,
+        "cancel"
+      ],
+      [
+        5,
+        "cancel"
+      ],
+      [
+        39,
+        "forward"
+      ],
+      [
+        1,
+        "cancel"
+      ],
+      [
+        48,
+        "cancel"
+      ],
+      [
+        0,
+        "cancel"
+      ],
+      [
+        15,
+        "hold"
+      ],
+      [
+        11,
+        "forward"
+      ],
+      [
+        39,
+        "reverse"
+      ],
+      [
+        16,
+        "forward"
+      ],
+      [
+        18,
+        "forward"
+      ],
+      [
+        19,
+        "reverse"
+      ],
+      [
+        9,
+        "forward"
+      ],
+      [
+        7,
+        "forward"
+      ],
+      [
+        24,
+        "hold"
+      ],
+      [
+        13,
+        "reverse"
+      ],
+      [
+        38,
+        "hold"
+      ],
+      [
+        47,
+        "reverse"
+      ],
+      [
+        40,
+        "forward"
+      ],
+      [
+        20,
+        "hold"
+      ],
+      [
+        35,
+        "reverse"
+      ],
+      [
+        25,
+        "cancel"
+      ],
+      [
+        11,
+        "reverse"
+      ],
+      [
+        3,
+        "hold"
+      ],
+      [
+        10,
+        "hold"
+      ],
+      [
+        14,
+        "hold"
+      ],
+      [
+        34,
+        "reverse"
+      ],
+      [
+        2,
+        "cancel"
+      ],
+      [
+        45,
+        "reverse"
+      ],
+      [
+        45,
+        "cancel"
+      ],
+      [
+        49,
+        "forward"
+      ],
+      [
+        37,
+        "forward"
+      ],
+      [
+        41,
+        "cancel"
+      ],
+      [
+        6,
+        "forward"
+      ],
+      [
+        37,
+        "cancel"
+      ],
+      [
+        26,
+        "hold"
+      ],
+      [
+        48,
+        "forward"
+      ],
+      [
+        34,
+        "hold"
+      ],
+      [
+        26,
+        "reverse"
+      ],
+      [
+        3,
+        "reverse"
+      ],
+      [
+        21,
+        "cancel"
+      ],
+      [
+        38,
+        "reverse"
+      ],
+      [
+        24,
+        "forward"
+      ],
+      [
+        2,
+        "forward"
+      ],
+      [
+        10,
+        "reverse"
+      ],
+      [
+        32,
+        "cancel"
+      ],
+      [
+        5,
+        "reverse"
+      ],
+      [
+        4,
+        "forward"
+      ],
+      [
+        28,
+        "hold"
+      ],
+      [
+        43,
+        "hold"
+      ],
+      [
+        47,
+        "forward"
+      ],
+      [
+        22,
+        "reverse"
+      ],
+      [
+        44,
+        "cancel"
+      ],
+      [
+        8,
+        "hold"
+      ],
+      [
+        32,
+        "forward"
+      ],
+      [
+        40,
+        "cancel"
+      ],
+      [
+        35,
+        "forward"
+      ],
+      [
+        16,
+        "reverse"
+      ],
+      [
+        23,
+        "cancel"
+      ],
+      [
+        23,
+        "reverse"
+      ],
+      [
+        6,
+        "hold"
+      ],
+      [
+        9,
+        "cancel"
+      ],
+      [
+        43,
+        "reverse"
+      ],
+      [
+        29,
+        "reverse"
+      ],
+      [
+        40,
+        "reverse"
+      ],
+      [
+        42,
+        "forward"
+      ],
+      [
+        33,
+        "cancel"
+      ],
+      [
+        34,
+        "cancel"
+      ],
+      [
+        31,
+        "reverse"
+      ],
+      [
+        45,
+        "forward"
+      ],
+      [
+        16,
+        "cancel"
+      ],
+      [
+        17,
+        "hold"
+      ],
+      [
+        12,
+        "forward"
+      ],
+      [
+        30,
+        "forward"
+      ],
+      [
+        15,
+        "forward"
+      ],
+      [
+        47,
+        "cancel"
+      ],
+      [
+        15,
+        "reverse"
+      ],
+      [
+        20,
+        "reverse"
+      ],
+      [
+        23,
+        "forward"
+      ],
+      [
+        17,
+        "forward"
+      ],
+      [
+        48,
+        "hold"
+      ],
+      [
+        0,
+        "forward"
+      ],
+      [
+        36,
+        "hold"
+      ],
+      [
+        13,
+        "forward"
+      ],
+      [
+        42,
+        "reverse"
+      ],
+      [
+        29,
+        "forward"
+      ],
+      [
+        26,
+        "forward"
+      ],
+      [
+        44,
+        "reverse"
+      ],
+      [
+        32,
+        "hold"
+      ],
+      [
+        22,
+        "cancel"
+      ],
+      [
+        39,
+        "cancel"
+      ],
+      [
+        21,
+        "forward"
+      ]
+    ]
+  }
+}

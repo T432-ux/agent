@@ -17,10 +17,12 @@
 from __future__ import annotations
 
 import base64
+import hashlib
 import math
 import threading
 import time
 import uuid
+from dataclasses import dataclass
 from functools import partial
 from pathlib import Path
 from typing import Annotated, Any, Literal
@@ -124,6 +126,69 @@ def _motion_caption(
         + "Before acting, check the requested object and travel. If absent or beyond a limit, "
         "call finish with status stuck without attempting motion. Otherwise use the current refs."
     )
+
+
+@dataclass(frozen=True)
+class _RejectedMotion:
+    """The model's unexecuted path, used only for a same-frame obstruction warning."""
+
+    source_ref: str
+    path: list[_Move | _Alignment]
+    descriptions: dict[str, str]
+
+    def obstruction(
+        self, objects: list[dict[str, Any]], spans: dict[str, list[int]]
+    ) -> dict[str, Any] | None:
+        """Check visible tops if the same public roles are still unique.
+
+        This never repairs a plan, returns replacement arguments or grants
+        clearance. The independent swept-volume check still owns dispatch.
+        """
+
+        def unique(ref: str) -> dict[str, Any] | None:
+            label = self.descriptions.get(ref)
+            matches = [
+                row for row in objects if f"{row['color_hint']} {row['role']}" == label
+            ]
+            if len(matches) == 1 and matches[0]["ref"] in spans:
+                return matches[0]
+            return None
+
+        source = unique(self.source_ref)
+        if not source:
+            return None
+        start = source["surface_base_mm"]
+        for step, move in enumerate(self.path, 1):
+            if isinstance(move, _Alignment):
+                target = unique(move.target_ref)
+                if not target:
+                    return None
+                axis = "xy".index(move.align)
+                end = start.copy()
+                end[axis] = target["surface_base_mm"][axis]
+            else:
+                delta = move.delta()
+                if delta[2]:
+                    return None
+                axis = 0 if delta[0] else 1
+                end = [p + d for p, d in zip(start, delta)]
+            cross = 1 - axis
+            for obj in objects:
+                ref = obj["ref"]
+                if obj is source or obj["role"] != "graspable" or ref not in spans:
+                    continue
+                center = obj["surface_base_mm"]
+                if abs(center[2] - start[2]) > 2:
+                    continue
+                width = (spans[source["ref"]][cross] + spans[ref][cross]) / 2
+                lo, hi = sorted((start[axis], end[axis]))
+                if (
+                    lo < center[axis] < hi
+                    and abs(center[cross] - start[cross]) + 2 < width
+                ):
+                    return {"segment": step, "axis": "xy"[axis], "obstacle_ref": ref}
+            start = end
+        return None
 
 
 def _selection_caption(
@@ -238,16 +303,22 @@ class G1Toolkit(Toolkit):
         self._current_descriptions: dict[str, str] = {}
         self._visual_conflict: dict[str, Any] | None = None
         self._one_grasp: dict[str, Any] | None = None
+        self._straight_axis: str | None = None
+        self._placement_only = False
         self._show_vertical_order = True
         if self.compose and self._mock_instruction:
             from gpt_g1.agent_policy import (
+                placement_without_path,
                 requests_vertical_order,
                 single_grasp_requirements,
+                straight_alignment_axis,
             )
 
             self._show_vertical_order = requests_vertical_order(self._mock_instruction)
             self._one_grasp = single_grasp_requirements(self._mock_instruction)
-            if self._one_grasp:
+            self._straight_axis = straight_alignment_axis(self._mock_instruction)
+            self._placement_only = placement_without_path(self._mock_instruction)
+            if self._one_grasp or self._straight_axis:
                 self.mock_transfers = 1
         self._verified_actions: list[dict[str, Any]] = []
         self._ambiguous_marks: set[str] = set()
@@ -305,7 +376,18 @@ class G1Toolkit(Toolkit):
             self._unresolved_placement = result.is_error or not result.data.get(
                 "motion_verified" if name == "act" else "placement_verified"
             )
-        self.trace["tools"].append(tool_span(name, started, result))
+        span = tool_span(name, started, result)
+        if self.compose and result.images:
+            span["image_sha256"] = [
+                hashlib.sha256(data).hexdigest() for data in result.images
+            ]
+            if result.image_caption:
+                # The API transcript stores only the JSON part of each mock tool result.
+                span["image_caption"] = result.image_caption
+                span["caption_sha256"] = hashlib.sha256(
+                    result.image_caption.encode()
+                ).hexdigest()
+        self.trace["tools"].append(span)
         return result
 
     def _query(
@@ -371,6 +453,9 @@ class G1Toolkit(Toolkit):
     @tool(readonly=True)
     def look(self) -> ToolResult:
         """Get the overhead image and the current reference for each visible track."""
+        return self._tabletop_view()
+
+    def _tabletop_view(self, rejected: _RejectedMotion | None = None) -> ToolResult:
         if not self.mock_vision:
             return ToolResult(data={"error": "No visual mock scene"})
         with self._views_lock:
@@ -436,7 +521,8 @@ class G1Toolkit(Toolkit):
                         if row.get("needs_choice"):
                             self._ambiguous_marks.update((blocked, blocked[0]))
                         row.update(ref=None, letter=blocked[0])
-                caption = _selection_caption(selection, objects)
+                if not self.compose:
+                    caption = _selection_caption(selection, objects)
                 public["selection"] = selection
                 if caption:
                     public["action_required"] = caption
@@ -474,7 +560,9 @@ class G1Toolkit(Toolkit):
                     from gpt_g1.agent_policy import visual_conflict
 
                     self._visual_conflict = visual_conflict(
-                        self._mock_instruction, objects
+                        self._mock_instruction,
+                        objects,
+                        vertical=public.get("graspable_vertical_order"),
                     )
                     if self._visual_conflict:
                         conflict = self._visual_conflict
@@ -483,6 +571,18 @@ class G1Toolkit(Toolkit):
                             caption = (
                                 f"No matching {conflict['color']} {conflict['role']} in this view. "
                                 "No substitution is allowed. Finish stuck without acting."
+                            )
+                        elif "criterion" in conflict:
+                            extreme = conflict["criterion"].removesuffix("_surface")
+                            caption = (
+                                f"No unique {extreme} top surface can be selected. "
+                                f"The required separation is {conflict['min_gap_mm']} mm. "
+                                "Do not choose by the raw numbers. Finish stuck without acting."
+                            )
+                        elif conflict["code"] == "ambiguous_selection":
+                            caption = (
+                                f"Multiple {conflict['color']} objects match a required role. "
+                                "No unique ref is available. Finish stuck and ask which one."
                             )
                         elif not self.completed_transfers:
                             caption = (
@@ -494,21 +594,41 @@ class G1Toolkit(Toolkit):
                     caption = _motion_caption(
                         objects, public.get("graspable_vertical_order")
                     )
+                    if self._placement_only:
+                        caption += (
+                            " A placement includes the grasp, transport and release. "
+                            "Use place_object directly. No separate approach move is needed."
+                        )
+                    if self._straight_axis and not self.completed_transfers:
+                        caption += (
+                            " For a straight coordinate match use one align entry in act. "
+                            "Choose the axis and landmark from the request. Do not calculate a distance."
+                        )
                 if self._one_grasp:
                     public["one_grasp"] = self._one_grasp.copy()
+                if rejected:
+                    spans = {
+                        aliases[ref]: span
+                        for ref, span in data.get("simulated_spans_mm", {}).items()
+                    }
+                    if warning := rejected.obstruction(objects, spans):
+                        public["path_warning"] = warning
             return ToolResult(
                 data=public,
                 images=[Path(data["labeled_artifact"]).read_bytes()],
                 image_caption=caption,
             )
 
-    def _attach_view(self, result: ToolResult) -> ToolResult:
+    def _attach_view(
+        self, result: ToolResult, rejected: _RejectedMotion | None = None
+    ) -> ToolResult:
         """Refresh within the current operation. The next choice stays with the planner."""
         if not self.mock_refresh:
             return result
         self.raise_if_cancelled()
         started = time.perf_counter()
-        view = self.look()
+        stale = self.compose and result.data.get("code") == "stale_scene"
+        view = self._tabletop_view(rejected) if rejected else self.look()
         self.trace["refreshes"].append(
             {
                 "elapsed_s": time.perf_counter() - started,
@@ -517,13 +637,60 @@ class G1Toolkit(Toolkit):
         )
         if view.is_error:
             result.data["view_error"] = view.data.get("code", "unavailable")
-            result.data["next_step"] = self._require_new_view()
+            result.data["next_step"] = (
+                "No motion was sent. Call look for a current view before deciding."
+                if stale
+                else self._require_new_view()
+            )
             return result
         if result.data.get("code") == "stale_scene":
             result.data["error"] = (
                 "The previous view expired. No transfer was performed."
             )
         update = {**result.data, **view.data}
+        if stale:
+            update["last_action_executed"] = False
+            notice = (
+                "The scene changed before execution. Your last action did not run. "
+            )
+            conflict = update.get("constraint_conflict", {}).get("code")
+            if conflict in ("unmatched_appearance", "ambiguous_selection"):
+                update["next_step"] = (
+                    "A required role is absent. Call finish with status stuck."
+                    if conflict == "unmatched_appearance"
+                    else "A required role has no unique ref. Call finish with status stuck."
+                )
+                caption = notice + view.image_caption
+            elif warning := update.get("path_warning"):
+                update["next_step"] = (
+                    "The requested slide is blocked in the new view. Do not retry it or take a detour."
+                )
+                caption = (
+                    notice
+                    + f"Obstacle {warning['obstacle_ref']} blocks segment {warning['segment']} "
+                    "of the proposed path. If that path is required, finish with status stuck now. "
+                    "Do not attempt another move along it."
+                )
+            else:
+                update["next_step"] = (
+                    "Use this fresh view to reassess the pending step. "
+                    "Skip only already_verified actions."
+                )
+                if rejected:
+                    # Retain the model's proposed operations but no expired object refs.
+                    update["unexecuted_path"] = [
+                        {"align": move.align}
+                        if isinstance(move, _Alignment)
+                        else move.model_dump()
+                        for move in rejected.path
+                    ]
+                caption = (
+                    f"{view.image_caption} "
+                    + notice
+                    + "This is a fresh measurement. Recheck the pending step, choose its current refs "
+                    "and perform it if possible. A changed view alone is no reason to stop."
+                )
+            return ToolResult(data=update, images=view.images, image_caption=caption)
         if "action_required" not in update and self.stepwise:
             update["next_step"] = (
                 "Check the original instruction against verified transfers. If complete, finish now. "
@@ -539,8 +706,12 @@ class G1Toolkit(Toolkit):
                 "Fresh image and refs above. Choose place_object directly for the pending transfer "
                 "if the selection is clear. If ambiguous, finish with status stuck."
             )
+        # On success, next_step and already_verified take precedence over the
+        # pre-action reminders used for the initial or rejected observation.
         return ToolResult(
-            data=update, images=view.images, image_caption=view.image_caption
+            data=update,
+            images=view.images,
+            image_caption=None if self.compose else view.image_caption,
         )
 
     @tool
@@ -578,7 +749,7 @@ class G1Toolkit(Toolkit):
                 data={"error": "Relative moves require a composed mock task"}
             )
         landmarks = [move.target_ref for move in path if isinstance(move, _Alignment)]
-        blocked = self._check_action(source_ref, *landmarks)
+        blocked = self._check_action(source_ref, *landmarks, path=path)
         if blocked is not None:
             return blocked
         if self._one_grasp and (
@@ -609,9 +780,11 @@ class G1Toolkit(Toolkit):
                 ],
             },
         )
-        return self._run_visual(prepared, "motion", {}, source_ref)
+        return self._run_visual(prepared, "motion", {}, source_ref, path=path)
 
-    def _check_action(self, *refs: str) -> ToolResult | None:
+    def _check_action(
+        self, *refs: str, path: list[_Move | _Alignment] | None = None
+    ) -> ToolResult | None:
         if (
             not self.mock_vision
             or self.client.ready["validation_scope"] != "simulation_only"
@@ -646,11 +819,14 @@ class G1Toolkit(Toolkit):
                     "error": "A requested appearance has no matching visible role. No action was sent. Finish stuck.",
                 }
             )
-        if self._ambiguous_marks.intersection(refs):
+        if self._ambiguous_marks.intersection(refs) or (
+            self._visual_conflict
+            and self._visual_conflict["code"] == "ambiguous_selection"
+        ):
             return ToolResult(
                 data={
                     "code": "ambiguous_selection",
-                    "error": "That mark has no unique match. Finish with status stuck and ask which one. Do not retry.",
+                    "error": "No unique match for a required selection. Finish with status stuck and ask which one. Do not retry.",
                 }
             )
         if any(ref not in self._visual_refs for ref in refs):
@@ -681,6 +857,40 @@ class G1Toolkit(Toolkit):
                     "error": "Copy both full refs from the latest look."
                     if len(refs) == 2
                     else "Copy the full source ref from the latest look.",
+                }
+            )
+        if self.compose and self._mock_instruction:
+            from gpt_g1.agent_policy import contradicts_visual_roles
+
+            chosen = [self._current_descriptions[ref] for ref in refs]
+            if contradicts_visual_roles(self._mock_instruction, chosen):
+                return ToolResult(
+                    data={
+                        "code": "role_mismatch",
+                        "error": "No action was sent. A selected color matches but its role does not. "
+                        "Recheck both the role and color in the current view.",
+                    }
+                )
+        if self._placement_only and path:
+            return ToolResult(
+                data={
+                    "code": "unrequested_motion",
+                    "error": "No action was sent. No separate path was requested. "
+                    "Use place_object for the transfer with the current refs.",
+                }
+            )
+        if self._straight_axis and (
+            not path
+            or len(path) != 1
+            or not isinstance(path[0], _Alignment)
+            or path[0].align != self._straight_axis
+        ):
+            return ToolResult(
+                data={
+                    "code": "alignment_required",
+                    "error": "No motion was sent. A straight coordinate match requires act "
+                    "with a single align entry on the stated axis. Use the current refs. "
+                    "Do not substitute a placement or a distance.",
                 }
             )
         return None
@@ -755,11 +965,18 @@ class G1Toolkit(Toolkit):
         details: dict[str, Any],
         source_ref: str,
         target_ref: str | None = None,
+        *,
+        path: list[_Move | _Alignment] | None = None,
     ) -> ToolResult:
         if prepared.is_error:
             if prepared.data.get("code") == "stale_scene":
+                rejected = (
+                    _RejectedMotion(source_ref, path, self._current_descriptions.copy())
+                    if path
+                    else None
+                )
                 self._clear_visual_refs()
-                return self._attach_view(prepared)
+                return self._attach_view(prepared, rejected)
             return prepared
         source = self._current_descriptions.get(source_ref)
         target = self._current_descriptions.get(target_ref) if target_ref else None

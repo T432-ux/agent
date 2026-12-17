@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent-RUA · 桌面操作</title>
+  <link rel="stylesheet" href="/panel.css">
+  <script src="/panel.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><path d="M5 22V8l13-6 13 6v14L18 34 5 22M5 8l13 7 13-7M18 15v19M6 22l6-4m18 4-6-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Agent-RUA<span>桌面操作</span></div>
+    <div class="live"><i></i><span id="connection">连接中</span><b>仅仿真</b></div>
+  </header>
+  <main>
+    <section class="viewer">
+      <div class="title"><h1>工作台</h1><div class="telemetry"><span id="hz">— Hz</span><span id="sequence">帧 —</span></div></div>
+      <div class="views">
+        <figure class="primary"><img id="overhead" alt="彩色物体与托盘的俯视图" width="480" height="360"><canvas id="markers" width="480" height="360"></canvas><figcaption>俯视 · RGB-D</figcaption></figure>
+        <div class="side">
+          <figure><img id="front" alt="机械夹爪和工作台侧前方视野" width="480" height="360"><figcaption>侧前方</figcaption></figure>
+          <figure><img id="wrist" alt="从夹爪腕部向下的相机画面" width="480" height="360"><figcaption>腕部</figcaption></figure>
+        </div>
+      </div>
+      <div class="readout">
+        <span class="step" id="phase">准备</span>
+        <label><input id="show" type="checkbox" checked>显示引用</label>
+        <span id="model">手动</span>
+        <span id="turn">推理 —</span>
+        <span id="generation">指令 —</span>
+      </div>
+      <form id="language">
+        <label for="words">语言指令</label>
+        <div><input id="words" maxlength="320" placeholder="例如，把橙色物块放进紫色托盘" autocomplete="off"><button type="submit" id="send">发送</button></div>
+        <small id="help">执行中可改口，夹起后可更换托盘。停止键独立于模型。</small>
+      </form>
+    </section>
+    <aside>
+      <div class="title"><h2>末端控制</h2><button id="reset" data-key="reset">重置场景</button></div>
+      <div class="stride"><label><input id="fine" type="checkbox">微调</label><span id="stride">每步 15 mm 或 5°</span></div>
+      <div id="controls"></div>
+      <div class="jaw"><span>夹爪净开口</span><strong id="gap">—</strong></div>
+      <div class="pair"><button data-key="open">张开</button><button data-key="close">闭合</button></div>
+      <button class="stop" data-key="stop"><i></i>停止<span>Esc</span></button>
+      <p id="notice" role="status">手动按键优先，停止后需重置场景。</p>
+    </aside>
+    <section id="history">
+      <div class="title"><h2>执行记录</h2><span id="ack">最近输入 —</span></div>
+      <ol id="events"><li>等候操作</li></ol>
+    </section>
+  </main>
+</body>
+</html>

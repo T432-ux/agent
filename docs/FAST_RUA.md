@@ -2,6 +2,8 @@
 
 Agent 可以在一个会话中取图、测量多个角色、换帧复核，再决定是否使用已注册的抓放技能。只需查询空间关系时，可以停在测量结果这一步。
 
+**5090 当前进度**　[接手说明](agent-rua/HANDOFF_5090.md#本机进展)汇总第三阶段的[外部变化与恢复](agent-rua/stage3_5090/RESULTS.md)和第四阶段的[LIBERO 迁移](agent-rua/transfer/RESULTS.md)、[流式控制对照](agent-rua/stream/RESULTS.md)、[实拍腕部反馈](agent-rua/wrist/REPRODUCE.md)。需要试用六轴按键、夹爪、执行中改口时，见[本机模拟控制台](agent-rua/stream/CONSOLE.md)。下文保留原有 G1 工具和历史测评入口。
+
 第二阶段已在合成桌面上实测本地视觉语言模型。先看[同模型对照与失败分析](../runs/g1_visual_agent_20261213/RESULTS.md)，再看[如何运行多步任务](#模拟桌面上的多步任务)。下方原有的脚本回放和合成帧测量单独统计。
 
 第三阶段把有序位移、视觉对齐和搬放放进同一个决策循环。可查看[原版同机对照与新布局首测](../runs/g1_baseline_20261214/RESULTS.md)、[46 条回归](../runs/g1_baseline_20261214/latest.html)、[三物体深度首测](../runs/g1_baseline_20261214/triple.html)和[新布局首测的失误](../runs/g1_baseline_20261214/transfer.html)。这些离线报告可按任务类型和失败情况筛选，各组的样本量见图中的 n。
@@ -9,6 +11,8 @@ Agent 可以在一个会话中取图、测量多个角色、换帧复核，再�
 [打开第一阶段离线评估报告](../runs/harness_offline_20261212/harness-report.html)。可切换 11 项指标和 P50 / P95，展开每个条件查看工具用时、失败原因和执行证据。报告只嵌入汇总数据，无外部脚本或网络请求。
 
 [测试记录与缺失样本清单](../runs/harness_offline_20261212/VALIDATION.md)列出了验证环境、回归结果、正式实验数据及未能复跑的历史场景。
+
+第四阶段的[实测进度](agent-rua/PROGRESS.md)汇总了三种部署的自主选工具结果、双臂仿真、视觉与语音反馈。可查看[一次先放错目标再自主纠错的双视角回放](agent-rua/unified/inspector/revisit/example/recovery.mp4)。
 
 ## 与 Fast-RUA 的对应关系
 

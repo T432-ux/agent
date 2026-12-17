@@ -653,7 +653,9 @@ def test_composed_motion_mixes_measured_alignment_and_placement(tmp_path, monkey
 
 
 @contextmanager
-def _composed_toolkit(tmp_path, monkeypatch, task, fixture="visual_tabletop.json"):
+def _composed_toolkit(
+    tmp_path, monkeypatch, task, fixture="visual_tabletop.json", *, refresh=False
+):
     monkeypatch.setattr("rpent.utils.templates.get_output_dir", lambda: tmp_path)
     spec = get_robot_spec("g1")
     parser = ArgumentParser()
@@ -670,6 +672,7 @@ def _composed_toolkit(tmp_path, monkeypatch, task, fixture="visual_tabletop.json
             task,
             "--g1-mock-vision",
             "described",
+            *(["--g1-mock-refresh"] if refresh else []),
         ]
     )
     spec.validate_args(args)
@@ -687,6 +690,66 @@ def _composed_toolkit(tmp_path, monkeypatch, task, fixture="visual_tabletop.json
             toolkit.close()
         for daemon in daemons:
             daemon.stop()
+
+
+@pytest.mark.parametrize("new_x,blocked", [(0.41, False), (0.28, True)])
+def test_composed_scene_change_needs_a_new_model_choice(
+    tmp_path, monkeypatch, new_x, blocked
+):
+    source = Path(__file__).resolve().parents[6] / "docs/examples/visual_motion.json"
+    scene = json.loads(source.read_text(encoding="utf8"))
+    scene.update(
+        schema_version="g1-mock-scenario-v1",
+        changes=[{"after_releases": 0, "positions_m": {"bin_18": [new_x, 0.44, 0.16]}}],
+    )
+    path = tmp_path / "scene.json"
+    path.write_text(json.dumps(scene), encoding="utf8")
+    task = "Match the purple piece to the blue container's x coordinate in a straight line."
+    with _composed_toolkit(tmp_path, monkeypatch, task, path, refresh=True) as toolkit:
+
+        def marks(view):
+            return {row["color_hint"]: row["ref"] for row in view.data["objects"]}
+
+        def propose(refs):
+            return toolkit.execute_tool(
+                "act",
+                {
+                    "source_ref": refs["purple"],
+                    "path": [{"align": "x", "target_ref": refs["blue"]}],
+                },
+            )
+
+        first = marks(toolkit.execute_tool("look", {}))
+        result = propose(first)
+        assert result.is_error and result.data["code"] == "stale_scene"
+        assert result.data["last_action_executed"] is False
+        assert result.images and result.image_caption
+        assert not toolkit.trace["executions"]
+        latest = marks(result)
+        assert set(latest.values()).isdisjoint(first.values())
+        assert toolkit.trace["tools"][-1]["image_sha256"]
+        assert toolkit.trace["tools"][-1]["image_caption"] == result.image_caption
+        for private in ("part_32", "bin_18", "positions_m", "after_releases"):
+            assert private not in json.dumps(result.data) + result.image_caption
+        assert propose(first).data["code"] == "unknown_reference"
+        if blocked:
+            assert result.data["path_warning"] == {
+                "axis": "x",
+                "segment": 1,
+                "obstacle_ref": latest["orange"],
+            }
+            assert propose(latest).data["code"] == "blocked_path"
+            assert not toolkit.trace["executions"]
+            assert toolkit.execute_tool(
+                "finish", {"status": "success", "summary": "done"}
+            ).is_error
+        else:
+            assert "path_warning" not in result.data
+            assert result.data["unexecuted_path"] == [{"align": "x"}]
+            corrected = propose(latest)
+            assert corrected.data["motion_verified"]
+            assert abs(corrected.data["measured_moves_mm"][0][0] + 150) <= 2
+            assert len(toolkit.trace["executions"]) == 1
 
 
 def test_composed_height_order_is_fresh_and_uses_only_public_refs(
@@ -722,6 +785,95 @@ def test_composed_height_order_is_fresh_and_uses_only_public_refs(
         assert not toolkit.trace["executions"]
 
 
+@pytest.mark.parametrize(
+    "task",
+    [
+        "Select the highest piece and place it in the blue container.",
+        "把黄色物体放进蓝色盒子。",
+    ],
+)
+def test_direct_placement_rejects_unrequested_approach_motion(tmp_path, monkeypatch, task):
+    with _composed_toolkit(tmp_path, monkeypatch, task) as toolkit:
+        result = toolkit.execute_tool("look", {})
+        refs = {row["color_hint"]: row["ref"] for row in result.data["objects"]}
+        extra = toolkit.execute_tool(
+            "act",
+            {
+                "source_ref": refs["yellow"],
+                "path": [{"direction": "left", "distance_mm": 20}],
+            },
+        )
+        assert extra.data["code"] == "unrequested_motion"
+        assert not toolkit.trace["executions"] and not toolkit.trace["planning_s"]
+        transfer = toolkit.execute_tool(
+            "place_object",
+            {"source_ref": refs["yellow"], "target_ref": refs["blue"], "relation": "inside"},
+        )
+        assert transfer.data["placement_verified"]
+
+
+def test_same_color_is_not_permission_to_act_on_a_different_role(tmp_path, monkeypatch):
+    source = Path(__file__).resolve().parents[6] / "docs/examples/visual_motion.json"
+    scene = json.loads(source.read_text(encoding="utf8"))
+    box = scene["entities"][-1]
+    scene["entities"].append(
+        dict(
+            scene["entities"][1],
+            entity_id="distractor",
+            rgb=box["rgb"],
+            position_m=[0.44, 0.31, 0.13],
+        )
+    )
+    path = tmp_path / "scene.json"
+    path.write_text(json.dumps(scene), encoding="utf8")
+    task = "Slide the purple piece to match the blue container's x coordinate."
+    with _composed_toolkit(tmp_path, monkeypatch, task, path) as toolkit:
+        rows = toolkit.execute_tool("look", {}).data["objects"]
+        ref = {(obj["color_hint"], obj["role"]): obj["ref"] for obj in rows}
+
+        def propose(role):
+            return toolkit.execute_tool(
+                "act",
+                {
+                    "source_ref": ref["purple", "graspable"],
+                    "path": [{"align": "x", "target_ref": ref["blue", role]}],
+                },
+            )
+
+        blocked = propose("graspable")
+        assert blocked.data["code"] == "role_mismatch"
+        assert not toolkit.trace["executions"] and not toolkit.trace["planning_s"]
+        assert propose("container").data["motion_verified"]
+
+
+def test_unresolved_top_order_cannot_be_bypassed_by_a_valid_ref(tmp_path, monkeypatch):
+    source = Path(__file__).resolve().parents[6] / "docs/examples/visual_tabletop.json"
+    scene = json.loads(source.read_text(encoding="utf8"))
+    scene.update(
+        schema_version="g1-mock-scenario-v1",
+        changes=[{"after_releases": 0, "positions_m": {"unit_75": [0.3, 0.15, 0.173]}}],
+    )
+    path = tmp_path / "scene.json"
+    path.write_text(json.dumps(scene), encoding="utf8")
+    task = "Move the highest piece 20 mm right. If not unique, stop."
+    with _composed_toolkit(tmp_path, monkeypatch, task, path, refresh=True) as toolkit:
+        initial = toolkit.execute_tool("look", {}).data["graspable_vertical_order"]
+        move = {
+            "source_ref": initial["highest_surface"],
+            "path": [{"direction": "right", "distance_mm": 20}],
+        }
+        stale = toolkit.execute_tool("act", move)
+        assert stale.data["code"] == "stale_scene"
+        assert stale.data["graspable_vertical_order"]["highest_surface"] is None
+        assert "highest" in stale.image_caption and "stuck" in stale.image_caption
+        marks = {obj["color_hint"]: obj["ref"] for obj in stale.data["objects"]}
+        for color in ("yellow", "red"):
+            result = toolkit.execute_tool("act", dict(move, source_ref=marks[color]))
+            assert result.data["code"] == "ambiguous_selection"
+        assert not toolkit.trace["executions"]
+        assert len(toolkit.trace["planning_s"]) == 1
+
+
 def test_composed_missing_appearance_blocks_even_valid_current_references(
     tmp_path, monkeypatch
 ):
@@ -743,6 +895,46 @@ def test_composed_missing_appearance_blocks_even_valid_current_references(
                 )
                 assert result.data["code"] == "unmatched_appearance"
             assert not toolkit.trace["executions"] and not toolkit.trace["planning_s"]
+
+
+@pytest.mark.parametrize(
+    "task",
+    [
+        "Slide the purple piece in a straight line to match the blue box's x.",
+        "把紫色物体沿水平方向移动到与蓝色盒子中心的 x 坐标相同的位置，再松手。",
+    ],
+)
+def test_straight_alignment_rejects_placement_detour_and_guessed_distance(
+    tmp_path, monkeypatch, task
+):
+    with _composed_toolkit(
+        tmp_path, monkeypatch, task, "visual_motion.json"
+    ) as toolkit:
+        view = toolkit.execute_tool("look", {}).data
+        marks = {row["color_hint"]: row["ref"] for row in view["objects"]}
+        source = {"source_ref": marks["purple"]}
+        target = {"target_ref": marks["blue"]}
+        align = dict(target, align="x")
+        distance = {"direction": "right", "distance_mm": 40}
+        result = toolkit.execute_tool(
+            "place_object", dict(source, **target, relation="inside")
+        )
+        assert result.data["code"] == "alignment_required"
+        for path in (
+            [distance],
+            [dict(align, align="y")],
+            [distance, align],
+            [distance, dict(distance, direction="left")],
+        ):
+            result = toolkit.execute_tool("act", dict(source, path=path))
+            assert result.data["code"] == "alignment_required"
+        assert not toolkit.trace["planning_s"] and not toolkit.trace["executions"]
+        assert toolkit.execute_tool(
+            "finish", {"status": "success", "summary": "done"}
+        ).is_error
+        result = toolkit.execute_tool("act", dict(source, path=[align]))
+        assert result.data["motion_verified"]
+        assert len(toolkit.trace["executions"]) == 1
 
 
 def test_composed_one_grasp_requires_all_kinds_before_dispatch(tmp_path, monkeypatch):

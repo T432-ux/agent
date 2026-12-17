@@ -192,8 +192,13 @@ def run(args, root: Path) -> int:
             if scene_path is not None and scene is None:
                 raise AgentError("invalid_scene", "Expected a non-null scene")
             if native_mode == "mock":
-                backend = MockBackend(fault=args.fault, action_delay_s=args.action_delay, scene=scene, vision=vision,
-                                      source_order=orders[0], target_order=orders[1])
+                from .mock_scenario import SCHEMA, ScenarioBackend
+                scenario = isinstance(scene, dict) and scene.get("schema_version") == SCHEMA
+                factory = ScenarioBackend if scenario else MockBackend
+                backend = factory(fault=args.fault, action_delay_s=args.action_delay, scene=scene, vision=vision,
+                                  source_order=orders[0], target_order=orders[1])
+                if scenario:
+                    stack.callback(backend.save_log, directory / "scene_events.json")
             elif native_mode in {"g1-readonly", "g1-control"}:
                 from .g1_backend import G1Backend
                 from .g1_feedback import FeedbackCache

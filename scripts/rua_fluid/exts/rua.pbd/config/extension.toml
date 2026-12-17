@@ -1,0 +1,13 @@
+[core]
+reloadable = false
+
+[package]
+version = "1.0.0"
+title = "Agent-RUA empty fluid argument compatibility"
+description = "Omit two obsolete keyword arguments only when the caller has no value."
+
+[dependencies]
+"omni.physx" = {}
+
+[[python.module]]
+name = "ruapbd"

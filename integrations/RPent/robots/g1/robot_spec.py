@@ -62,8 +62,11 @@ def _system(variables: dict[str, Any]) -> str:
                 "For relative motion call act with every direction in order in a single path per grasp. "
                 "Keep turns and return segments separate. Use lift then lower to change height. "
                 "surface_base_mm is the observed surface in XYZ (right, image top, lift). "
-                'For alignment, use act with path [{"align":"x","target_ref":"<ref>"}] for the same x '
-                'or [{"align":"y","target_ref":"<ref>"}] for the same y. Never guess a distance for alignment. '
+                'To match one coordinate use exactly one entry in act, {"align":"x","target_ref":"<ref>"} '
+                'or {"align":"y","target_ref":"<ref>"}. This moves only that axis. '
+                "Never add or calculate a distance for an alignment. A landmark may be a piece or a box. "
+                "Do not put anything inside it unless asked. Use direction entries only for requested displacements. "
+                "If the required path is blocked, finish stuck. Do not repeat a rejected path or invent a detour. "
                 "guide_max_mm is the maximum allowed distance in each permitted direction. "
                 "If the requested path exceeds a limit, finish stuck immediately. Never shorten it or move first. "
                 "Only use place_object for inside, left_of or right_of. A guided object cannot be lifted. "

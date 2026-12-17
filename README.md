@@ -7,7 +7,17 @@
 | 智元 G1 | [scripts/g1.sh](scripts/g1.sh) | `mock`、`g1-readonly`、`g1-control` | [G1 分步实机控制](docs/G1_DIRECT_CONTROL.md) |
 | 天机 Gento Luna v3 680 | [gento02/scripts/rpent.sh](gento02/scripts/rpent.sh) | `gento-readonly`、`gento-control` | [天机接入与启动](gento02/docs/CONTROL.md) |
 
-> **在 RTX 5090 上继续 Agent-RUA**　当前处于第三阶段，重点是用通用能力完成新组合并根据反馈恢复。先读 [接手说明与第三、四阶段路线](docs/agent-rua/HANDOFF_5090.md)，可在仓库根目录运行 `python -B -S scripts/verify_rua_handoff.py` 重放历史证据。未来任务可从 [Codex 入口](AGENTS.md) 和 [完整研发对话](docs/agent-rua/CONVERSATION.md) 接续。
+## Agent-RUA 在 RTX 5090 上的进展
+
+第三阶段已完成。第四阶段验证机器人能否根据新画面和途中变更的指令，重新选择工具并检查动作结果。当前实验已暂停。可查看[实测进度](docs/agent-rua/PROGRESS.md)、[视频与图片](docs/agent-rua/MEDIA.md)、[接手说明](docs/agent-rua/HANDOFF_5090.md)和[早期研发对话](docs/agent-rua/CONVERSATION.md)。
+
+| 任务 | 示例视频 | 研究说明 |
+| --- | --- | --- |
+| LIBERO 自主纠错 | [放错目标后重新观察](docs/agent-rua/unified/inspector/revisit/example/recovery.mp4) | [复核何时有用](docs/agent-rua/unified/inspector/revisit/RESULTS.md) |
+| RoboDojo 双臂操作 | [遮挡后的恢复](docs/agent-rua/dojo/example/occlusion.mp4) | [同布局反馈对照](docs/agent-rua/dojo/PAIRED.md) |
+| 语音与视觉反馈 | [听到改口时追踪物体](docs/agent-rua/relative/echo/example/order.mp4) | [语音期间的运动顺序](docs/agent-rua/relative/echo/RESULTS.md) |
+
+本次更新包含源码、测试、实验设计、结论和媒体。[同仓库的发布页](https://github.com/T432-ux/agent/releases/tag/agent-rua-5090-media-20261217)提供分组下载的图片与视频，以及可选的[精简运行记录和复核说明](docs/agent-rua/MEDIA.md#精简运行记录)。模型权重与本机运行环境不随仓库分发。
 
 ## 天机 Gento Luna v3 680
 
