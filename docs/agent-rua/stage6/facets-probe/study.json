@@ -1,0 +1,1 @@
+{"setting": {"gpu_layers": 99, "override": false, "unified_memory": "0", "verifier": "bc29072160b6d14da33bdd58a5688caa5a0a64fea410eb9e2dbf6d4fb8f67c90"}, "service_mib": 18158, "memory_mib": {"total": 32607, "used": 18507, "free": 13583}}

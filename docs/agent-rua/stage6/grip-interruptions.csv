@@ -1,0 +1,13 @@
+batch,layout,segment,turn,side,lift,carry,observed,before_top,now_top,opening_error,displacement,width_change,aperture_alert,visual_alert,status,lead_steps,measured_mm,large
+reentry-27b,1,2,0,left,35,43,50,198.0,197.0,0.0,-0.005511,0.0,False,False,steady,6,0.548,False
+reentry-27b,2,4,0,right,37,45,52,214.0,214.0,0.050949,0.0,0.033227,False,False,steady,7,3.836,False
+reentry-27b,3,6,0,left,35,43,58,209.0,209.0,0.0,0.0,-0.005562,False,False,steady,7,1.641,False
+reentry-27b,3,6,1,left,136,144,151,211.0,211.0,0.0,0.0,-0.00552,False,False,steady,6,3.123,False
+reentry-27b,3,6,2,right,218,226,233,206.0,206.0,0.0,0.0,0.027452,False,False,steady,6,1.349,False
+recall-27b,2,4,0,right,37,45,52,231.0,231.0,0.039205,0.0,0.0,False,False,steady,7,18.081,True
+recall-27b,3,6,0,left,35,43,58,209.0,209.0,0.0,0.0,0.0,False,False,steady,7,1.693,False
+recall-27b,3,6,1,left,136,144,151,211.0,211.0,0.0,0.0,-0.005522,False,False,steady,6,3.133,False
+recall-27b,3,6,2,right,218,226,233,205.0,207.0,0.0,0.010988,0.005494,False,False,steady,6,1.697,False
+recall-27b,5,9,0,left,35,43,60,211.0,211.0,0.0,0.0,0.0222,False,False,steady,6,2.55,False
+recall-27b,5,9,1,right,128,136,151,214.0,181.0,0.0,-0.182073,0.226212,False,True,risk,7,5.875,False
+recall-27b,5,9,2,left,229,237,248,200.0,200.0,0.0,0.0,0.0,False,False,steady,7,1.539,False

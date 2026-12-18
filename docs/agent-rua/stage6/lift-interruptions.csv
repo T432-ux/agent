@@ -1,0 +1,13 @@
+batch,layout,segment,turn,side,lift,opening_error,slope,before_lift,after_lift,after_carry,lead_steps,measured_mm,large
+reentry-27b,1,2,0,left,35,0.0,-0.0,False,steady,steady,21,0.548,False
+reentry-27b,2,4,0,right,37,0.050949,-0.0,False,steady,steady,22,3.836,False
+reentry-27b,3,6,0,left,35,0.0,-0.000519,False,steady,steady,30,1.641,False
+reentry-27b,3,6,1,left,136,0.0,-0.015028,False,steady,steady,21,3.123,False
+reentry-27b,3,6,2,right,218,0.0,0.001732,False,steady,steady,21,1.349,False
+recall-27b,2,4,0,right,37,0.039205,0.135906,True,risk,steady,22,18.081,True
+recall-27b,3,6,0,left,35,0.0,-0.0,False,steady,steady,30,1.693,False
+recall-27b,3,6,1,left,136,0.0,-0.014348,False,steady,steady,21,3.133,False
+recall-27b,3,6,2,right,218,0.0,-0.0,False,steady,steady,21,1.697,False
+recall-27b,5,9,0,left,35,0.0,-0.01457,False,steady,steady,31,2.55,False
+recall-27b,5,9,1,right,128,0.0,-0.0,False,steady,review,30,5.875,False
+recall-27b,5,9,2,left,229,0.0,-0.0,False,steady,steady,26,1.539,False

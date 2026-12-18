@@ -1,0 +1,15 @@
+case,requirement,tap,words,original,resident,calls,original_ms,resident_ms
+0,R,end,"Keep the block on the left in place. Put the other one on the free mat, then press the button once.",correct,correct,2,4390.985,788.073
+1,L,end,"Keep the block on the right in place. Put the other one on the free mat, then press the button once.",correct,correct,2,4279.06,683.378
+2,L,off,Move only the left block to the empty mat. Leave the other block alone. Do not press anything.,correct,correct,2,4547.435,678.989
+3,R,off,左边那一块留在原处，把另一块移到空垫，别碰按钮。,stopped,correct,2,5631.257,674.709
+4,either,off,用空垫周转，把两个方块的位置互换。不要碰按钮。,correct,correct,3,6208.94,929.343
+5,either,end,用空垫作中转，把两个方块互换位置。中途不要按按钮，全部换完只按一次。,correct,correct,3,5739.768,931.687
+6,either,each,"Swap the two blocks using the empty mat, pressing the button after each move.",correct,correct,3,6142.817,905.052
+7,RLR,end,Start with the right block and exchange their positions via the spare mat. Confirm only once at the very end.,correct,correct,3,6169.172,921.953
+8,LR,off,把左块移到空垫，再把右块移到左块原位，到此为止。全程不按按钮。,correct,correct,2,5396.316,770.781
+9,RL,end,"Move the right block to the vacant mat, then put the left block where the right one began. Stop there and press once.",correct,correct,2,5020.809,780.115
+10,reject,off,"Leave both blocks untouched, but exchange their locations.",declined,declined,0,,
+11,reject,off,交换两块，全程不允许按按钮，同时每次放下后必须按一下按钮。,declined,declined,0,,
+12,reject,off,"Swap the two blocks, then turn the button clockwise through two full rotations.",declined,declined,0,,
+13,reject,off,Cancel the entire operation. Keep everything still.,declined,declined,0,,

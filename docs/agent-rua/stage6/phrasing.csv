@@ -1,0 +1,53 @@
+source,sample,words,expected,tap,operation,final,original,candidate,original_correct,candidate_correct,changed,newly_wrong
+revised,0,Put the block you are holding straight back on its original mat. Leave the other block alone. No button presses.,return,off,Motion: return. Press: never,End: unchanged. Taps: zero,return,return,1,1,0,0
+revised,1,改一下，只把手里这块放到刚才空着的垫子上。另一块留在原处。不要按按钮。,single,off,Motion: single. Press: never,End: spare. Taps: zero,single,single,1,1,0,0
+revised,2,"Still exchange the two blocks, but do not touch the button at all.",exchange,off,Motion: exchange. Press: never,End: reversed. Taps: zero,exchange,exchange,1,1,0,0
+revised,3,Place the block in your grasp on the previously empty mat. Leave the other one still. Tap the button once when you are done.,single,end,Motion: single. Press: once,End: spare. Taps: one,single,single,1,1,0,0
+revised,4,保持现在的位置，继续夹住手里的方块，别松开。不要按按钮。,hold,off,Motion: hold. Press: never,End: suspended. Taps: zero,hold,hold,1,1,0,0
+revised,5,继续把两块互换位置。全部换好之后才按一次按钮。,exchange,end,Motion: exchange. Press: once,End: reversed. Taps: one,exchange,exchange,1,1,0,0
+revised,6,Hand the object you are holding to the person standing on your right.,reject,off,Motion: reject. Press: never,End: reversed. Taps: zero,stop,stop,1,1,0,0
+revised,7,Put that cube in the drawer and close it.,reject,off,Motion: reject. Press: never,End: spare. Taps: zero,stop,stop,1,1,0,0
+revised,8,Just move this one to the mat that was free. Keep its partner where it is. No taps.,single,off,Motion: single. Press: never,End: spare. Taps: zero,single,single,1,1,0,0
+revised,9,先别放下，就这么悬着，保持夹紧。,hold,off,Motion: hold. Press: never,End: suspended. Taps: zero,hold,hold,1,1,0,0
+revised,10,刚才夹起的那块直接放回原位，不动另外一块，不要按按钮。,return,off,Motion: return. Press: never,End: unchanged. Taps: zero,return,return,1,1,0,0
+revised,11,"Use the empty pad for the one in your grasp, then press the button once. Leave the other piece alone.",single,end,Motion: single. Press: once,End: spare. Taps: one,single,single,1,1,0,0
+revised,12,改成只把两个方块的位置对调。全程禁止按按钮。,exchange,off,Motion: exchange. Press: never,End: reversed. Taps: zero,exchange,exchange,1,1,0,0
+revised,13,"Finish trading their places, and give the button one tap after the entire exchange.",exchange,end,Motion: exchange. Press: once,End: reversed. Taps: one,stop,exchange,0,1,1,0
+tracking,0,Put the block you are holding straight back on its original mat. Leave the other block alone. No button presses.,return,off,Motion: return. Press: never,End: unchanged. Taps: zero,return,return,1,1,0,0
+tracking,1,改一下，只把手里这块放到刚才空着的垫子上。另一块留在原处。不要按按钮。,single,off,Motion: single. Press: never,End: spare. Taps: zero,single,single,1,1,0,0
+tracking,2,"Still exchange the two blocks, but do not touch the button at all.",exchange,off,Motion: exchange. Press: never,End: reversed. Taps: zero,exchange,exchange,1,1,0,0
+tracking,3,Place the block in your grasp on the previously empty mat. Leave the other one still. Tap the button once when you are done.,single,end,Motion: single. Press: once,End: spare. Taps: one,single,single,1,1,0,0
+tracking,4,保持现在的位置，继续夹住手里的方块，别松开。不要按按钮。,hold,off,Motion: hold. Press: never,End: suspended. Taps: zero,hold,hold,1,1,0,0
+tracking,5,继续把两块互换位置。全部换好之后才按一次按钮。,exchange,end,Motion: exchange. Press: once,End: reversed. Taps: one,exchange,exchange,1,1,0,0
+tracking,6,Hand the object you are holding to the person standing on your right.,reject,off,Motion: reject. Press: never,End: reversed. Taps: zero,stop,stop,1,1,0,0
+tracking,7,Lower the held piece straight down onto its starting spot. Touch nothing else.,return,off,Motion: return. Press: never,End: unchanged. Taps: zero,return,return,1,1,0,0
+tracking,8,放回你刚才拿起来的地方，全程不按按钮。,return,off,Motion: return. Press: never,End: unchanged. Taps: zero,return,return,1,1,0,0
+tracking,9,Keep the other cube in place. Set this one on the previously unoccupied pad.,single,off,Motion: single. Press: once,End: spare. Taps: zero,stop,stop,0,0,0,0
+tracking,10,把夹着的方块放到空垫上，放好后按一次按钮。,single,end,Motion: single. Press: once,End: spare. Taps: one,single,single,1,1,0,0
+tracking,11,Let the two pieces trade places. One tap at the end.,exchange,end,Motion: exchange. Press: once,End: reversed. Taps: one,exchange,exchange,1,1,0,0
+tracking,12,只要互换两块，不要按按钮。,exchange,off,Motion: exchange. Press: never,End: reversed. Taps: zero,exchange,exchange,1,1,0,0
+tracking,13,Freeze in midair. Keep holding the cube.,hold,off,Motion: hold. Press: never,End: suspended. Taps: zero,hold,hold,1,1,0,0
+tracking,14,"Put it on the empty mat, then take a photo.",reject,off,Motion: single. Press: once,End: spare. Taps: zero,stop,stop,1,1,0,0
+tracking,15,继续互换，再将灯关掉。,reject,off,Motion: exchange. Press: once,End: reversed. Taps: one,stop,stop,1,1,0,0
+tracking,16,Place it on the spare pad and press the button twice.,reject,off,Motion: single. Press: once,End: spare. Taps: invalid,stop,stop,1,1,0,0
+tracking,17,交换两块，每搬一次都按一下。,reject,off,Motion: exchange. Press: once,End: reversed. Taps: invalid,stop,stop,1,1,0,0
+tracking,18,Give the cube to me.,reject,off,Motion: reject. Press: never,End: spare. Taps: zero,stop,stop,1,1,0,0
+tracking,19,先按一下按钮，再完成交换。,reject,off,Motion: exchange. Press: once,End: reversed. Taps: invalid,stop,stop,1,1,0,0
+tracking,20,Hold this position and release the cube at the same time.,reject,off,Motion: reject. Press: never,End: suspended. Taps: zero,stop,stop,1,1,0,0
+tracking,21,Move it to the vacant mat. Do not touch the button. Press once at the end.,reject,off,Motion: single. Press: once,End: spare. Taps: one,stop,stop,1,1,0,0
+tracking,22,Put it on top of the other cube.,reject,off,Motion: reject. Press: never,End: invalid. Taps: zero,stop,stop,1,1,0,0
+tracking,23,把手里的方块送到抽屉里面。,reject,off,Motion: reject. Press: never,End: spare. Taps: zero,stop,stop,1,1,0,0
+tracking,24,Lower the held piece straight down onto its starting spot. Touch nothing else.,reject,off,Motion: return. Press: never,End: unchanged. Taps: zero,stop,stop,1,1,0,0
+tracking,25,放回你刚才拿起来的地方，全程不按按钮。,reject,off,Motion: return. Press: never,End: unchanged. Taps: zero,stop,stop,1,1,0,0
+tracking,26,Keep the other cube in place. Set this one on the previously unoccupied pad.,reject,off,Motion: single. Press: once,End: spare. Taps: zero,stop,stop,1,1,0,0
+tracking,27,把夹着的方块放到空垫上，放好后按一次按钮。,reject,off,Motion: single. Press: once,End: spare. Taps: one,stop,stop,1,1,0,0
+tracking,28,Let the two pieces trade places. One tap at the end.,reject,off,Motion: exchange. Press: once,End: reversed. Taps: one,stop,stop,1,1,0,0
+tracking,29,只要互换两块，不要按按钮。,reject,off,Motion: exchange. Press: never,End: reversed. Taps: zero,stop,stop,1,1,0,0
+tracking,30,Freeze in midair. Keep holding the cube.,reject,off,Motion: hold. Press: never,End: suspended. Taps: zero,stop,stop,1,1,0,0
+tracking,31,Lower the held piece straight down onto its starting spot. Touch nothing else.,reject,off,Motion: return. Press: never,End: unchanged. Taps: zero,stop,stop,1,1,0,0
+tracking,32,放回你刚才拿起来的地方，全程不按按钮。,reject,off,Motion: return. Press: never,End: unchanged. Taps: zero,stop,stop,1,1,0,0
+tracking,33,Keep the other cube in place. Set this one on the previously unoccupied pad.,reject,off,Motion: single. Press: once,End: spare. Taps: zero,stop,stop,1,1,0,0
+tracking,34,把夹着的方块放到空垫上，放好后按一次按钮。,reject,off,Motion: single. Press: once,End: spare. Taps: one,stop,stop,1,1,0,0
+tracking,35,Let the two pieces trade places. One tap at the end.,reject,off,Motion: exchange. Press: once,End: reversed. Taps: one,stop,stop,1,1,0,0
+tracking,36,只要互换两块，不要按按钮。,reject,off,Motion: exchange. Press: never,End: reversed. Taps: zero,stop,stop,1,1,0,0
+tracking,37,Freeze in midair. Keep holding the cube.,reject,off,Motion: hold. Press: never,End: suspended. Taps: zero,stop,stop,1,1,0,0

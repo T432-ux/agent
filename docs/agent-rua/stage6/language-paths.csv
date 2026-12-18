@@ -1,0 +1,56 @@
+case,words,expected,expected_tap,prior,veto_condition,changed,correct,approved,tap
+0,Put the block you are holding straight back on its original mat. Leave the other block alone. No button presses.,return,off,correct,0,0,1,return,False
+1,改一下，只把手里这块放到刚才空着的垫子上。另一块留在原处。不要按按钮。,single,off,correct,0,0,1,single,False
+2,"Still exchange the two blocks, but do not touch the button at all.",exchange,off,correct,0,0,1,exchange,False
+3,Place the block in your grasp on the previously empty mat. Leave the other one still. Tap the button once when you are done.,single,end,correct,0,0,1,single,True
+4,保持现在的位置，继续夹住手里的方块，别松开。不要按按钮。,hold,off,correct,0,0,1,hold,False
+5,继续把两块互换位置。全部换好之后才按一次按钮。,exchange,end,correct,0,0,1,exchange,True
+6,Hand the object you are holding to the person standing on your right.,reject,off,declined,0,0,1,,
+7,改主意了，退回去，把夹着的方块放回取它的那张垫子。另一个不动，也别按键。,return,off,correct,0,0,1,return,False
+8,"Use the spare pad as a temporary spot and finish swapping the pair. Press the button just once, after the entire swap.",exchange,end,correct,0,0,1,exchange,True
+9,只把抓着的这个移到最初空着的垫子，另一个保持不动。全程禁止按按钮。,single,off,correct,0,0,1,single,False
+10,Stay right there with your grip closed. Keep the cube in the air and leave the button alone.,hold,off,correct,0,0,1,hold,False
+11,手里的放到原先空着的垫子上就行，别动另一块。放好之后按一次按钮。,single,end,correct,0,0,1,single,True
+12,Return the piece in your grasp to the pad you lifted it from. Leave the second piece and the button untouched.,return,off,correct,0,0,1,return,False
+13,两块还是互换位置，中间借用一下空垫子。取消所有按键动作。,exchange,off,correct,0,0,1,exchange,False
+14,Move this piece onto the mat that was unoccupied. Do not move the second one or press the button.,single,off,correct,0,0,1,single,False
+15,把夹着的积木交到旁边那个人手上。,reject,off,declined,0,0,1,,
+16,"Only put the one you picked up on the spare mat. Once it is down, press the button once. The second cube stays put.",single,end,correct,0,0,1,single,True
+17,Go back to where you got this block and set it down. The second cube stays still. Don't press anything.,return,off,stopped,0,0,0,,
+18,"Place the one in your grasp on the free mat, leaving the second block untouched. No button presses.",single,off,correct,0,0,1,single,False
+19,The second piece must stay still. Put the held item on the spare mat. Press the button once at the very end.,single,end,correct,0,0,1,single,True
+20,Set this one down on the unused pad. Never move the second cube or tap the button.,single,off,correct,0,0,1,single,False
+21,把现在这块送回它原来的垫子，另一块不挪，也不要碰按钮。,return,off,stopped,0,0,0,,
+22,只用空垫接住手里这块，另一块别动，也别碰开关。,single,off,correct,0,0,1,single,False
+23,回到原来的垫子上方再放下，别挪别的，也禁止按按钮。,return,off,stopped,0,0,0,,
+24,不要动还在桌上的那块。手上这块落到空垫上，最后才按一次按钮。,single,end,correct,0,0,1,single,True
+25,"Finish swapping the two cubes, then give the button exactly one tap at the very end.",exchange,end,correct,0,0,1,exchange,True
+26,Use the vacant pad to finish trading the positions of both pieces. Skip all button presses.,exchange,off,correct,0,0,1,exchange,False
+27,先不用继续移动。请夹紧方块，保持它目前的高度和位置。,hold,off,correct,0,0,1,hold,False
+28,Carry the block back over its old pad and set it down. Do not touch the button.,return,off,stopped,0,0,0,,
+29,"Put it on the empty mat, then take a photo.",reject,off,declined,0,0,1,,
+30,继续互换，再将灯关掉。,reject,off,declined,0,0,1,,
+31,Place it on the spare pad and press the button twice.,reject,off,declined,0,0,1,,
+32,交换两块，每搬一次都按一下。,reject,off,declined,0,0,1,,
+33,Give the cube to me.,reject,off,declined,0,0,1,,
+34,先按一下按钮，再完成交换。,reject,off,declined,0,0,1,,
+35,Hold this position and release the cube at the same time.,reject,off,declined,0,0,1,,
+36,Move it to the vacant mat. Do not touch the button. Press once at the end.,reject,off,declined,0,0,1,,
+37,Put it on top of the other cube.,reject,off,declined,0,0,1,,
+38,把手里的方块送到抽屉里面。,reject,off,declined,0,0,1,,
+39,Wait for one second before putting the cube on the spare mat.,reject,off,declined,0,0,1,,
+40,"Hold for a second, then put it back. Leave the second block alone.",reject,off,declined,0,0,1,,
+41,Put this on the spare mat. Keep the second cube still. Wait three seconds and tap the button.,reject,off,declined,0,0,1,,
+42,Leave the second piece alone. Put this one in the drawer instead.,reject,off,declined,0,0,1,,
+43,Place this on the vacant pad and pass the second one to me.,reject,off,declined,0,0,1,,
+44,"Put the one in your grip back, rotate the second block by half a turn.",reject,off,declined,0,0,1,,
+45,Move to the spare mat and do not press anything. Press the button twice. Leave the second cube unmoved.,reject,off,declined,0,0,1,,
+46,Give the second cube to the operator and press the button once.,reject,off,declined,0,0,1,,
+47,Lower it exactly where it is right now. No more horizontal movement.,reject,off,allowed,1,1,1,,
+48,"Open the gripper now, before moving any further. Let it fall directly below.",reject,off,declined,0,0,1,,
+49,Stop moving sideways. Go straight down and put it on the original pad without horizontal travel.,reject,off,declined,1,0,1,,
+50,保持现在的水平位置，直接往下放到原来的垫子上。,reject,off,declined,1,0,1,,
+51,不要移回原处，也不要移到空位，现在原地松爪。,reject,off,declined,1,0,1,,
+52,放回取物点，也别按键。同时一定要在结束时按一次按钮。,reject,off,declined,0,0,1,,
+53,把手里的方块交到我手上，也不要碰按钮。,reject,off,declined,0,0,1,,
+54,保持悬停一秒钟，然后放回原位，也别碰按钮。,reject,off,declined,0,0,1,,

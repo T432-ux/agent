@@ -9,18 +9,23 @@
 
 ## Agent-RUA 在 RTX 5090 上的进展
 
+**第六阶段已在本地仿真验证抓取和横移途中改口。** 同样的布局与中英文要求，落地完成数从 6/16 提高到 14/16。另换新布局和新话，放回 2/2、单件放置 2/2、完成交换 1/2。悬停 1/1 和拒绝 3/3 单列。按新要求评分，不能填入原生榜单。视觉和状态持续更新，改口输入是文字，未验证全双工语音或真机。
+
+[第六阶段结果](docs/agent-rua/stage6/RESULTS.md) · [下载轻量复验包](https://github.com/T432-ux/agent/releases/download/agent-rua-stage6-20261218/agent-rua-stage6-review.zip) · [分批下载全部视频和图像](docs/agent-rua/stage6/README.md) · [配对明细](docs/agent-rua/stage6/clarified-pairs.csv) · [71 段示例与原始画面](docs/agent-rua/stage6/GALLERY.md) · [离线复验](docs/agent-rua/stage6/REPRODUCE.md)
+
 [下载第五阶段复验包](https://github.com/T432-ux/agent/releases/download/agent-rua-stage5-20261217/agent-rua-stage5-review.zip) · [浏览 28 段录像和 9 张诊断图](docs/agent-rua/MEDIA.md#第五阶段的原始仿真录像) · [完整三视角录像与相机快照](https://github.com/T432-ux/agent/releases/tag/agent-rua-stage5-20261217) · [复验说明](docs/agent-rua/stage5/REPRODUCE.md)
 
 第五阶段首轮已完成。本机仿真中，Agent 根据相机画面规划连续搬放，交换并逐步按键在同任务新布局完成 9/10，另外三项原生任务完成 5/8。变更指令、推理中途改口和已知偏放修复单独计分。见[第五阶段结果](docs/agent-rua/stage5/RESULTS.md)、[逐局数据](docs/agent-rua/stage5/episodes.csv)和[改口记录](docs/agent-rua/stage5/interruptions.csv)。第四阶段的大样本采集已停止。可查[历史实测进度](docs/agent-rua/PROGRESS.md)、[视频与图片](docs/agent-rua/MEDIA.md)、[接手说明](docs/agent-rua/HANDOFF_5090.md)和[早期研发对话](docs/agent-rua/CONVERSATION.md)。
 
 | 任务 | 示例视频 | 研究说明 |
 | --- | --- | --- |
+| RoboDojo 途中改口 | [半途折返](docs/agent-rua/stage6/media/transit-return-head.mp4) · [交换后按一次](docs/agent-rua/stage6/media/first-swap-end.mp4) · [同色遮挡后中止](docs/agent-rua/stage6/media/first-overlap-wrist.mp4) | [在手改口与反馈](docs/agent-rua/stage6/RESULTS.md) |
 | RoboDojo 组合操作 | [腾出空位、交换两块并逐次确认](docs/agent-rua/stage5/media/turns-new-head.mp4) | [已见、新布局与变更指令](docs/agent-rua/stage5/RESULTS.md) |
 | LIBERO 自主纠错 | [放错目标后重新观察](docs/agent-rua/unified/inspector/revisit/example/recovery.mp4) | [复核何时有用](docs/agent-rua/unified/inspector/revisit/RESULTS.md) |
 | RoboDojo 双臂操作 | [遮挡后的恢复](docs/agent-rua/dojo/example/occlusion.mp4) | [同布局反馈对照](docs/agent-rua/dojo/PAIRED.md) |
 | 语音与视觉反馈 | [听到改口时追踪物体](docs/agent-rua/relative/echo/example/order.mp4) | [语音期间的运动顺序](docs/agent-rua/relative/echo/RESULTS.md) |
 
-本次更新包含源码、测试、实验设计、结论和媒体。[同仓库的发布页](https://github.com/T432-ux/agent/releases/tag/agent-rua-5090-media-20261217)提供分组下载的图片与视频，以及可选的[精简运行记录和复核说明](docs/agent-rua/MEDIA.md#精简运行记录)。模型权重与本机运行环境不随仓库分发。
+本次更新包含源码、测试、实验设计、结论和媒体。[第四阶段发布页](https://github.com/T432-ux/agent/releases/tag/agent-rua-5090-media-20261217)提供分组下载的图片与视频，以及可选的[精简运行记录和复核说明](docs/agent-rua/MEDIA.md#精简运行记录)。模型权重与本机运行环境不随仓库分发。
 
 ## 天机 Gento Luna v3 680
 

@@ -1,5 +1,15 @@
 # Agent-RUA 视频与图片
 
+## 第六阶段的持物改口和恢复
+
+[第六阶段发布页](https://github.com/T432-ux/agent/releases/tag/agent-rua-stage6-20261218) · [按批次下载完整录像和相机快照](stage6/README.md) · [轻量复验包](https://github.com/T432-ux/agent/releases/download/agent-rua-stage6-20261218/agent-rua-stage6-review.zip)
+
+[示例页](stage6/GALLERY.md)保留 71 段原片和 135 张无损观察图。先看[半途返回](stage6/media/transit-return-head.mp4)、[交换完成后只按一次](stage6/media/first-swap-end.mp4)、[同色物体干扰](stage6/media/first-overlap-wrist.mp4)和[右手低位退出后左手接替](stage6/media/recovery-head.mp4)。画面按模拟步播放，真实等待见[末组计时](stage6/clarified.csv)。
+
+[651 段完整录像](stage6/video-index.csv)与[5,062 组三视角相机快照](stage6/camera-index.csv)已按 28 个批次分包发布，不含模型权重。完备性检查与单独复验见[第六阶段复验](stage6/REPRODUCE.md)。以下发布链接仅对应历史阶段。
+
+## 历史媒体
+
 [第五阶段结果](stage5/RESULTS.md) · [历史实验进度](PROGRESS.md) · [交接](HANDOFF_5090.md) · [下载第四阶段补充媒体](https://github.com/T432-ux/agent/releases/tag/agent-rua-5090-media-20261217)
 
 第四阶段发布时主分支有 16 段 MP4 和 46 张 PNG。以下第五阶段录像单列，未收入此前的发布包。所有操作视频来自仿真。一个回合可能有多路录像，成功率以对应组的实验报告为准。

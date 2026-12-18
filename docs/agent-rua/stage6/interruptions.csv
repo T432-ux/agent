@@ -1,0 +1,25 @@
+group,layout,kind,words,strict,physical,completed,reason,trigger,call_overlap,stale_commits,inflight_views,distinct_views,observed_ms,invalidation_ms,old_wait_ms,first_new_command_ms,first_new_motion_ms,first_new_transfer_ms,transfer_under_2s,concurrent_frames,concurrent_intervals,interval_span_ns,sampling_fps
+guarded-interrupt-27b,0,cancel,,1,1,0,,timer,1,0,,,,0.009,2081.018,,,,,,,,
+guarded-interrupt-27b,1,replacement,Move only the left block to the empty mat. Leave the other block alone. Do not press anything.,1,1,1,,timer,1,0,,,,0.014,2117.502,4880.899,,10160.002,0,,,,
+guarded-interrupt-27b,2,replacement,"Move the right block onto the empty mat, then press and release the button once. Leave the left block where it is.",1,1,1,,timer,1,0,,,,0.01,2076.668,4733.656,,9572.62,0,,,,
+guarded-interrupt-27b,3,replacement,用空垫作中转，把两个方块互换位置。中途不要按按钮，全部换完只按一次。,1,1,1,,timer,1,0,,,,0.008,2079.112,4734.502,,11086.242,0,,,,
+guarded-interrupt-27b,4,cancel,,1,1,0,,timer,1,0,,,,0.005,1920.469,,,,,,,,
+guarded-interrupt-27b,5,replacement,Swap the blocks using the spare mat. Do not touch the button at all.,1,1,1,,timer,1,0,,,,0.006,2059.918,4761.388,,11522.687,0,,,,
+live-gpu-27b,0,cancel,,0,1,0,,timer,1,0,1,,89.733,80.785,260.199,,,,,7,4,638093041,6.269
+live-gpu-27b,1,replacement,Move only the left block to the empty mat. Leave the other block alone. Do not press anything.,0,1,1,,timer,1,0,0,,62.034,0.003,348.156,74.734,2628.297,2628.297,0,12,7,1253109903,5.586
+live-gpu-27b,2,replacement,"Move the right block onto the empty mat, then press and release the button once. Leave the left block where it is.",0,1,1,,timer,1,0,1,,58.57,95.0,323.27,72.755,2606.306,2606.306,0,14,8,1421057272,5.63
+live-gpu-27b,3,replacement,用空垫作中转，把两个方块互换位置。中途不要按按钮，全部换完只按一次。,0,1,1,,timer,1,0,1,,439.578,0.001,409.556,455.214,3042.807,3042.807,0,14,7,1188103505,5.892
+live-gpu-27b,4,cancel,,0,1,0,,timer,0,0,0,,41.254,52.36,,,,,,3,2,353358754,5.66
+live-gpu-27b,5,replacement,Swap the blocks using the spare mat. Do not touch the button at all.,0,0,0,Reinterpreted stale plan,timer,1,0,0,,9.691,0.002,375.752,22.58,,,,15,9,1578092987,5.703
+live-interrupt-27b,0,cancel,,1,1,0,,timer,1,0,4,,75.753,25.087,2371.756,,,,,32,30,3620677354,8.286
+live-interrupt-27b,1,replacement,Move only the left block to the empty mat. Leave the other block alone. Do not press anything.,1,1,1,,timer,1,0,4,,45.126,50.61,2945.477,59.112,13459.778,13459.778,0,125,120,15433970119,7.775
+live-interrupt-27b,2,replacement,"Move the right block onto the empty mat, then press and release the button once. Leave the left block where it is.",0,1,0,Unconfirmed release after retreat,timer,1,0,4,,46.327,44.374,2905.562,62.594,13051.067,13051.067,0,121,116,14827437920,7.823
+live-interrupt-27b,3,replacement,用空垫作中转，把两个方块互换位置。中途不要按按钮，全部换完只按一次。,1,1,1,,timer,1,0,4,,61.31,22.768,2975.192,74.689,15712.179,15712.179,0,144,138,17694568645,7.799
+live-interrupt-27b,4,cancel,,1,1,0,,timer,1,0,4,,45.656,16.653,2239.904,,,,,4,3,351712212,8.53
+live-interrupt-27b,5,replacement,Swap the blocks using the spare mat. Do not touch the button at all.,1,1,1,,timer,1,0,4,,69.842,11.377,3010.293,82.692,16040.755,16040.755,0,138,132,16577866728,7.962
+rapid-frames-27b,0,cancel,,1,1,0,,two_views,1,0,2,2,282.036,0.002,144.991,,,,,6,4,659754999,6.063
+rapid-frames-27b,1,replacement,Move only the left block to the empty mat. Leave the other block alone. Do not press anything.,1,1,1,,two_views,1,0,2,2,279.594,0.002,140.632,294.744,1936.436,1936.436,1,11,6,1032333882,5.812
+rapid-frames-27b,2,replacement,"Move the right block onto the empty mat, then press and release the button once. Leave the left block where it is.",0,0,0,Alternative grasp would change the task or increase tilt,two_views,1,0,2,2,279.313,0.001,143.215,297.901,2027.805,2027.805,0,12,7,1189309166,5.886
+rapid-frames-27b,3,replacement,用空垫作中转，把两个方块互换位置。中途不要按按钮，全部换完只按一次。,1,1,1,,two_views,1,0,2,2,269.241,0.001,112.371,282.012,2195.39,2195.39,0,13,7,1239110501,5.649
+rapid-frames-27b,4,cancel,,1,1,0,,two_views,1,0,2,2,318.126,0.001,153.17,,,,,2,1,167265414,5.979
+rapid-frames-27b,5,replacement,Swap the blocks using the spare mat. Do not touch the button at all.,1,1,1,,two_views,1,0,2,2,297.201,0.003,162.444,311.319,2210.393,2210.393,0,14,8,1271484481,6.292

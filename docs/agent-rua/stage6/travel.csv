@@ -1,0 +1,8 @@
+layout,requested,strict,at_tick,lift_mm,previous_step_mm,travelled_mm,remaining_mm,drift_mm,other_drift_mm,old_commands_after_change,first_hold_ms,held_views,least_matching_patches,full_reply,commands_after_change,first_motion_ms,reason
+0,return/off,1,69,89.7101,25.1025,49.3315,64.2035,1.3833,0.0,0,226.402,7,16,1,76,1232.507,
+1,single/off,1,69,89.7367,24.9491,49.0546,64.2588,1.3579,0.0,0,231.31,7,16,1,77,1265.732,
+2,exchange/off,1,72,102.302,19.127,98.1081,137.4489,0.4393,0.0,0,229.063,7,16,1,266,1264.358,
+3,single/end,1,72,102.2962,18.9222,94.5846,138.1899,0.3031,0.0,0,226.47,7,16,1,161,1269.442,
+4,hold/off,1,71,89.8119,24.9887,50.7097,66.3161,0.545,0.0,0,227.711,11,16,1,10,,
+5,exchange/end,1,73,89.3664,7.5809,43.8688,71.3597,0.1529,0.0,0,227.931,7,16,1,337,1305.7,
+6,reject/off,0,148,102.2331,18.2846,91.3505,142.2464,0.2411,0.0,0,226.835,2,12,0,1,,Wrist appearance changed while holding

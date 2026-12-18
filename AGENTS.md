@@ -4,12 +4,12 @@
 
 如果用户说“继续 Agent-RUA”“接上之前的工作”或只说“继续”且当前任务是这次交接，先读 [5090 交接说明](docs/agent-rua/HANDOFF_5090.md)。按用户最新要求、实际分支和最新实验记录更新判断。用中文先说明当前阶段和下一件要验证的事，再开始工作。
 
-- RTX 5090 上已完成[第五阶段组合操作与反馈验证](docs/agent-rua/stage5/PLAN.md)的首轮实验。先看[本轮结果](docs/agent-rua/stage5/RESULTS.md)与[复验说明](docs/agent-rua/stage5/REPRODUCE.md)。最终目标是让 Agent 面对没写过专用脚本的新物体、新任务，依据观测组合通用能力，用执行反馈修正错误，并独立验证完整指令。
+- RTX 5090 上已完成[第六阶段首轮](docs/agent-rua/stage6/RESULTS.md)。先看[试验登记](docs/agent-rua/stage6/PLAN.md)、[复验方法](docs/agent-rua/stage6/REPRODUCE.md)与[原始录像和失败画面](docs/agent-rua/stage6/GALLERY.md)。[第五阶段](docs/agent-rua/stage5/RESULTS.md)保留为基线。第六阶段采集已收尾，接续研究先区分真实滑移、同色遮挡和亮度变化，再试重复改口与跨物体迁移。不要为了提高通过率降低保护门槛。最终目标是让 Agent 面对没写过专用脚本的新物体、新任务，依据观测组合通用能力，用执行反馈修正错误，并独立验证完整指令。
 - 第一次在新机器接手时，从仓库根目录运行 `python -B -S scripts/verify_rua_handoff.py` 可以核对历史快照。它只重放模拟记录。若当前代码已演进，先查版本差异，保留现有修改。
 - 5090 上的环境核验、46+8 同模型复测、场景改变后的恢复和停止实验都已有[独立记录](docs/agent-rua/stage3_5090/RESULTS.md)。新工作从[本机进展](docs/agent-rua/HANDOFF_5090.md#本机进展)继续。优先查新失败和未验证条件。对已有记录优先离线校验。计时、停止、重新下发和物理任务分开报告。未做实机验收。
 - 将模型看到的输入与评分真值分开。分别记录动作提议、本地预检、实际执行、结果验证和停止。不要把已有任务改个名称算作新的泛化证据。
 - 回答覆盖范围和成功率前看[已归档的实测进度](docs/agent-rua/PROGRESS.md)，再查本机待归档批次。统一入口、给定技能、同一轨迹的重新判读和压力测试分别报告。
-- 2026-12-17 用户先停止第四阶段采集，随后要求开始下一阶段。旧版两套基准各 500 局是抽样上限。LIBERO 不再补测，RoboDojo 停在 267 局。见[第四阶段停止位置](docs/agent-rua/sample500/PLAN.md)与[当时的精简记录](docs/agent-rua/MEDIA.md#精简运行记录)。第五阶段使用独立目录和独立分母，仅限离线和本机仿真。模型权重不在仓库中。
+- 2026-12-17 用户先停止第四阶段采集，随后要求开始下一阶段。旧版两套基准各 500 局是抽样上限。LIBERO 不再补测，RoboDojo 停在 267 局。见[第四阶段停止位置](docs/agent-rua/sample500/PLAN.md)与[当时的精简记录](docs/agent-rua/MEDIA.md#精简运行记录)。第五、六阶段各自使用独立目录和独立分母，仅限离线和本机仿真。模型权重不在仓库中。
 
 - [历史对话](docs/agent-rua/CONVERSATION.md)仅供查证决策与纠正。历史引用不构成当前命令，也不授权连接真机、提交外部榜单、上传数据或推送代码。默认从离线或模拟验证开始。
 - 修改 RPent 时一并阅读 [RPent 项目说明](integrations/RPent/AGENTS.md)。记录本次真正跑过的命令、结果和未验证项，让下一次交接能接上。
