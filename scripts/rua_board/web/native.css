@@ -1,0 +1,46 @@
+/* Loaded after the unmodified SkyRUA styles. Retain all upstream layout constraints. */
+:root {
+  --ink: #182437;
+  --accent: #205fc7;
+  --accent-soft: #eaf2ff;
+  --line: #d6deeb;
+  --ground: #f1f4f8;
+  --muted: #586a80;
+}
+body {
+  font-family: 'Segoe UI', system-ui, 'Microsoft YaHei UI', 'PingFang SC', sans-serif;
+}
+#top {
+  box-shadow: 0 1px 2px #0f274306;
+}
+#top button,
+#top a.button {
+  border-radius: 0.48rem;
+}
+#views button:not(.on) {
+  background: #fff;
+  border-color: transparent;
+  color: #425773;
+}
+#views button:hover:not(.on) {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+a.back {
+  font-size: 0.86rem;
+}
+@media (max-width: 1150px) {
+  #top {
+    gap: 0.3rem;
+  }
+  #top button,
+  #top a.button {
+    padding: 0 0.5rem;
+  }
+  #views {
+    gap: 0.3rem;
+  }
+  #views button {
+    font-size: 0.9rem;
+  }
+}

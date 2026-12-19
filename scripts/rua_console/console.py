@@ -435,4 +435,14 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if "--workbench" in sys.argv[1:]:
+        # Keep the original simulator API and port stable for existing users.
+        import runpy
+
+        sys.argv.remove("--workbench")
+        path = ROOT / "scripts/rua_board/serve.py"
+        sys.path.insert(0, str(path.parent))
+        sys.modules["console"] = sys.modules[__name__]
+        runpy.run_path(str(path), run_name="__main__")
+    else:
+        main()

@@ -1,0 +1,7 @@
+# Tested desktop environment (CPython 3.12). For standalone practice only.
+# Replay, scores, and the SkyRUA bridge use the Python standard library.
+mujoco==4.2.0
+numpy==2.5.5
+scipy==1.18.1
+pillow==12.2.0
+opencv-python-headless==4.14.0.94

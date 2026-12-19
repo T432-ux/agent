@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Agent-RUA · 机器人操作台</title>
+    <link rel="icon" href="/ui/mark.svg" />
+    <link rel="stylesheet" href="/ui/base.css" />
+    <link rel="stylesheet" href="/ui/work.css" />
+    <link rel="stylesheet" href="/ui/research.css" />
+    <link rel="stylesheet" href="/ui/pairs.css" />
+    <link rel="stylesheet" href="/ui/probe.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <a href="#home" class="brand"
+        ><img src="/ui/mark.svg" width="32" height="32" alt="" />Agent-RUA</a
+      >
+      <nav id="mainnav" aria-label="主导航"></nav>
+      <div class="utils">
+        <button class="plain" id="guide"></button><button class="plain" id="prompt"></button>
+        <button id="lang" class="plain" aria-label="语言">EN</button>
+        <span id="mode" title="当前运行环境"></span>
+      </div>
+    </header>
+    <main id="screen" tabindex="-1">
+      <div class="loading">正在读取本机任务与第六阶段记录…</div>
+    </main>
+    <dialog id="modal"><div id="dialogue"></div></dialog>
+    <div id="toast" role="status" hidden></div>
+    <script type="module" src="/ui/main.js"></script>
+  </body>
+</html>

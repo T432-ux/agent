@@ -1,5 +1,7 @@
 # 在本机试用 Agent-RUA 控制台
 
+[新版操作台](../workbench/README.md)提供任务大厅、单双栏操作、三相机、浏览器 Python、手动接管、第六阶段回放与榜单对照。用现有仿真环境先运行 `python -B scripts/rua_board/prepare.py`，再运行 `python -B scripts/rua_console/console.py --workbench`，打开[本机 18749 页面](http://127.0.0.1:18749/)。不带此参数时沿用下述 18748 入口。
+
 使用[仿真环境](../transfer/REPRODUCE.md)中的 Python、MuJoCo、EGL 和 OpenCV。进入 Git 根目录，手动版不需要模型。仿真进程只监听本机，退出时关闭该次启动的模型。只支持模拟工作台。没有远程控制、实机驱动、麦克风采集或网页访问外部模型的功能。
 
 ```bash

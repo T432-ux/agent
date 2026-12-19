@@ -1,0 +1,878 @@
+/* Live simulation and two independent Python cells. */
+.work-wrap {
+  max-width: 1710px;
+  width: 95%;
+  margin: 0 auto;
+  padding: 13px 0 28px;
+}
+.work-nav,
+.back,
+.station-top,
+.cam-bar,
+.tele,
+.viewnote,
+.mode-row,
+.goal,
+.console-row,
+.results-bar,
+.cell > header,
+.example,
+.checks,
+.verdict {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.work-nav {
+  margin: 0 0 12px;
+  min-height: 32px;
+}
+.work-nav .muted {
+  margin-right: auto;
+  font-size: 13px;
+}
+.back {
+  font-weight: 600;
+  border-right: 1px solid var(--stroke);
+  padding-right: 14px;
+  margin-right: 3px;
+}
+.stations {
+  display: grid;
+  gap: 14px;
+}
+.dual .stations {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.dual .workstation.focused {
+  border-color: #6b9ae7;
+  box-shadow: 0 0 0 2px #205fc716;
+}
+.station-top {
+  padding: 11px 17px;
+  min-height: 57px;
+  border-bottom: 1px solid var(--stroke);
+}
+.session-title {
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.session-title b {
+  font-size: 16px;
+}
+.session-title small {
+  font-size: 13px;
+}
+.meter {
+  font-size: 13px;
+  color: var(--sub);
+}
+.station-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.09fr) minmax(410px, 1fr);
+}
+.sensors,
+.commands {
+  min-width: 0;
+  padding: 17px 19px 18px;
+}
+.sensors {
+  border-right: 1px solid var(--stroke);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.cam-bar .seg,
+.mode-row .seg {
+  margin-right: auto;
+}
+.xy {
+  color: var(--blue);
+  font-size: 13px;
+}
+.photogrid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 1.28fr);
+  gap: 9px;
+}
+.camera {
+  background: #1a2232;
+  position: relative;
+  display: block;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 0;
+  min-height: 0;
+  border: none;
+  aspect-ratio: 4/3;
+  width: 100%;
+}
+.camera img,
+.camera video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+}
+.camera:hover:not(:disabled) {
+  background: #1a2232;
+}
+.main-cam img {
+  pointer-events: auto;
+  cursor: crosshair;
+}
+.camera .loading {
+  color: #e6ecf9;
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: auto;
+}
+.small-cams {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+.mini:hover:enabled {
+  box-shadow: 0 0 0 2px var(--blue);
+}
+.cam-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  border-radius: 5px;
+  background: #152438bf;
+  color: #fff;
+  padding: 4px 9px;
+  font: 12px var(--mono);
+  pointer-events: none;
+}
+.mini .cam-tag {
+  font: 11px var(--mono);
+  padding: 3px 6px;
+  top: auto;
+  left: 6px;
+  bottom: 6px;
+  max-width: calc(100% - 10px);
+  overflow: hidden;
+}
+.crosshair {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 2px solid #fafa70;
+  filter: drop-shadow(0 0 2px #111);
+  pointer-events: none;
+}
+.crosshair:after,
+.crosshair:before {
+  content: '';
+  background: #ffff6b;
+  position: absolute;
+  top: calc(50% - 0.5px);
+  left: calc(50% - 13px);
+  width: 26px;
+  height: 1px;
+}
+.crosshair:before {
+  transform: rotate(90deg);
+}
+.tele,
+.angle {
+  font-size: 13px;
+  color: var(--sub);
+  white-space: pre;
+}
+.tele {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 11px 13px 2px;
+  background: var(--hint);
+  border-radius: 8px 8px 0 0;
+}
+.tele b {
+  font-weight: 600;
+  color: #223758;
+}
+.angle {
+  margin-top: -12px;
+  padding: 4px 13px 11px;
+  background: var(--hint);
+  border-radius: 0 0 8px 8px;
+}
+.viewnote {
+  font-size: 13px;
+  color: var(--muted);
+  gap: 7px;
+}
+.goal {
+  padding: 10px 12px;
+  border: 1px solid #dfe9f8;
+  border-radius: 8px;
+  background: #f6f9ff;
+  font-size: 14px;
+  color: #1a3b69;
+}
+.goal strong {
+  font-weight: 600;
+}
+.mode-row {
+  margin: 12px 0;
+}
+kbd {
+  font: 12px var(--mono);
+  border-radius: 4px;
+  background: #7182a419;
+  padding: 2px 5px;
+  color: inherit;
+}
+.primary kbd,
+.halt:hover kbd {
+  background: #ffffff26;
+}
+.snippets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.snippets button {
+  font: 12px var(--mono);
+  border-radius: 6px;
+  min-height: 26px;
+  padding: 4px 9px;
+  color: #415771;
+}
+.snippets button:hover {
+  color: var(--blue);
+  background: var(--pale);
+}
+.editor {
+  border: 1px solid #c9d5e6;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  margin-top: 10px;
+  border-radius: 8px;
+}
+.editor:focus-within {
+  border-color: #81aaf1;
+  box-shadow: 0 0 0 3px #2971df13;
+}
+.line-numbers,
+.editor textarea {
+  font: 14px/22px var(--mono);
+  padding: 10px;
+  height: clamp(120px, 16vh, 189px);
+  tab-size: 4;
+}
+.line-numbers {
+  background: var(--hint);
+  text-align: right;
+  color: #8b99aa;
+  overflow: hidden;
+  white-space: pre;
+  user-select: none;
+  border-right: 1px solid #e6eaf0;
+}
+.editor textarea {
+  resize: none;
+  outline: 0;
+  display: block;
+  color: #1a3764;
+  border: 0;
+  background: white;
+}
+.editor textarea::placeholder {
+  color: #8498b1;
+}
+.console-row,
+.results-bar,
+.cell > header,
+.example {
+  justify-content: space-between;
+}
+.console-row {
+  margin: 9px 0 13px;
+  gap: 8px;
+}
+.kernel {
+  margin-right: auto;
+  display: block;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  font-size: 12px;
+}
+.console-row .run {
+  min-height: 34px;
+}
+.results-bar {
+  border-top: 1px solid var(--stroke);
+  padding: 9px 0;
+}
+.cell-count {
+  background: #f1f4f7;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+.history {
+  max-height: clamp(190px, 27vh, 480px);
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.starter,
+.cell {
+  font-size: 13px;
+  border-radius: 8px;
+  background: var(--hint);
+  padding: 13px 15px;
+}
+.starter h3 {
+  font-size: 14px;
+}
+.starter p,
+.language p {
+  line-height: 1.6;
+  color: var(--sub);
+  margin: 4px 0 9px;
+}
+.example {
+  padding: 6px 6px 6px 11px;
+  border: 1px solid var(--stroke);
+  border-radius: 6px;
+  background: white;
+  overflow-wrap: anywhere;
+}
+.example code,
+.cell > header b {
+  color: var(--strong);
+}
+.cell {
+  margin-bottom: 10px;
+  padding: 11px 13px;
+}
+.cell:last-child {
+  margin-bottom: 1px;
+}
+.cell > header {
+  font-size: 12px;
+  color: var(--sub);
+  gap: 8px;
+  margin-bottom: 5px;
+}
+.cell > header button {
+  margin-left: auto;
+  min-height: 26px;
+  padding: 2px 9px;
+}
+.cell pre {
+  padding: 3px 0;
+  font-size: 13px;
+}
+.cell .output {
+  color: #135845;
+  max-height: 250px;
+  overflow: auto;
+}
+.cell .error-text {
+  color: var(--bad);
+}
+.cell-photos {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.cell-photos button {
+  padding: 0;
+  max-width: 130px;
+  overflow: hidden;
+}
+.cell-photos img {
+  width: 100%;
+}
+.manual,
+.language {
+  padding: 15px;
+  margin-bottom: 15px;
+  background: var(--hint);
+  border-radius: 9px;
+}
+.manual .row {
+  justify-content: space-between;
+  color: var(--sub);
+}
+.arrows {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 15px;
+  margin: 14px 0;
+}
+.arrows div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--stroke);
+  border-radius: 7px;
+  background: white;
+}
+.arrows button {
+  font-size: 17px;
+  border: none;
+  min-height: 36px;
+  min-width: 42px;
+  color: var(--blue);
+}
+.arrows b {
+  font: 600 14px var(--mono);
+}
+.grip {
+  display: flex;
+  gap: 15px;
+}
+.grip button {
+  flex: 1;
+}
+.language pre {
+  padding: 9px 10px;
+  background: white;
+  border: 1px solid var(--stroke);
+  border-radius: 7px;
+  margin: 9px 0;
+  font-size: 13px;
+}
+.language textarea {
+  width: 100%;
+  resize: vertical;
+}
+.messages {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: var(--sub);
+  font-size: 13px;
+  max-height: 115px;
+  overflow: auto;
+}
+.language button {
+  margin: 7px 0;
+}
+.empty-start {
+  max-width: 560px;
+  margin: 9vh auto;
+  padding: 48px 18px;
+  display: grid;
+  justify-items: center;
+  gap: 13px;
+}
+.empty-start > svg {
+  color: var(--blue);
+}
+.empty-start p {
+  color: var(--muted);
+}
+.empty-start .row {
+  gap: 10px;
+  margin-top: 12px;
+}
+dialog.wide {
+  width: min(1080px, 94vw);
+}
+#enlarge,
+.result-image {
+  display: block;
+  width: 100%;
+  max-width: min(100%, 97vh);
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+#enlarge {
+  cursor: crosshair;
+}
+.wide p {
+  text-align: center;
+  margin-top: 7px;
+}
+.session-picker {
+  display: grid;
+  gap: 10px;
+}
+.session-picker label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.session-picker select,
+.session-picker input {
+  width: 70%;
+}
+.verdict {
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.verdict strong {
+  font-size: 22px;
+  color: var(--bad);
+}
+.verdict.pass strong {
+  color: var(--ok);
+}
+.verdict span {
+  font: 600 17px var(--mono);
+}
+.checks {
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 13px;
+}
+.dual .station-content {
+  display: block;
+}
+.dual .station-top {
+  padding: 10px 12px;
+  gap: 7px;
+}
+.dual .session-title {
+  flex-direction: column;
+  gap: 0;
+  align-items: flex-start;
+}
+.dual .session-title b {
+  font-size: 14px;
+}
+.dual .sensors {
+  border: 0;
+  gap: 7px;
+  padding: 10px 14px;
+}
+.dual .photogrid {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 1.5fr);
+  max-width: clamp(395px, calc(200vh - 1185px), 100%);
+  margin-inline: auto;
+  width: 100%;
+}
+.dual .small-cams {
+  gap: 5px;
+}
+.dual .tele,
+.dual .angle {
+  background: transparent;
+  display: inline-block;
+  padding: 0;
+  font-size: 12px;
+}
+.dual .tele {
+  display: flex;
+}
+.dual .angle,
+.dual .viewnote {
+  display: none;
+}
+.dual .commands {
+  padding: 0 14px 15px;
+}
+.dual .mode-row {
+  margin: 8px 0;
+}
+.dual .snippets button {
+  padding: 3px 8px;
+  min-height: 23px;
+}
+.dual .goal {
+  padding: 7px 11px;
+}
+.dual .editor textarea,
+.dual .line-numbers {
+  height: 107px;
+}
+@media (min-width: 1071px) and (min-height: 840px) {
+  .work-wrap:not(.dual) .sensors {
+    display: grid;
+    align-content: start;
+    grid-template-columns: minmax(0, 1fr) minmax(255px, 1.1fr);
+    gap: 9px 12px;
+  }
+  .work-wrap:not(.dual) .photogrid {
+    display: contents;
+  }
+  .work-wrap:not(.dual) .cam-bar,
+  .work-wrap:not(.dual) .main-cam,
+  .work-wrap:not(.dual) .viewnote {
+    grid-column: 1/-1;
+  }
+  .work-wrap:not(.dual) .small-cams {
+    flex-direction: row;
+    grid-row: 3/5;
+    align-items: center;
+  }
+  .work-wrap:not(.dual) .mini {
+    width: calc(50% - 4.5px);
+  }
+  .work-wrap:not(.dual) .main-cam {
+    max-width: calc(133.33vh - 558px);
+    margin: auto;
+  }
+  .work-wrap:not(.dual) .tele {
+    align-items: flex-start;
+    gap: 5px;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: nowrap;
+  }
+  .work-wrap:not(.dual) .angle {
+    margin-top: -9px;
+    font-size: 12px;
+  }
+  .work-wrap:not(.dual) .viewnote {
+    margin-top: 2px;
+  }
+}
+@media (min-width: 971px) and (max-height: 839px) {
+  .work-wrap {
+    padding-top: 7px;
+  }
+  .work-nav {
+    margin-bottom: 7px;
+  }
+  .work-wrap .sensors {
+    gap: 8px;
+    padding: 12px 14px;
+  }
+  .work-wrap .commands {
+    padding: 12px 14px;
+  }
+  .work-wrap .station-top {
+    padding: 8px 14px;
+    min-height: 47px;
+  }
+  .work-wrap .angle {
+    margin-top: -8px;
+  }
+  .mode-row {
+    margin: 8px 0;
+  }
+  .work-wrap .goal {
+    padding: 7px 10px;
+  }
+  .work-wrap .line-numbers,
+  .work-wrap .editor textarea {
+    height: 108px;
+  }
+  .work-wrap .history {
+    max-height: 163px;
+  }
+  .work-wrap .results-bar {
+    padding: 6px 0;
+  }
+  .work-wrap .starter {
+    padding: 9px 12px;
+  }
+  .work-wrap .starter p {
+    margin: 4px 0 7px;
+  }
+  .work-wrap .snippets button {
+    min-height: 23px;
+    padding: 3px 7px;
+  }
+  .work-wrap .console-row {
+    margin: 7px 0 9px;
+  }
+  .dual .station-content .sensors {
+    padding: 6px 11px;
+    gap: 4px;
+  }
+  .dual .station-content .commands {
+    padding: 0 11px 11px;
+  }
+  .dual .photogrid {
+    max-width: clamp(345px, calc(200vh - 1020px), 100%);
+  }
+  .dual .station-top {
+    padding: 6px 11px;
+  }
+  .dual .session-title {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .dual .session-title small {
+    font-size: 12px;
+  }
+  .dual .line-numbers,
+  .dual .editor textarea {
+    height: 80px;
+  }
+  .dual .snippets {
+    max-height: 52px;
+    overflow: auto;
+    scrollbar-width: thin;
+  }
+  .dual .cam-bar .seg button {
+    min-height: 22px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+  }
+  .dual .mode-row .seg button {
+    min-height: 25px;
+    padding: 3px 7px;
+  }
+  .dual .goal {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+  .dual .mode-row {
+    margin: 5px 0;
+  }
+  .dual .editor {
+    margin-top: 5px;
+  }
+}
+@media (max-width: 1120px) {
+  .session-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1px;
+  }
+  .station-top {
+    gap: 6px;
+  }
+  .dual .station-top {
+    flex-wrap: wrap;
+  }
+  .sensors,
+  .commands {
+    padding: 12px;
+  }
+  .work-wrap {
+    width: 97%;
+  }
+  .work-wrap .seg button,
+  .work-wrap button.small {
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+  .dual .meter {
+    display: none;
+  }
+}
+@media (max-width: 970px) {
+  .station-content {
+    display: block;
+  }
+  .sensors {
+    border: 0;
+    padding-bottom: 0;
+  }
+  .photogrid {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1.5fr);
+  }
+  .dual .stations {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dual .meter {
+    display: block;
+  }
+  .dual .photogrid {
+    max-width: 100%;
+  }
+  .turn-nav .muted,
+  .work-nav .muted {
+    display: none;
+  }
+  .back {
+    margin-right: auto;
+    border-right: none;
+  }
+}
+@media (max-width: 660px) {
+  .work-wrap {
+    width: 96%;
+  }
+  .station-top {
+    padding: 10px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .meter {
+    font-size: 12px;
+  }
+  .work-nav {
+    gap: 5px;
+  }
+  .work-nav .back {
+    font-size: 12px;
+    padding: 2px;
+  }
+  .session-title {
+    flex-basis: 65%;
+  }
+  .session-title b {
+    font-size: 14px;
+  }
+  .tele,
+  .angle,
+  .viewnote,
+  .kernel {
+    font-size: 12px;
+  }
+  .cam-bar,
+  .mode-row,
+  .console-row {
+    gap: 6px;
+  }
+  .mode-row kbd,
+  .run kbd {
+    display: none;
+  }
+  .mode-row .seg button {
+    padding-inline: 7px;
+    gap: 4px;
+  }
+  .work-wrap .seg .icon {
+    display: none;
+  }
+  .viewnote {
+    align-items: flex-start;
+  }
+  .work-wrap .seg button {
+    min-height: 27px;
+  }
+  .example,
+  .goal {
+    font-size: 12px;
+  }
+  .console-row .run {
+    min-height: 33px;
+    font-size: 13px;
+  }
+  .editor textarea,
+  .line-numbers {
+    font-size: 13px;
+  }
+  .mini .cam-tag {
+    font-size: 10px;
+  }
+  .arrows {
+    gap: 8px;
+  }
+  .arrows button {
+    padding: 5px;
+  }
+  .dual .station-top {
+    gap: 5px;
+  }
+  .dual .session-title {
+    flex-basis: 48%;
+  }
+}

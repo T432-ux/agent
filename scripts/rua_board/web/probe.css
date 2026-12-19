@@ -1,0 +1,241 @@
+.probe-link {
+  font-size: 13px;
+  margin: 6px 0;
+}
+.probe-wrap {
+  max-width: 1440px;
+}
+.probe-tools,
+.probe-tools .row,
+.probe-play,
+.probe-pair figcaption,
+.probe-legend {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.probe-tools {
+  padding: 12px 16px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.probe-tools select {
+  font-size: 13px;
+}
+.probe-grid,
+.probe-note {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: 16px;
+  margin-top: 16px;
+}
+.probe-grid > section,
+.probe-note {
+  padding: 20px;
+}
+.probe-grid p,
+.probe-note p {
+  color: var(--sub);
+  font-size: 13px;
+}
+.probe-grid,
+.probe-note {
+  font-variant-numeric: tabular-nums;
+}
+#intervention {
+  margin: 5px 0 16px;
+}
+.probe-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.frame-clip {
+  position: relative;
+  aspect-ratio: 4/3;
+  background: #e6edf6;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.frame-clip img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  width: 700%;
+  height: 100%;
+  max-width: none;
+}
+.probe-pair figcaption {
+  justify-content: space-between;
+  font-size: 13px;
+  margin-top: 7px;
+  color: var(--sub);
+}
+.probe-pair b {
+  color: var(--ink);
+}
+.probe-play {
+  margin: 14px 0;
+}
+.probe-play input {
+  flex: 1;
+  min-width: 0;
+  accent-color: var(--blue);
+  border: 0;
+  width: 100%;
+  padding: 0;
+  cursor: pointer;
+}
+#signals {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  background: var(--hint);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-top: 16px;
+}
+#signals span {
+  display: block;
+  color: var(--sub);
+  font-size: 12px;
+}
+#signals b {
+  display: block;
+  font-size: 17px;
+  line-height: 1.6;
+  font-weight: 620;
+}
+.probe-note h2,
+.probe-curves h2 {
+  font-size: 16px;
+}
+.probe-note p {
+  margin-top: 6px;
+  line-height: 1.8;
+}
+.probe-note > div + div {
+  padding-left: 18px;
+  border-left: 1px solid var(--stroke);
+}
+.probe-curves {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+.probe-curves b {
+  font-size: 18px;
+}
+.probe-legend {
+  color: var(--sub);
+  font-size: 12px;
+  gap: 6px;
+  margin-top: 4px;
+}
+.probe-legend i {
+  width: 18px;
+  border-bottom: 2px dashed #b57136;
+}
+.probe-legend span {
+  margin-left: auto;
+}
+.curve {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  margin-top: 4px;
+}
+.curve text {
+  font: 12px var(--mono);
+  fill: var(--muted);
+}
+.curve text.selected {
+  font-weight: bold;
+  fill: var(--ink);
+}
+#gap-plot {
+  border-top: 1px solid var(--stroke);
+  padding-top: 16px;
+}
+@media (max-width: 1100px) {
+  .probe-grid > section,
+  .probe-note {
+    padding: 14px;
+  }
+  .probe-grid,
+  .probe-note {
+    gap: 12px;
+    margin-top: 12px;
+  }
+  #signals {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 855px) {
+  .probe-grid,
+  .probe-note {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .probe-note > div + div {
+    border-left: none;
+    padding: 10px 0 0;
+    border-top: 1px solid var(--stroke);
+  }
+  .probe-tools .seg {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+  }
+  .probe-tools {
+    padding: 10px;
+  }
+  .probe-tools .row {
+    width: 100%;
+  }
+  .probe-tools select {
+    flex: 1;
+  }
+  .probe-tools .seg button {
+    padding: 4px;
+    font-size: 12px;
+    white-space: normal;
+  }
+}
+@media (max-width: 450px) {
+  .probe-grid h2,
+  .probe-note h2,
+  .probe-curves b {
+    font-size: 14px;
+  }
+  .probe-pair figcaption {
+    font-size: 12px;
+    gap: 2px;
+  }
+  .probe-grid > section,
+  .probe-note {
+    padding: 12px;
+  }
+  .probe-pair {
+    gap: 7px;
+  }
+  .probe-play {
+    margin: 10px 0;
+  }
+  .probe-grid p,
+  .probe-note p {
+    font-size: 12px;
+  }
+  #signals {
+    margin-top: 9px;
+    gap: 6px;
+    padding: 8px 12px;
+  }
+  #signals b {
+    font-size: 15px;
+  }
+  .curve text {
+    font-size: 15px;
+  }
+}

@@ -9,6 +9,10 @@
 
 ## Agent-RUA 在 RTX 5090 上的进展
 
+**[打开新版仿真操作台](docs/agent-rua/workbench/README.md)**　Windows 双击 [Start-RUA.cmd](Start-RUA.cmd)。仅看数据可运行 `python -B -S scripts/rua_board/serve.py --open`。启动后进入[本地练习](http://127.0.0.1:18749/#home/Practice)、[第六阶段逐帧回放](http://127.0.0.1:18749/#replay/clarified-held-27b.25)或[榜单对照](http://127.0.0.1:18749/#scores)。视频里的 RoboDojo 双臂任务需连接已配置的 SkyRUA 仿真实例。
+
+[与榜首的可比范围和下一步](docs/agent-rua/workbench/GAP.md) · [独立夹爪下滑实验](docs/agent-rua/workbench/GRIP_PLAN.md) · [界面与仿真复验](docs/agent-rua/workbench/VALIDATION.md)
+
 **第六阶段已在本地仿真验证抓取和横移途中改口。** 同样的布局与中英文要求，落地完成数从 6/16 提高到 14/16。另换新布局和新话，放回 2/2、单件放置 2/2、完成交换 1/2。悬停 1/1 和拒绝 3/3 单列。按新要求评分，不能填入原生榜单。视觉和状态持续更新，改口输入是文字，未验证全双工语音或真机。
 
 [第六阶段结果](docs/agent-rua/stage6/RESULTS.md) · [下载轻量复验包](https://github.com/T432-ux/agent/releases/download/agent-rua-stage6-20261218/agent-rua-stage6-review.zip) · [分批下载全部视频和图像](docs/agent-rua/stage6/README.md) · [配对明细](docs/agent-rua/stage6/clarified-pairs.csv) · [71 段示例与原始画面](docs/agent-rua/stage6/GALLERY.md) · [离线复验](docs/agent-rua/stage6/REPRODUCE.md)
